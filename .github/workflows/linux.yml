@@ -1,0 +1,82 @@
+name: Linux
+
+# Started by hand only: private repositories have a limited number of free minutes
+on:
+  workflow_dispatch:
+    inputs:
+      php:
+        description: PHP versions as a JSON list
+        default: '["8.1", "8.3", "8.5"]'
+      tests:
+        description: Names of single tests (empty = all)
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Tests with PHP ${{ matrix.php }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ${{ fromJSON(inputs.php) }}
+    services:
+      mariadb:
+        image: mariadb:10.11
+        env:
+          MARIADB_ALLOW_EMPTY_ROOT_PASSWORD: 'yes'
+        ports:
+          - 3306:3306
+        options: --health-cmd="healthcheck.sh --connect --innodb_initialized" --health-interval=5s --health-timeout=5s --health-retries=20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          # The expected thumbnails were made with GD
+          extensions: pdo_mysql, mbstring, openssl, fileinfo, gd, curl, zlib, dom, :imagick
+          coverage: none
+          ini-file: development
+      - name: Run the tests
+        env:
+          CUBE_TEST_PARALLEL: 6
+          TESTS: ${{ inputs.tests }}
+        run: php _dev/tests/run.php $TESTS
+
+  install:
+    name: Package on Apache with MySQL
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Apache with PHP
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q apache2 libapache2-mod-php8.3 php8.3-cli php8.3-mysql php8.3-mbstring php8.3-gd php8.3-curl php8.3-xml
+          sudo a2dismod -q -f mpm_event || true
+          sudo a2enmod -q mpm_prefork php8.3 rewrite headers expires
+          printf '<Directory /var/www/html>\n  AllowOverride All\n</Directory>\n' | sudo tee /etc/apache2/conf-enabled/cube.conf
+          sudo systemctl restart apache2
+          sudo systemctl start mysql
+      - name: Build the package
+        shell: pwsh
+        run: ./_dev/build-release.ps1 -SkipSchema
+      - name: Unpack the package
+        run: |
+          unzip -q _dev/release/cube-*.zip -d /tmp/package
+          sudo mv /tmp/package/cube-* /var/www/html/cube
+          sudo chown -R www-data:www-data /var/www/html/cube
+      - name: Install and check it
+        env:
+          CUBE_TEST_DB_PASSWORD: root
+        run: |
+          mysql -uroot -proot -h127.0.0.1 -e 'SELECT VERSION()' 2>/dev/null
+          sudo -E php8.3 _dev/tests/install_web.php http://localhost/cube/ /var/www/html/cube/ cube_install
+      - name: Show the error logs
+        if: always()
+        run: |
+          sudo tail -n 40 /var/log/apache2/error.log || true
+          sudo find /var/www/html/cube -name __errorlog.txt -print -exec tail -n 40 {} \; || true

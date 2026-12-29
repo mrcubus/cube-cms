@@ -101,6 +101,15 @@ Prüfen die Stellen des CMS, an denen ein Fehler Daten kostet und nicht sofort a
 | `twofactor` | `twofactor.php` | Zwei-Faktor-Anmeldung: Codes, Notfall-Codes, Sperre, Profil, Zurücksetzen, Pflicht, Anmeldung vor dem Datenbank-Update |
 | `repair` | `repair.php` | Verknüpfungen ohne doppelte Zeilen, Reparatur der Altdaten (Migrationen 014 und 015) |
 
+## Unter Linux
+
+Der Workflow `.github/workflows/linux.yml` führt alles auf GitHub aus, gestartet wird er dort von Hand (Actions > Linux > Run workflow):
+
+- alle Tests mit MariaDB und den gewählten PHP-Versionen
+- `install_web.php`: Paket bauen, unter Apache mit MySQL installieren, anmelden, Seiten öffnen, gesperrte Ordner prüfen
+
+Wie viele Tests gleichzeitig laufen, legt die Umgebungsvariable `CUBE_TEST_PARALLEL` fest (Standard 20).
+
 ## Gut zu wissen
 
 - `site`, `versions`, `fields`, `unique`, `search`, `fieldsave`, `fieldpages`, `containersetup`, `users`, `userpages`, `superadmins`, `superadminpages`, `clients`, `clientpages`, `apis`, `apipages`, `profile`, `profilepages`, `securitypages`, `roles`, `rolepages`, `groups`, `grouppages`, `rulefolders`, `rulefolderpages`, `rules`, `rulepages`, `containers`, `containers-media`, `containerpages`, `templatefolders`, `templatefolderpages`, `templates`, `templatepages`, `workflows`, `workflowpages`, `approvals`, `approvalpages`, `toggle`, `shortcuts`, `content`, `postpages`, `relationpages`, `searchparts`, `searchpages`, `dashboard`, `dashboardpages`, `ajaxpages`, `loginpages`, `signedin`, `systempages`, `uploadlimit` und `twofactor` laufen in einer Kopie des CMS mit denselben Beispieldaten (`site_setup.php`).

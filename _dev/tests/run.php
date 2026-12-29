@@ -121,6 +121,7 @@ if( $names ) {
     $tests = array_intersect_key($tests, array_flip($names));
 }
 
+$parallel = max(1, (int)( getenv('CUBE_TEST_PARALLEL') ?: 20 ));
 $start = microtime(true);
 $failed = 0;
 $checks = 0;
@@ -131,8 +132,8 @@ $waiting = $tests;
 
 while( $waiting || $running )
 {
-    // Alle auf einmal überlasten die Datenbank ("MySQL server has gone away")
-    while( $waiting && count($running) < 20 ) {
+    // Alle auf einmal überlasten die Datenbank ("MySQL server has gone away"). Kleine Rechner schaffen weniger als 20
+    while( $waiting && count($running) < $parallel ) {
         $name = array_key_first($waiting);
         [$file, $options, $label] = $waiting[$name];
         unset($waiting[$name]);
