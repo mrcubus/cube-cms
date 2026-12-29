@@ -1,0 +1,14 @@
+# Regeln (*.cube) werden ausschließlich per include aus PHP geladen.
+# Jeder direkte Aufruf über den Webserver wird abgelehnt – für alle Dateien und
+# Unterordner (auch Sicherungskopien wie *.bak und die Ordnerauflistung).
+# Das Laden per include ist davon nicht betroffen.
+#
+# Gilt für Apache 2.4 mit AllowOverride AuthConfig (oder All).
+# IIS: siehe web.config in diesem Ordner.
+# nginx liest keine .htaccess. Dort im server-Block ergänzen (Pfad anpassen):
+#
+#   location ^~ /rules/ {
+#       deny all;
+#   }
+
+Require all denied

@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Einzelne interne Dateien sperren – niemals direkt per URL aufrufbar
+<FilesMatch "^(api_bootstrap|auth)\.php$">
+    Require all denied
+</FilesMatch>
+
+# /api/v2/posts oder /api/v2/posts/ -> /api/v2/posts.php
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([a-zA-Z0-9_-]+)/?$ $1.php [L,QSA]

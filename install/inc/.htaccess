@@ -1,0 +1,2 @@
+# Bestandteile des Installers – werden nur von install/index.php eingebunden, nie direkt aufgerufen.
+Require all denied

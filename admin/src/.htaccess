@@ -1,0 +1,12 @@
+# Klassen des CMS werden nur von PHP geladen (autoload.php).
+# Jeder direkte Aufruf über den Webserver wird abgelehnt.
+#
+# Gilt für Apache 2.4 mit AllowOverride AuthConfig (oder All).
+# IIS: siehe web.config in diesem Ordner.
+# nginx liest keine .htaccess. Dort im server-Block ergänzen (Pfad anpassen):
+#
+#   location ^~ /admin/src/ {
+#       deny all;
+#   }
+
+Require all denied

@@ -1,0 +1,103 @@
+CUBE CMS – Installation
+=======================
+
+Voraussetzungen
+---------------
+- PHP 8.1 oder neuer mit den Erweiterungen pdo_mysql, mbstring, openssl, fileinfo, json
+  (empfohlen außerdem: gd oder imagick, curl, zlib)
+- MariaDB 10.3+ oder MySQL 5.7.7+
+- Apache 2.4 mit mod_rewrite und AllowOverride All (IIS: web.config-Dateien werden mitgeliefert;
+  nginx: siehe unten)
+
+Installation
+------------
+1. Den gesamten Inhalt dieses Ordners per FTP in das gewünschte Verzeichnis des Webservers hochladen.
+   Achtung: Dateien, die mit einem Punkt beginnen (.htaccess), werden von manchen FTP-Programmen
+   ausgeblendet. Sie müssen unbedingt mit hochgeladen werden – sie sperren Ordner wie templates/ und
+   rules/ gegen direkten Abruf und verhindern, dass hochgeladene Dateien als Programm ausgeführt werden.
+2. Schreibrechte für den Webserver setzen auf: media/, cache/, templates/
+   (empfohlen außerdem admin/include/ und install/ – sonst wird config.php zum Herunterladen angeboten).
+3. Bei Ihrem Hoster eine leere Datenbank mit Benutzer anlegen.
+4. Im Browser die Adresse der Installation mit /install/ aufrufen, z. B. https://www.beispiel.de/install/
+   und dem Assistenten folgen.
+5. Nach der Installation den Ordner install/ vom Server löschen.
+
+Update auf eine neue Version
+----------------------------
+1. Datenbank und alle Dateien sichern. Stehen in .htaccess eigene Einträge oder Einträge des Hosters
+   (z. B. zur PHP-Version), nach dem Hochladen wieder ergänzen: Die Datei wird ersetzt.
+2. Die Dateien der neuen Version hochladen und dabei die vorhandenen ersetzen – außer:
+   admin/include/config.php (ist im Paket nicht enthalten und bleibt erhalten) sowie die Inhalte
+   von media/, templates/, rules/ und cache/. Den Ordner install/ nicht hochladen.
+3. Im Browser die Verwaltung aufrufen (…/admin/). Enthält die neue Version Änderungen an der Datenbank,
+   erscheint die Seite „Datenbank-Update“; bis dahin ist die Website im Wartungsmodus.
+   Als Superadmin anmelden und „Update ausführen“ klicken.
+
+Hinweise zum Update von 6.1 oder älter: Alle Benutzer müssen sich danach einmal neu anmelden. Arbeitskopien, die vor dem
+Update gespeichert wurden, lassen sich erst nach Bestätigung mit „Trotzdem einchecken“ übernehmen.
+
+Hinweis zum Update auf 6.2.2: Das Onlinedatum älterer Beiträge war teils unter dem Feldnamen „online“ gespeichert und
+heißt danach einheitlich „onlinedate“. Templates und Regeln, die noch „online“ als Feldnamen verwenden, vorher anpassen.
+
+Hinweise zum Update auf 6.4:
+- Dateien der Website-Ausgabe sind weggefallen. Den Ordner admin/ vor dem Hochladen wie bei 6.3 beschrieben löschen, dabei
+  admin/include/config.php sichern. Auch die index.php im Hauptordner muss ersetzt werden.
+- Die Datenbank ändert sich gegenüber 6.3 nicht.
+- Templates im Papierkorb werden auf der Website nicht mehr benutzt. Es gilt dann das Standard-Template, ohne eines antwortet
+  die Seite mit 404. Vor dem Update prüfen, ob noch benötigte Templates im Papierkorb liegen, und sie wiederherstellen.
+- Ist die Datenbank nicht erreichbar, antwortet die Website mit 503 statt mit 200 oder 404.
+- Interne Funktionen wie cbGetQueryResult(), cbPostVisible() und cbCache…() gibt es nicht mehr. cbData(), cbRaw(), cbTemplate() und cbList()
+  werden aufgerufen wie bisher.
+- Listen auf der Website lassen sich jetzt nach „ID“ absteigend, „Erstellt am“ und „Geändert am“ sortieren. Bisher blieb das ohne Wirkung:
+  Listen, bei denen es schon eingestellt ist, erscheinen nach dem Update in anderer Reihenfolge. Vorher die Abfragen prüfen.
+- cbData() und cbRaw() liefern jetzt Werte für die Felder „created“ und „changed“, bisher waren sie leer.
+- Der Text-Editor (CKEditor) ist auf 49.3.2 aktualisiert und schließt bekannte Sicherheitslücken. Vorhandene Texte bleiben erhalten.
+
+Hinweise zum Update auf 6.3:
+- Viele Dateien der Verwaltung sind weggefallen und bleiben beim Überschreiben liegen. Deshalb vor dem Hochladen den Ordner admin/
+  auf dem Server löschen, vorher aber admin/include/config.php sichern und danach wieder an dieselbe Stelle legen.
+- Es gibt vier Änderungen an der Datenbank (siehe Schritt 3).
+- Koordinaten und Grenzwerte von Zahlenfeldern werden ab jetzt genau gespeichert. Früher gerundete Werte lassen sich nicht
+  zurückrechnen: wo es darauf ankommt, neu eingeben.
+- Die Funktion __pre() zur Fehlersuche gibt es auf der Website nicht mehr. Aufrufe in Templates vorher entfernen.
+- API: Beiträge in Containern, die im Papierkorb liegen, gelten als nicht vorhanden (404).
+- C_SALT in admin/include/config.php nicht mehr ändern: Damit sind die Schlüssel der Zwei-Faktor-Anmeldung verschlüsselt.
+
+Zwei-Faktor-Anmeldung
+---------------------
+Jeder kann sie im eigenen Profil einschalten. Handy und Notfall-Codes verloren: Ein Administrator setzt sie beim Benutzer
+zurück („2FA zurücksetzen“), bei Konten in mehreren Mandanten nur ein Superadmin.
+
+Superadmins können sie unter Einstellungen > Sicherheit für Admins oder für alle vorschreiben und sehen dort, bei welchen
+Konten sie noch fehlt. Lässt sich die Pflicht im Backend nicht mehr ausschalten, hilft dieser Befehl in der Datenbank:
+
+    DELETE FROM cube_system WHERE name = 'twoFactorRequired';
+
+Umzug auf einen anderen Server: admin/include/config.php mitnehmen. Die Schlüssel sind mit C_SALT aus dieser Datei
+verschlüsselt; mit einem anderen Wert wird kein Code mehr angenommen.
+
+Ist der einzige Superadmin ausgesperrt, hilft ein Befehl in der Datenbank (z. B. mit phpMyAdmin). Tabellenpräfix und
+E-Mail-Adresse anpassen; danach reicht zur Anmeldung wieder das Passwort:
+
+    DELETE FROM cube_user_totp WHERE userId = (SELECT id FROM cube_user WHERE email = 'name@beispiel.de');
+
+Lizenz
+------
+CUBE CMS steht unter der GNU Affero General Public License, Version 3 (Datei LICENSE). Eigene Templates, Regeln und Inhalte
+sind davon ausgenommen (LICENSE-EXCEPTION.md). Mitgelieferte fremde Software: THIRD-PARTY-NOTICES.md.
+
+nginx
+-----
+nginx liest keine .htaccess-Dateien. Im server-Block mindestens diese Ordner sperren
+(Pfade anpassen) und PHP in media/ nicht ausführen:
+
+    location ^~ /rules/        { deny all; }
+    location ^~ /templates/    { deny all; }
+    location ^~ /cache/        { deny all; }
+    location ^~ /install/sql/  { deny all; }
+    location ^~ /install/inc/  { deny all; }
+    location ^~ /admin/migrations/ { deny all; }
+    location ~* ^/[^/]+\.sql   { deny all; }
+    location ~* ^/media/.*\.(php\d?|phtml|phar)$ { deny all; }
+
+Außerdem muss die URL-Umschreibung der Verwaltung nachgebildet werden: /admin/<bereich>/ -> /admin/<bereich>.php

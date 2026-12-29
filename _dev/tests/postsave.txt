@@ -1,0 +1,1157 @@
+=== Neu mit allem
+Rückgabe: "1000"
++ posts 1000 {"parentId":52,"containerId":1,"depth":2,"title":"Titel","url":"neue-seite","workflow":"active","online":"2026-05-01 08:00:00","offline":"2026-06-01 00:00:00","templateId":2,"created":"JETZT","createdBy":1}
++ posts 1001 {"containerId":2,"depth":1,"url":"ZUFALL","workflow":"active","online":"2026-05-01 08:00:00","created":"JETZT","createdBy":1}
++ posts 1002 {"containerId":2,"depth":1,"url":"ZUFALL","workflow":"active","online":"2026-05-01 08:00:00","created":"JETZT","createdBy":1}
++ content 31/230 {"containerId":3,"postId":31,"fieldId":230,"fieldname":"zurueck","type":"relation"}
++ content 1000/1 {"containerId":1,"postId":1000,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 1000/201 {"containerId":1,"postId":1000,"fieldId":201,"fieldname":"title","type":"text","content":"Titel"}
++ content 1000/202 {"containerId":1,"postId":1000,"fieldId":202,"fieldname":"url","type":"text","content":"neue-seite"}
++ content 1000/203 {"containerId":1,"postId":1000,"fieldId":203,"fieldname":"cachedrop","type":"checkbox","content":"1"}
++ content 1000/204 {"containerId":1,"postId":1000,"fieldId":204,"fieldname":"workflow","type":"select","content":"[\"active\"]"}
++ content 1000/205 {"containerId":1,"postId":1000,"fieldId":205,"fieldname":"onlinedate","type":"date","content":"2026-05-01 08:00:00"}
++ content 1000/206 {"containerId":1,"postId":1000,"fieldId":206,"fieldname":"offlinedate","type":"date","content":"2026-06-01"}
++ content 1000/207 {"containerId":1,"postId":1000,"fieldId":207,"fieldname":"parent","type":"link"}
++ content 1000/208 {"containerId":1,"postId":1000,"fieldId":208,"fieldname":"template","type":"select","content":"[\"2\"]"}
++ content 1000/209 {"containerId":1,"postId":1000,"fieldId":209,"fieldname":"zahl","type":"integer","content":"9"}
++ content 1000/210 {"containerId":1,"postId":1000,"fieldId":210,"fieldname":"ort","type":"coordinates","lat":1.5,"lng":2.5,"zoom":4}
++ content 1000/211 {"containerId":1,"postId":1000,"fieldId":211,"fieldname":"verzeichnis","type":"index","content":"Titel 9 1.5 2.5"}
++ content 1000/212 {"containerId":1,"postId":1000,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 1000/213 {"containerId":1,"postId":1000,"fieldId":213,"fieldname":"links","type":"link"}
++ content 1000/214 {"containerId":1,"postId":1000,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 1000/216 {"containerId":1,"postId":1000,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 1000/217 {"containerId":1,"postId":1000,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 1000/218 {"containerId":1,"postId":1000,"fieldId":218,"fieldname":"geheim","type":"password","content":"geheim"}
++ content 1000/219 {"containerId":1,"postId":1000,"fieldId":219,"fieldname":"preis","type":"float","content":"3.5"}
++ content 1000/220 {"containerId":1,"postId":1000,"fieldId":220,"fieldname":"notiz","type":"text","content":"Neu"}
++ content 1000/221 {"containerId":1,"postId":1000,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 1000/222 {"containerId":1,"postId":1000,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 1001/20 {"containerId":2,"postId":1001,"fieldId":20,"fieldname":"titel","type":"text","content":"Erster"}
++ content 1001/21 {"containerId":2,"postId":1001,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 1001/22 {"containerId":2,"postId":1001,"fieldId":22,"fieldname":"unter","type":"relation"}
++ content 1001/23 {"containerId":2,"postId":1001,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 1001/24 {"containerId":2,"postId":1001,"fieldId":24,"fieldname":"workflow","type":"select","content":"[\"active\"]"}
++ content 1001/228 {"containerId":2,"postId":1001,"fieldId":228,"fieldname":"onlinedate","type":"date","content":"2026-05-01 08:00:00"}
++ content 1001/229 {"containerId":2,"postId":1001,"fieldId":229,"fieldname":"eltern","type":"relation"}
++ content 1001/231 {"containerId":2,"postId":1001,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 1002/20 {"containerId":2,"postId":1002,"fieldId":20,"fieldname":"titel","type":"text","content":"Zweiter"}
++ content 1002/21 {"containerId":2,"postId":1002,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 1002/22 {"containerId":2,"postId":1002,"fieldId":22,"fieldname":"unter","type":"relation"}
++ content 1002/23 {"containerId":2,"postId":1002,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 1002/24 {"containerId":2,"postId":1002,"fieldId":24,"fieldname":"workflow","type":"select","content":"[\"active\"]"}
++ content 1002/228 {"containerId":2,"postId":1002,"fieldId":228,"fieldname":"onlinedate","type":"date","content":"2026-05-01 08:00:00"}
++ content 1002/229 {"containerId":2,"postId":1002,"fieldId":229,"fieldname":"eltern","type":"relation"}
++ content 1002/231 {"containerId":2,"postId":1002,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ relation 207: 1000 -> 52 {"fieldId":207,"fieldname":"parent","postId":1000,"targetId":52,"order":1}
++ relation 212: 1000 -> 1001 {"fieldId":212,"fieldname":"absatz","postId":1000,"targetId":1001,"order":1}
++ relation 212: 1000 -> 1002 {"fieldId":212,"fieldname":"absatz","postId":1000,"targetId":1002,"order":2}
++ relation 213: 1000 -> 33 {"fieldId":213,"fieldname":"links","postId":1000,"targetId":33,"order":1}
++ relation 213: 1000 -> 30 {"fieldId":213,"fieldname":"links","postId":1000,"targetId":30,"order":2}
++ relation 214: 1000 -> 31 {"fieldId":214,"fieldname":"bezug","postId":1000,"targetId":31,"order":1}
++ relation 214: 1000 -> 30 {"fieldId":214,"fieldname":"bezug","postId":1000,"targetId":30,"order":2}
++ relation 229: 1001 -> 1000 {"fieldId":229,"fieldname":"eltern","postId":1001,"targetId":1000,"order":1}
++ relation 229: 1002 -> 1000 {"fieldId":229,"fieldname":"eltern","postId":1002,"targetId":1000,"order":1}
++ relation 230: 30 -> 1000 {"fieldId":230,"fieldname":"zurueck","postId":30,"targetId":1000,"order":1}
++ relation 230: 31 -> 1000 {"fieldId":230,"fieldname":"zurueck","postId":31,"targetId":1000,"order":1}
+
+=== Neu, nur Titel
+Rückgabe: "1000"
++ posts 1000 {"containerId":1,"depth":1,"title":"Titel","created":"JETZT","createdBy":1}
++ content 1000/1 {"containerId":1,"postId":1000,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 1000/201 {"containerId":1,"postId":1000,"fieldId":201,"fieldname":"title","type":"text","content":"Titel"}
++ content 1000/202 {"containerId":1,"postId":1000,"fieldId":202,"fieldname":"url","type":"text"}
++ content 1000/203 {"containerId":1,"postId":1000,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 1000/204 {"containerId":1,"postId":1000,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 1000/205 {"containerId":1,"postId":1000,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 1000/206 {"containerId":1,"postId":1000,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 1000/208 {"containerId":1,"postId":1000,"fieldId":208,"fieldname":"template","type":"select"}
++ content 1000/209 {"containerId":1,"postId":1000,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 1000/210 {"containerId":1,"postId":1000,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 1000/211 {"containerId":1,"postId":1000,"fieldId":211,"fieldname":"verzeichnis","type":"index","content":"Titel"}
++ content 1000/212 {"containerId":1,"postId":1000,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 1000/216 {"containerId":1,"postId":1000,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 1000/217 {"containerId":1,"postId":1000,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 1000/218 {"containerId":1,"postId":1000,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 1000/219 {"containerId":1,"postId":1000,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 1000/220 {"containerId":1,"postId":1000,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 1000/221 {"containerId":1,"postId":1000,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 1000/222 {"containerId":1,"postId":1000,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Neu, nichts ausgefüllt
+Rückgabe: "1000"
++ posts 1000 {"containerId":1,"depth":1,"created":"JETZT","createdBy":1}
++ content 1000/1 {"containerId":1,"postId":1000,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 1000/201 {"containerId":1,"postId":1000,"fieldId":201,"fieldname":"title","type":"text"}
++ content 1000/202 {"containerId":1,"postId":1000,"fieldId":202,"fieldname":"url","type":"text"}
++ content 1000/203 {"containerId":1,"postId":1000,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 1000/204 {"containerId":1,"postId":1000,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 1000/205 {"containerId":1,"postId":1000,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 1000/206 {"containerId":1,"postId":1000,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 1000/208 {"containerId":1,"postId":1000,"fieldId":208,"fieldname":"template","type":"select"}
++ content 1000/209 {"containerId":1,"postId":1000,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 1000/210 {"containerId":1,"postId":1000,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 1000/211 {"containerId":1,"postId":1000,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 1000/212 {"containerId":1,"postId":1000,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 1000/216 {"containerId":1,"postId":1000,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 1000/217 {"containerId":1,"postId":1000,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 1000/218 {"containerId":1,"postId":1000,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 1000/219 {"containerId":1,"postId":1000,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 1000/220 {"containerId":1,"postId":1000,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 1000/221 {"containerId":1,"postId":1000,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 1000/222 {"containerId":1,"postId":1000,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Neu ohne Adressfeld in der Struktur
+Rückgabe: "1000"
++ posts 1000 {"containerId":1,"depth":1,"title":"Titel","url":"ZUFALL","created":"JETZT","createdBy":1}
++ content 1000/1 {"containerId":1,"postId":1000,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 1000/201 {"containerId":1,"postId":1000,"fieldId":201,"fieldname":"title","type":"text","content":"Titel"}
++ content 1000/202 {"containerId":1,"postId":1000,"fieldId":202,"fieldname":"url","type":"text","content":"ZUFALL"}
++ content 1000/203 {"containerId":1,"postId":1000,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 1000/204 {"containerId":1,"postId":1000,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 1000/205 {"containerId":1,"postId":1000,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 1000/206 {"containerId":1,"postId":1000,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 1000/207 {"containerId":1,"postId":1000,"fieldId":207,"fieldname":"parent","type":"link"}
++ content 1000/208 {"containerId":1,"postId":1000,"fieldId":208,"fieldname":"template","type":"select"}
++ content 1000/209 {"containerId":1,"postId":1000,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 1000/210 {"containerId":1,"postId":1000,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 1000/211 {"containerId":1,"postId":1000,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 1000/212 {"containerId":1,"postId":1000,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 1000/213 {"containerId":1,"postId":1000,"fieldId":213,"fieldname":"links","type":"link"}
++ content 1000/214 {"containerId":1,"postId":1000,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 1000/216 {"containerId":1,"postId":1000,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 1000/217 {"containerId":1,"postId":1000,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 1000/218 {"containerId":1,"postId":1000,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 1000/219 {"containerId":1,"postId":1000,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 1000/220 {"containerId":1,"postId":1000,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 1000/221 {"containerId":1,"postId":1000,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 1000/222 {"containerId":1,"postId":1000,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Neu ohne Adressfeld im Container
+Rückgabe: "1000"
++ posts 1000 {"containerId":1,"depth":1,"title":"Titel","url":"ZUFALL","created":"JETZT","createdBy":1}
++ content 1000/1 {"containerId":1,"postId":1000,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 1000/201 {"containerId":1,"postId":1000,"fieldId":201,"fieldname":"title","type":"text","content":"Titel"}
++ content 1000/203 {"containerId":1,"postId":1000,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 1000/204 {"containerId":1,"postId":1000,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 1000/205 {"containerId":1,"postId":1000,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 1000/206 {"containerId":1,"postId":1000,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 1000/207 {"containerId":1,"postId":1000,"fieldId":207,"fieldname":"parent","type":"link"}
++ content 1000/208 {"containerId":1,"postId":1000,"fieldId":208,"fieldname":"template","type":"select"}
++ content 1000/209 {"containerId":1,"postId":1000,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 1000/210 {"containerId":1,"postId":1000,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 1000/211 {"containerId":1,"postId":1000,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 1000/212 {"containerId":1,"postId":1000,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 1000/213 {"containerId":1,"postId":1000,"fieldId":213,"fieldname":"links","type":"link"}
++ content 1000/214 {"containerId":1,"postId":1000,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 1000/216 {"containerId":1,"postId":1000,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 1000/217 {"containerId":1,"postId":1000,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 1000/218 {"containerId":1,"postId":1000,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 1000/219 {"containerId":1,"postId":1000,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 1000/220 {"containerId":1,"postId":1000,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 1000/221 {"containerId":1,"postId":1000,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 1000/222 {"containerId":1,"postId":1000,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Neu mit leerer Adresse
+Rückgabe: "1000"
++ posts 1000 {"containerId":1,"depth":1,"title":"Titel","created":"JETZT","createdBy":1}
++ content 1000/1 {"containerId":1,"postId":1000,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 1000/201 {"containerId":1,"postId":1000,"fieldId":201,"fieldname":"title","type":"text","content":"Titel"}
++ content 1000/202 {"containerId":1,"postId":1000,"fieldId":202,"fieldname":"url","type":"text"}
++ content 1000/203 {"containerId":1,"postId":1000,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 1000/204 {"containerId":1,"postId":1000,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 1000/205 {"containerId":1,"postId":1000,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 1000/206 {"containerId":1,"postId":1000,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 1000/207 {"containerId":1,"postId":1000,"fieldId":207,"fieldname":"parent","type":"link"}
++ content 1000/208 {"containerId":1,"postId":1000,"fieldId":208,"fieldname":"template","type":"select"}
++ content 1000/209 {"containerId":1,"postId":1000,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 1000/210 {"containerId":1,"postId":1000,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 1000/211 {"containerId":1,"postId":1000,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 1000/212 {"containerId":1,"postId":1000,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 1000/213 {"containerId":1,"postId":1000,"fieldId":213,"fieldname":"links","type":"link"}
++ content 1000/214 {"containerId":1,"postId":1000,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 1000/216 {"containerId":1,"postId":1000,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 1000/217 {"containerId":1,"postId":1000,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 1000/218 {"containerId":1,"postId":1000,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 1000/219 {"containerId":1,"postId":1000,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 1000/220 {"containerId":1,"postId":1000,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 1000/221 {"containerId":1,"postId":1000,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 1000/222 {"containerId":1,"postId":1000,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Neu mit Schrägstrich in der Adresse
+Rückgabe: "1000"
++ posts 1000 {"containerId":1,"depth":1,"url":"a/b","created":"JETZT","createdBy":1}
++ content 1000/1 {"containerId":1,"postId":1000,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 1000/201 {"containerId":1,"postId":1000,"fieldId":201,"fieldname":"title","type":"text"}
++ content 1000/202 {"containerId":1,"postId":1000,"fieldId":202,"fieldname":"url","type":"text","content":"a/b"}
++ content 1000/203 {"containerId":1,"postId":1000,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 1000/204 {"containerId":1,"postId":1000,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 1000/205 {"containerId":1,"postId":1000,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 1000/206 {"containerId":1,"postId":1000,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 1000/207 {"containerId":1,"postId":1000,"fieldId":207,"fieldname":"parent","type":"link"}
++ content 1000/208 {"containerId":1,"postId":1000,"fieldId":208,"fieldname":"template","type":"select"}
++ content 1000/209 {"containerId":1,"postId":1000,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 1000/210 {"containerId":1,"postId":1000,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 1000/211 {"containerId":1,"postId":1000,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 1000/212 {"containerId":1,"postId":1000,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 1000/213 {"containerId":1,"postId":1000,"fieldId":213,"fieldname":"links","type":"link"}
++ content 1000/214 {"containerId":1,"postId":1000,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 1000/216 {"containerId":1,"postId":1000,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 1000/217 {"containerId":1,"postId":1000,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 1000/218 {"containerId":1,"postId":1000,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 1000/219 {"containerId":1,"postId":1000,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 1000/220 {"containerId":1,"postId":1000,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 1000/221 {"containerId":1,"postId":1000,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 1000/222 {"containerId":1,"postId":1000,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Neu unter einem Beitrag der zweiten Ebene
+Rückgabe: "1000"
++ posts 1000 {"parentId":51,"containerId":1,"depth":3,"title":"Titel","url":"x","created":"JETZT","createdBy":1}
++ content 1000/1 {"containerId":1,"postId":1000,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 1000/201 {"containerId":1,"postId":1000,"fieldId":201,"fieldname":"title","type":"text","content":"Titel"}
++ content 1000/202 {"containerId":1,"postId":1000,"fieldId":202,"fieldname":"url","type":"text","content":"x"}
++ content 1000/203 {"containerId":1,"postId":1000,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 1000/204 {"containerId":1,"postId":1000,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 1000/205 {"containerId":1,"postId":1000,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 1000/206 {"containerId":1,"postId":1000,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 1000/207 {"containerId":1,"postId":1000,"fieldId":207,"fieldname":"parent","type":"link"}
++ content 1000/208 {"containerId":1,"postId":1000,"fieldId":208,"fieldname":"template","type":"select"}
++ content 1000/209 {"containerId":1,"postId":1000,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 1000/210 {"containerId":1,"postId":1000,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 1000/211 {"containerId":1,"postId":1000,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 1000/212 {"containerId":1,"postId":1000,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 1000/213 {"containerId":1,"postId":1000,"fieldId":213,"fieldname":"links","type":"link"}
++ content 1000/214 {"containerId":1,"postId":1000,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 1000/216 {"containerId":1,"postId":1000,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 1000/217 {"containerId":1,"postId":1000,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 1000/218 {"containerId":1,"postId":1000,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 1000/219 {"containerId":1,"postId":1000,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 1000/220 {"containerId":1,"postId":1000,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 1000/221 {"containerId":1,"postId":1000,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 1000/222 {"containerId":1,"postId":1000,"fieldId":222,"fieldname":"lose","type":"relation"}
++ relation 207: 1000 -> 51 {"fieldId":207,"fieldname":"parent","postId":1000,"targetId":51,"order":1}
+
+=== Neu ohne übergeordneten Beitrag
+Rückgabe: "1000"
++ posts 1000 {"containerId":1,"depth":1,"url":"x","created":"JETZT","createdBy":1}
++ content 1000/1 {"containerId":1,"postId":1000,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 1000/201 {"containerId":1,"postId":1000,"fieldId":201,"fieldname":"title","type":"text"}
++ content 1000/202 {"containerId":1,"postId":1000,"fieldId":202,"fieldname":"url","type":"text","content":"x"}
++ content 1000/203 {"containerId":1,"postId":1000,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 1000/204 {"containerId":1,"postId":1000,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 1000/205 {"containerId":1,"postId":1000,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 1000/206 {"containerId":1,"postId":1000,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 1000/208 {"containerId":1,"postId":1000,"fieldId":208,"fieldname":"template","type":"select"}
++ content 1000/209 {"containerId":1,"postId":1000,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 1000/210 {"containerId":1,"postId":1000,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 1000/211 {"containerId":1,"postId":1000,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 1000/212 {"containerId":1,"postId":1000,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 1000/213 {"containerId":1,"postId":1000,"fieldId":213,"fieldname":"links","type":"link"}
++ content 1000/214 {"containerId":1,"postId":1000,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 1000/216 {"containerId":1,"postId":1000,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 1000/217 {"containerId":1,"postId":1000,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 1000/218 {"containerId":1,"postId":1000,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 1000/219 {"containerId":1,"postId":1000,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 1000/220 {"containerId":1,"postId":1000,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 1000/221 {"containerId":1,"postId":1000,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 1000/222 {"containerId":1,"postId":1000,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Neu unter einem Beitrag, den es nicht gibt
+Rückgabe: false
+PDO error cbPostSave #19: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`DB`.`cube_relation`, CONSTRAINT `cube_relation_ibfk_2` FOREIGN KEY (`targetId`) REFERENCES `cube_posts` (`id`) ON DELETE CASCADE ON UPDATE CASCADE)
+
+=== Neu unter einem fremden Beitrag
+Rückgabe: "1000"
++ posts 1000 {"parentId":39,"containerId":1,"depth":1,"url":"x","created":"JETZT","createdBy":1}
++ content 1000/1 {"containerId":1,"postId":1000,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 1000/201 {"containerId":1,"postId":1000,"fieldId":201,"fieldname":"title","type":"text"}
++ content 1000/202 {"containerId":1,"postId":1000,"fieldId":202,"fieldname":"url","type":"text","content":"x"}
++ content 1000/203 {"containerId":1,"postId":1000,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 1000/204 {"containerId":1,"postId":1000,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 1000/205 {"containerId":1,"postId":1000,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 1000/206 {"containerId":1,"postId":1000,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 1000/207 {"containerId":1,"postId":1000,"fieldId":207,"fieldname":"parent","type":"link"}
++ content 1000/208 {"containerId":1,"postId":1000,"fieldId":208,"fieldname":"template","type":"select"}
++ content 1000/209 {"containerId":1,"postId":1000,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 1000/210 {"containerId":1,"postId":1000,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 1000/211 {"containerId":1,"postId":1000,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 1000/212 {"containerId":1,"postId":1000,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 1000/213 {"containerId":1,"postId":1000,"fieldId":213,"fieldname":"links","type":"link"}
++ content 1000/214 {"containerId":1,"postId":1000,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 1000/216 {"containerId":1,"postId":1000,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 1000/217 {"containerId":1,"postId":1000,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 1000/218 {"containerId":1,"postId":1000,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 1000/219 {"containerId":1,"postId":1000,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 1000/220 {"containerId":1,"postId":1000,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 1000/221 {"containerId":1,"postId":1000,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 1000/222 {"containerId":1,"postId":1000,"fieldId":222,"fieldname":"lose","type":"relation"}
++ relation 207: 1000 -> 39 {"fieldId":207,"fieldname":"parent","postId":1000,"targetId":39,"order":1}
+
+=== Neu ohne Status
+Rückgabe: "1000"
++ posts 1000 {"containerId":1,"depth":1,"url":"x","created":"JETZT","createdBy":1}
++ content 1000/1 {"containerId":1,"postId":1000,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 1000/201 {"containerId":1,"postId":1000,"fieldId":201,"fieldname":"title","type":"text"}
++ content 1000/202 {"containerId":1,"postId":1000,"fieldId":202,"fieldname":"url","type":"text","content":"x"}
++ content 1000/203 {"containerId":1,"postId":1000,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 1000/204 {"containerId":1,"postId":1000,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 1000/205 {"containerId":1,"postId":1000,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 1000/206 {"containerId":1,"postId":1000,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 1000/207 {"containerId":1,"postId":1000,"fieldId":207,"fieldname":"parent","type":"link"}
++ content 1000/208 {"containerId":1,"postId":1000,"fieldId":208,"fieldname":"template","type":"select"}
++ content 1000/209 {"containerId":1,"postId":1000,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 1000/210 {"containerId":1,"postId":1000,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 1000/211 {"containerId":1,"postId":1000,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 1000/212 {"containerId":1,"postId":1000,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 1000/213 {"containerId":1,"postId":1000,"fieldId":213,"fieldname":"links","type":"link"}
++ content 1000/214 {"containerId":1,"postId":1000,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 1000/216 {"containerId":1,"postId":1000,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 1000/217 {"containerId":1,"postId":1000,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 1000/218 {"containerId":1,"postId":1000,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 1000/219 {"containerId":1,"postId":1000,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 1000/220 {"containerId":1,"postId":1000,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 1000/221 {"containerId":1,"postId":1000,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 1000/222 {"containerId":1,"postId":1000,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Neu mit unbekanntem Template
+Rückgabe: false
+PDO error cbPostSave #14: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`DB`.`cube_posts`, CONSTRAINT `cube_posts_ibfk_5` FOREIGN KEY (`templateId`) REFERENCES `cube_template` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+
+=== Neu, Vererbung ausgeschaltet
+Rückgabe: "1000"
++ posts 1000 {"containerId":1,"depth":1,"title":"Titel","url":"x","workflow":"active","created":"JETZT","createdBy":1}
++ posts 1001 {"containerId":2,"depth":1,"url":"ZUFALL","workflow":"draft","created":"JETZT","createdBy":1}
++ content 1000/1 {"containerId":1,"postId":1000,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 1000/201 {"containerId":1,"postId":1000,"fieldId":201,"fieldname":"title","type":"text","content":"Titel"}
++ content 1000/202 {"containerId":1,"postId":1000,"fieldId":202,"fieldname":"url","type":"text","content":"x"}
++ content 1000/203 {"containerId":1,"postId":1000,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 1000/204 {"containerId":1,"postId":1000,"fieldId":204,"fieldname":"workflow","type":"select","content":"[\"active\"]"}
++ content 1000/205 {"containerId":1,"postId":1000,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 1000/206 {"containerId":1,"postId":1000,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 1000/207 {"containerId":1,"postId":1000,"fieldId":207,"fieldname":"parent","type":"link"}
++ content 1000/208 {"containerId":1,"postId":1000,"fieldId":208,"fieldname":"template","type":"select"}
++ content 1000/209 {"containerId":1,"postId":1000,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 1000/210 {"containerId":1,"postId":1000,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 1000/211 {"containerId":1,"postId":1000,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 1000/212 {"containerId":1,"postId":1000,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 1000/213 {"containerId":1,"postId":1000,"fieldId":213,"fieldname":"links","type":"link"}
++ content 1000/214 {"containerId":1,"postId":1000,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 1000/216 {"containerId":1,"postId":1000,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 1000/217 {"containerId":1,"postId":1000,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 1000/218 {"containerId":1,"postId":1000,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 1000/219 {"containerId":1,"postId":1000,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 1000/220 {"containerId":1,"postId":1000,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 1000/221 {"containerId":1,"postId":1000,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 1000/222 {"containerId":1,"postId":1000,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 1001/20 {"containerId":2,"postId":1001,"fieldId":20,"fieldname":"titel","type":"text","content":"Erster"}
++ content 1001/21 {"containerId":2,"postId":1001,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 1001/22 {"containerId":2,"postId":1001,"fieldId":22,"fieldname":"unter","type":"relation"}
++ content 1001/23 {"containerId":2,"postId":1001,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 1001/24 {"containerId":2,"postId":1001,"fieldId":24,"fieldname":"workflow","type":"select","content":"[\"draft\"]"}
++ content 1001/228 {"containerId":2,"postId":1001,"fieldId":228,"fieldname":"onlinedate","type":"date"}
++ content 1001/229 {"containerId":2,"postId":1001,"fieldId":229,"fieldname":"eltern","type":"relation"}
++ content 1001/231 {"containerId":2,"postId":1001,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ relation 222: 1000 -> 1001 {"fieldId":222,"fieldname":"lose","postId":1000,"targetId":1001,"order":1}
++ relation 231: 1001 -> 1000 {"fieldId":231,"fieldname":"eltern2","postId":1001,"targetId":1000,"order":1}
+
+=== Neu, Container leert den Cache immer
+Rückgabe: "1000"
++ posts 1000 {"containerId":1,"depth":1,"title":"Titel","url":"x","created":"JETZT","createdBy":1}
++ content 1000/1 {"containerId":1,"postId":1000,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 1000/201 {"containerId":1,"postId":1000,"fieldId":201,"fieldname":"title","type":"text","content":"Titel"}
++ content 1000/202 {"containerId":1,"postId":1000,"fieldId":202,"fieldname":"url","type":"text","content":"x"}
++ content 1000/203 {"containerId":1,"postId":1000,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 1000/204 {"containerId":1,"postId":1000,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 1000/205 {"containerId":1,"postId":1000,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 1000/206 {"containerId":1,"postId":1000,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 1000/207 {"containerId":1,"postId":1000,"fieldId":207,"fieldname":"parent","type":"link"}
++ content 1000/208 {"containerId":1,"postId":1000,"fieldId":208,"fieldname":"template","type":"select"}
++ content 1000/209 {"containerId":1,"postId":1000,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 1000/210 {"containerId":1,"postId":1000,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 1000/211 {"containerId":1,"postId":1000,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 1000/212 {"containerId":1,"postId":1000,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 1000/213 {"containerId":1,"postId":1000,"fieldId":213,"fieldname":"links","type":"link"}
++ content 1000/214 {"containerId":1,"postId":1000,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 1000/216 {"containerId":1,"postId":1000,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 1000/217 {"containerId":1,"postId":1000,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 1000/218 {"containerId":1,"postId":1000,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 1000/219 {"containerId":1,"postId":1000,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 1000/220 {"containerId":1,"postId":1000,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 1000/221 {"containerId":1,"postId":1000,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 1000/222 {"containerId":1,"postId":1000,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Nichts geändert
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 60 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 61 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 60/21 {"containerId":2,"postId":60,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 60/23 {"containerId":2,"postId":60,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 60/231 {"containerId":2,"postId":60,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 61/21 {"containerId":2,"postId":61,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 61/23 {"containerId":2,"postId":61,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 61/231 {"containerId":2,"postId":61,"fieldId":231,"fieldname":"eltern2","type":"relation"}
+
+=== Alles geändert
+Rückgabe: 50
+Cache gelöscht: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"parentId":52,"containerId":1,"depth":2,"title":"Titel","url":"neue-seite","workflow":"active","online":"2026-05-01 08:00:00","offline":"2026-06-01 00:00:00","templateId":2,"createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 51 {"parentId":50,"containerId":1,"depth":2,"title":"Unterbeitrag","url":"seite-51","workflow":"active","createdBy":1}
++ posts 51 {"parentId":50,"containerId":1,"depth":3,"title":"Unterbeitrag","url":"seite-51","workflow":"active","createdBy":1}
+- posts 53 {"parentId":51,"containerId":1,"depth":3,"title":"Enkel","workflow":"active"}
++ posts 53 {"parentId":51,"containerId":1,"depth":4,"title":"Enkel","workflow":"active"}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 61 {"containerId":2,"depth":1,"workflow":"active","online":"2026-05-01 08:00:00","changed":"JETZT","changedBy":1}
+- content 50/201 {"containerId":1,"postId":50,"fieldId":201,"fieldname":"title","type":"text","content":"Beitrag"}
++ content 50/201 {"containerId":1,"postId":50,"fieldId":201,"fieldname":"title","type":"text","content":"Titel"}
+- content 50/202 {"containerId":1,"postId":50,"fieldId":202,"fieldname":"url","type":"text","content":"seite-50"}
++ content 50/202 {"containerId":1,"postId":50,"fieldId":202,"fieldname":"url","type":"text","content":"neue-seite"}
+- content 50/203 {"containerId":1,"postId":50,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 50/203 {"containerId":1,"postId":50,"fieldId":203,"fieldname":"cachedrop","type":"checkbox","content":"1"}
+- content 50/204 {"containerId":1,"postId":50,"fieldId":204,"fieldname":"workflow","type":"select","content":"[\"draft\"]"}
++ content 50/204 {"containerId":1,"postId":50,"fieldId":204,"fieldname":"workflow","type":"select","content":"[\"active\"]"}
+- content 50/205 {"containerId":1,"postId":50,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 50/205 {"containerId":1,"postId":50,"fieldId":205,"fieldname":"onlinedate","type":"date","content":"2026-05-01 08:00:00"}
+- content 50/206 {"containerId":1,"postId":50,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 50/206 {"containerId":1,"postId":50,"fieldId":206,"fieldname":"offlinedate","type":"date","content":"2026-06-01"}
+- content 50/208 {"containerId":1,"postId":50,"fieldId":208,"fieldname":"template","type":"select"}
++ content 50/208 {"containerId":1,"postId":50,"fieldId":208,"fieldname":"template","type":"select","content":"[\"2\"]"}
+- content 50/209 {"containerId":1,"postId":50,"fieldId":209,"fieldname":"zahl","type":"integer","content":"7"}
++ content 50/209 {"containerId":1,"postId":50,"fieldId":209,"fieldname":"zahl","type":"integer","content":"9"}
+- content 50/210 {"containerId":1,"postId":50,"fieldId":210,"fieldname":"ort","type":"coordinates","lat":48.5,"lng":9.25}
++ content 50/210 {"containerId":1,"postId":50,"fieldId":210,"fieldname":"ort","type":"coordinates","lat":1.5,"lng":2.5,"zoom":4}
+- content 50/211 {"containerId":1,"postId":50,"fieldId":211,"fieldname":"verzeichnis","type":"index","content":"Beitrag 7 48.5 9.25"}
++ content 50/211 {"containerId":1,"postId":50,"fieldId":211,"fieldname":"verzeichnis","type":"index","content":"Titel 9 1.5 2.5"}
+- content 50/218 {"containerId":1,"postId":50,"fieldId":218,"fieldname":"geheim","type":"password","content":"alt"}
++ content 50/218 {"containerId":1,"postId":50,"fieldId":218,"fieldname":"geheim","type":"password","content":"geheim"}
+- content 50/219 {"containerId":1,"postId":50,"fieldId":219,"fieldname":"preis","type":"float","content":"7.5"}
++ content 50/219 {"containerId":1,"postId":50,"fieldId":219,"fieldname":"preis","type":"float","content":"3.5"}
+- content 50/220 {"containerId":1,"postId":50,"fieldId":220,"fieldname":"notiz","type":"text","content":"Notiz"}
++ content 50/220 {"containerId":1,"postId":50,"fieldId":220,"fieldname":"notiz","type":"text","content":"Neu"}
+- content 60/20 {"containerId":2,"postId":60,"fieldId":20,"fieldname":"titel","type":"text","content":"Absatz A"}
+- content 60/24 {"containerId":2,"postId":60,"fieldId":24,"fieldname":"workflow","type":"select","content":"[\"draft\"]"}
+- content 60/228 {"containerId":2,"postId":60,"fieldId":228,"fieldname":"onlinedate","type":"date"}
+- content 60/229 {"containerId":2,"postId":60,"fieldId":229,"fieldname":"eltern","type":"relation"}
+- content 61/24 {"containerId":2,"postId":61,"fieldId":24,"fieldname":"workflow","type":"select","content":"[\"draft\"]"}
++ content 61/24 {"containerId":2,"postId":61,"fieldId":24,"fieldname":"workflow","type":"select","content":"[\"active\"]"}
+- content 61/228 {"containerId":2,"postId":61,"fieldId":228,"fieldname":"onlinedate","type":"date"}
++ content 61/228 {"containerId":2,"postId":61,"fieldId":228,"fieldname":"onlinedate","type":"date","content":"2026-05-01 08:00:00"}
+- relation 212: 50 -> 60 {"fieldId":212,"fieldname":"absatz","postId":50,"targetId":60,"order":1}
+- relation 212: 50 -> 61 {"fieldId":212,"fieldname":"absatz","postId":50,"targetId":61,"order":2}
++ relation 212: 50 -> 61 {"fieldId":212,"fieldname":"absatz","postId":50,"targetId":61,"order":1}
+- relation 229: 60 -> 50 {"fieldId":229,"fieldname":"eltern","postId":60,"targetId":50,"order":1}
++ posts 1000 {"containerId":2,"depth":1,"url":"ZUFALL","workflow":"active","online":"2026-05-01 08:00:00","created":"JETZT","createdBy":1}
++ content 31/230 {"containerId":3,"postId":31,"fieldId":230,"fieldname":"zurueck","type":"relation"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 61/21 {"containerId":2,"postId":61,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 61/23 {"containerId":2,"postId":61,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 61/231 {"containerId":2,"postId":61,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 1000/20 {"containerId":2,"postId":1000,"fieldId":20,"fieldname":"titel","type":"text","content":"Dritter"}
++ content 1000/21 {"containerId":2,"postId":1000,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 1000/22 {"containerId":2,"postId":1000,"fieldId":22,"fieldname":"unter","type":"relation"}
++ content 1000/23 {"containerId":2,"postId":1000,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 1000/24 {"containerId":2,"postId":1000,"fieldId":24,"fieldname":"workflow","type":"select","content":"[\"active\"]"}
++ content 1000/228 {"containerId":2,"postId":1000,"fieldId":228,"fieldname":"onlinedate","type":"date","content":"2026-05-01 08:00:00"}
++ content 1000/229 {"containerId":2,"postId":1000,"fieldId":229,"fieldname":"eltern","type":"relation"}
++ content 1000/231 {"containerId":2,"postId":1000,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ relation 207: 50 -> 52 {"fieldId":207,"fieldname":"parent","postId":50,"targetId":52,"order":1}
++ relation 212: 50 -> 1000 {"fieldId":212,"fieldname":"absatz","postId":50,"targetId":1000,"order":2}
++ relation 213: 50 -> 30 {"fieldId":213,"fieldname":"links","postId":50,"targetId":30,"order":2}
++ relation 214: 50 -> 31 {"fieldId":214,"fieldname":"bezug","postId":50,"targetId":31,"order":1}
++ relation 229: 1000 -> 50 {"fieldId":229,"fieldname":"eltern","postId":1000,"targetId":50,"order":1}
++ relation 230: 31 -> 50 {"fieldId":230,"fieldname":"zurueck","postId":31,"targetId":50,"order":1}
+
+=== Alles geleert
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
+- content 30/230 {"containerId":3,"postId":30,"fieldId":230,"fieldname":"zurueck","type":"relation"}
+- content 50/201 {"containerId":1,"postId":50,"fieldId":201,"fieldname":"title","type":"text","content":"Beitrag"}
++ content 50/201 {"containerId":1,"postId":50,"fieldId":201,"fieldname":"title","type":"text"}
+- content 50/202 {"containerId":1,"postId":50,"fieldId":202,"fieldname":"url","type":"text","content":"seite-50"}
++ content 50/202 {"containerId":1,"postId":50,"fieldId":202,"fieldname":"url","type":"text"}
+- content 50/204 {"containerId":1,"postId":50,"fieldId":204,"fieldname":"workflow","type":"select","content":"[\"draft\"]"}
++ content 50/204 {"containerId":1,"postId":50,"fieldId":204,"fieldname":"workflow","type":"select"}
+- content 50/209 {"containerId":1,"postId":50,"fieldId":209,"fieldname":"zahl","type":"integer","content":"7"}
++ content 50/209 {"containerId":1,"postId":50,"fieldId":209,"fieldname":"zahl","type":"integer"}
+- content 50/211 {"containerId":1,"postId":50,"fieldId":211,"fieldname":"verzeichnis","type":"index","content":"Beitrag 7 48.5 9.25"}
++ content 50/211 {"containerId":1,"postId":50,"fieldId":211,"fieldname":"verzeichnis","type":"index","content":"48.5 9.25"}
+- content 50/212 {"containerId":1,"postId":50,"fieldId":212,"fieldname":"absatz","type":"relation"}
+- content 50/213 {"containerId":1,"postId":50,"fieldId":213,"fieldname":"links","type":"link"}
+- content 50/214 {"containerId":1,"postId":50,"fieldId":214,"fieldname":"bezug","type":"relation"}
+- content 50/218 {"containerId":1,"postId":50,"fieldId":218,"fieldname":"geheim","type":"password","content":"alt"}
++ content 50/218 {"containerId":1,"postId":50,"fieldId":218,"fieldname":"geheim","type":"password"}
+- content 50/219 {"containerId":1,"postId":50,"fieldId":219,"fieldname":"preis","type":"float","content":"7.5"}
++ content 50/219 {"containerId":1,"postId":50,"fieldId":219,"fieldname":"preis","type":"float"}
+- content 50/220 {"containerId":1,"postId":50,"fieldId":220,"fieldname":"notiz","type":"text","content":"Notiz"}
++ content 50/220 {"containerId":1,"postId":50,"fieldId":220,"fieldname":"notiz","type":"text"}
+- content 60/20 {"containerId":2,"postId":60,"fieldId":20,"fieldname":"titel","type":"text","content":"Absatz A"}
+- content 60/24 {"containerId":2,"postId":60,"fieldId":24,"fieldname":"workflow","type":"select","content":"[\"draft\"]"}
+- content 60/228 {"containerId":2,"postId":60,"fieldId":228,"fieldname":"onlinedate","type":"date"}
+- content 60/229 {"containerId":2,"postId":60,"fieldId":229,"fieldname":"eltern","type":"relation"}
+- content 61/20 {"containerId":2,"postId":61,"fieldId":20,"fieldname":"titel","type":"text","content":"Absatz B"}
+- content 61/24 {"containerId":2,"postId":61,"fieldId":24,"fieldname":"workflow","type":"select","content":"[\"draft\"]"}
+- content 61/228 {"containerId":2,"postId":61,"fieldId":228,"fieldname":"onlinedate","type":"date"}
+- content 61/229 {"containerId":2,"postId":61,"fieldId":229,"fieldname":"eltern","type":"relation"}
+- relation 212: 50 -> 60 {"fieldId":212,"fieldname":"absatz","postId":50,"targetId":60,"order":1}
+- relation 212: 50 -> 61 {"fieldId":212,"fieldname":"absatz","postId":50,"targetId":61,"order":2}
+- relation 213: 50 -> 33 {"fieldId":213,"fieldname":"links","postId":50,"targetId":33,"order":1}
+- relation 214: 50 -> 30 {"fieldId":214,"fieldname":"bezug","postId":50,"targetId":30,"order":1}
+- relation 229: 60 -> 50 {"fieldId":229,"fieldname":"eltern","postId":60,"targetId":50,"order":1}
+- relation 229: 61 -> 50 {"fieldId":229,"fieldname":"eltern","postId":61,"targetId":50,"order":1}
+- relation 230: 30 -> 50 {"fieldId":230,"fieldname":"zurueck","postId":30,"targetId":50,"order":1}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Nur der Titel geändert
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Anders","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 60 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 61 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- content 50/201 {"containerId":1,"postId":50,"fieldId":201,"fieldname":"title","type":"text","content":"Beitrag"}
++ content 50/201 {"containerId":1,"postId":50,"fieldId":201,"fieldname":"title","type":"text","content":"Anders"}
+- content 50/211 {"containerId":1,"postId":50,"fieldId":211,"fieldname":"verzeichnis","type":"index","content":"Beitrag 7 48.5 9.25"}
++ content 50/211 {"containerId":1,"postId":50,"fieldId":211,"fieldname":"verzeichnis","type":"index","content":"Anders 7 48.5 9.25"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 60/21 {"containerId":2,"postId":60,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 60/23 {"containerId":2,"postId":60,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 60/231 {"containerId":2,"postId":60,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 61/21 {"containerId":2,"postId":61,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 61/23 {"containerId":2,"postId":61,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 61/231 {"containerId":2,"postId":61,"fieldId":231,"fieldname":"eltern2","type":"relation"}
+
+=== Nur ein Absatz geändert
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 60 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 61 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- content 60/20 {"containerId":2,"postId":60,"fieldId":20,"fieldname":"titel","type":"text","content":"Absatz A"}
++ content 60/20 {"containerId":2,"postId":60,"fieldId":20,"fieldname":"titel","type":"text","content":"Anders"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 60/21 {"containerId":2,"postId":60,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 60/23 {"containerId":2,"postId":60,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 60/231 {"containerId":2,"postId":60,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 61/21 {"containerId":2,"postId":61,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 61/23 {"containerId":2,"postId":61,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 61/231 {"containerId":2,"postId":61,"fieldId":231,"fieldname":"eltern2","type":"relation"}
+
+=== Adresse geändert
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"andere/seite","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 60 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 61 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- content 50/202 {"containerId":1,"postId":50,"fieldId":202,"fieldname":"url","type":"text","content":"seite-50"}
++ content 50/202 {"containerId":1,"postId":50,"fieldId":202,"fieldname":"url","type":"text","content":"andere/seite"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 60/21 {"containerId":2,"postId":60,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 60/23 {"containerId":2,"postId":60,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 60/231 {"containerId":2,"postId":60,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 61/21 {"containerId":2,"postId":61,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 61/23 {"containerId":2,"postId":61,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 61/231 {"containerId":2,"postId":61,"fieldId":231,"fieldname":"eltern2","type":"relation"}
+
+=== Adresse geleert
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 60 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 61 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- content 50/202 {"containerId":1,"postId":50,"fieldId":202,"fieldname":"url","type":"text","content":"seite-50"}
++ content 50/202 {"containerId":1,"postId":50,"fieldId":202,"fieldname":"url","type":"text"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 60/21 {"containerId":2,"postId":60,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 60/23 {"containerId":2,"postId":60,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 60/231 {"containerId":2,"postId":60,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 61/21 {"containerId":2,"postId":61,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 61/23 {"containerId":2,"postId":61,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 61/231 {"containerId":2,"postId":61,"fieldId":231,"fieldname":"eltern2","type":"relation"}
+
+=== Adresse gehört einem anderen Beitrag
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"ZUFALL","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 60 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 61 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- content 50/202 {"containerId":1,"postId":50,"fieldId":202,"fieldname":"url","type":"text","content":"seite-50"}
++ content 50/202 {"containerId":1,"postId":50,"fieldId":202,"fieldname":"url","type":"text","content":"ZUFALL"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 60/21 {"containerId":2,"postId":60,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 60/23 {"containerId":2,"postId":60,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 60/231 {"containerId":2,"postId":60,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 61/21 {"containerId":2,"postId":61,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 61/23 {"containerId":2,"postId":61,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 61/231 {"containerId":2,"postId":61,"fieldId":231,"fieldname":"eltern2","type":"relation"}
+
+=== Adresse gehört einem Beitrag im Papierkorb
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"ZUFALL","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 60 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 61 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- content 50/202 {"containerId":1,"postId":50,"fieldId":202,"fieldname":"url","type":"text","content":"seite-50"}
++ content 50/202 {"containerId":1,"postId":50,"fieldId":202,"fieldname":"url","type":"text","content":"ZUFALL"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 60/21 {"containerId":2,"postId":60,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 60/23 {"containerId":2,"postId":60,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 60/231 {"containerId":2,"postId":60,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 61/21 {"containerId":2,"postId":61,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 61/23 {"containerId":2,"postId":61,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 61/231 {"containerId":2,"postId":61,"fieldId":231,"fieldname":"eltern2","type":"relation"}
+
+=== Status geändert, Absätze erben
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"active","online":"2026-05-01 00:00:00","createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 60 {"containerId":2,"depth":1,"workflow":"active","online":"2026-05-01 00:00:00","changed":"JETZT","changedBy":1}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 61 {"containerId":2,"depth":1,"workflow":"active","online":"2026-05-01 00:00:00","changed":"JETZT","changedBy":1}
+- content 50/204 {"containerId":1,"postId":50,"fieldId":204,"fieldname":"workflow","type":"select","content":"[\"draft\"]"}
++ content 50/204 {"containerId":1,"postId":50,"fieldId":204,"fieldname":"workflow","type":"select","content":"[\"active\"]"}
+- content 50/205 {"containerId":1,"postId":50,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 50/205 {"containerId":1,"postId":50,"fieldId":205,"fieldname":"onlinedate","type":"date","content":"2026-05-01"}
+- content 60/24 {"containerId":2,"postId":60,"fieldId":24,"fieldname":"workflow","type":"select","content":"[\"draft\"]"}
++ content 60/24 {"containerId":2,"postId":60,"fieldId":24,"fieldname":"workflow","type":"select","content":"[\"active\"]"}
+- content 60/228 {"containerId":2,"postId":60,"fieldId":228,"fieldname":"onlinedate","type":"date"}
++ content 60/228 {"containerId":2,"postId":60,"fieldId":228,"fieldname":"onlinedate","type":"date","content":"2026-05-01 00:00:00"}
+- content 61/24 {"containerId":2,"postId":61,"fieldId":24,"fieldname":"workflow","type":"select","content":"[\"draft\"]"}
++ content 61/24 {"containerId":2,"postId":61,"fieldId":24,"fieldname":"workflow","type":"select","content":"[\"active\"]"}
+- content 61/228 {"containerId":2,"postId":61,"fieldId":228,"fieldname":"onlinedate","type":"date"}
++ content 61/228 {"containerId":2,"postId":61,"fieldId":228,"fieldname":"onlinedate","type":"date","content":"2026-05-01 00:00:00"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 60/21 {"containerId":2,"postId":60,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 60/23 {"containerId":2,"postId":60,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 60/231 {"containerId":2,"postId":60,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 61/21 {"containerId":2,"postId":61,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 61/23 {"containerId":2,"postId":61,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 61/231 {"containerId":2,"postId":61,"fieldId":231,"fieldname":"eltern2","type":"relation"}
+
+=== Status geleert
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 60 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 61 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- content 50/204 {"containerId":1,"postId":50,"fieldId":204,"fieldname":"workflow","type":"select","content":"[\"draft\"]"}
++ content 50/204 {"containerId":1,"postId":50,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 60/21 {"containerId":2,"postId":60,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 60/23 {"containerId":2,"postId":60,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 60/231 {"containerId":2,"postId":60,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 61/21 {"containerId":2,"postId":61,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 61/23 {"containerId":2,"postId":61,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 61/231 {"containerId":2,"postId":61,"fieldId":231,"fieldname":"eltern2","type":"relation"}
+
+=== Template gewählt
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","templateId":1,"createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 60 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 61 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- content 50/208 {"containerId":1,"postId":50,"fieldId":208,"fieldname":"template","type":"select"}
++ content 50/208 {"containerId":1,"postId":50,"fieldId":208,"fieldname":"template","type":"select","content":"[\"1\"]"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 60/21 {"containerId":2,"postId":60,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 60/23 {"containerId":2,"postId":60,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 60/231 {"containerId":2,"postId":60,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 61/21 {"containerId":2,"postId":61,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 61/23 {"containerId":2,"postId":61,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 61/231 {"containerId":2,"postId":61,"fieldId":231,"fieldname":"eltern2","type":"relation"}
+
+=== Unter einen anderen Beitrag verschoben
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"parentId":52,"containerId":1,"depth":2,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 51 {"parentId":50,"containerId":1,"depth":2,"title":"Unterbeitrag","url":"seite-51","workflow":"active","createdBy":1}
++ posts 51 {"parentId":50,"containerId":1,"depth":3,"title":"Unterbeitrag","url":"seite-51","workflow":"active","createdBy":1}
+- posts 53 {"parentId":51,"containerId":1,"depth":3,"title":"Enkel","workflow":"active"}
++ posts 53 {"parentId":51,"containerId":1,"depth":4,"title":"Enkel","workflow":"active"}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 60 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 61 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 60/21 {"containerId":2,"postId":60,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 60/23 {"containerId":2,"postId":60,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 60/231 {"containerId":2,"postId":60,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 61/21 {"containerId":2,"postId":61,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 61/23 {"containerId":2,"postId":61,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 61/231 {"containerId":2,"postId":61,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ relation 207: 50 -> 52 {"fieldId":207,"fieldname":"parent","postId":50,"targetId":52,"order":1}
+
+=== Unter einen Beitrag, den es nicht gibt
+Rückgabe: false
+PDO error cbPostSave #05: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`DB`.`cube_relation`, CONSTRAINT `cube_relation_ibfk_2` FOREIGN KEY (`targetId`) REFERENCES `cube_posts` (`id`) ON DELETE CASCADE ON UPDATE CASCADE)
+
+=== Auf die oberste Ebene verschoben
+Rückgabe: 51
+- posts 51 {"parentId":50,"containerId":1,"depth":2,"title":"Unterbeitrag","url":"seite-51","workflow":"active","createdBy":1}
++ posts 51 {"containerId":1,"depth":1,"title":"Unterbeitrag","url":"seite-51","workflow":"active","createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 53 {"parentId":51,"containerId":1,"depth":3,"title":"Enkel","workflow":"active"}
++ posts 53 {"parentId":51,"containerId":1,"depth":2,"title":"Enkel","workflow":"active"}
++ content 51/1 {"containerId":1,"postId":51,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 51/201 {"containerId":1,"postId":51,"fieldId":201,"fieldname":"title","type":"text","content":"Unterbeitrag"}
++ content 51/202 {"containerId":1,"postId":51,"fieldId":202,"fieldname":"url","type":"text"}
++ content 51/203 {"containerId":1,"postId":51,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 51/204 {"containerId":1,"postId":51,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 51/205 {"containerId":1,"postId":51,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 51/206 {"containerId":1,"postId":51,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 51/208 {"containerId":1,"postId":51,"fieldId":208,"fieldname":"template","type":"select"}
++ content 51/209 {"containerId":1,"postId":51,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 51/210 {"containerId":1,"postId":51,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 51/211 {"containerId":1,"postId":51,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 51/212 {"containerId":1,"postId":51,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 51/213 {"containerId":1,"postId":51,"fieldId":213,"fieldname":"links","type":"link"}
++ content 51/214 {"containerId":1,"postId":51,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 51/216 {"containerId":1,"postId":51,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 51/217 {"containerId":1,"postId":51,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 51/218 {"containerId":1,"postId":51,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 51/219 {"containerId":1,"postId":51,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 51/220 {"containerId":1,"postId":51,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 51/221 {"containerId":1,"postId":51,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 51/222 {"containerId":1,"postId":51,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Übergeordneter Beitrag bleibt
+Rückgabe: 51
+- posts 51 {"parentId":50,"containerId":1,"depth":2,"title":"Unterbeitrag","url":"seite-51","workflow":"active","createdBy":1}
++ posts 51 {"parentId":50,"containerId":1,"depth":2,"title":"Unterbeitrag","url":"seite-51","workflow":"active","createdBy":1,"changed":"JETZT","changedBy":1}
++ content 51/1 {"containerId":1,"postId":51,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 51/201 {"containerId":1,"postId":51,"fieldId":201,"fieldname":"title","type":"text","content":"Unterbeitrag"}
++ content 51/202 {"containerId":1,"postId":51,"fieldId":202,"fieldname":"url","type":"text"}
++ content 51/203 {"containerId":1,"postId":51,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 51/204 {"containerId":1,"postId":51,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 51/205 {"containerId":1,"postId":51,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 51/206 {"containerId":1,"postId":51,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 51/207 {"containerId":1,"postId":51,"fieldId":207,"fieldname":"parent","type":"link"}
++ content 51/208 {"containerId":1,"postId":51,"fieldId":208,"fieldname":"template","type":"select"}
++ content 51/209 {"containerId":1,"postId":51,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 51/210 {"containerId":1,"postId":51,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 51/211 {"containerId":1,"postId":51,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 51/212 {"containerId":1,"postId":51,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 51/213 {"containerId":1,"postId":51,"fieldId":213,"fieldname":"links","type":"link"}
++ content 51/214 {"containerId":1,"postId":51,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 51/216 {"containerId":1,"postId":51,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 51/217 {"containerId":1,"postId":51,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 51/218 {"containerId":1,"postId":51,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 51/219 {"containerId":1,"postId":51,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 51/220 {"containerId":1,"postId":51,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 51/221 {"containerId":1,"postId":51,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 51/222 {"containerId":1,"postId":51,"fieldId":222,"fieldname":"lose","type":"relation"}
++ relation 207: 51 -> 50 {"fieldId":207,"fieldname":"parent","postId":51,"targetId":50,"order":1}
+
+=== Verknüpfungen sortiert
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 60 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 61 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- relation 213: 50 -> 33 {"fieldId":213,"fieldname":"links","postId":50,"targetId":33,"order":1}
++ relation 213: 50 -> 33 {"fieldId":213,"fieldname":"links","postId":50,"targetId":33,"order":2}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 60/21 {"containerId":2,"postId":60,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 60/23 {"containerId":2,"postId":60,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 60/231 {"containerId":2,"postId":60,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 61/21 {"containerId":2,"postId":61,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 61/23 {"containerId":2,"postId":61,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 61/231 {"containerId":2,"postId":61,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ relation 213: 50 -> 30 {"fieldId":213,"fieldname":"links","postId":50,"targetId":30,"order":1}
+
+=== Nur ein Teil der Felder
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- content 50/209 {"containerId":1,"postId":50,"fieldId":209,"fieldname":"zahl","type":"integer","content":"7"}
++ content 50/209 {"containerId":1,"postId":50,"fieldId":209,"fieldname":"zahl","type":"integer","content":"8"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Index ohne Felder
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Beitrag ohne Zeilen in der Content-Tabelle
+Rückgabe: 52
+- posts 52 {"containerId":1,"depth":1,"title":"Anderer","url":"seite-52","workflow":"active","createdBy":1}
++ posts 52 {"containerId":1,"depth":1,"title":"Neuer Titel","url":"neue-adresse","workflow":"inactive","online":"2026-05-01 00:00:00","createdBy":1,"changed":"JETZT","changedBy":1}
++ content 52/1 {"containerId":1,"postId":52,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 52/201 {"containerId":1,"postId":52,"fieldId":201,"fieldname":"title","type":"text","content":"Neuer Titel"}
++ content 52/202 {"containerId":1,"postId":52,"fieldId":202,"fieldname":"url","type":"text","content":"neue-adresse"}
++ content 52/203 {"containerId":1,"postId":52,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 52/204 {"containerId":1,"postId":52,"fieldId":204,"fieldname":"workflow","type":"select","content":"[\"inactive\"]"}
++ content 52/205 {"containerId":1,"postId":52,"fieldId":205,"fieldname":"onlinedate","type":"date","content":"2026-05-01"}
++ content 52/206 {"containerId":1,"postId":52,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 52/207 {"containerId":1,"postId":52,"fieldId":207,"fieldname":"parent","type":"link"}
++ content 52/208 {"containerId":1,"postId":52,"fieldId":208,"fieldname":"template","type":"select"}
++ content 52/209 {"containerId":1,"postId":52,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 52/210 {"containerId":1,"postId":52,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 52/211 {"containerId":1,"postId":52,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 52/212 {"containerId":1,"postId":52,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 52/213 {"containerId":1,"postId":52,"fieldId":213,"fieldname":"links","type":"link"}
++ content 52/214 {"containerId":1,"postId":52,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 52/216 {"containerId":1,"postId":52,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 52/217 {"containerId":1,"postId":52,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 52/218 {"containerId":1,"postId":52,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 52/219 {"containerId":1,"postId":52,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 52/220 {"containerId":1,"postId":52,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 52/221 {"containerId":1,"postId":52,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 52/222 {"containerId":1,"postId":52,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Beitrag ohne Zeilen, übergeordneter Beitrag gewählt
+Rückgabe: 52
+- posts 52 {"containerId":1,"depth":1,"title":"Anderer","url":"seite-52","workflow":"active","createdBy":1}
++ posts 52 {"parentId":50,"containerId":1,"depth":2,"title":"Neuer Titel","url":"seite-52","workflow":"active","createdBy":1,"changed":"JETZT","changedBy":1}
++ content 52/1 {"containerId":1,"postId":52,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 52/201 {"containerId":1,"postId":52,"fieldId":201,"fieldname":"title","type":"text","content":"Neuer Titel"}
++ content 52/202 {"containerId":1,"postId":52,"fieldId":202,"fieldname":"url","type":"text"}
++ content 52/203 {"containerId":1,"postId":52,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 52/204 {"containerId":1,"postId":52,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 52/205 {"containerId":1,"postId":52,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 52/206 {"containerId":1,"postId":52,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 52/207 {"containerId":1,"postId":52,"fieldId":207,"fieldname":"parent","type":"link"}
++ content 52/208 {"containerId":1,"postId":52,"fieldId":208,"fieldname":"template","type":"select"}
++ content 52/209 {"containerId":1,"postId":52,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 52/210 {"containerId":1,"postId":52,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 52/211 {"containerId":1,"postId":52,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 52/212 {"containerId":1,"postId":52,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 52/213 {"containerId":1,"postId":52,"fieldId":213,"fieldname":"links","type":"link"}
++ content 52/214 {"containerId":1,"postId":52,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 52/216 {"containerId":1,"postId":52,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 52/217 {"containerId":1,"postId":52,"fieldId":217,"fieldname":"aussen","type":"text"}
++ content 52/218 {"containerId":1,"postId":52,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 52/219 {"containerId":1,"postId":52,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 52/220 {"containerId":1,"postId":52,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 52/221 {"containerId":1,"postId":52,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 52/222 {"containerId":1,"postId":52,"fieldId":222,"fieldname":"lose","type":"relation"}
++ relation 207: 52 -> 50 {"fieldId":207,"fieldname":"parent","postId":52,"targetId":50,"order":1}
+
+=== Zeile fehlt nur beim Titel
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Neuer Titel","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- posts 60 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 60 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- posts 61 {"containerId":2,"depth":1,"workflow":"draft"}
++ posts 61 {"containerId":2,"depth":1,"workflow":"draft","changed":"JETZT","changedBy":1}
+- content 50/211 {"containerId":1,"postId":50,"fieldId":211,"fieldname":"verzeichnis","type":"index","content":"Beitrag 7 48.5 9.25"}
++ content 50/211 {"containerId":1,"postId":50,"fieldId":211,"fieldname":"verzeichnis","type":"index","content":"Neuer Titel 7 48.5 9.25"}
++ content 50/201 {"containerId":1,"postId":50,"fieldId":201,"fieldname":"title","type":"text","content":"Neuer Titel"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
++ content 60/21 {"containerId":2,"postId":60,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 60/23 {"containerId":2,"postId":60,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 60/231 {"containerId":2,"postId":60,"fieldId":231,"fieldname":"eltern2","type":"relation"}
++ content 61/21 {"containerId":2,"postId":61,"fieldId":21,"fieldname":"datum","type":"date"}
++ content 61/23 {"containerId":2,"postId":61,"fieldId":23,"fieldname":"unsichtbar","type":"text"}
++ content 61/231 {"containerId":2,"postId":61,"fieldId":231,"fieldname":"eltern2","type":"relation"}
+
+=== Feld mit langem Kommentar
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- content 50/220 {"containerId":1,"postId":50,"fieldId":220,"fieldname":"notiz","type":"text","content":"Notiz"}
++ content 50/220 {"containerId":1,"postId":50,"fieldId":220,"fieldname":"notiz","type":"text","content":"Anders"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Beitrag, den es nicht gibt
+Rückgabe: false
+PDO error cbPostSave #17: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`DB`.`cube_content`, CONSTRAINT `cube_content_ibfk_1` FOREIGN KEY (`postId`) REFERENCES `cube_posts` (`id`) ON DELETE CASCADE ON UPDATE CASCADE)
+
+=== Cache forced, mit Häkchen
+Rückgabe: 50
+Cache gelöscht: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- content 50/203 {"containerId":1,"postId":50,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 50/203 {"containerId":1,"postId":50,"fieldId":203,"fieldname":"cachedrop","type":"checkbox","content":"1"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Cache forced, ohne Häkchen
+Rückgabe: 50
+Cache gelöscht: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Cache optional, mit Häkchen
+Rückgabe: 50
+Cache gelöscht: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- content 50/203 {"containerId":1,"postId":50,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 50/203 {"containerId":1,"postId":50,"fieldId":203,"fieldname":"cachedrop","type":"checkbox","content":"1"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Cache optional, ohne Häkchen
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Cache disabled, mit Häkchen
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- content 50/203 {"containerId":1,"postId":50,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 50/203 {"containerId":1,"postId":50,"fieldId":203,"fieldname":"cachedrop","type":"checkbox","content":"1"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Cache disabled, ohne Häkchen
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Cache nach einem Fehler
+Rückgabe: false
+PDO error cbPostSave #05: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`DB`.`cube_relation`, CONSTRAINT `cube_relation_ibfk_2` FOREIGN KEY (`targetId`) REFERENCES `cube_posts` (`id`) ON DELETE CASCADE ON UPDATE CASCADE)
+
+=== Leere Struktur, neu
+Rückgabe: null
+
+=== Leere Struktur, bearbeiten
+Rückgabe: null
+
+=== Nur lesbares Feld geschickt
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Nur ein lesbares Feld in der Struktur
+Rückgabe: null
+
+=== Regel auf nur lesbarem Feld, gelaufen
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- content 50/216 {"containerId":1,"postId":50,"fieldId":216,"fieldname":"fest","type":"text","content":"bleibt"}
++ content 50/216 {"containerId":1,"postId":50,"fieldId":216,"fieldname":"fest","type":"text","content":"aus der Regel"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Regel auf nur lesbarem Feld, nicht gelaufen
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Regel auf ausgeblendetem Feld, gelaufen
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- content 50/217 {"containerId":1,"postId":50,"fieldId":217,"fieldname":"aussen","type":"text","content":"bleibt"}
++ content 50/217 {"containerId":1,"postId":50,"fieldId":217,"fieldname":"aussen","type":"text","content":"aus der Regel"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Regel auf ausgeblendetem Feld, nicht gelaufen
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Regel auf ausgeblendetem Feld, neu
+Rückgabe: "1000"
++ posts 1000 {"containerId":1,"depth":1,"title":"Titel","url":"x","created":"JETZT","createdBy":1}
++ content 1000/1 {"containerId":1,"postId":1000,"fieldId":1,"fieldname":"erstes","type":"text"}
++ content 1000/201 {"containerId":1,"postId":1000,"fieldId":201,"fieldname":"title","type":"text","content":"Titel"}
++ content 1000/202 {"containerId":1,"postId":1000,"fieldId":202,"fieldname":"url","type":"text","content":"x"}
++ content 1000/203 {"containerId":1,"postId":1000,"fieldId":203,"fieldname":"cachedrop","type":"checkbox"}
++ content 1000/204 {"containerId":1,"postId":1000,"fieldId":204,"fieldname":"workflow","type":"select"}
++ content 1000/205 {"containerId":1,"postId":1000,"fieldId":205,"fieldname":"onlinedate","type":"date"}
++ content 1000/206 {"containerId":1,"postId":1000,"fieldId":206,"fieldname":"offlinedate","type":"date"}
++ content 1000/207 {"containerId":1,"postId":1000,"fieldId":207,"fieldname":"parent","type":"link"}
++ content 1000/208 {"containerId":1,"postId":1000,"fieldId":208,"fieldname":"template","type":"select"}
++ content 1000/209 {"containerId":1,"postId":1000,"fieldId":209,"fieldname":"zahl","type":"integer"}
++ content 1000/210 {"containerId":1,"postId":1000,"fieldId":210,"fieldname":"ort","type":"coordinates"}
++ content 1000/211 {"containerId":1,"postId":1000,"fieldId":211,"fieldname":"verzeichnis","type":"index"}
++ content 1000/212 {"containerId":1,"postId":1000,"fieldId":212,"fieldname":"absatz","type":"relation"}
++ content 1000/213 {"containerId":1,"postId":1000,"fieldId":213,"fieldname":"links","type":"link"}
++ content 1000/214 {"containerId":1,"postId":1000,"fieldId":214,"fieldname":"bezug","type":"relation"}
++ content 1000/216 {"containerId":1,"postId":1000,"fieldId":216,"fieldname":"fest","type":"text"}
++ content 1000/217 {"containerId":1,"postId":1000,"fieldId":217,"fieldname":"aussen","type":"text","content":"aus der Regel"}
++ content 1000/218 {"containerId":1,"postId":1000,"fieldId":218,"fieldname":"geheim","type":"password"}
++ content 1000/219 {"containerId":1,"postId":1000,"fieldId":219,"fieldname":"preis","type":"float"}
++ content 1000/220 {"containerId":1,"postId":1000,"fieldId":220,"fieldname":"notiz","type":"text"}
++ content 1000/221 {"containerId":1,"postId":1000,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 1000/222 {"containerId":1,"postId":1000,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Zwei Regeln auf demselben Feld
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
+- content 50/217 {"containerId":1,"postId":50,"fieldId":217,"fieldname":"aussen","type":"text","content":"bleibt"}
++ content 50/217 {"containerId":1,"postId":50,"fieldId":217,"fieldname":"aussen","type":"text","content":"aus der Regel"}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Ausgeblendetes Feld ohne Regel geschickt
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Regel auf einem Feld, das es nicht gibt
+Rückgabe: 50
+- posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1}
++ posts 50 {"containerId":1,"depth":1,"title":"Beitrag","url":"seite-50","workflow":"draft","createdBy":1,"changed":"JETZT","changedBy":1}
++ content 50/221 {"containerId":1,"postId":50,"fieldId":221,"fieldname":"leer","type":"index"}
++ content 50/222 {"containerId":1,"postId":50,"fieldId":222,"fieldname":"lose","type":"relation"}
+
+=== Fehler: Neu
+DELETE FROM `cube_relation` WHERE ( `fieldId` = :fieldId1 AND `postId` = :postId ) OR ( `f => PDO error cbPostSave #09: TESTFEHLER
+INSERT INTO `cube_content` (`clientId`, `containerId`, `postId`, `fieldId`, `fieldname`, ` => PDO error cbPostSave #22: TESTFEHLER
+INSERT INTO `cube_content` SET `clientId` = :clientId, `containerId` = :containerId, `post => PDO error cbPostSave #17: TESTFEHLER
+INSERT INTO `cube_posts` SET `clientId` = :clientId, `containerId` = :containerId, `delete => PDO error cbPostSave #02: TESTFEHLER
+INSERT INTO `cube_relation` (`fieldId`, `fieldname`, `postId`, `targetId`, `order`) VALUES => PDO error cbPostSave #09: TESTFEHLER
+INSERT INTO `cube_relation` (`fieldId`, `fieldname`, `postId`, `targetId`, `order`) VALUES => PDO error cbPostSave #19: TESTFEHLER
+INSERT `cube_content` (`clientId`, `containerId`, `postId`, `fieldId`, `fieldname`, `type` => PDO error cbPostSave #23: TESTFEHLER
+SELECT `cachedrop`, `type` FROM `cube_content_container` WHERE `id` = :containerId AND `cl => PDO error cbContentContainerFields #01: TESTFEHLER
+SELECT `content`, `lat`, `lng` FROM `cube_content` WHERE `clientId` = ? AND `containerId`  => PDO error cbPostSave #23: TESTFEHLER
+SELECT `depth` FROM `cube_posts` WHERE `id` = :parentId AND `clientId` = :clientId => PDO error cbPostSave #14: TESTFEHLER
+SELECT `fieldId` FROM `cube_content` WHERE `containerId` = :containerId AND `clientId` = : => PDO error cbPostSave #21: TESTFEHLER
+SELECT `fieldname` FROM `cube_fields` WHERE `clientId` = :clientId AND `id` = :fieldId LIM => PDO error cbPostSave #06: TESTFEHLER
+SELECT `id`, `online`, `workflow` FROM `cube_posts` WHERE `clientId` = ? AND `id` IN(?) => PDO error cbPostSave #20: TESTFEHLER
+SELECT `postId` FROM `cube_content` WHERE `clientId` = ? AND `fieldId` = ? AND `postId` IN => PDO error cbPostSave #06: TESTFEHLER
+SELECT `structure` FROM `cube_content_container` WHERE `id` = :containerId AND `clientId`  => PDO error: TESTFEHLER
+SELECT `targetId` FROM `cube_relation` WHERE `fieldId` = :fieldId AND `postId` = :postId => PDO error cbPostSave #09: TESTFEHLER
+SELECT `targetId`, `id` FROM `cube_relation` WHERE `fieldId` = ? AND `targetId` IN(?) => PDO error cbPostSave #09: TESTFEHLER
+SELECT cc.`id`, cc.`type`, cc.`name`, cc.`deleted`, cc.`itemsPerPage`, cc.`sort`, cc.`orde => PDO error cbContentContainerRead #01: TESTFEHLER
+SELECT ccr.`fieldId` FROM `cube_content_container_rules` AS ccr INNER JOIN `cube_rule` AS  => PDO error cbPostSave #01: TESTFEHLER
+SELECT f.*, f2.`fieldname` as `targetFieldname` FROM `cube_fields` AS f LEFT JOIN `cube_fi => PDO error cbContentContainerFields #02: TESTFEHLER
+UPDATE `cube_content` SET `content` = :content WHERE `clientId` = :clientId AND `postId` = => PDO error cbPostSave #20: TESTFEHLER
+UPDATE `cube_posts` SET `title` = ?, `url` = ?, `workflow` = ?, `online` = ?, `offline` =  => PDO error cbPostSave #14: TESTFEHLER
+UPDATE `cube_posts` SET `url` = ? WHERE `id` = ? => PDO error cbPostSave #14: TESTFEHLER
+UPDATE `cube_posts` SET `workflow` = :workflow, `online` = :online WHERE `id` = :postId AN => PDO error cbPostSave #20: TESTFEHLER
+WITH RECURSIVE `descendants` AS ( SELECT `id`, 1 AS `level` FROM `cube_posts` WHERE `paren => PDO error cbPostSave #14: TESTFEHLER
+
+=== Fehler: Bearbeiten
+DELETE FROM `cube_cache` WHERE `clientId` = :clientId AND `postId` = :postId => PDO error CacheCleaner post: TESTFEHLER TROTZDEM GESPEICHERT
+DELETE FROM `cube_content` WHERE `clientId` = ? AND `postId` IN (?) => PDO error cbPostSave #09: TESTFEHLER
+DELETE FROM `cube_content` WHERE `clientId` = ? AND `postId` IN(?) AND `fieldId` = ? => PDO error cbPostSave #18: TESTFEHLER
+DELETE FROM `cube_posts` WHERE `clientId` = ? AND `id` IN (?) => PDO error cbPostSave #09: TESTFEHLER
+DELETE FROM `cube_relation` WHERE ( `fieldId` = :fieldId1 AND `postId` = :postId ) OR ( `f => PDO error cbPostSave #09: TESTFEHLER
+DELETE FROM `cube_relation` WHERE ( `fieldId` = :fieldId1 AND `postId` = :postId1 AND `tar => PDO error cbPostSave #09: TESTFEHLER
+DELETE FROM `cube_relation` WHERE `postId` IN (?) => PDO error cbPostSave #09: TESTFEHLER
+DELETE FROM `cube_relation` WHERE `targetId` IN (?) => PDO error cbPostSave #09: TESTFEHLER
+INSERT INTO `cube_content` (`clientId`, `containerId`, `postId`, `fieldId`, `fieldname`, ` => PDO error cbPostSave #22: TESTFEHLER
+INSERT INTO `cube_content` (`containerId`, `clientId`, `postId`, `fieldId`, `fieldname`, ` => PDO error cbPostSave #05: TESTFEHLER
+INSERT INTO `cube_content` SET `clientId` = :clientId, `containerId` = :containerId, `post => PDO error cbPostSave #17: TESTFEHLER
+INSERT INTO `cube_relation` (`fieldId`, `fieldname`, `postId`, `targetId`, `order`) VALUES => PDO error cbPostSave #05: TESTFEHLER
+INSERT `cube_content` (`clientId`, `containerId`, `postId`, `fieldId`, `fieldname`, `type` => PDO error cbPostSave #23: TESTFEHLER
+SELECT 1 FROM `cube_posts` WHERE `id` = :postId AND `containerId` = :containerId AND `clie => PDO error cbPostSave #09: TESTFEHLER
+SELECT 1 FROM `cube_relation` WHERE `postId` = ? AND `fieldId` = ? LIMIT 1 => PDO error cbPostSave #09: TESTFEHLER
+SELECT DISTINCT `postId`, `fieldId` FROM `cube_relation` WHERE `targetId` IN (?) => PDO error cbPostSave #09: TESTFEHLER
+SELECT DISTINCT r.`targetId` FROM `cube_relation` AS r INNER JOIN `cube_fields` AS f ON f. => PDO error cbPostSave #09: TESTFEHLER
+SELECT `cachedrop`, `type` FROM `cube_content_container` WHERE `id` = :containerId AND `cl => PDO error cbContentContainerFields #01: TESTFEHLER
+SELECT `content`, `lat`, `lng` FROM `cube_content` WHERE `clientId` = ? AND `containerId`  => PDO error cbPostSave #23: TESTFEHLER
+SELECT `depth` FROM `cube_posts` WHERE `id` = :parentId AND `clientId` = :clientId => PDO error cbPostSave #14: TESTFEHLER
+SELECT `fieldId` FROM `cube_content` WHERE `containerId` = :containerId AND `clientId` = : => PDO error cbPostSave #21: TESTFEHLER
+SELECT `fieldId`, `content`, `hash`, `lat`, `lng`, `zoom`, `focus`, `filesize`, `width`, ` => PDO error cbPostSave #03: TESTFEHLER
+SELECT `id` FROM `cube_posts` WHERE `clientId` = :clientId AND `url` = :url AND `id` != :p => PDO error cbPostSave #04: TESTFEHLER
+SELECT `id` FROM `cube_posts` WHERE `clientId` = ? AND `id` IN (?) => PDO error cbPostSave #09: TESTFEHLER
+SELECT `id`, `online`, `workflow` FROM `cube_posts` WHERE `clientId` = ? AND `id` IN(?) => PDO error cbPostSave #20: TESTFEHLER
+SELECT `structure` FROM `cube_content_container` WHERE `id` = :containerId AND `clientId`  => PDO error: TESTFEHLER
+SELECT `targetId` FROM `cube_relation` WHERE `fieldId` = :fieldId AND `postId` = :postId => PDO error cbPostSave #09: TESTFEHLER
+SELECT `targetId`, `id` FROM `cube_relation` WHERE `fieldId` = ? AND `targetId` IN(?) => PDO error cbPostSave #09: TESTFEHLER
+SELECT `targetId`, `order` FROM `cube_relation` WHERE `postId` = :postId AND `fieldId` = : => PDO error cbPostSave #05: TESTFEHLER
+SELECT c.`content` FROM `cube_content` AS c INNER JOIN `cube_fields` AS f ON f.`id` = c.`f => PDO error cbPostSave #09: TESTFEHLER
+SELECT c.`postId` FROM `cube_content` AS c LEFT JOIN `cube_relation` AS r ON r.`postId` =  => PDO error cbPostSave #09: TESTFEHLER
+SELECT cc.`id`, cc.`type`, cc.`name`, cc.`deleted`, cc.`itemsPerPage`, cc.`sort`, cc.`orde => PDO error cbContentContainerRead #01: TESTFEHLER
+SELECT ccr.`fieldId` FROM `cube_content_container_rules` AS ccr INNER JOIN `cube_rule` AS  => PDO error cbPostSave #01: TESTFEHLER
+SELECT f.*, f2.`fieldname` as `targetFieldname` FROM `cube_fields` AS f LEFT JOIN `cube_fi => PDO error cbContentContainerFields #02: TESTFEHLER
+UPDATE `cube_content` SET `content` = :content WHERE `clientId` = :clientId AND `container => PDO error cbPostSave #23: TESTFEHLER
+UPDATE `cube_content` SET `content` = :content WHERE `clientId` = :clientId AND `postId` = => PDO error cbPostSave #20: TESTFEHLER
+UPDATE `cube_content` SET `content` = ? WHERE `clientId` = ? AND `containerId` = ? AND `fi => PDO error cbPostSave #16: TESTFEHLER
+UPDATE `cube_content` SET `lat` = ?, `lng` = ?, `zoom` = ? WHERE `clientId` = ? AND `conta => PDO error cbPostSave #16: TESTFEHLER
+UPDATE `cube_posts` SET `changed` = NOW(), `changedBy` = :changedBy WHERE `id` = :postId => PDO error cbPostSave #03: TESTFEHLER
+UPDATE `cube_posts` SET `depth` = ? WHERE `clientId` = ? AND `id` IN(?) => PDO error cbPostSave #14: TESTFEHLER
+UPDATE `cube_posts` SET `title` = ?, `url` = ?, `workflow` = ?, `online` = ?, `offline` =  => PDO error cbPostSave #14: TESTFEHLER
+UPDATE `cube_posts` SET `workflow` = :workflow, `online` = :online WHERE `id` = :postId AN => PDO error cbPostSave #20: TESTFEHLER
+UPDATE `cube_relation` SET `order` = :order WHERE `id` = :relationId => PDO error cbPostSave #09: TESTFEHLER
+WITH RECURSIVE `descendants` AS ( SELECT `id`, 1 AS `level` FROM `cube_posts` WHERE `paren => PDO error cbPostSave #14: TESTFEHLER
+
+=== Fehler: Ohne Absätze
+DELETE FROM `cube_content` WHERE `clientId` = ? AND `postId` IN (?) => PDO error cbPostSave #09: TESTFEHLER
+DELETE FROM `cube_content` WHERE `clientId` = ? AND `postId` IN(?) AND `fieldId` = ? => PDO error cbPostSave #18: TESTFEHLER
+DELETE FROM `cube_posts` WHERE `clientId` = ? AND `id` IN (?) => PDO error cbPostSave #09: TESTFEHLER
+DELETE FROM `cube_relation` WHERE ( `fieldId` = :fieldId1 AND `postId` = :postId ) OR ( `f => PDO error cbPostSave #09: TESTFEHLER
+DELETE FROM `cube_relation` WHERE `postId` IN (?) => PDO error cbPostSave #09: TESTFEHLER
+DELETE FROM `cube_relation` WHERE `targetId` IN (?) => PDO error cbPostSave #09: TESTFEHLER
+DELETE c FROM `cube_content` AS c INNER JOIN `cube_fields` AS f ON f.`id` = c.`fieldId` AN => PDO error cbPostSave #09: TESTFEHLER
+INSERT INTO `cube_content` (`clientId`, `containerId`, `postId`, `fieldId`, `fieldname`, ` => PDO error cbPostSave #22: TESTFEHLER
+INSERT `cube_content` (`clientId`, `containerId`, `postId`, `fieldId`, `fieldname`, `type` => PDO error cbPostSave #23: TESTFEHLER
+SELECT 1 FROM `cube_posts` WHERE `id` = :postId AND `containerId` = :containerId AND `clie => PDO error cbPostSave #09: TESTFEHLER
+SELECT 1 FROM `cube_relation` WHERE `postId` = ? AND `fieldId` = ? LIMIT 1 => PDO error cbPostSave #09: TESTFEHLER
+SELECT DISTINCT `postId`, `fieldId` FROM `cube_relation` WHERE `targetId` IN (?) => PDO error cbPostSave #09: TESTFEHLER
+SELECT DISTINCT r.`targetId` FROM `cube_relation` AS r INNER JOIN `cube_fields` AS f ON f. => PDO error cbPostSave #09: TESTFEHLER
+SELECT `content`, `lat`, `lng` FROM `cube_content` WHERE `clientId` = ? AND `containerId`  => PDO error cbPostSave #23: TESTFEHLER
+SELECT `fieldId` FROM `cube_content` WHERE `containerId` = :containerId AND `clientId` = : => PDO error cbPostSave #21: TESTFEHLER
+SELECT `fieldId`, `content`, `hash`, `lat`, `lng`, `zoom`, `focus`, `filesize`, `width`, ` => PDO error cbPostSave #03: TESTFEHLER
+SELECT `id` FROM `cube_posts` WHERE `clientId` = ? AND `id` IN (?) => PDO error cbPostSave #09: TESTFEHLER
+SELECT `targetId` FROM `cube_relation` WHERE `fieldId` = :fieldId AND `postId` = :postId => PDO error cbPostSave #09: TESTFEHLER
+SELECT `targetId`, `order` FROM `cube_relation` WHERE `postId` = :postId AND `fieldId` = : => PDO error cbPostSave #05: TESTFEHLER
+SELECT c.`content` FROM `cube_content` AS c INNER JOIN `cube_fields` AS f ON f.`id` = c.`f => PDO error cbPostSave #09: TESTFEHLER
+SELECT ccr.`fieldId` FROM `cube_content_container_rules` AS ccr INNER JOIN `cube_rule` AS  => PDO error cbPostSave #01: TESTFEHLER
+UPDATE `cube_content` SET `content` = :content WHERE `clientId` = :clientId AND `container => PDO error cbPostSave #23: TESTFEHLER
+UPDATE `cube_content` SET `content` = ? WHERE `clientId` = ? AND `containerId` = ? AND `fi => PDO error cbPostSave #16: TESTFEHLER
+UPDATE `cube_posts` SET `changed` = NOW(), `changedBy` = :changedBy WHERE `id` = :postId => PDO error cbPostSave #03: TESTFEHLER
+UPDATE `cube_posts` SET `depth` = ? WHERE `clientId` = ? AND `id` IN(?) => PDO error cbPostSave #14: TESTFEHLER
+UPDATE `cube_posts` SET `title` = ?, `url` = ?, `workflow` = ?, `online` = ?, `offline` =  => PDO error cbPostSave #14: TESTFEHLER
+WITH RECURSIVE `descendants` AS ( SELECT `id`, 1 AS `level` FROM `cube_posts` WHERE `paren => PDO error cbPostSave #14: TESTFEHLER
+

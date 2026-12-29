@@ -1,0 +1,438 @@
+=== Neu: Bild
+gespeichert
+posts [152,60,40]
+file {"content":"1/200/8/ordner1/foto-groesse-1.png","filesize":152,"width":60,"height":40,"hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/200/9/ordner2/foto-groesse-1.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/200/10/ordner3/foto-groesse-1.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite []
+klein []
+
+=== Neu: Text
+gespeichert
+posts [8,null,null]
+file {"content":"1/201/8/ordner4/notiz.txt","filesize":8,"hash":"b6dcad","Datei":"passt"}
+preview []
+gross []
+zweite []
+klein []
+
+=== Neu: SVG
+gespeichert
+posts [69,null,null]
+file {"content":"1/202/8/ordner5/logo.svg","filesize":69,"hash":"ec8ce6","Datei":"passt"}
+preview []
+gross []
+zweite []
+klein []
+
+=== Neu: kaputtes Bild
+gespeichert
+posts [14,null,null]
+file {"content":"1/203/8/ordner6/k.png","filesize":14,"hash":"df8932","Datei":"passt"}
+preview []
+gross []
+zweite []
+klein []
+
+=== Neu: leere Datei
+gespeichert
+posts [0,null,null]
+file {"content":"1/204/8/ordner7/leer.txt","filesize":0,"hash":"e3b0c4","Datei":"passt"}
+preview []
+gross []
+zweite []
+klein []
+
+=== Neu: Bild mit falscher Endung
+gespeichert
+posts [152,60,40]
+file {"content":"1/205/8/ordner8/bild.txt","filesize":152,"width":60,"height":40,"hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/205/9/ordner9/bild.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/205/10/ordner10/bild.jpg","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite []
+klein []
+
+=== Neu: ohne Endung
+gespeichert
+posts [8,null,null]
+file {"content":"1/206/8/ordner11/liesmich","filesize":8,"hash":"b6dcad","Datei":"passt"}
+preview []
+gross []
+zweite []
+klein []
+
+=== Neu: nur Sonderzeichen
+gespeichert
+posts [8,null,null]
+file {"content":"1/207/8/ordner12/datei.txt","filesize":8,"hash":"b6dcad","Datei":"passt"}
+preview []
+gross []
+zweite []
+klein []
+
+=== Neu: doppelte Endung
+gespeichert
+posts [152,60,40]
+file {"content":"1/208/8/ordner13/bildphp.png","filesize":152,"width":60,"height":40,"hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/208/9/ordner14/bildphp.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/208/10/ordner15/bildphp.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite []
+klein []
+
+=== Neu: gesperrt
+gespeichert
+posts [null,null,null]
+file []
+preview []
+gross []
+zweite []
+klein []
+
+=== Neu: versteckt
+gespeichert
+posts [null,null,null]
+file []
+preview []
+gross []
+zweite []
+klein []
+
+=== Neu: ohne Datei
+gespeichert
+posts [null,null,null]
+file []
+preview []
+gross []
+zweite []
+klein []
+
+=== Neu: beide Felder
+gespeichert
+posts [152,60,40]
+file {"content":"1/212/8/ordner16/a.png","filesize":152,"width":60,"height":40,"hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/212/9/ordner17/a.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/212/10/ordner18/a.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite {"content":"1/212/17/ordner19/a.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/212/18/ordner20/a.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Neu: PDF, mit Vorschaubild
+gespeichert
+posts [18,null,null]
+file {"content":"1/213/8/ordner21/heft.pdf","filesize":18,"hash":"88283b","Datei":"passt"}
+preview {"content":"1/213/9/ordner22/heft.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross []
+zweite []
+klein []
+
+=== Neu: PDF, ohne Vorschaubild
+gespeichert
+posts [18,null,null]
+file {"content":"1/214/8/ordner23/heft.pdf","filesize":18,"hash":"88283b","Datei":"passt"}
+preview []
+gross []
+zweite []
+klein []
+
+=== Neu: PDF, Vorschaubild ist kein Bild
+gespeichert
+posts [18,null,null]
+file {"content":"1/215/8/ordner24/heft.pdf","filesize":18,"hash":"88283b","Datei":"passt"}
+preview []
+gross []
+zweite []
+klein []
+PHP Notice:  getimagesize(): Error reading
+
+=== Neu: PDF, Vorschaubild zu groß
+gespeichert
+posts [18,null,null]
+file {"content":"1/216/8/ordner25/heft.pdf","filesize":18,"hash":"88283b","Datei":"passt"}
+preview []
+gross []
+zweite []
+klein []
+
+=== Neu: PDF im zweiten Feld
+gespeichert
+posts [null,null,null]
+file []
+preview []
+gross []
+zweite {"content":"1/217/17/ordner26/heft.pdf","filesize":18,"hash":"88283b","Datei":"passt"}
+klein []
+
+=== Ausgangslage
+gespeichert
+posts [152,60,40]
+file {"content":"1/218/8/ordner27/foto.png","filesize":152,"width":60,"height":40,"hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/218/9/ordner28/foto.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner29/foto.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Nichts geändert
+gespeichert
+unverändert
+
+=== Name unverändert geschickt
+gespeichert
+unverändert
+
+=== Umbenannt
+gespeichert
+posts [152,60,40]
+file {"content":"1/218/8/ordner27/neuer-name.png","filesize":152,"width":60,"height":40,"hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/218/9/ordner28/foto.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner29/foto.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Umbenannt, nach dem Bereinigen gleich
+gespeichert
+unverändert
+
+=== Neuer Pfad
+gespeichert
+posts [152,60,40]
+file {"content":"1/218/8/ordner32/neuer-name.png","filesize":152,"width":60,"height":40,"hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/218/9/ordner28/foto.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner29/foto.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Vorschaubilder neu
+gespeichert
+posts [152,60,40]
+file {"content":"1/218/8/ordner32/neuer-name.png","filesize":152,"width":60,"height":40,"hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/218/9/ordner33/neuer-name.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner34/neuer-name.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Fokuspunkt gesetzt
+gespeichert
+posts [152,60,40]
+file {"content":"1/218/8/ordner32/neuer-name.png","filesize":152,"width":60,"height":40,"focus":"10/20","hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/218/9/ordner33/neuer-name.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner34/neuer-name.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Fokuspunkt bleibt
+gespeichert
+unverändert
+
+=== Vorschaubilder neu mit Fokuspunkt
+gespeichert
+unverändert
+
+=== Alles zusammen
+gespeichert
+posts [152,60,40]
+file {"content":"1/218/8/ordner35/alles.png","filesize":152,"width":60,"height":40,"focus":"30/40","hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/218/9/ordner36/alles.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner37/alles.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Zeile eines Vorschaubilds fehlt
+gespeichert
+posts [152,60,40]
+file {"content":"1/218/8/ordner35/alles.png","filesize":152,"width":60,"height":40,"focus":"30/40","hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/218/9/ordner38/alles.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner37/alles.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Neues Bild über Bild mit Fokuspunkt
+gespeichert
+posts [126,30,50]
+file {"content":"1/218/8/ordner39/anders.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+preview {"content":"1/218/9/ordner40/anders.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner41/anders.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Neues Bild mit gleichem Namen
+gespeichert
+posts [126,30,50]
+file {"content":"1/218/8/ordner42/anders.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+preview {"content":"1/218/9/ordner43/anders.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner44/anders.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Kaputtes Bild über Bild
+gespeichert
+posts [14,null,null]
+file {"content":"1/218/8/ordner45/anders.png","filesize":14,"hash":"df8932","Datei":"passt"}
+preview []
+gross []
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Vorschaubilder neu bei kaputtem Bild
+gespeichert
+unverändert
+
+=== Bild über kaputtes Bild
+gespeichert
+posts [152,60,40]
+file {"content":"1/218/8/ordner46/wieder.png","filesize":152,"width":60,"height":40,"hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/218/9/ordner47/wieder.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner48/wieder.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== PDF über Bild
+gespeichert
+posts [18,null,null]
+file {"content":"1/218/8/ordner49/heft.pdf","filesize":18,"hash":"88283b","Datei":"passt"}
+preview {"content":"1/218/9/ordner50/heft.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross []
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Vorschaubilder neu bei PDF
+gespeichert
+unverändert
+
+=== Text über PDF
+gespeichert
+posts [8,null,null]
+file {"content":"1/218/8/ordner51/notiz.txt","filesize":8,"hash":"b6dcad","Datei":"passt"}
+preview []
+gross []
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Gesperrte Datei über Text
+gespeichert
+unverändert
+
+=== Fokuspunkt an einer Textdatei umbenannt
+gespeichert
+posts [8,null,null]
+file {"content":"1/218/8/ordner51/zettel.txt","filesize":8,"focus":"1/1","hash":"b6dcad","Datei":"passt"}
+preview []
+gross []
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Bild über Text
+gespeichert
+posts [152,60,40]
+file {"content":"1/218/8/ordner52/neu.png","filesize":152,"width":60,"height":40,"hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/218/9/ordner53/neu.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner54/neu.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Fokuspunkt vor dem Löschen
+gespeichert
+posts [152,60,40]
+file {"content":"1/218/8/ordner52/neu.png","filesize":152,"width":60,"height":40,"focus":"50/60","hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/218/9/ordner53/neu.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner54/neu.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Gelöscht
+gespeichert
+posts [null,null,null]
+file []
+preview []
+gross []
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Nochmal gelöscht
+gespeichert
+unverändert
+
+=== Leeres Feld umbenannt
+gespeichert
+unverändert
+
+=== Neue Datei nach dem Löschen
+gespeichert
+posts [152,60,40]
+file {"content":"1/218/8/ordner55/danach.png","filesize":152,"width":60,"height":40,"hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/218/9/ordner56/danach.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner57/danach.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite {"content":"1/218/17/ordner30/zwei.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+klein {"content":"1/218/18/ordner31/zwei.jpg","filesize":"gesetzt","width":10,"height":10,"Datei":"passt"}
+
+=== Zweites Feld gelöscht
+gespeichert
+posts [152,60,40]
+file {"content":"1/218/8/ordner55/danach.png","filesize":152,"width":60,"height":40,"hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/218/9/ordner56/danach.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner57/danach.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite []
+klein []
+
+=== Datei fehlt, nichts geändert
+gespeichert
+unverändert
+
+=== Datei fehlt, umbenannt
+gespeichert
+unverändert
+
+=== Datei fehlt, gelöscht
+gespeichert
+posts [null,null,null]
+file []
+preview []
+gross []
+zweite []
+klein []
+
+=== Datei fehlt, neue Datei
+gespeichert
+posts [126,30,50]
+file {"content":"1/218/8/ordner58/ersatz.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+preview {"content":"1/218/9/ordner59/ersatz.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner60/ersatz.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite []
+klein []
+
+=== Vorschaubild fehlt, neu erzeugt
+gespeichert
+posts [126,30,50]
+file {"content":"1/218/8/ordner58/ersatz.png","filesize":126,"width":30,"height":50,"hash":"4b2952","Datei":"passt"}
+preview {"content":"1/218/9/ordner61/ersatz.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner60/ersatz.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite []
+klein []
+
+=== Keine Vorschaubild-Felder
+gespeichert
+posts [152,60,40]
+file {"content":"1/218/8/ordner62/ohne.png","filesize":152,"width":60,"height":40,"hash":"0b7f82","Datei":"passt"}
+preview {"content":"1/218/9/ordner61/ersatz.jpg","filesize":"gesetzt","width":20,"height":20,"Datei":"passt"}
+gross {"content":"1/218/10/ordner60/ersatz.png","filesize":"gesetzt","width":30,"height":30,"Datei":"passt"}
+zweite []
+klein []
+
+=== Fehler: neue Datei
+PDO error cbPostSave #03: TESTFEHLER 1
+PDO error cbPostSave #14: TESTFEHLER 2
+PDO error cbPostSave #16: TESTFEHLER 3
+PDO error cbPostSave #16: TESTFEHLER 4
+PDO error cbPostSave #16: TESTFEHLER 5
+
+=== Fehler: bearbeiten
+PDO error cbPostSave #03: TESTFEHLER 1
+PDO error cbPostSave #14: TESTFEHLER 2
+PDO error cbPostSave #16: TESTFEHLER 3
+PDO error cbPostSave #16: TESTFEHLER 4
+PDO error cbPostSave #16: TESTFEHLER 5
+
+=== Fehler: löschen
+PDO error cbPostSave #03: TESTFEHLER 1
+PDO error cbPostSave #14: TESTFEHLER 2
+PDO error cbPostSave #16: TESTFEHLER 3
+PDO error cbPostSave #16: TESTFEHLER 4
+PDO error cbPostSave #16: TESTFEHLER 5

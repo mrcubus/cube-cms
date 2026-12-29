@@ -1,0 +1,1157 @@
+=== Leer
+                        <div class="page-empty">
+                            <div class="page-empty-img">
+                                {Bild}
+                            </div>
+                            <p>[emptyContainer&amp;]</p>
+                        </div>
+
+=== Leer, Suche
+                        <div class="page-empty">
+                            <div class="page-empty-img">
+                                {Bild}
+                            </div>
+                            <h2>[noSearchResult&amp;]</h2>
+                            <p>[noSearchResult2&amp;]</p>
+                        </div>
+
+=== Leer, nachgeladen
+                        <div class="page-empty">
+                            <div class="page-empty-img">
+                                {Bild}
+                            </div>
+                            <p>[emptyContainer&amp;]</p>
+                        </div>
+
+=== Kopf ohne Sortierung
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th class="main-cell"><span>Spalte &amp; &lt;b&gt;</span></th>
+                                    <th class="end"></th>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=7">Eintrag &amp; &lt;b&gt;</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                            </table>
+                        </div>
+
+=== Kopf: Reihenfolge asc, in der Adresse keine
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th class="main-cell">
+                                        <a href="http://backend.test/liste/?container=5&order=desc&search=x+%22y%22&sort=title" class="sortable">
+                                            <span>Spalte &amp; &lt;b&gt;</span>
+                                            {Symbol sort-ascending}
+                                        </a>
+                                    </th>
+                                    <th>
+                                        <a href="http://backend.test/liste/?container=5&order=asc&search=x+%22y%22&sort=filter" class="sortable">
+                                            <span>Spalte &amp; &lt;b&gt;</span>
+                                            {Symbol selector}
+                                        </a>
+                                    </th>
+                                    <th class="id"><span>Spalte &amp; &lt;b&gt;</span></th>
+                                    <th class="end"></th>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=7">A</a></div></td>
+                                    <td>B</td>
+                                    <td>C</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                            </table>
+                        </div>
+
+=== Kopf: Reihenfolge asc, in der Adresse asc
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th class="main-cell">
+                                        <a href="http://backend.test/liste/?container=5&order=desc&search=x+%22y%22&sort=title" class="sortable">
+                                            <span>Spalte &amp; &lt;b&gt;</span>
+                                            {Symbol sort-ascending}
+                                        </a>
+                                    </th>
+                                    <th>
+                                        <a href="http://backend.test/liste/?container=5&order=asc&search=x+%22y%22&sort=filter" class="sortable">
+                                            <span>Spalte &amp; &lt;b&gt;</span>
+                                            {Symbol selector}
+                                        </a>
+                                    </th>
+                                    <th class="id"><span>Spalte &amp; &lt;b&gt;</span></th>
+                                    <th class="end"></th>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=7">A</a></div></td>
+                                    <td>B</td>
+                                    <td>C</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                            </table>
+                        </div>
+
+=== Kopf: Reihenfolge asc, in der Adresse desc
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th class="main-cell">
+                                        <a href="http://backend.test/liste/?container=5&order=asc&search=x+%22y%22&sort=title" class="sortable">
+                                            <span>Spalte &amp; &lt;b&gt;</span>
+                                            {Symbol sort-descending}
+                                        </a>
+                                    </th>
+                                    <th>
+                                        <a href="http://backend.test/liste/?container=5&order=desc&search=x+%22y%22&sort=filter" class="sortable">
+                                            <span>Spalte &amp; &lt;b&gt;</span>
+                                            {Symbol selector}
+                                        </a>
+                                    </th>
+                                    <th class="id"><span>Spalte &amp; &lt;b&gt;</span></th>
+                                    <th class="end"></th>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=7">A</a></div></td>
+                                    <td>B</td>
+                                    <td>C</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                            </table>
+                        </div>
+
+=== Kopf: Reihenfolge desc, in der Adresse keine
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th class="main-cell">
+                                        <a href="http://backend.test/liste/?container=5&order=asc&search=x+%22y%22&sort=title" class="sortable">
+                                            <span>Spalte &amp; &lt;b&gt;</span>
+                                            {Symbol sort-descending}
+                                        </a>
+                                    </th>
+                                    <th>
+                                        <a href="http://backend.test/liste/?container=5&order=desc&search=x+%22y%22&sort=filter" class="sortable">
+                                            <span>Spalte &amp; &lt;b&gt;</span>
+                                            {Symbol selector}
+                                        </a>
+                                    </th>
+                                    <th class="id"><span>Spalte &amp; &lt;b&gt;</span></th>
+                                    <th class="end"></th>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=7">A</a></div></td>
+                                    <td>B</td>
+                                    <td>C</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                            </table>
+                        </div>
+
+=== Kopf: Reihenfolge desc, in der Adresse asc
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th class="main-cell">
+                                        <a href="http://backend.test/liste/?container=5&order=desc&search=x+%22y%22&sort=title" class="sortable">
+                                            <span>Spalte &amp; &lt;b&gt;</span>
+                                            {Symbol sort-ascending}
+                                        </a>
+                                    </th>
+                                    <th>
+                                        <a href="http://backend.test/liste/?container=5&order=asc&search=x+%22y%22&sort=filter" class="sortable">
+                                            <span>Spalte &amp; &lt;b&gt;</span>
+                                            {Symbol selector}
+                                        </a>
+                                    </th>
+                                    <th class="id"><span>Spalte &amp; &lt;b&gt;</span></th>
+                                    <th class="end"></th>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=7">A</a></div></td>
+                                    <td>B</td>
+                                    <td>C</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                            </table>
+                        </div>
+
+=== Kopf: Reihenfolge desc, in der Adresse desc
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th class="main-cell">
+                                        <a href="http://backend.test/liste/?container=5&order=asc&search=x+%22y%22&sort=title" class="sortable">
+                                            <span>Spalte &amp; &lt;b&gt;</span>
+                                            {Symbol sort-descending}
+                                        </a>
+                                    </th>
+                                    <th>
+                                        <a href="http://backend.test/liste/?container=5&order=desc&search=x+%22y%22&sort=filter" class="sortable">
+                                            <span>Spalte &amp; &lt;b&gt;</span>
+                                            {Symbol selector}
+                                        </a>
+                                    </th>
+                                    <th class="id"><span>Spalte &amp; &lt;b&gt;</span></th>
+                                    <th class="end"></th>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=7">A</a></div></td>
+                                    <td>B</td>
+                                    <td>C</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                            </table>
+                        </div>
+
+=== Kopf: sortiert nach nicht sortierbarer Spalte
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th class="main-cell">
+                                        <a href="http://backend.test/liste/?container=5&order=asc&sort=title" class="sortable">
+                                            <span>Spalte &amp; &lt;b&gt;</span>
+                                            {Symbol selector}
+                                        </a>
+                                    </th>
+                                    <th>
+                                        <a href="http://backend.test/liste/?container=5&order=asc&sort=filter" class="sortable">
+                                            <span>Spalte &amp; &lt;b&gt;</span>
+                                            {Symbol selector}
+                                        </a>
+                                    </th>
+                                    <th class="id"><span>Spalte &amp; &lt;b&gt;</span></th>
+                                    <th class="end"></th>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=7">A</a></div></td>
+                                    <td>B</td>
+                                    <td>C</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                            </table>
+                        </div>
+
+=== Kopf mit Eltern-Element
+                        <div class="card-table" data-parent="5&quot;">
+                            <table>
+                                <tr>
+                                    <th class="main-cell"><span>Spalte &amp; &lt;b&gt;</span></th>
+                                    <th class="end"></th>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=7">Eintrag &amp; &lt;b&gt;</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                            </table>
+                        </div>
+
+=== Kopf der Mandanten
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th class="main-cell"><span>Spalte &amp; &lt;b&gt;</span></th>
+                                            <th></th>
+                                    <th class="end"></th>
+                                </tr>
+                                <tr data-area="settingsClient" data-container-id="5" data-item-id="1">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=1">Aktiv</a></div></td>
+                                    <td class="type"><span class="badge badge-pink badge-active">[client.activeClient&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsClient" data-container-id="5" data-item-id="2">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=2">Anderer</a></div></td>
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                            </table>
+                        </div>
+
+=== Keine Spalten
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th class="end"></th>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                            </table>
+                        </div>
+
+=== Zeile
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=7">Eintrag &amp; &lt;b&gt;</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Zeile ohne Container
+                                <tr data-area="content" data-container-id="1" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=7">Eintrag &amp; &lt;b&gt;</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Zeile mit Eltern-Element
+                                <tr data-area="content" data-container-id="5" data-item-id="7" data-parent-id="3">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=7">A</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="8">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=8">B</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=8" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Zeile im Auswahl-Dialog
+                                <tr data-area="content" data-container-id="5" data-item-id="7" data-lightbox="1">
+                                    <td class="text"><div class="flexbox"><a href="javascript:;" class="selectPost" data-attr="7">Eintrag &amp; &lt;b&gt;</a></div></td>
+                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="7">[button.select&amp;]</a></td>
+                                </tr>
+
+=== Auswahl-Dialog nur in der Adresse
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="javascript:;" class="selectPost" data-attr="7">Eintrag &amp; &lt;b&gt;</a></div></td>
+                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="7">[button.select&amp;]</a></td>
+                                </tr>
+
+=== Zeile ohne verlinkte Spalte
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td>7</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="8">
+                                    <td>8</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=8" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Titel fehlt
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=7">[untitled&amp;]</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="8">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=8">[untitled&amp;]</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=8" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="9">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=9"></a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=9" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Pfad
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="text parent" style="padding-left: 45px"><span class="root" style="left: 30px"></span><a href="http://backend.test/liste/?id=7">A</a><b class="path">Eins &amp; Zwei</b></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="8">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=8">B</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=8" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Ebenen
+                                <tr data-area="content" data-container-id="5" data-item-id="30">
+                                    <td class="text"><div class="flexbox"><span class="root" style="left: -5px"></span><a href="javascript:;" data-level="1" data-current-state="open" class="toggle close"></a><a href="http://backend.test/liste/?id=30">offen</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=30" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="31">
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="closed" class="toggle open"></a><a href="http://backend.test/liste/?id=31">zu</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=31" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="32">
+                                    <td class="text parent" style="padding-left: 80px"><div class="flexbox"><span class="root" style="left: 65px"></span><a href="javascript:;" data-level="3" data-current-state="closed" class="toggle open"></a><a href="http://backend.test/liste/?id=32">nie geöffnet</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=32" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="33">
+                                    <td class="text parent" style="padding-left: 80px"><div class="flexbox"><span class="root" style="left: 65px"></span><a href="http://backend.test/liste/?id=33">ohne Kinder</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=33" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="34">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=34">Ebene 0</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=34" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Ebenen, andere Spalte verlinkt
+                                <tr data-area="content" data-container-id="5" data-item-id="30">
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><a href="http://backend.test/liste/?id=30">A</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=30" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Verlinkt ohne Klasse
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=7">Eintrag &amp; &lt;b&gt;</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Benutzer: user
+                                <tr data-area="user" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=70">Eva &amp; Co</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=70" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="user" data-container-id="5" data-item-id="8">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=80"></a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=80" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="user" data-container-id="5" data-item-id="9">
+                                    <td class="text"><a href="http://backend.test/liste/?id=90">Mit Pfad</a></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=90" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Benutzer: settingsSuperadmin
+                                <tr data-area="settingsSuperadmin" data-container-id="5" data-item-id="7">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=70">Eva &amp; Co</a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=70" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsSuperadmin" data-container-id="5" data-item-id="8">
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=80"></a></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=80" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsSuperadmin" data-container-id="5" data-item-id="9">
+                                    <td class="text"><a href="http://backend.test/liste/?id=90">Mit Pfad</a></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=90" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Aktiver Mandant
+                                <tr data-area="settingsClient" data-container-id="5" data-item-id="1">
+                                    <td>1</td>
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=1">Aktiv</a></div></td>
+                                    <td class="type"><span class="badge badge-pink badge-active">[client.activeClient&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsClient" data-container-id="5" data-item-id="2">
+                                    <td>2</td>
+                                    <td class="text"><div class="flexbox"><a href="http://backend.test/liste/?id=2">Anderer</a></div></td>
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Text
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td>A &amp; &lt;b&gt;</td>
+                                    <td><span class="secondary">B &quot;x&quot;</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="8">
+                                    <td></td>
+                                    <td><span class="secondary"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=8" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Wert fehlt
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td></td>
+                                    <td><span class="secondary"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Unbekannter Typ
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td>A</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Datum
+                                <tr data-area="content" data-container-id="5" data-item-id="1">
+                                    <td>04.03.2026, 05:06</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="2">
+                                    <td>04.03.2026, 00:00</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="3">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="4">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="5">
+                                    <td>30.11.-0001, 00:00</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="99">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=99" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Dateigröße
+                                <tr data-area="content" data-container-id="5" data-item-id="1">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="2">
+                                    <td>1 [byte&]</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="3">
+                                    <td>1.023 [byte&]</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="4">
+                                    <td>1.024 [byte&]</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="5">
+                                    <td>1,00 [kb&]</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="6">
+                                    <td>2,00 [kb&]</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=6" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td>1.024,00 [kb&]</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="8">
+                                    <td>1,0 [mb&]</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=8" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="9">
+                                    <td>4.768,4 [mb&]</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=9" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="10">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=10" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="11">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=11" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="99">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=99" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Abmessungen
+                                <tr data-area="content" data-container-id="5" data-item-id="1">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="2">
+                                    <td>800 [px&]</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="3">
+                                    <td>12.345 [px&]</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="4">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="5">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="99">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=99" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Häkchen
+                                <tr data-area="content" data-container-id="5" data-item-id="1">
+                                    <td class="boolean"><span class="toggle-read checked"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="2">
+                                    <td class="boolean"><span class="toggle-read checked"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="3">
+                                    <td class="boolean"><span class="toggle-read"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="4">
+                                    <td class="boolean"><span class="toggle-read"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="5">
+                                    <td class="boolean"><span class="toggle-read"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="6">
+                                    <td class="boolean"><span class="toggle-read"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=6" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="99">
+                                    <td class="boolean"><span class="toggle-read"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=99" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Vorschaubild
+                                <tr data-area="content" data-container-id="5" data-item-id="1">
+                                    <td class="image"><img src="http://media.test/1/a &amp; b.jpg" alt="" loading="lazy"></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="2">
+                                    <td class="image"></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="3">
+                                    <td class="image"></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="99">
+                                    <td class="image"></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=99" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Prozent []
+                                <tr data-area="content" data-container-id="5" data-item-id="1">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 0%"></span></i><span class="unit">0 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="2">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 45%"></span></i><span class="unit">45 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="3">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 45%"></span></i><span class="unit">45 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="4">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 45%"></span></i><span class="unit">45 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="5">
+                                    <td><div class="range"><i><span class="bar negative" style="width: 100%"></span></i><span class="unit">-189 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="6">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 0%"></span></i><span class="unit">0 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=6" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 100%"></span></i><span class="unit">1.235 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="8">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 100%"></span></i><span class="unit">100 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=8" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="9">
+                                    <td>abc &amp; &lt;b&gt;</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=9" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="10">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=10" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="11">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=11" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="99">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=99" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Prozent {"decimals":0}
+                                <tr data-area="content" data-container-id="5" data-item-id="1">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 0%"></span></i><span class="unit">0 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="2">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 45%"></span></i><span class="unit">45 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="3">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 45%"></span></i><span class="unit">45 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="4">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 45%"></span></i><span class="unit">45 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="5">
+                                    <td><div class="range"><i><span class="bar negative" style="width: 100%"></span></i><span class="unit">-189 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="6">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 0%"></span></i><span class="unit">0 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=6" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 100%"></span></i><span class="unit">1.235 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="8">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 100%"></span></i><span class="unit">100 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=8" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="9">
+                                    <td>abc &amp; &lt;b&gt;</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=9" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="10">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=10" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="11">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=11" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="99">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=99" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Prozent {"decimals":1}
+                                <tr data-area="content" data-container-id="5" data-item-id="1">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 0%"></span></i><span class="unit">0 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="2">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 45%"></span></i><span class="unit">45 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="3">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 45%"></span></i><span class="unit">45 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="4">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 45.3%"></span></i><span class="unit">45,3 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="5">
+                                    <td><div class="range"><i><span class="bar negative" style="width: 100%"></span></i><span class="unit">-189 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="6">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 0%"></span></i><span class="unit">0 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=6" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 100%"></span></i><span class="unit">1.234,6 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="8">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 100%"></span></i><span class="unit">100 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=8" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="9">
+                                    <td>abc &amp; &lt;b&gt;</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=9" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="10">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=10" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="11">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=11" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="99">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=99" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Prozent {"decimals":3}
+                                <tr data-area="content" data-container-id="5" data-item-id="1">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 0%"></span></i><span class="unit">0 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="2">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 45%"></span></i><span class="unit">45 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="3">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 45%"></span></i><span class="unit">45 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="4">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 45.3%"></span></i><span class="unit">45,3 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="5">
+                                    <td><div class="range"><i><span class="bar negative" style="width: 100%"></span></i><span class="unit">-189 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="6">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 0%"></span></i><span class="unit">0 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=6" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 100%"></span></i><span class="unit">1.234,6 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="8">
+                                    <td><div class="range"><i><span class="bar positive" style="width: 100%"></span></i><span class="unit">100 %</span></div></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=8" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="9">
+                                    <td>abc &amp; &lt;b&gt;</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=9" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="10">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=10" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="11">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=11" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="99">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=99" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Sichtbarkeit
+                                <tr data-area="settingsField" data-container-id="5" data-item-id="1">
+                                    <td><span class="badge badge-lightgrey badge-invisible">[hidden&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsField" data-container-id="5" data-item-id="2">
+                                    <td><span class="badge badge-green badge-visible">[visible&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Status: settingsApi
+                                <tr data-area="settingsApi" data-container-id="5" data-item-id="1">
+                                    <td><span class="badge badge-green badge-active">[status.active&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsApi" data-container-id="5" data-item-id="2">
+                                    <td><span class="badge badge-lightgrey badge-inactive">[status.inactive&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsApi" data-container-id="5" data-item-id="3">
+                                    <td><span class="badge badge-"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsApi" data-container-id="5" data-item-id="4">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsApi" data-container-id="5" data-item-id="5">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+PHP: Undefined array key "pending"
+
+=== Status: settingsSuperadmin
+                                <tr data-area="settingsSuperadmin" data-container-id="5" data-item-id="1">
+                                    <td><span class="badge badge-green badge-active">[status.active&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=11" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsSuperadmin" data-container-id="5" data-item-id="2">
+                                    <td><span class="badge badge-lightgrey badge-inactive">[status.inactive&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=12" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsSuperadmin" data-container-id="5" data-item-id="3">
+                                    <td><span class="badge badge-grey badge-pending"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=13" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsSuperadmin" data-container-id="5" data-item-id="4">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=14" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsSuperadmin" data-container-id="5" data-item-id="5">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=15" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+PHP: Undefined array key "pending"
+
+=== Status: settingsClient
+                                <tr data-area="settingsClient" data-container-id="5" data-item-id="1">
+                                    <td><span class="badge badge-green badge-active">[status.active&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsClient" data-container-id="5" data-item-id="2">
+                                    <td><span class="badge badge-lightgrey badge-inactive">[status.inactive&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsClient" data-container-id="5" data-item-id="3">
+                                    <td><span class="badge badge-"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsClient" data-container-id="5" data-item-id="4">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsClient" data-container-id="5" data-item-id="5">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+PHP: Undefined array key "pending"
+
+=== Status: settingsGroup
+                                <tr data-area="settingsGroup" data-container-id="5" data-item-id="1">
+                                    <td><span class="badge badge-green badge-active">[status.active&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsGroup" data-container-id="5" data-item-id="2">
+                                    <td><span class="badge badge-lightgrey badge-inactive">[status.inactive&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsGroup" data-container-id="5" data-item-id="3">
+                                    <td><span class="badge badge-"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsGroup" data-container-id="5" data-item-id="4">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="settingsGroup" data-container-id="5" data-item-id="5">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+PHP: Undefined array key "pending"
+
+=== Status: rule
+                                <tr data-area="rule" data-container-id="5" data-item-id="1">
+                                    <td><span class="badge badge-green badge-active">[status.active&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="rule" data-container-id="5" data-item-id="2">
+                                    <td><span class="badge badge-lightgrey badge-inactive">[status.inactive&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="rule" data-container-id="5" data-item-id="3">
+                                    <td><span class="badge badge-"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="rule" data-container-id="5" data-item-id="4">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="rule" data-container-id="5" data-item-id="5">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+PHP: Undefined array key "pending"
+
+=== Status: user
+                                <tr data-area="user" data-container-id="5" data-item-id="1">
+                                    <td><span class="badge badge-green badge-active">[status.active&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=11" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="user" data-container-id="5" data-item-id="2">
+                                    <td><span class="badge badge-lightgrey badge-inactive">[status.inactive&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=12" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="user" data-container-id="5" data-item-id="3">
+                                    <td><span class="badge badge-grey badge-pending"></span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=13" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="user" data-container-id="5" data-item-id="4">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=14" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="user" data-container-id="5" data-item-id="5">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=15" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+PHP: Undefined array key "pending"
+
+=== Status: content
+                                <tr data-area="content" data-container-id="5" data-item-id="1">
+                                    <td>active</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="2">
+                                    <td>inactive</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="3">
+                                    <td>pending</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="4">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="5">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Template-Typ: template
+                                <tr data-area="template" data-container-id="5" data-item-id="1">
+                                    <td><span class="badge badge-green badge-code">[template.type.code&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="template" data-container-id="5" data-item-id="2">
+                                    <td><span class="badge badge-pink badge-query">[template.type.query&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="template" data-container-id="5" data-item-id="3">
+                                    <td><span class="badge badge-pink badge-query">[template.type.query&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Template-Typ: content
+                                <tr data-area="content" data-container-id="5" data-item-id="1">
+                                    <td>code</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="2">
+                                    <td>query</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="3">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Benutzertyp: user
+                                <tr data-area="user" data-container-id="5" data-item-id="1">
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">[user.type.superadmin&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=11" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="user" data-container-id="5" data-item-id="2">
+                                    <td class="type"><span class="badge badge-red badge-admin">[user.type.admin&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=12" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="user" data-container-id="5" data-item-id="3">
+                                    <td class="type"><span class="badge badge-blue badge-user">[user.type.user&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=13" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="user" data-container-id="5" data-item-id="4">
+                                    <td class="type"><span class="badge badge-blue badge-user">[user.type.user&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=14" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="user" data-container-id="5" data-item-id="5">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=15" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Benutzertyp: content
+                                <tr data-area="content" data-container-id="5" data-item-id="1">
+                                    <td>superadmin</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="2">
+                                    <td>admin</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="3">
+                                    <td>user</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="4">
+                                    <td>x</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="5">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Workflow: content
+                                <tr data-area="content" data-container-id="5" data-item-id="1">
+                                    <td class="type"><span class="badge badge-green badge-online">[status.active&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="2">
+                                    <td class="type"><span class="badge badge-lightgrey badge-inactive">[status.inactive&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="3">
+                                    <td class="type"><span class="badge badge-lightbrown badge-draft">[status.draft&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="4">
+                                    <td class="type"><span class="badge badge-azure badge-planned">[status.planned&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="5">
+                                    <td class="type"><span class="badge badge-grey badge-expired">[status.expired&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="6">
+                                    <td class="type"><span class="badge badge-fuchsia badge-offline">[status.unplanned&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=6" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="7">
+                                    <td class="type"><span class="badge badge-black badge-private">[status.private&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="8">
+                                    <td class="type"><span class="badge badge-black badge-private">[status.private&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=8" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="5" data-item-id="9">
+                                    <td class="type"><span class="badge badge-black badge-private">[status.private&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=9" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Workflow: media
+                                <tr data-area="media" data-container-id="5" data-item-id="1">
+                                    <td class="type"><span class="badge badge-green badge-online">[status.active&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="media" data-container-id="5" data-item-id="2">
+                                    <td class="type"><span class="badge badge-lightgrey badge-inactive">[status.inactive&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="media" data-container-id="5" data-item-id="3">
+                                    <td class="type"><span class="badge badge-lightbrown badge-draft">[status.draft&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="media" data-container-id="5" data-item-id="4">
+                                    <td class="type"><span class="badge badge-azure badge-planned">[status.planned&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="media" data-container-id="5" data-item-id="5">
+                                    <td class="type"><span class="badge badge-grey badge-expired">[status.expired&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="media" data-container-id="5" data-item-id="6">
+                                    <td class="type"><span class="badge badge-fuchsia badge-offline">[status.unplanned&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=6" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="media" data-container-id="5" data-item-id="7">
+                                    <td class="type"><span class="badge badge-black badge-private">[status.private&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="media" data-container-id="5" data-item-id="8">
+                                    <td class="type"><span class="badge badge-black badge-private">[status.private&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=8" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="media" data-container-id="5" data-item-id="9">
+                                    <td class="type"><span class="badge badge-black badge-private">[status.private&amp;]</span></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=9" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+
+=== Workflow: template
+                                <tr data-area="template" data-container-id="5" data-item-id="1">
+                                    <td>active</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=1" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="template" data-container-id="5" data-item-id="2">
+                                    <td>inactive</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=2" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="template" data-container-id="5" data-item-id="3">
+                                    <td>draft</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=3" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="template" data-container-id="5" data-item-id="4">
+                                    <td>planned</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=4" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="template" data-container-id="5" data-item-id="5">
+                                    <td>expired</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=5" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="template" data-container-id="5" data-item-id="6">
+                                    <td>unplanned</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=6" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="template" data-container-id="5" data-item-id="7">
+                                    <td>private</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=7" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="template" data-container-id="5" data-item-id="8">
+                                    <td>x</td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=8" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+                                <tr data-area="template" data-container-id="5" data-item-id="9">
+                                    <td></td>
+                                    <td class="end"><a href="http://backend.test/liste/?id=9" class="btn btn-white">[button.open&amp;]</a></td>
+                                </tr>
+

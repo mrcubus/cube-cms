@@ -1,0 +1,1060 @@
+=== Alle Angaben
+Gesamt 8
+232  (ohne Titel), unplanned
+{
+    "depth": 1,
+    "hasChildren": false,
+    "id": 232,
+    "parentId": null,
+    "title": null,
+    "online": null,
+    "offline": null,
+    "workflow": "unplanned",
+    "created": "2026-01-01 10:00:00",
+    "createdBy": "Anna Muster",
+    "changed": "2026-01-02 10:00:00",
+    "changedBy": "Anna Muster",
+    "filesize": null,
+    "width": null,
+    "height": null
+}
+234  Abgelaufen, expired
+{
+    "depth": 1,
+    "hasChildren": false,
+    "id": 234,
+    "parentId": null,
+    "title": "Abgelaufen",
+    "online": "2020-01-01 00:00:00",
+    "offline": "2021-01-01 00:00:00",
+    "workflow": "expired",
+    "created": "2026-01-01 10:00:00",
+    "createdBy": "Anna Muster",
+    "changed": "2026-01-02 10:00:00",
+    "changedBy": "Anna Muster",
+    "filesize": null,
+    "width": null,
+    "height": null
+}
+210  Anton, draft
+{
+    "depth": 1,
+    "hasChildren": false,
+    "id": 210,
+    "parentId": null,
+    "title": "Anton",
+    "online": "2020-01-01 00:00:00",
+    "offline": null,
+    "workflow": "draft",
+    "created": "2026-01-01 10:00:00",
+    "createdBy": "[user.deleted&]",
+    "changed": "2026-01-02 10:00:00",
+    "changedBy": null,
+    "filesize": null,
+    "width": null,
+    "height": null
+}
+235  Befristet, active
+{
+    "depth": 1,
+    "hasChildren": false,
+    "id": 235,
+    "parentId": null,
+    "title": "Befristet",
+    "online": "2020-01-01 00:00:00",
+    "offline": "2099-01-01 00:00:00",
+    "workflow": "active",
+    "created": "2026-01-01 10:00:00",
+    "createdBy": "Anna Muster",
+    "changed": "2026-01-02 10:00:00",
+    "changedBy": "Anna Muster",
+    "filesize": null,
+    "width": null,
+    "height": null
+}
+200  + Berta, active
+{
+    "depth": 1,
+    "hasChildren": true,
+    "id": 200,
+    "parentId": null,
+    "title": "Berta",
+    "online": "2020-01-01 00:00:00",
+    "offline": null,
+    "workflow": "active",
+    "created": "2026-01-01 10:00:00",
+    "createdBy": "Anna Muster",
+    "changed": "2026-01-02 10:00:00",
+    "changedBy": "Anna Muster",
+    "filesize": null,
+    "width": null,
+    "height": null
+}
+204    Berta 0, active
+{
+    "depth": 2,
+    "hasChildren": false,
+    "id": 204,
+    "parentId": 200,
+    "title": "Berta 0",
+    "online": "2020-01-01 00:00:00",
+    "offline": null,
+    "workflow": "active",
+    "created": "2026-01-01 10:00:00",
+    "createdBy": "[user.deleted&]",
+    "changed": "2026-01-02 10:00:00",
+    "changedBy": "Super Muster",
+    "filesize": null,
+    "width": null,
+    "height": null
+}
+201    + Berta 1, active
+{
+    "depth": 2,
+    "hasChildren": true,
+    "id": 201,
+    "parentId": 200,
+    "title": "Berta 1",
+    "online": "2020-01-01 00:00:00",
+    "offline": null,
+    "workflow": "active",
+    "created": "2026-01-01 10:00:00",
+    "createdBy": "Anna Muster",
+    "changed": "2026-01-02 10:00:00",
+    "changedBy": "Anna Muster",
+    "filesize": null,
+    "width": null,
+    "height": null
+}
+220  Cäsar, inactive
+{
+    "depth": 1,
+    "hasChildren": false,
+    "id": 220,
+    "parentId": null,
+    "title": "Cäsar",
+    "online": "2020-01-01 00:00:00",
+    "offline": null,
+    "workflow": "inactive",
+    "created": "2026-01-01 10:00:00",
+    "createdBy": "[user.deleted&]",
+    "changed": "2026-01-02 10:00:00",
+    "changedBy": "Anna Muster",
+    "filesize": null,
+    "width": null,
+    "height": null
+}
+230  Eigen privat, private
+{
+    "depth": 1,
+    "hasChildren": false,
+    "id": 230,
+    "parentId": null,
+    "title": "Eigen privat",
+    "online": "2020-01-01 00:00:00",
+    "offline": null,
+    "workflow": "private",
+    "created": "2026-01-01 10:00:00",
+    "createdBy": "Anna Muster",
+    "changed": "2026-01-02 10:00:00",
+    "changedBy": "Anna Muster",
+    "filesize": null,
+    "width": null,
+    "height": null
+}
+233  Geplant, planned
+{
+    "depth": 1,
+    "hasChildren": false,
+    "id": 233,
+    "parentId": null,
+    "title": "Geplant",
+    "online": "2099-01-01 00:00:00",
+    "offline": null,
+    "workflow": "planned",
+    "created": "2026-01-01 10:00:00",
+    "createdBy": "Anna Muster",
+    "changed": "2026-01-02 10:00:00",
+    "changedBy": "Anna Muster",
+    "filesize": null,
+    "width": null,
+    "height": null
+}
+
+=== Leerer Container
+Gesamt 0
+
+=== Zugeklappt
+Gesamt 8
+232  (ohne Titel), unplanned
+234  Abgelaufen, expired
+210  Anton, draft
+235  Befristet, active
+200  + Berta, active
+220  Cäsar, inactive
+230  Eigen privat, private
+233  Geplant, planned
+
+=== Aufgeklappt
+Gesamt 8
+232  (ohne Titel), unplanned
+234  Abgelaufen, expired
+210  Anton, draft
+235  Befristet, active
+200  + Berta, active
+204    Berta 0, active
+201    + Berta 1, active
+202      + Berta 1.1, active
+203        Berta 1.1.1, active
+220  Cäsar, inactive
+230  Eigen privat, private
+233  Geplant, planned
+
+=== Aufgeklappt, Zwischenebene zu
+Gesamt 8
+232  (ohne Titel), unplanned
+234  Abgelaufen, expired
+210  Anton, draft
+235  Befristet, active
+200  + Berta, active
+204    Berta 0, active
+201    + Berta 1, active
+220  Cäsar, inactive
+230  Eigen privat, private
+233  Geplant, planned
+
+=== Aufgeklappt, anderer Container und gelöscht
+Gesamt 8
+232  (ohne Titel), unplanned
+234  Abgelaufen, expired
+210  Anton, draft
+235  Befristet, active
+200  + Berta, active
+220  Cäsar, inactive
+230  Eigen privat, private
+233  Geplant, planned
+
+=== Untergeordnete
+Gesamt 2
+204    Berta 0, active
+201    + Berta 1, active
+
+=== Untergeordnete, aufgeklappt
+Gesamt 2
+204    Berta 0, active
+201    + Berta 1, active
+202      + Berta 1.1, active
+
+=== Untergeordnete, keine
+Gesamt 0
+
+=== Untergeordnete, mehr als eine Seite
+Gesamt 30
+501    Kind 01, active
+502    Kind 02, active
+503    Kind 03, active
+504    Kind 04, active
+505    Kind 05, active
+506    Kind 06, active
+507    Kind 07, active
+508    Kind 08, active
+509    Kind 09, active
+510    Kind 10, active
+511    Kind 11, active
+512    Kind 12, active
+513    Kind 13, active
+514    Kind 14, active
+515    Kind 15, active
+516    Kind 16, active
+517    Kind 17, active
+518    Kind 18, active
+519    Kind 19, active
+520    Kind 20, active
+521    Kind 21, active
+522    Kind 22, active
+523    Kind 23, active
+524    Kind 24, active
+525    Kind 25, active
+526    Kind 26, active
+527    Kind 27, active
+528    Kind 28, active
+529    Kind 29, active
+530    Kind 30, active
+
+=== Anderer Benutzer
+Gesamt 8
+232  (ohne Titel), unplanned
+234  Abgelaufen, expired
+210  Anton, draft
+235  Befristet, active
+200  + Berta, active
+220  + Cäsar, inactive
+221    Fremd privat, private
+233  Geplant, planned
+231  Ohne Status, private
+
+=== Mehrere Container
+Gesamt 9
+232  (ohne Titel), unplanned
+234  Abgelaufen, expired
+210  Anton, draft
+235  Befristet, active
+200  + Berta, active
+220  Cäsar, inactive
+230  Eigen privat, private
+233  Geplant, planned
+500  + Viele Kinder, active
+501    Kind 01, active
+502    Kind 02, active
+503    Kind 03, active
+504    Kind 04, active
+505    Kind 05, active
+506    Kind 06, active
+507    Kind 07, active
+508    Kind 08, active
+509    Kind 09, active
+510    Kind 10, active
+511    Kind 11, active
+512    Kind 12, active
+513    Kind 13, active
+514    Kind 14, active
+515    Kind 15, active
+516    Kind 16, active
+517    Kind 17, active
+518    Kind 18, active
+519    Kind 19, active
+520    Kind 20, active
+521    Kind 21, active
+522    Kind 22, active
+523    Kind 23, active
+524    Kind 24, active
+525    Kind 25, active
+526    Kind 26, active
+527    Kind 27, active
+528    Kind 28, active
+529    Kind 29, active
+530    Kind 30, active
+
+=== Ein Container als Liste
+Gesamt 1
+500  + Viele Kinder, active
+
+=== Kein Container
+Gesamt 0
+
+=== Medien
+Gesamt 2
+401  Bild, active
+{
+    "depth": 1,
+    "hasChildren": false,
+    "id": 401,
+    "parentId": null,
+    "title": "Bild",
+    "online": "2020-01-01 00:00:00",
+    "offline": null,
+    "workflow": "active",
+    "created": "2026-01-01 10:00:00",
+    "createdBy": "Anna Muster",
+    "changed": "2026-01-02 10:00:00",
+    "changedBy": "Anna Muster",
+    "filesize": 2048,
+    "width": 800,
+    "height": 600,
+    "preview": "1/bild.jpg",
+    "upload": "1/bild.png"
+}
+402  Dokument, active
+{
+    "depth": 1,
+    "hasChildren": false,
+    "id": 402,
+    "parentId": null,
+    "title": "Dokument",
+    "online": "2020-01-01 00:00:00",
+    "offline": null,
+    "workflow": "active",
+    "created": "2026-01-01 10:00:00",
+    "createdBy": "Anna Muster",
+    "changed": "2026-01-02 10:00:00",
+    "changedBy": "Anna Muster",
+    "filesize": 5000000,
+    "width": null,
+    "height": null,
+    "preview": null,
+    "upload": "1/text.pdf"
+}
+
+=== Seite 1
+Gesamt 8
+232  (ohne Titel), unplanned
+234  Abgelaufen, expired
+210  Anton, draft
+235  Befristet, active
+200  + Berta, active
+220  Cäsar, inactive
+230  Eigen privat, private
+233  Geplant, planned
+
+=== Seite 2
+Gesamt 8
+
+=== Seite 0
+Gesamt 8
+232  (ohne Titel), unplanned
+234  Abgelaufen, expired
+210  Anton, draft
+235  Befristet, active
+200  + Berta, active
+220  Cäsar, inactive
+230  Eigen privat, private
+233  Geplant, planned
+
+=== Seite 1, aufgeklappt
+Gesamt 12
+601  + Eintrag 01, active
+620    Unter Eintrag 01, active
+602  Eintrag 02, active
+603  Eintrag 03, active
+604  Eintrag 04, active
+605  Eintrag 05, active
+606  Eintrag 06, active
+607  Eintrag 07, active
+608  Eintrag 08, active
+609  Eintrag 09, active
+610  Eintrag 10, active
+
+=== Seite 2, auf Seite 1 aufgeklappt
+Gesamt 12
+611  Eintrag 11, active
+612  Eintrag 12, active
+
+=== Ungültige Anzahl
+Gesamt 8
+232  (ohne Titel), unplanned
+234  Abgelaufen, expired
+210  Anton, draft
+235  Befristet, active
+200  + Berta, active
+220  Cäsar, inactive
+230  Eigen privat, private
+
+=== Sortiert nach title, asc
+Gesamt 8
+232  (ohne Titel), unplanned
+234  Abgelaufen, expired
+210  Anton, draft
+235  Befristet, active
+200  + Berta, active
+220  Cäsar, inactive
+230  Eigen privat, private
+233  Geplant, planned
+
+=== Sortiert nach title, desc
+Gesamt 8
+233  Geplant, planned
+230  Eigen privat, private
+220  Cäsar, inactive
+200  + Berta, active
+235  Befristet, active
+210  Anton, draft
+234  Abgelaufen, expired
+232  (ohne Titel), unplanned
+
+=== Sortiert nach title, x
+Gesamt 8
+232  (ohne Titel), unplanned
+234  Abgelaufen, expired
+210  Anton, draft
+235  Befristet, active
+200  + Berta, active
+220  Cäsar, inactive
+230  Eigen privat, private
+233  Geplant, planned
+
+=== Sortiert nach id, asc
+Gesamt 8
+200  + Berta, active
+210  Anton, draft
+220  Cäsar, inactive
+230  Eigen privat, private
+232  (ohne Titel), unplanned
+233  Geplant, planned
+234  Abgelaufen, expired
+235  Befristet, active
+
+=== Sortiert nach id, desc
+Gesamt 8
+235  Befristet, active
+234  Abgelaufen, expired
+233  Geplant, planned
+232  (ohne Titel), unplanned
+230  Eigen privat, private
+220  Cäsar, inactive
+210  Anton, draft
+200  + Berta, active
+
+=== Sortiert nach workflow, asc
+Gesamt 8
+200  + Berta, active
+235  Befristet, active
+210  Anton, draft
+234  Abgelaufen, expired
+220  Cäsar, inactive
+233  Geplant, planned
+230  Eigen privat, private
+232  (ohne Titel), unplanned
+
+=== Sortiert nach workflow, desc
+Gesamt 8
+232  (ohne Titel), unplanned
+230  Eigen privat, private
+233  Geplant, planned
+220  Cäsar, inactive
+234  Abgelaufen, expired
+210  Anton, draft
+235  Befristet, active
+200  + Berta, active
+
+=== Sortiert nach online, asc
+Gesamt 8
+232  (ohne Titel), unplanned
+200  + Berta, active
+210  Anton, draft
+220  Cäsar, inactive
+230  Eigen privat, private
+234  Abgelaufen, expired
+235  Befristet, active
+233  Geplant, planned
+
+=== Sortiert nach online, desc
+Gesamt 8
+233  Geplant, planned
+235  Befristet, active
+234  Abgelaufen, expired
+230  Eigen privat, private
+220  Cäsar, inactive
+210  Anton, draft
+200  + Berta, active
+232  (ohne Titel), unplanned
+
+=== Sortiert nach preis, asc
+Gesamt 8
+230  Eigen privat, private
+232  (ohne Titel), unplanned
+233  Geplant, planned
+234  Abgelaufen, expired
+235  Befristet, active
+210  Anton, draft
+200  + Berta, active
+220  Cäsar, inactive
+
+=== Sortiert nach preis, desc
+Gesamt 8
+220  Cäsar, inactive
+200  + Berta, active
+210  Anton, draft
+235  Befristet, active
+234  Abgelaufen, expired
+233  Geplant, planned
+232  (ohne Titel), unplanned
+230  Eigen privat, private
+
+=== Sortiert nach farbe, asc
+Gesamt 8
+230  Eigen privat, private
+232  (ohne Titel), unplanned
+233  Geplant, planned
+234  Abgelaufen, expired
+235  Befristet, active
+200  + Berta, active
+220  Cäsar, inactive
+210  Anton, draft
+
+=== Sortiert nach farbe, desc
+Gesamt 8
+210  Anton, draft
+220  Cäsar, inactive
+200  + Berta, active
+235  Befristet, active
+234  Abgelaufen, expired
+233  Geplant, planned
+232  (ohne Titel), unplanned
+230  Eigen privat, private
+
+=== Sortiert nach gibtesnicht, asc
+Gesamt 8
+200  + Berta, active
+210  Anton, draft
+220  Cäsar, inactive
+230  Eigen privat, private
+232  (ohne Titel), unplanned
+233  Geplant, planned
+234  Abgelaufen, expired
+235  Befristet, active
+
+=== Sortiert nach gibtesnicht, desc
+Gesamt 8
+235  Befristet, active
+234  Abgelaufen, expired
+233  Geplant, planned
+232  (ohne Titel), unplanned
+230  Eigen privat, private
+220  Cäsar, inactive
+210  Anton, draft
+200  + Berta, active
+
+=== Sortiert nach title`; DROP, asc
+Gesamt 8
+200  + Berta, active
+210  Anton, draft
+220  Cäsar, inactive
+230  Eigen privat, private
+232  (ohne Titel), unplanned
+233  Geplant, planned
+234  Abgelaufen, expired
+235  Befristet, active
+
+=== Sortiert nach title`; DROP, desc
+Gesamt 8
+235  Befristet, active
+234  Abgelaufen, expired
+233  Geplant, planned
+232  (ohne Titel), unplanned
+230  Eigen privat, private
+220  Cäsar, inactive
+210  Anton, draft
+200  + Berta, active
+
+=== Aufgeklappt, absteigend nach Feld
+Gesamt 8
+220  Cäsar, inactive
+200  + Berta, active
+204    Berta 0, active
+201    + Berta 1, active
+210  Anton, draft
+235  Befristet, active
+234  Abgelaufen, expired
+233  Geplant, planned
+232  (ohne Titel), unplanned
+230  Eigen privat, private
+
+=== Gleiche Werte über drei Seiten, asc
+500 501 502 503 504 505 506 507 508 509 510 511 512 513 514 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529
+
+=== Gleiche Werte über drei Seiten, desc
+530 529 528 527 526 525 524 523 522 521 520 519 518 517 516 515 514 513 512 511 510 509 508 507 506 505 504 503 502 501
+
+=== Papierkorb
+Gesamt 2
+236  Gelöscht, active
+222  Gelöscht im Baum, active, Pfad: Cäsar
+
+=== Papierkorb, Filter
+Gesamt 0
+
+=== Papierkorb im Auswahl-Dialog
+Gesamt 8
+232  (ohne Titel), unplanned
+234  Abgelaufen, expired
+210  Anton, draft
+235  Befristet, active
+200  + Berta, active
+220  Cäsar, inactive
+230  Eigen privat, private
+233  Geplant, planned
+
+=== Filter draft
+Gesamt 1
+210  Anton, draft
+
+=== Filter expired
+Gesamt 1
+234  Abgelaufen, expired
+
+=== Filter unplanned
+Gesamt 1
+232  (ohne Titel), unplanned
+
+=== Filter planned
+Gesamt 1
+233  Geplant, planned
+
+=== Filter inactive
+Gesamt 1
+220  Cäsar, inactive
+
+=== Filter active
+Gesamt 7
+235  Befristet, active
+200  Berta, active
+204  Berta 0, active, Pfad: Berta
+201  Berta 1, active, Pfad: Berta
+202  Berta 1.1, active, Pfad: Berta > Berta 1
+203  Berta 1.1.1, active, Pfad: Berta > Berta 1 > Berta 1.1
+223  Unter Gelöschtem, active, Pfad: Cäsar > Gelöscht im Baum
+
+=== Filter gibtesnicht
+Gesamt 8
+232  (ohne Titel), unplanned
+234  Abgelaufen, expired
+210  Anton, draft
+235  Befristet, active
+200  + Berta, active
+220  Cäsar, inactive
+230  Eigen privat, private
+233  Geplant, planned
+
+=== Filter, Seite 2
+Gesamt 31
+526  Kind 26, active, Pfad: Viele Kinder
+527  Kind 27, active, Pfad: Viele Kinder
+528  Kind 28, active, Pfad: Viele Kinder
+529  Kind 29, active, Pfad: Viele Kinder
+530  Kind 30, active, Pfad: Viele Kinder
+500  Viele Kinder, active
+
+=== Suche: Blöcke und Zeilen
+Gesamt 1
+302  1000 Beta 21, draft
+
+=== Suche: leer
+Gesamt 4
+301  100% Alpha_1, active
+302  1000 Beta 21, draft
+303  (ohne Titel), private
+304  , inactive
+
+=== Suche: unvollständige Zeilen
+Gesamt 1
+301  100% Alpha_1, active
+
+=== Suche: nicht aktiv
+Gesamt 4
+301  100% Alpha_1, active
+302  1000 Beta 21, draft
+303  (ohne Titel), private
+304  , inactive
+
+=== Suche mit Filter
+Gesamt 1
+301  100% Alpha_1, active
+
+=== Suche: Pfad
+Gesamt 5
+200  Berta, active
+201  Berta 1, active, Pfad: Berta
+202  Berta 1.1, active, Pfad: Berta > Berta 1
+203  Berta 1.1.1, active, Pfad: Berta > Berta 1 > Berta 1.1
+204  Berta 0, active, Pfad: Berta
+
+=== Suche im Auswahl-Dialog
+Gesamt 31
+500  Viele Kinder, active
+501  Kind 01, active, Pfad: Viele Kinder
+502  Kind 02, active, Pfad: Viele Kinder
+503  Kind 03, active, Pfad: Viele Kinder
+504  Kind 04, active, Pfad: Viele Kinder
+505  Kind 05, active, Pfad: Viele Kinder
+506  Kind 06, active, Pfad: Viele Kinder
+507  Kind 07, active, Pfad: Viele Kinder
+508  Kind 08, active, Pfad: Viele Kinder
+509  Kind 09, active, Pfad: Viele Kinder
+
+=== Suchfeld title, text
+equal "100% Alpha_1": A | ausgeschlossen: B N L
+equal "": L | ausgeschlossen: A B N
+like "alpha": A | ausgeschlossen: B N L
+like "100%": A | ausgeschlossen: B N L
+like "a_1": A | ausgeschlossen: B N L
+like "\": - | ausgeschlossen: A B N L
+start "100": A B | ausgeschlossen: N L
+start "%": - | ausgeschlossen: A B N L
+end "21": B | ausgeschlossen: A N L
+end "_1": A | ausgeschlossen: B N L
+greater "1000": B | ausgeschlossen: A N L
+greaterEqual "1000 Beta 21": B | ausgeschlossen: A N L
+empty "": N L | ausgeschlossen: A B
+regex "^1.*[12]$": A B | ausgeschlossen: N L
+regex "(": Fehler 42000 | ausgeschlossen: Fehler 42000
+in "x, 1000 Beta 21,": B | ausgeschlossen: A N L
+in "": - | ausgeschlossen: A B N L
+gibtesnicht "x": - | ausgeschlossen: A B N L
+
+=== Suchfeld text, text
+equal "100% Alpha_1": A | ausgeschlossen: B N L
+equal "": L | ausgeschlossen: A B N
+like "alpha": A | ausgeschlossen: B N L
+like "100%": A | ausgeschlossen: B N L
+like "a_1": A | ausgeschlossen: B N L
+like "\": - | ausgeschlossen: A B N L
+start "100": A B | ausgeschlossen: N L
+start "%": - | ausgeschlossen: A B N L
+end "21": B | ausgeschlossen: A N L
+end "_1": A | ausgeschlossen: B N L
+greater "1000": B | ausgeschlossen: A N L
+greaterEqual "1000 Beta 21": B | ausgeschlossen: A N L
+empty "": N L | ausgeschlossen: A B
+regex "^1.*[12]$": A B | ausgeschlossen: N L
+regex "(": Fehler 42000 | ausgeschlossen: Fehler 42000
+in "x, 1000 Beta 21,": B | ausgeschlossen: A N L
+in "": - | ausgeschlossen: A B N L
+gibtesnicht "x": - | ausgeschlossen: A B N L
+
+=== Suchfeld id, integer
+equal "302": B | ausgeschlossen: A N L
+like "0": A B N L | ausgeschlossen: -
+start "1": - | ausgeschlossen: A B N L
+end "0": - | ausgeschlossen: A B N L
+greater "302": N L | ausgeschlossen: A B
+greaterEqual "302": B N L | ausgeschlossen: A
+empty "": - | ausgeschlossen: A B N L
+regex "^1": - | ausgeschlossen: A B N L
+in "1, 302": B | ausgeschlossen: A N L
+
+=== Suchfeld zahl, integer
+equal "9": A | ausgeschlossen: B N L
+like "0": B L | ausgeschlossen: A N
+start "1": B | ausgeschlossen: A N L
+end "0": B L | ausgeschlossen: A N
+greater "9": B | ausgeschlossen: A N L
+greaterEqual "9": A B | ausgeschlossen: N L
+empty "": N | ausgeschlossen: A B L
+regex "^1": B | ausgeschlossen: A N L
+in "1, 9": A | ausgeschlossen: B N L
+
+=== Suchfeld komma, float
+equal "9.5": A | ausgeschlossen: B N L
+like "0": B L | ausgeschlossen: A N
+start "1": B | ausgeschlossen: A N L
+end "0": L | ausgeschlossen: A B N
+greater "9.5": B | ausgeschlossen: A N L
+greaterEqual "9.5": A B | ausgeschlossen: N L
+empty "": N | ausgeschlossen: A B L
+regex "^1": B | ausgeschlossen: A N L
+in "1, 9.5": A | ausgeschlossen: B N L
+
+=== Suchfeld online, datetime
+equal "2026-03-01": A L | ausgeschlossen: B N
+equal "2026-03-01 08:30": A L | ausgeschlossen: B N
+equal "2026-03-01 08:30:15": A | ausgeschlossen: B N L
+equal "": - | ausgeschlossen: A B N L
+equal "unsinn": - | ausgeschlossen: A B N L
+like "2026-03-01": A L | ausgeschlossen: B N
+like "2026-03-01 08:30": A L | ausgeschlossen: B N
+like "2026-03-01 08:30:15": A | ausgeschlossen: B N L
+like "": - | ausgeschlossen: A B N L
+like "unsinn": - | ausgeschlossen: A B N L
+start "2026-03-01": A L | ausgeschlossen: B N
+start "2026-03-01 08:30": A L | ausgeschlossen: B N
+start "2026-03-01 08:30:15": A | ausgeschlossen: B N L
+start "": - | ausgeschlossen: A B N L
+start "unsinn": - | ausgeschlossen: A B N L
+end "2026-03-01": A L | ausgeschlossen: B N
+end "2026-03-01 08:30": A L | ausgeschlossen: B N
+end "2026-03-01 08:30:15": A | ausgeschlossen: B N L
+end "": - | ausgeschlossen: A B N L
+end "unsinn": - | ausgeschlossen: A B N L
+greater "2026-03-01": B | ausgeschlossen: A N L
+greater "2026-03-01 08:30": B | ausgeschlossen: A N L
+greater "2026-03-01 08:30:15": B L | ausgeschlossen: A N
+greater "": - | ausgeschlossen: A B N L
+greater "unsinn": - | ausgeschlossen: A B N L
+greaterEqual "2026-03-01": A B L | ausgeschlossen: N
+greaterEqual "2026-03-01 08:30": A B L | ausgeschlossen: N
+greaterEqual "2026-03-01 08:30:15": A B L | ausgeschlossen: N
+greaterEqual "": - | ausgeschlossen: A B N L
+greaterEqual "unsinn": - | ausgeschlossen: A B N L
+empty "2026-03-01": N | ausgeschlossen: A B L
+empty "2026-03-01 08:30": N | ausgeschlossen: A B L
+empty "2026-03-01 08:30:15": N | ausgeschlossen: A B L
+empty "": N | ausgeschlossen: A B L
+empty "unsinn": N | ausgeschlossen: A B L
+regex "2026-03-01": - | ausgeschlossen: A B N L
+regex "2026-03-01 08:30": - | ausgeschlossen: A B N L
+regex "2026-03-01 08:30:15": - | ausgeschlossen: A B N L
+regex "": - | ausgeschlossen: A B N L
+regex "unsinn": - | ausgeschlossen: A B N L
+in "2026-03-01": - | ausgeschlossen: A B N L
+in "2026-03-01 08:30": - | ausgeschlossen: A B N L
+in "2026-03-01 08:30:15": - | ausgeschlossen: A B N L
+in "": - | ausgeschlossen: A B N L
+in "unsinn": - | ausgeschlossen: A B N L
+gibtesnicht "2026-03-01": - | ausgeschlossen: A B N L
+gibtesnicht "2026-03-01 08:30": - | ausgeschlossen: A B N L
+gibtesnicht "2026-03-01 08:30:15": - | ausgeschlossen: A B N L
+gibtesnicht "": - | ausgeschlossen: A B N L
+gibtesnicht "unsinn": - | ausgeschlossen: A B N L
+
+=== Suchfeld datum, datetime
+equal "2026-03-01": A | ausgeschlossen: B N L
+equal "2026-03-01 08:30": A | ausgeschlossen: B N L
+equal "2026-03-01 08:30:15": A | ausgeschlossen: B N L
+equal "": - | ausgeschlossen: A B N L
+equal "unsinn": - | ausgeschlossen: A B N L
+like "2026-03-01": A | ausgeschlossen: B N L
+like "2026-03-01 08:30": A | ausgeschlossen: B N L
+like "2026-03-01 08:30:15": A | ausgeschlossen: B N L
+like "": - | ausgeschlossen: A B N L
+like "unsinn": - | ausgeschlossen: A B N L
+start "2026-03-01": A | ausgeschlossen: B N L
+start "2026-03-01 08:30": A | ausgeschlossen: B N L
+start "2026-03-01 08:30:15": A | ausgeschlossen: B N L
+start "": - | ausgeschlossen: A B N L
+start "unsinn": - | ausgeschlossen: A B N L
+end "2026-03-01": A | ausgeschlossen: B N L
+end "2026-03-01 08:30": A | ausgeschlossen: B N L
+end "2026-03-01 08:30:15": A | ausgeschlossen: B N L
+end "": - | ausgeschlossen: A B N L
+end "unsinn": - | ausgeschlossen: A B N L
+greater "2026-03-01": B | ausgeschlossen: A N L
+greater "2026-03-01 08:30": B | ausgeschlossen: A N L
+greater "2026-03-01 08:30:15": B | ausgeschlossen: A N L
+greater "": - | ausgeschlossen: A B N L
+greater "unsinn": - | ausgeschlossen: A B N L
+greaterEqual "2026-03-01": A B | ausgeschlossen: N L
+greaterEqual "2026-03-01 08:30": A B | ausgeschlossen: N L
+greaterEqual "2026-03-01 08:30:15": A B | ausgeschlossen: N L
+greaterEqual "": - | ausgeschlossen: A B N L
+greaterEqual "unsinn": - | ausgeschlossen: A B N L
+empty "2026-03-01": N L | ausgeschlossen: A B
+empty "2026-03-01 08:30": N L | ausgeschlossen: A B
+empty "2026-03-01 08:30:15": N L | ausgeschlossen: A B
+empty "": N L | ausgeschlossen: A B
+empty "unsinn": N L | ausgeschlossen: A B
+regex "2026-03-01": - | ausgeschlossen: A B N L
+regex "2026-03-01 08:30": - | ausgeschlossen: A B N L
+regex "2026-03-01 08:30:15": - | ausgeschlossen: A B N L
+regex "": - | ausgeschlossen: A B N L
+regex "unsinn": - | ausgeschlossen: A B N L
+in "2026-03-01": - | ausgeschlossen: A B N L
+in "2026-03-01 08:30": - | ausgeschlossen: A B N L
+in "2026-03-01 08:30:15": - | ausgeschlossen: A B N L
+in "": - | ausgeschlossen: A B N L
+in "unsinn": - | ausgeschlossen: A B N L
+gibtesnicht "2026-03-01": - | ausgeschlossen: A B N L
+gibtesnicht "2026-03-01 08:30": - | ausgeschlossen: A B N L
+gibtesnicht "2026-03-01 08:30:15": - | ausgeschlossen: A B N L
+gibtesnicht "": - | ausgeschlossen: A B N L
+gibtesnicht "unsinn": - | ausgeschlossen: A B N L
+
+=== Suchfeld created, datetime
+empty "": N | ausgeschlossen: A B L
+equal "2026-01-01": A B L | ausgeschlossen: N
+
+=== Suchfeld createdBy, lookup
+equal "1": A B N L | ausgeschlossen: -
+empty "": - | ausgeschlossen: A B N L
+
+=== Suchfeld workflow, select
+equal "active": A | ausgeschlossen: B N L
+equal "draft": B | ausgeschlossen: A N L
+equal "private": N | ausgeschlossen: A B L
+equal "unplanned": - | ausgeschlossen: A B N L
+empty "": - | ausgeschlossen: A B N L
+in "draft, inactive": B L | ausgeschlossen: A N
+
+=== Suchfeld datum, date
+equal "2026-03-01": A | ausgeschlossen: B N L
+equal "2026-03-01 08:30": A | ausgeschlossen: B N L
+equal "2026-03-01 08:30:15": A | ausgeschlossen: B N L
+equal "": - | ausgeschlossen: A B N L
+equal "unsinn": - | ausgeschlossen: A B N L
+like "2026-03-01": A | ausgeschlossen: B N L
+like "2026-03-01 08:30": A | ausgeschlossen: B N L
+like "2026-03-01 08:30:15": A | ausgeschlossen: B N L
+like "": - | ausgeschlossen: A B N L
+like "unsinn": - | ausgeschlossen: A B N L
+start "2026-03-01": A | ausgeschlossen: B N L
+start "2026-03-01 08:30": A | ausgeschlossen: B N L
+start "2026-03-01 08:30:15": A | ausgeschlossen: B N L
+start "": - | ausgeschlossen: A B N L
+start "unsinn": - | ausgeschlossen: A B N L
+end "2026-03-01": A | ausgeschlossen: B N L
+end "2026-03-01 08:30": A | ausgeschlossen: B N L
+end "2026-03-01 08:30:15": A | ausgeschlossen: B N L
+end "": - | ausgeschlossen: A B N L
+end "unsinn": - | ausgeschlossen: A B N L
+greater "2026-03-01": B | ausgeschlossen: A N L
+greater "2026-03-01 08:30": B | ausgeschlossen: A N L
+greater "2026-03-01 08:30:15": B | ausgeschlossen: A N L
+greater "": - | ausgeschlossen: A B N L
+greater "unsinn": - | ausgeschlossen: A B N L
+greaterEqual "2026-03-01": A B | ausgeschlossen: N L
+greaterEqual "2026-03-01 08:30": A B | ausgeschlossen: N L
+greaterEqual "2026-03-01 08:30:15": A B | ausgeschlossen: N L
+greaterEqual "": - | ausgeschlossen: A B N L
+greaterEqual "unsinn": - | ausgeschlossen: A B N L
+empty "2026-03-01": N L | ausgeschlossen: A B
+empty "2026-03-01 08:30": N L | ausgeschlossen: A B
+empty "2026-03-01 08:30:15": N L | ausgeschlossen: A B
+empty "": N L | ausgeschlossen: A B
+empty "unsinn": N L | ausgeschlossen: A B
+regex "2026-03-01": - | ausgeschlossen: A B N L
+regex "2026-03-01 08:30": - | ausgeschlossen: A B N L
+regex "2026-03-01 08:30:15": - | ausgeschlossen: A B N L
+regex "": - | ausgeschlossen: A B N L
+regex "unsinn": - | ausgeschlossen: A B N L
+in "2026-03-01": - | ausgeschlossen: A B N L
+in "2026-03-01 08:30": - | ausgeschlossen: A B N L
+in "2026-03-01 08:30:15": - | ausgeschlossen: A B N L
+in "": - | ausgeschlossen: A B N L
+in "unsinn": - | ausgeschlossen: A B N L
+gibtesnicht "2026-03-01": - | ausgeschlossen: A B N L
+gibtesnicht "2026-03-01 08:30": - | ausgeschlossen: A B N L
+gibtesnicht "2026-03-01 08:30:15": - | ausgeschlossen: A B N L
+gibtesnicht "": - | ausgeschlossen: A B N L
+gibtesnicht "unsinn": - | ausgeschlossen: A B N L
+
+=== Suchfeld template, select
+equal "0": N L | ausgeschlossen: A B
+equal "1": A | ausgeschlossen: B N L
+equal "": N L | ausgeschlossen: A B
+empty "": N L | ausgeschlossen: A B
+in "1, 2": A B | ausgeschlossen: N L
+greater "1": B | ausgeschlossen: A N L
+
+=== Suchfeld wahl, select
+equal "rot": A | ausgeschlossen: B N L
+equal "1": A | ausgeschlossen: B N L
+equal "2": B | ausgeschlossen: A N L
+equal "o": - | ausgeschlossen: A B N L
+like "bl": - | ausgeschlossen: A B N L
+in "rot, blau": - | ausgeschlossen: A B N L
+empty "": N L | ausgeschlossen: A B
+
+=== Suchfeld haken, boolean
+booleanTrue "": A B | ausgeschlossen: N L
+booleanFalse "": N L | ausgeschlossen: A B
+empty "": N | ausgeschlossen: A B L
+
+=== Suchfeld bezug, relation
+equal "200": A | ausgeschlossen: B N L
+equal "201": A B | ausgeschlossen: N L
+in "200, 5": A | ausgeschlossen: B N L
+empty "": N L | ausgeschlossen: A B
+
+=== Suchfeld gibtesnicht, text
+equal "x": - | ausgeschlossen: A B N L
+empty "": A B N L | ausgeschlossen: -
+booleanFalse "": A B N L | ausgeschlossen: -
+
+=== Suchfeld filesize, integer
+equal "2": Bild | ausgeschlossen: Dokument
+greater "1": Bild Dokument | ausgeschlossen: -
+empty "": - | ausgeschlossen: Bild Dokument
+
+=== Suchfeld width, integer
+equal "800": Bild | ausgeschlossen: Dokument
+greater "1": Bild | ausgeschlossen: Dokument
+empty "": Dokument | ausgeschlossen: Bild
+
+=== Tabelle posts fehlt
+PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_posts' doesn't exist
+
+=== Tabelle content fehlt
+PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_content' doesn't exist
+
+=== Tabelle user fehlt
+PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_user' doesn't exist
+

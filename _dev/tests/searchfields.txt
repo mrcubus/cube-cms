@@ -1,0 +1,778 @@
+=== settingsApi
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+issuer | Issuer | {"type":"text"}
+name | Name | {"type":"text"}
+
+=== settingsClient
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+domain | Domain | {"type":"text"}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+port | Port | {"type":"text"}
+protocol | Protokoll | {"type":"text"}
+status | Status | {"type":"select","options":{"active":"Aktiv","inactive":"Inaktiv"}}
+
+=== settingsContent
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+cachedrop | Cache leeren | {"type":"select","options":{"forced":"Beim Speichern immer leeren","never":"Niemals leeren","optional":"Optional"}}
+itemsPerPage | Einträge pro Seite | {"type":"select","options":{"10":10,"25":25,"50":50,"100":100}}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+trash | Papierkorb | {"type":"select","options":{"enabled":"Aktiviert","disabled":"Deaktiviert"}}
+order | Reihenfolge | {"type":"select","options":{"asc":"Aufsteigend","desc":"Absteigend"}}
+visibility | Sichtbarkeit | {"type":"select","options":{"hidden":"Nicht sichtbar","visible":"Sichtbar"}}
+sort | Sortieren nach | {"type":"select","options":{"changed":"Änderungsdatum","changedBy":"Geändert von","created":"Erstellungsdatum","createdBy":"Erstellt von","id":"ID","name":"Name"}}
+defaultTemplate | Standard-Template | {"type":"select","options":{"1":"Vorlage & A"}}
+versionControl | Versionierung | {"type":"select","options":{"forced":"Erzwungen","disabled":"Deaktiviert","optional":"Optional"}}
+defaultWorkflow | Workflow | {"type":"select","options":{"1":"Standard","2":"Rolle","3":"Workflow A"}}
+
+=== settingsGroup
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+itemsPerPage | Einträge pro Seite | {"type":"select","options":{"10":10,"25":25,"50":50,"100":100}}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+trash | Papierkorb | {"type":"select","options":{"enabled":"Aktiviert","disabled":"Deaktiviert"}}
+order | Reihenfolge | {"type":"select","options":{"asc":"Aufsteigend","desc":"Absteigend"}}
+role | Rolle | {"type":"select","options":{"1":"Rolle A"}}
+visibility | Sichtbarkeit | {"type":"select","options":{"hidden":"Nicht sichtbar","visible":"Sichtbar"}}
+sort | Sortieren nach | {"type":"select","options":{"changed":"Änderungsdatum","changedBy":"Geändert von","created":"Erstellungsdatum","createdBy":"Erstellt von","id":"ID","name":"Name"}}
+status | Status | {"type":"select","options":{"active":"Aktiv","inactive":"Inaktiv"}}
+
+=== settingsMedia
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+cachedrop | Cache leeren | {"type":"select","options":{"forced":"Beim Speichern immer leeren","never":"Niemals leeren","optional":"Optional"}}
+itemsPerPage | Einträge pro Seite | {"type":"select","options":{"10":10,"25":25,"50":50,"100":100}}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+trash | Papierkorb | {"type":"select","options":{"enabled":"Aktiviert","disabled":"Deaktiviert"}}
+order | Reihenfolge | {"type":"select","options":{"asc":"Aufsteigend","desc":"Absteigend"}}
+visibility | Sichtbarkeit | {"type":"select","options":{"hidden":"Nicht sichtbar","visible":"Sichtbar"}}
+sort | Sortieren nach | {"type":"select","options":{"changed":"Änderungsdatum","changedBy":"Geändert von","created":"Erstellungsdatum","createdBy":"Erstellt von","id":"ID","name":"Name"}}
+defaultTemplate | Standard-Template | {"type":"select","options":{"1":"Vorlage & A"}}
+versionControl | Versionierung | {"type":"select","options":{"forced":"Erzwungen","disabled":"Deaktiviert","optional":"Optional"}}
+defaultWorkflow | Workflow | {"type":"select","options":{"1":"Standard","2":"Rolle","3":"Workflow A"}}
+
+=== settingsRole
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+
+=== settingsRule
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+itemsPerPage | Einträge pro Seite | {"type":"select","options":{"10":10,"25":25,"50":50,"100":100}}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+trash | Papierkorb | {"type":"select","options":{"enabled":"Aktiviert","disabled":"Deaktiviert"}}
+order | Reihenfolge | {"type":"select","options":{"asc":"Aufsteigend","desc":"Absteigend"}}
+visibility | Sichtbarkeit | {"type":"select","options":{"hidden":"Nicht sichtbar","visible":"Sichtbar"}}
+sort | Sortieren nach | {"type":"select","options":{"changed":"Änderungsdatum","changedBy":"Geändert von","created":"Erstellungsdatum","createdBy":"Erstellt von","id":"ID","name":"Name"}}
+
+=== settingsTemplate
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+caching | Caching | {"type":"select","options":{"enabled":"Aktiviert","disabled":"Deaktiviert"}}
+itemsPerPage | Einträge pro Seite | {"type":"select","options":{"10":10,"25":25,"50":50,"100":100}}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+trash | Papierkorb | {"type":"select","options":{"enabled":"Aktiviert","disabled":"Deaktiviert"}}
+order | Reihenfolge | {"type":"select","options":{"asc":"Aufsteigend","desc":"Absteigend"}}
+visibility | Sichtbarkeit | {"type":"select","options":{"hidden":"Nicht sichtbar","visible":"Sichtbar"}}
+sort | Sortieren nach | {"type":"select","options":{"changed":"Änderungsdatum","changedBy":"Geändert von","created":"Erstellungsdatum","createdBy":"Erstellt von","id":"ID","name":"Name"}}
+versionControl | Versionierung | {"type":"select","options":{"forced":"Erzwungen","disabled":"Deaktiviert","optional":"Optional"}}
+
+=== settingsWorkflow
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+
+=== rule
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+function | Dateiname | {"type":"text"}
+createdBy | Erstellt von | {"type":"select","options":{"1":"Ada Admin","2":"Uwe Über"}}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"select","options":{"1":"Ada Admin","2":"Uwe Über"}}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+
+=== template
+0 | — | {"type":"text"}
+contentContainers | Abfrage auf Beitragsart | {"type":"select","options":{"1":{"depth":0,"title":"Container 1","type":"content"},"10":{"depth":1,"title":"Ärzte","type":"content"},"2":{"depth":0,"title":"Container 2","type":"content"},"3":{"depth":0,"title":"Container 3","type":"content"},"5":{"depth":0,"title":"Container 5","type":"content"}}}
+mediaContainers | Abfrage auf Medienordner | {"type":"select","options":{"4":{"depth":0,"title":"Container 4","type":"media"}}}
+changed | Änderungsdatum | {"type":"datetime"}
+cachetime | Cache-Dauer | {"type":"text"}
+code | Code | {"type":"text"}
+filename | Dateiname | {"type":"text"}
+createdBy | Erstellt von | {"type":"select","options":{"1":"Ada Admin","2":"Uwe Über"}}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"select","options":{"1":"Ada Admin","2":"Uwe Über"}}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+label | Label | {"type":"text"}
+type | Typ | {"type":"select","options":{"query":"Abfrage","code":"Code"}}
+
+=== user
+0 | — | {"type":"text"}
+department | Abteilung | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+dateFormat | Datums-Format | {"type":"select","options":{"d F, Y":"Tag Monatsname (lang), Jahr","d M Y":"Tag Monatsname (kurz) Jahr","d.m.Y":"Tag.Monat.Jahr","m/d/Y":"Monat/Tag/Jahr","Y-m-d":"Jahr-Monat-Tag","Y/m/d":"Jahr/Monat/Tag"}}
+email | E-Mail-Adresse | {"type":"text"}
+verified | E-Mail-Adresse bestätigt | {"type":"boolean"}
+createdBy | Erstellt von | {"type":"select","options":{"1":"Ada Admin","2":"Uwe Über","6":"Sven Super"}}
+created | Erstellungsdatum | {"type":"datetime"}
+emailPending | Geänderte E-Mail-Adresse | {"type":"boolean"}
+changedBy | Geändert von | {"type":"select","options":{"1":"Ada Admin","2":"Uwe Über","6":"Sven Super"}}
+hnr | Hausnummer | {"type":"text"}
+id | ID | {"type":"text"}
+lastAction | Letzte Aktion | {"type":"datetime"}
+lastLogin | Letzter Login | {"type":"datetime"}
+lastname | Nachname | {"type":"text"}
+organization | Organisation | {"type":"text"}
+postalCode | PLZ | {"type":"text"}
+position | Position | {"type":"text"}
+language | Sprache | {"type":"select","options":{"1":"Deutsch","2":"English"}}
+city | Stadt | {"type":"text"}
+status | Status | {"type":"select","options":{"active":"Aktiv","inactive":"Inaktiv","unconfirmed":"Unbestätigt"}}
+street | Straße | {"type":"text"}
+phone | Telefon | {"type":"text"}
+type | Typ | {"type":"select","options":{"admin":"Admin","user":"Benutzer"}}
+firstname | Vorname | {"type":"text"}
+timeFormat | Zeit-Format | {"type":"select","options":{"24h":"24-Stunden-Format","12h":"12-Stunden-Format"}}
+
+=== settingsSuperadmin
+0 | — | {"type":"text"}
+department | Abteilung | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+dateFormat | Datums-Format | {"type":"select","options":{"d F, Y":"Tag Monatsname (lang), Jahr","d M Y":"Tag Monatsname (kurz) Jahr","d.m.Y":"Tag.Monat.Jahr","m/d/Y":"Monat/Tag/Jahr","Y-m-d":"Jahr-Monat-Tag","Y/m/d":"Jahr/Monat/Tag"}}
+email | E-Mail-Adresse | {"type":"text"}
+verified | E-Mail-Adresse bestätigt | {"type":"boolean"}
+emailPending | E-Mail-Adresse geändert | {"type":"boolean"}
+createdBy | Erstellt von | {"type":"select","options":{"6":"Sven Super"}}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"select","options":{"6":"Sven Super"}}
+hnr | Hausnummer | {"type":"text"}
+id | ID | {"type":"integer"}
+lastname | Nachname | {"type":"text"}
+organization | Organisation | {"type":"text"}
+postalCode | PLZ | {"type":"text"}
+position | Position | {"type":"text"}
+language | Sprache | {"type":"select","options":{"1":"Deutsch","2":"English"}}
+city | Stadt | {"type":"text"}
+status | Status | {"type":"select","options":{"active":"Aktiv","inactive":"Inaktiv"}}
+street | Straße | {"type":"text"}
+phone | Telefon | {"type":"text"}
+firstname | Vorname | {"type":"text"}
+timeFormat | Zeit-Format | {"type":"select","options":{"24h":"24-Stunden-Format","12h":"12-Stunden-Format"}}
+
+=== settingsClient, Superadmin
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+domain | Domain | {"type":"text"}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+port | Port | {"type":"text"}
+protocol | Protokoll | {"type":"text"}
+status | Status | {"type":"select","options":{"active":"Aktiv","inactive":"Inaktiv"}}
+
+=== user, Superadmin
+0 | — | {"type":"text"}
+department | Abteilung | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+dateFormat | Datums-Format | {"type":"select","options":{"d F, Y":"Tag Monatsname (lang), Jahr","d M Y":"Tag Monatsname (kurz) Jahr","d.m.Y":"Tag.Monat.Jahr","m/d/Y":"Monat/Tag/Jahr","Y-m-d":"Jahr-Monat-Tag","Y/m/d":"Jahr/Monat/Tag"}}
+email | E-Mail-Adresse | {"type":"text"}
+verified | E-Mail-Adresse bestätigt | {"type":"boolean"}
+createdBy | Erstellt von | {"type":"select","options":{"1":"Ada Admin","2":"Uwe Über","6":"Sven Super"}}
+created | Erstellungsdatum | {"type":"datetime"}
+emailPending | Geänderte E-Mail-Adresse | {"type":"boolean"}
+changedBy | Geändert von | {"type":"select","options":{"1":"Ada Admin","2":"Uwe Über","6":"Sven Super"}}
+hnr | Hausnummer | {"type":"text"}
+id | ID | {"type":"text"}
+lastAction | Letzte Aktion | {"type":"datetime"}
+lastLogin | Letzter Login | {"type":"datetime"}
+lastname | Nachname | {"type":"text"}
+organization | Organisation | {"type":"text"}
+postalCode | PLZ | {"type":"text"}
+position | Position | {"type":"text"}
+language | Sprache | {"type":"select","options":{"1":"Deutsch","2":"English"}}
+city | Stadt | {"type":"text"}
+status | Status | {"type":"select","options":{"active":"Aktiv","inactive":"Inaktiv","unconfirmed":"Unbestätigt"}}
+street | Straße | {"type":"text"}
+phone | Telefon | {"type":"text"}
+type | Typ | {"type":"select","options":{"admin":"Admin","user":"Benutzer"}}
+firstname | Vorname | {"type":"text"}
+timeFormat | Zeit-Format | {"type":"select","options":{"24h":"24-Stunden-Format","12h":"12-Stunden-Format"}}
+
+=== settingsGroup, anderer Mandant
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+itemsPerPage | Einträge pro Seite | {"type":"select","options":{"10":10,"25":25,"50":50,"100":100}}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+trash | Papierkorb | {"type":"select","options":{"enabled":"Aktiviert","disabled":"Deaktiviert"}}
+order | Reihenfolge | {"type":"select","options":{"asc":"Aufsteigend","desc":"Absteigend"}}
+role | Rolle | {"type":"select","options":{"3":"Fremde Rolle"}}
+visibility | Sichtbarkeit | {"type":"select","options":{"hidden":"Nicht sichtbar","visible":"Sichtbar"}}
+sort | Sortieren nach | {"type":"select","options":{"changed":"Änderungsdatum","changedBy":"Geändert von","created":"Erstellungsdatum","createdBy":"Erstellt von","id":"ID","name":"Name"}}
+status | Status | {"type":"select","options":{"active":"Aktiv","inactive":"Inaktiv"}}
+
+=== settingsContent, Mandant ohne Einträge
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+cachedrop | Cache leeren | {"type":"select","options":{"forced":"Beim Speichern immer leeren","never":"Niemals leeren","optional":"Optional"}}
+itemsPerPage | Einträge pro Seite | {"type":"select","options":{"10":10,"25":25,"50":50,"100":100}}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+trash | Papierkorb | {"type":"select","options":{"enabled":"Aktiviert","disabled":"Deaktiviert"}}
+order | Reihenfolge | {"type":"select","options":{"asc":"Aufsteigend","desc":"Absteigend"}}
+visibility | Sichtbarkeit | {"type":"select","options":{"hidden":"Nicht sichtbar","visible":"Sichtbar"}}
+sort | Sortieren nach | {"type":"select","options":{"changed":"Änderungsdatum","changedBy":"Geändert von","created":"Erstellungsdatum","createdBy":"Erstellt von","id":"ID","name":"Name"}}
+versionControl | Versionierung | {"type":"select","options":{"forced":"Erzwungen","disabled":"Deaktiviert","optional":"Optional"}}
+
+=== user, Englisch
+0 | — | {"type":"text"}
+emailPending | Changed email address | {"type":"boolean"}
+city | City | {"type":"text"}
+createdBy | Created by | {"type":"select","options":{"1":"Ada Admin","2":"Uwe Über","6":"Sven Super"}}
+created | Date created | {"type":"datetime"}
+dateFormat | Date format | {"type":"select","options":{"d F, Y":"Day Month name (long), Year","d M Y":"Day Month name (short) Year","d.m.Y":"Day.Month.Year","m/d/Y":"Month/Day/Year","Y-m-d":"Year-Month-Day","Y/m/d":"Year/Month/Day"}}
+changed | Date modified | {"type":"datetime"}
+department | Department | {"type":"text"}
+email | Email address | {"type":"text"}
+verified | Email address verified | {"type":"boolean"}
+firstname | First name | {"type":"text"}
+hnr | House number | {"type":"text"}
+id | ID | {"type":"text"}
+language | Language | {"type":"select","options":{"1":"Deutsch","2":"English"}}
+lastAction | Last action | {"type":"datetime"}
+lastLogin | Last login | {"type":"datetime"}
+lastname | Last name | {"type":"text"}
+changedBy | Modified by | {"type":"select","options":{"1":"Ada Admin","2":"Uwe Über","6":"Sven Super"}}
+organization | Organization | {"type":"text"}
+phone | Phone | {"type":"text"}
+position | Position | {"type":"text"}
+postalCode | Postal code | {"type":"text"}
+status | Status | {"type":"select","options":{"active":"Active","inactive":"Inactive","unconfirmed":"Unconfirmed"}}
+street | Street | {"type":"text"}
+timeFormat | Time format | {"type":"select","options":{"24h":"24-hour format","12h":"12-hour format"}}
+type | Type | {"type":"select","options":{"admin":"Admin","user":"User"}}
+
+=== settingsContent, Englisch
+0 | — | {"type":"text"}
+cachedrop | Clear cache | {"type":"select","options":{"forced":"Always clear on save","never":"Never clear","optional":"Optional"}}
+createdBy | Created by | {"type":"integer"}
+created | Date created | {"type":"datetime"}
+changed | Date modified | {"type":"datetime"}
+defaultTemplate | Default template | {"type":"select","options":{"1":"Vorlage & A"}}
+id | ID | {"type":"integer"}
+comment | Internal comment | {"type":"text"}
+itemsPerPage | Items per page | {"type":"select","options":{"10":10,"25":25,"50":50,"100":100}}
+changedBy | Modified by | {"type":"integer"}
+name | Name | {"type":"text"}
+order | Order | {"type":"select","options":{"asc":"Ascending","desc":"Descending"}}
+sort | Sort by | {"type":"select","options":{"changed":"Date modified","changedBy":"Modified by","created":"Date created","createdBy":"Created by","id":"ID","name":"Name"}}
+trash | Trash | {"type":"select","options":{"enabled":"Enabled","disabled":"Disabled"}}
+versionControl | Versioning | {"type":"select","options":{"forced":"Forced","disabled":"Disabled","optional":"Optional"}}
+visibility | Visibility | {"type":"select","options":{"hidden":"Hidden","visible":"Visible"}}
+defaultWorkflow | Workflow | {"type":"select","options":{"1":"Standard","2":"Rolle","3":"Workflow A"}}
+
+=== unbekannter Bereich
+0 | — | {"type":"text"}
+
+=== content
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+anzahl | Anzahl | {"id":106,"type":"integer","fieldname":"anzahl"}
+datei | Datei | {"id":112,"type":"upload","fieldname":"datei"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+farbe | Farbe | {"id":115,"type":"select","fieldname":"farbe","options":{"r":"Rot & <b>","g":"Grün","b":"b"}}
+changedBy | Geändert von | {"type":"lookup"}
+haken | Häkchen | {"id":102,"type":"boolean","fieldname":"haken"}
+id | ID | {"type":"integer"}
+ort | Ort | {"id":108,"type":"coordinates","fieldname":"ort"}
+preis | Preis | {"id":105,"type":"float","fieldname":"preis"}
+tag | Tag | {"id":103,"type":"date","fieldname":"tag"}
+template | Template | {"id":114,"type":"select","fieldname":"template","options":["– Nichts ausgewählt –","v0 (Vorlage & A)","v1 (Vorlage B)"]}
+termin | Termin | {"id":104,"type":"datetime","fieldname":"termin"}
+titel | Titel | {"id":101,"type":"text","fieldname":"titel"}
+verwandt | Verwandt | {"id":110,"type":"relation","fieldname":"verwandt"}
+verweis | Verweis | {"id":109,"type":"link","fieldname":"verweis"}
+vorschau | Vorschau | {"id":111,"type":"thumbnail","fieldname":"vorschau"}
+workflow | Workflow | {"id":113,"type":"select","fieldname":"workflow","options":{"active":"Aktiv","inactive":"Inaktiv","private":"Privat","draft":"Entwurf","planned":"Geplant","expired":"Abgelaufen","unplanned":"Ungeplant"}}
+wort | Wort | {"id":107,"type":"index","fieldname":"wort"}
+
+=== content, zwei Container
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+anzahl | Anzahl | {"id":106,"type":"integer","fieldname":"anzahl"}
+datei | Datei | {"id":112,"type":"upload","fieldname":"datei"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+farbe | Farbe | {"id":115,"type":"select","fieldname":"farbe","options":{"r":"Rot & <b>","g":"Grün","b":"b"}}
+changedBy | Geändert von | {"type":"lookup"}
+haken | Häkchen | {"id":102,"type":"boolean","fieldname":"haken"}
+id | ID | {"type":"integer"}
+ort | Ort | {"id":108,"type":"coordinates","fieldname":"ort"}
+preis | Preis | {"id":105,"type":"float","fieldname":"preis"}
+tag | Tag | {"id":103,"type":"date","fieldname":"tag"}
+template | Template | {"id":114,"type":"select","fieldname":"template","options":["– Nichts ausgewählt –","v0 (Vorlage & A)","v1 (Vorlage B)","v2 (Nur für 3)"]}
+termin | Termin | {"id":104,"type":"datetime","fieldname":"termin"}
+titel | Titel | {"id":101,"type":"text","fieldname":"titel"}
+verwandt | Verwandt | {"id":110,"type":"relation","fieldname":"verwandt"}
+verweis | Verweis | {"id":109,"type":"link","fieldname":"verweis"}
+vorschau | Vorschau | {"id":111,"type":"thumbnail","fieldname":"vorschau"}
+workflow | Workflow | {"id":113,"type":"select","fieldname":"workflow","options":{"active":"Aktiv","inactive":"Inaktiv","private":"Privat","draft":"Entwurf","planned":"Geplant","expired":"Abgelaufen","unplanned":"Ungeplant"}}
+wort | Wort | {"id":107,"type":"index","fieldname":"wort"}
+zusatz | Zusatz | {"id":133,"type":"text","fieldname":"zusatz"}
+
+=== content, anderer Container
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"lookup"}
+id | ID | {"type":"integer"}
+titel | Titel im anderen | {"id":131,"type":"text","fieldname":"titel"}
+template | Vorlage | {"id":132,"type":"select","fieldname":"template","options":{"0":"– Nichts ausgewählt –","2":"v1 (Vorlage B)","3":"v2 (Nur für 3)"}}
+zusatz | Zusatz | {"id":133,"type":"text","fieldname":"zusatz"}
+
+=== content, ohne Struktur
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"lookup"}
+id | ID | {"type":"integer"}
+
+=== content, Container gibt es nicht
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"lookup"}
+id | ID | {"type":"integer"}
+
+=== content, anderer Mandant
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"lookup"}
+id | ID | {"type":"integer"}
+
+=== content, Benutzer
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+anzahl | Anzahl | {"id":106,"type":"integer","fieldname":"anzahl"}
+datei | Datei | {"id":112,"type":"upload","fieldname":"datei"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+farbe | Farbe | {"id":115,"type":"select","fieldname":"farbe","options":{"r":"Rot & <b>","g":"Grün","b":"b"}}
+changedBy | Geändert von | {"type":"lookup"}
+haken | Häkchen | {"id":102,"type":"boolean","fieldname":"haken"}
+id | ID | {"type":"integer"}
+ort | Ort | {"id":108,"type":"coordinates","fieldname":"ort"}
+preis | Preis | {"id":105,"type":"float","fieldname":"preis"}
+tag | Tag | {"id":103,"type":"date","fieldname":"tag"}
+template | Template | {"id":114,"type":"select","fieldname":"template","options":["– Nichts ausgewählt –","v0 (Vorlage & A)","v1 (Vorlage B)"]}
+termin | Termin | {"id":104,"type":"datetime","fieldname":"termin"}
+titel | Titel | {"id":101,"type":"text","fieldname":"titel"}
+verwandt | Verwandt | {"id":110,"type":"relation","fieldname":"verwandt"}
+verweis | Verweis | {"id":109,"type":"link","fieldname":"verweis"}
+vorschau | Vorschau | {"id":111,"type":"thumbnail","fieldname":"vorschau"}
+workflow | Workflow | {"id":113,"type":"select","fieldname":"workflow","options":{"active":"Aktiv","inactive":"Inaktiv","private":"Privat","draft":"Entwurf","planned":"Geplant","expired":"Abgelaufen","unplanned":"Ungeplant"}}
+wort | Wort | {"id":107,"type":"index","fieldname":"wort"}
+
+=== content, im Papierkorb
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"lookup"}
+id | ID | {"type":"integer"}
+
+=== media
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+autor | Autor | {"id":27,"type":"text","fieldname":"autor"}
+width | Breite (px) | {"type":"integer"}
+filesize | Dateigröße (KB) | {"type":"integer"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"lookup"}
+height | Höhe (px) | {"type":"integer"}
+id | ID | {"type":"integer"}
+titel | Titel | {"id":26,"type":"text","fieldname":"titel"}
+
+=== media, zwei Container
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+autor | Autor | {"id":27,"type":"text","fieldname":"autor"}
+width | Breite (px) | {"type":"integer"}
+filesize | Dateigröße (KB) | {"type":"integer"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"lookup"}
+height | Höhe (px) | {"type":"integer"}
+id | ID | {"type":"integer"}
+titel | Titel | {"id":26,"type":"text","fieldname":"titel"}
+template | Vorlage | {"id":132,"type":"select","fieldname":"template","options":{"0":"– Nichts ausgewählt –","2":"v1 (Vorlage B)","3":"v2 (Nur für 3)"}}
+zusatz | Zusatz | {"id":133,"type":"text","fieldname":"zusatz"}
+
+=== content, ausgeblendet
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"lookup"}
+id | ID | {"type":"integer"}
+
+=== content, Hinweistext in einem Block
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"lookup"}
+haken | Häkchen | {"id":102,"type":"boolean","fieldname":"haken"}
+id | ID | {"type":"integer"}
+titel | Titel | {"id":101,"type":"text","fieldname":"titel"}
+
+=== Datenbankfehler template, settingsContent
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+cachedrop | Cache leeren | {"type":"select","options":{"forced":"Beim Speichern immer leeren","never":"Niemals leeren","optional":"Optional"}}
+itemsPerPage | Einträge pro Seite | {"type":"select","options":{"10":10,"25":25,"50":50,"100":100}}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+trash | Papierkorb | {"type":"select","options":{"enabled":"Aktiviert","disabled":"Deaktiviert"}}
+order | Reihenfolge | {"type":"select","options":{"asc":"Aufsteigend","desc":"Absteigend"}}
+visibility | Sichtbarkeit | {"type":"select","options":{"hidden":"Nicht sichtbar","visible":"Sichtbar"}}
+sort | Sortieren nach | {"type":"select","options":{"changed":"Änderungsdatum","changedBy":"Geändert von","created":"Erstellungsdatum","createdBy":"Erstellt von","id":"ID","name":"Name"}}
+versionControl | Versionierung | {"type":"select","options":{"forced":"Erzwungen","disabled":"Deaktiviert","optional":"Optional"}}
+defaultWorkflow | Workflow | {"type":"select","options":{"1":"Standard","2":"Rolle","3":"Workflow A"}}
+PDO error cbSearchFieldsList: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_template' doesn't exist
+
+=== Datenbankfehler template, content
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+anzahl | Anzahl | {"id":106,"type":"integer","fieldname":"anzahl"}
+datei | Datei | {"id":112,"type":"upload","fieldname":"datei"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+farbe | Farbe | {"id":115,"type":"select","fieldname":"farbe","options":{"r":"Rot & <b>","g":"Grün","b":"b"}}
+changedBy | Geändert von | {"type":"lookup"}
+haken | Häkchen | {"id":102,"type":"boolean","fieldname":"haken"}
+id | ID | {"type":"integer"}
+ort | Ort | {"id":108,"type":"coordinates","fieldname":"ort"}
+preis | Preis | {"id":105,"type":"float","fieldname":"preis"}
+tag | Tag | {"id":103,"type":"date","fieldname":"tag"}
+template | Template | {"id":114,"type":"select","fieldname":"template","options":["– Nichts ausgewählt –"]}
+termin | Termin | {"id":104,"type":"datetime","fieldname":"termin"}
+titel | Titel | {"id":101,"type":"text","fieldname":"titel"}
+verwandt | Verwandt | {"id":110,"type":"relation","fieldname":"verwandt"}
+verweis | Verweis | {"id":109,"type":"link","fieldname":"verweis"}
+vorschau | Vorschau | {"id":111,"type":"thumbnail","fieldname":"vorschau"}
+workflow | Workflow | {"id":113,"type":"select","fieldname":"workflow","options":{"active":"Aktiv","inactive":"Inaktiv","private":"Privat","draft":"Entwurf","planned":"Geplant","expired":"Abgelaufen","unplanned":"Ungeplant"}}
+wort | Wort | {"id":107,"type":"index","fieldname":"wort"}
+PDO error cbSearchFieldsList: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_template' doesn't exist
+
+=== Datenbankfehler workflow, settingsContent
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+cachedrop | Cache leeren | {"type":"select","options":{"forced":"Beim Speichern immer leeren","never":"Niemals leeren","optional":"Optional"}}
+itemsPerPage | Einträge pro Seite | {"type":"select","options":{"10":10,"25":25,"50":50,"100":100}}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+trash | Papierkorb | {"type":"select","options":{"enabled":"Aktiviert","disabled":"Deaktiviert"}}
+order | Reihenfolge | {"type":"select","options":{"asc":"Aufsteigend","desc":"Absteigend"}}
+visibility | Sichtbarkeit | {"type":"select","options":{"hidden":"Nicht sichtbar","visible":"Sichtbar"}}
+sort | Sortieren nach | {"type":"select","options":{"changed":"Änderungsdatum","changedBy":"Geändert von","created":"Erstellungsdatum","createdBy":"Erstellt von","id":"ID","name":"Name"}}
+defaultTemplate | Standard-Template | {"type":"select","options":{"1":"Vorlage & A"}}
+versionControl | Versionierung | {"type":"select","options":{"forced":"Erzwungen","disabled":"Deaktiviert","optional":"Optional"}}
+PDO error cbSearchFieldsList: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_workflow' doesn't exist
+
+=== Datenbankfehler role, settingsGroup
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+itemsPerPage | Einträge pro Seite | {"type":"select","options":{"10":10,"25":25,"50":50,"100":100}}
+createdBy | Erstellt von | {"type":"integer"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"integer"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+trash | Papierkorb | {"type":"select","options":{"enabled":"Aktiviert","disabled":"Deaktiviert"}}
+order | Reihenfolge | {"type":"select","options":{"asc":"Aufsteigend","desc":"Absteigend"}}
+visibility | Sichtbarkeit | {"type":"select","options":{"hidden":"Nicht sichtbar","visible":"Sichtbar"}}
+sort | Sortieren nach | {"type":"select","options":{"changed":"Änderungsdatum","changedBy":"Geändert von","created":"Erstellungsdatum","createdBy":"Erstellt von","id":"ID","name":"Name"}}
+status | Status | {"type":"select","options":{"active":"Aktiv","inactive":"Inaktiv"}}
+PDO error cbSearchFieldsList: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_role' doesn't exist
+
+=== Datenbankfehler content_container, content
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"lookup"}
+id | ID | {"type":"integer"}
+PDO error cbSearchFieldsPost: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_content_container' doesn't exist
+
+=== Datenbankfehler content_container, template
+0 | — | {"type":"text"}
+contentContainers | Abfrage auf Beitragsart | {"type":"select","options":[]}
+mediaContainers | Abfrage auf Medienordner | {"type":"select","options":[]}
+changed | Änderungsdatum | {"type":"datetime"}
+cachetime | Cache-Dauer | {"type":"text"}
+code | Code | {"type":"text"}
+filename | Dateiname | {"type":"text"}
+createdBy | Erstellt von | {"type":"select","options":{"1":"Ada Admin","2":"Uwe Über"}}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"select","options":{"1":"Ada Admin","2":"Uwe Über"}}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+label | Label | {"type":"text"}
+type | Typ | {"type":"select","options":{"query":"Abfrage","code":"Code"}}
+PDO error cbSearchFieldsTemplate: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_content_container' doesn't exist
+
+=== Datenbankfehler fields, content
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"lookup"}
+id | ID | {"type":"integer"}
+PDO error cbSearchFieldsPost: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_fields' doesn't exist
+
+=== Datenbankfehler user, user
+0 | — | {"type":"text"}
+department | Abteilung | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+dateFormat | Datums-Format | {"type":"select","options":{"d F, Y":"Tag Monatsname (lang), Jahr","d M Y":"Tag Monatsname (kurz) Jahr","d.m.Y":"Tag.Monat.Jahr","m/d/Y":"Monat/Tag/Jahr","Y-m-d":"Jahr-Monat-Tag","Y/m/d":"Jahr/Monat/Tag"}}
+email | E-Mail-Adresse | {"type":"text"}
+verified | E-Mail-Adresse bestätigt | {"type":"boolean"}
+createdBy | Erstellt von | {"type":"select","options":[]}
+created | Erstellungsdatum | {"type":"datetime"}
+emailPending | Geänderte E-Mail-Adresse | {"type":"boolean"}
+changedBy | Geändert von | {"type":"select","options":[]}
+hnr | Hausnummer | {"type":"text"}
+id | ID | {"type":"text"}
+lastAction | Letzte Aktion | {"type":"datetime"}
+lastLogin | Letzter Login | {"type":"datetime"}
+lastname | Nachname | {"type":"text"}
+organization | Organisation | {"type":"text"}
+postalCode | PLZ | {"type":"text"}
+position | Position | {"type":"text"}
+language | Sprache | {"type":"select","options":{"1":"Deutsch","2":"English"}}
+city | Stadt | {"type":"text"}
+status | Status | {"type":"select","options":{"active":"Aktiv","inactive":"Inaktiv","unconfirmed":"Unbestätigt"}}
+street | Straße | {"type":"text"}
+phone | Telefon | {"type":"text"}
+type | Typ | {"type":"select","options":{"admin":"Admin","user":"Benutzer"}}
+firstname | Vorname | {"type":"text"}
+timeFormat | Zeit-Format | {"type":"select","options":{"24h":"24-Stunden-Format","12h":"12-Stunden-Format"}}
+PDO error cbSearchFieldsList: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_user' doesn't exist
+
+=== Datenbankfehler user, rule
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+function | Dateiname | {"type":"text"}
+createdBy | Erstellt von | {"type":"select","options":[]}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"select","options":[]}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+PDO error cbSearchFieldsList: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_user' doesn't exist
+
+=== Datenbankfehler user_group_client, template
+0 | — | {"type":"text"}
+contentContainers | Abfrage auf Beitragsart | {"type":"select","options":{"1":{"depth":0,"title":"Container 1","type":"content"},"10":{"depth":1,"title":"Ärzte","type":"content"},"2":{"depth":0,"title":"Container 2","type":"content"},"3":{"depth":0,"title":"Container 3","type":"content"},"5":{"depth":0,"title":"Container 5","type":"content"}}}
+mediaContainers | Abfrage auf Medienordner | {"type":"select","options":{"4":{"depth":0,"title":"Container 4","type":"media"}}}
+changed | Änderungsdatum | {"type":"datetime"}
+cachetime | Cache-Dauer | {"type":"text"}
+code | Code | {"type":"text"}
+filename | Dateiname | {"type":"text"}
+createdBy | Erstellt von | {"type":"select","options":[]}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"select","options":[]}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+label | Label | {"type":"text"}
+type | Typ | {"type":"select","options":{"query":"Abfrage","code":"Code"}}
+PDO error cbSearchFieldsList: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_user_group_client' doesn't exist
+
+=== Datenbankfehler languages, user
+0 | — | {"type":"text"}
+department | Abteilung | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+dateFormat | Datums-Format | {"type":"select","options":{"d F, Y":"Tag Monatsname (lang), Jahr","d M Y":"Tag Monatsname (kurz) Jahr","d.m.Y":"Tag.Monat.Jahr","m/d/Y":"Monat/Tag/Jahr","Y-m-d":"Jahr-Monat-Tag","Y/m/d":"Jahr/Monat/Tag"}}
+email | E-Mail-Adresse | {"type":"text"}
+verified | E-Mail-Adresse bestätigt | {"type":"boolean"}
+createdBy | Erstellt von | {"type":"select","options":{"1":"Ada Admin","2":"Uwe Über","6":"Sven Super"}}
+created | Erstellungsdatum | {"type":"datetime"}
+emailPending | Geänderte E-Mail-Adresse | {"type":"boolean"}
+changedBy | Geändert von | {"type":"select","options":{"1":"Ada Admin","2":"Uwe Über","6":"Sven Super"}}
+hnr | Hausnummer | {"type":"text"}
+id | ID | {"type":"text"}
+lastAction | Letzte Aktion | {"type":"datetime"}
+lastLogin | Letzter Login | {"type":"datetime"}
+lastname | Nachname | {"type":"text"}
+organization | Organisation | {"type":"text"}
+postalCode | PLZ | {"type":"text"}
+position | Position | {"type":"text"}
+language | Sprache | {"type":"select","options":[]}
+city | Stadt | {"type":"text"}
+status | Status | {"type":"select","options":{"active":"Aktiv","inactive":"Inaktiv","unconfirmed":"Unbestätigt"}}
+street | Straße | {"type":"text"}
+phone | Telefon | {"type":"text"}
+type | Typ | {"type":"select","options":{"admin":"Admin","user":"Benutzer"}}
+firstname | Vorname | {"type":"text"}
+timeFormat | Zeit-Format | {"type":"select","options":{"24h":"24-Stunden-Format","12h":"12-Stunden-Format"}}
+PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_languages' doesn't exist
+
+=== 100 Personen
+Personen zur Auswahl: 98
+
+=== 101 Personen, rule
+0 | — | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+function | Dateiname | {"type":"text"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"lookup"}
+comment | Interner Kommentar | {"type":"text"}
+name | Name | {"type":"text"}
+
+=== 101 Personen, template
+0 | — | {"type":"text"}
+contentContainers | Abfrage auf Beitragsart | {"type":"select","options":{"1":{"depth":0,"title":"Container 1","type":"content"},"10":{"depth":1,"title":"Ärzte","type":"content"},"2":{"depth":0,"title":"Container 2","type":"content"},"3":{"depth":0,"title":"Container 3","type":"content"},"5":{"depth":0,"title":"Container 5","type":"content"}}}
+mediaContainers | Abfrage auf Medienordner | {"type":"select","options":{"4":{"depth":0,"title":"Container 4","type":"media"}}}
+changed | Änderungsdatum | {"type":"datetime"}
+cachetime | Cache-Dauer | {"type":"text"}
+code | Code | {"type":"text"}
+filename | Dateiname | {"type":"text"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"lookup"}
+id | ID | {"type":"integer"}
+comment | Interner Kommentar | {"type":"text"}
+label | Label | {"type":"text"}
+type | Typ | {"type":"select","options":{"query":"Abfrage","code":"Code"}}
+
+=== 101 Personen, user
+0 | — | {"type":"text"}
+department | Abteilung | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+dateFormat | Datums-Format | {"type":"select","options":{"d F, Y":"Tag Monatsname (lang), Jahr","d M Y":"Tag Monatsname (kurz) Jahr","d.m.Y":"Tag.Monat.Jahr","m/d/Y":"Monat/Tag/Jahr","Y-m-d":"Jahr-Monat-Tag","Y/m/d":"Jahr/Monat/Tag"}}
+email | E-Mail-Adresse | {"type":"text"}
+verified | E-Mail-Adresse bestätigt | {"type":"boolean"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+emailPending | Geänderte E-Mail-Adresse | {"type":"boolean"}
+changedBy | Geändert von | {"type":"lookup"}
+hnr | Hausnummer | {"type":"text"}
+id | ID | {"type":"text"}
+lastAction | Letzte Aktion | {"type":"datetime"}
+lastLogin | Letzter Login | {"type":"datetime"}
+lastname | Nachname | {"type":"text"}
+organization | Organisation | {"type":"text"}
+postalCode | PLZ | {"type":"text"}
+position | Position | {"type":"text"}
+language | Sprache | {"type":"select","options":{"1":"Deutsch","2":"English"}}
+city | Stadt | {"type":"text"}
+status | Status | {"type":"select","options":{"active":"Aktiv","inactive":"Inaktiv","unconfirmed":"Unbestätigt"}}
+street | Straße | {"type":"text"}
+phone | Telefon | {"type":"text"}
+type | Typ | {"type":"select","options":{"admin":"Admin","user":"Benutzer"}}
+firstname | Vorname | {"type":"text"}
+timeFormat | Zeit-Format | {"type":"select","options":{"24h":"24-Stunden-Format","12h":"12-Stunden-Format"}}
+
+=== 101 Superadmins
+0 | — | {"type":"text"}
+department | Abteilung | {"type":"text"}
+changed | Änderungsdatum | {"type":"datetime"}
+dateFormat | Datums-Format | {"type":"select","options":{"d F, Y":"Tag Monatsname (lang), Jahr","d M Y":"Tag Monatsname (kurz) Jahr","d.m.Y":"Tag.Monat.Jahr","m/d/Y":"Monat/Tag/Jahr","Y-m-d":"Jahr-Monat-Tag","Y/m/d":"Jahr/Monat/Tag"}}
+email | E-Mail-Adresse | {"type":"text"}
+verified | E-Mail-Adresse bestätigt | {"type":"boolean"}
+emailPending | E-Mail-Adresse geändert | {"type":"boolean"}
+createdBy | Erstellt von | {"type":"lookup"}
+created | Erstellungsdatum | {"type":"datetime"}
+changedBy | Geändert von | {"type":"lookup"}
+hnr | Hausnummer | {"type":"text"}
+id | ID | {"type":"integer"}
+lastname | Nachname | {"type":"text"}
+organization | Organisation | {"type":"text"}
+postalCode | PLZ | {"type":"text"}
+position | Position | {"type":"text"}
+language | Sprache | {"type":"select","options":{"1":"Deutsch","2":"English"}}
+city | Stadt | {"type":"text"}
+status | Status | {"type":"select","options":{"active":"Aktiv","inactive":"Inaktiv"}}
+street | Straße | {"type":"text"}
+phone | Telefon | {"type":"text"}
+firstname | Vorname | {"type":"text"}
+timeFormat | Zeit-Format | {"type":"select","options":{"24h":"24-Stunden-Format","12h":"12-Stunden-Format"}}
+

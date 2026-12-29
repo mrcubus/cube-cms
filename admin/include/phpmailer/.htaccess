@@ -1,0 +1,4 @@
+# PHPMailer wird ausschließlich per require aus PHP geladen (siehe cbMailSend).
+# Jeder direkte Aufruf über den Webserver wird abgelehnt. IIS: siehe web.config.
+
+Require all denied

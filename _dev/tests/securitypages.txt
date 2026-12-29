@@ -1,0 +1,3269 @@
+=== Übersicht
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<header>
+    <div class="wrap">
+        <div class="logo">
+            <a href="http://test/admin/dashboard/"><img src="http://test/admin/img/logo.svg" alt="CUBE CMS"></a>
+        </div>
+        <nav class="search">
+            <form action="http://test/admin/search/" method="get">
+                <input id="globalSearch" data-cb="focusKey" data-cb-options="{&quot;key&quot;:&quot;/&quot;}" name="s" type="search" placeholder="Suchen" value="" maxlength="200" required>
+                <button type="submit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>search</title></svg></button>
+            </form>
+        </nav>
+        <div class="meta">
+            <div class="clients">
+                <a href="javascript:;" class="btn btn-white btn-icon-right">Testmandant<?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>selector</title></svg></a>
+                <ul class="dropdown x">
+                    <li><a href="http://test/admin/changeClient/?id=1">Testmandant <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="16" height="16" fill="#FFF"/><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M18.333 2c1.96 0 3.56 1.537 3.662 3.472l.005 .195v12.666c0 1.96 -1.537 3.56 -3.472 3.662l-.195 .005h-12.666a3.667 3.667 0 0 1 -3.662 -3.472l-.005 -.195v-12.666c0 -1.96 1.537 -3.56 3.472 -3.662l.195 -.005h12.666zm-2.626 7.293a1 1 0 0 0 -1.414 0l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.32 1.497l2 2l.094 .083a1 1 0 0 0 1.32 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z"/></svg></span></a></li>
+                    <li><a href="http://test/admin/changeClient/?id=2">Zweiter &amp; Co</a></li>
+                </ul>
+            </div>
+            <div class="icons">
+                <a href="javascript:;"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>help</title></svg></a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none" checked> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0; opacity: 0.5"><input class="form-checkbox" type="radio" name="policy" value="admin" disabled> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0; opacity: 0.5"><input class="form-checkbox" type="radio" name="policy" value="all" disabled> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                        <div class="card-plaintext">
+                                            <p>Damit Sie sich nicht selbst aussperren, richten Sie die Zwei-Faktor-Anmeldung zuerst für Ihr eigenes Konto ein. <a href="http://test/admin/profile/?action=twoFactor">Zwei-Faktor-Anmeldung einrichten</a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">6</span></h2></div>
+                        <p class="dashboard-hint">6 von 6 aktiven Konten. Bis zur Einrichtung schützt sie nur das Passwort.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>E-Mail</th>
+                                    <th>Typ</th>
+                                    <th>Zwei-Faktor-Anmeldung</th>
+                                    <th>Mandanten</th>
+                                    <th>Letzter Login</th>
+                                </tr>
+                                <tr>
+                                    <td>—</td>
+                                    <td>dora@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>—</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Super Test</td>
+                                    <td>super@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>—</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Admin Test</td>
+                                    <td>admin@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Anna Test &lt;b&gt;</td>
+                                    <td>anna@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant, Zweiter &amp; Co</td>
+                                    <td>03.02.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Ben Test &lt;b&gt;</td>
+                                    <td>ben@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Vorbei Test &lt;b&gt;</td>
+                                    <td>vorbei@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Pflicht ohne eigene Zwei-Faktor-Anmeldung
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <ul class="page-error">
+            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Damit Sie sich nicht selbst aussperren, richten Sie die Zwei-Faktor-Anmeldung zuerst für Ihr eigenes Konto ein.</span></li>
+        </ul>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none" checked> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0; opacity: 0.5"><input class="form-checkbox" type="radio" name="policy" value="admin" disabled> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0; opacity: 0.5"><input class="form-checkbox" type="radio" name="policy" value="all" disabled> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                        <div class="card-plaintext">
+                                            <p>Damit Sie sich nicht selbst aussperren, richten Sie die Zwei-Faktor-Anmeldung zuerst für Ihr eigenes Konto ein. <a href="http://test/admin/profile/?action=twoFactor">Zwei-Faktor-Anmeldung einrichten</a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">6</span></h2></div>
+                        <p class="dashboard-hint">6 von 6 aktiven Konten. Bis zur Einrichtung schützt sie nur das Passwort.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>E-Mail</th>
+                                    <th>Typ</th>
+                                    <th>Zwei-Faktor-Anmeldung</th>
+                                    <th>Mandanten</th>
+                                    <th>Letzter Login</th>
+                                </tr>
+                                <tr>
+                                    <td>—</td>
+                                    <td>dora@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>—</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Super Test</td>
+                                    <td>super@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>—</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Admin Test</td>
+                                    <td>admin@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Anna Test &lt;b&gt;</td>
+                                    <td>anna@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant, Zweiter &amp; Co</td>
+                                    <td>03.02.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Ben Test &lt;b&gt;</td>
+                                    <td>ben@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Vorbei Test &lt;b&gt;</td>
+                                    <td>vorbei@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Freiwillig gespeichert
+302 http://test/admin/security/
+
+=== Hinweis nach dem Speichern
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <ul class="page-error page-success">
+            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg><span>Die Einstellung wurde gespeichert.</span></li>
+        </ul>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none" checked> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0; opacity: 0.5"><input class="form-checkbox" type="radio" name="policy" value="admin" disabled> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0; opacity: 0.5"><input class="form-checkbox" type="radio" name="policy" value="all" disabled> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                        <div class="card-plaintext">
+                                            <p>Damit Sie sich nicht selbst aussperren, richten Sie die Zwei-Faktor-Anmeldung zuerst für Ihr eigenes Konto ein. <a href="http://test/admin/profile/?action=twoFactor">Zwei-Faktor-Anmeldung einrichten</a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">6</span></h2></div>
+                        <p class="dashboard-hint">6 von 6 aktiven Konten. Bis zur Einrichtung schützt sie nur das Passwort.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>E-Mail</th>
+                                    <th>Typ</th>
+                                    <th>Zwei-Faktor-Anmeldung</th>
+                                    <th>Mandanten</th>
+                                    <th>Letzter Login</th>
+                                </tr>
+                                <tr>
+                                    <td>—</td>
+                                    <td>dora@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>—</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Super Test</td>
+                                    <td>super@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>—</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Admin Test</td>
+                                    <td>admin@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Anna Test &lt;b&gt;</td>
+                                    <td>anna@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant, Zweiter &amp; Co</td>
+                                    <td>03.02.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Ben Test &lt;b&gt;</td>
+                                    <td>ben@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Vorbei Test &lt;b&gt;</td>
+                                    <td>vorbei@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Hinweis erscheint nur einmal
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none" checked> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0; opacity: 0.5"><input class="form-checkbox" type="radio" name="policy" value="admin" disabled> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0; opacity: 0.5"><input class="form-checkbox" type="radio" name="policy" value="all" disabled> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                        <div class="card-plaintext">
+                                            <p>Damit Sie sich nicht selbst aussperren, richten Sie die Zwei-Faktor-Anmeldung zuerst für Ihr eigenes Konto ein. <a href="http://test/admin/profile/?action=twoFactor">Zwei-Faktor-Anmeldung einrichten</a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">6</span></h2></div>
+                        <p class="dashboard-hint">6 von 6 aktiven Konten. Bis zur Einrichtung schützt sie nur das Passwort.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>E-Mail</th>
+                                    <th>Typ</th>
+                                    <th>Zwei-Faktor-Anmeldung</th>
+                                    <th>Mandanten</th>
+                                    <th>Letzter Login</th>
+                                </tr>
+                                <tr>
+                                    <td>—</td>
+                                    <td>dora@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>—</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Super Test</td>
+                                    <td>super@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>—</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Admin Test</td>
+                                    <td>admin@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Anna Test &lt;b&gt;</td>
+                                    <td>anna@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant, Zweiter &amp; Co</td>
+                                    <td>03.02.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Ben Test &lt;b&gt;</td>
+                                    <td>ben@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Vorbei Test &lt;b&gt;</td>
+                                    <td>vorbei@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Mit eigener Zwei-Faktor-Anmeldung
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none" checked> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="admin"> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="all"> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">5</span></h2></div>
+                        <p class="dashboard-hint">5 von 6 aktiven Konten. Bis zur Einrichtung schützt sie nur das Passwort.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>E-Mail</th>
+                                    <th>Typ</th>
+                                    <th>Zwei-Faktor-Anmeldung</th>
+                                    <th>Mandanten</th>
+                                    <th>Letzter Login</th>
+                                </tr>
+                                <tr>
+                                    <td>—</td>
+                                    <td>dora@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>—</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Admin Test</td>
+                                    <td>admin@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Anna Test &lt;b&gt;</td>
+                                    <td>anna@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant, Zweiter &amp; Co</td>
+                                    <td>03.02.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Ben Test &lt;b&gt;</td>
+                                    <td>ben@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Vorbei Test &lt;b&gt;</td>
+                                    <td>vorbei@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Falscher Hash
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <ul class="page-error">
+            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Das Formular ist abgelaufen. Bitte versuchen Sie es erneut.</span></li>
+        </ul>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none" checked> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="admin"> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="all"> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">5</span></h2></div>
+                        <p class="dashboard-hint">5 von 6 aktiven Konten. Bis zur Einrichtung schützt sie nur das Passwort.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>E-Mail</th>
+                                    <th>Typ</th>
+                                    <th>Zwei-Faktor-Anmeldung</th>
+                                    <th>Mandanten</th>
+                                    <th>Letzter Login</th>
+                                </tr>
+                                <tr>
+                                    <td>—</td>
+                                    <td>dora@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>—</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Admin Test</td>
+                                    <td>admin@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Anna Test &lt;b&gt;</td>
+                                    <td>anna@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant, Zweiter &amp; Co</td>
+                                    <td>03.02.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Ben Test &lt;b&gt;</td>
+                                    <td>ben@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Vorbei Test &lt;b&gt;</td>
+                                    <td>vorbei@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Unbekannte Stufe
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <ul class="page-error">
+            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Ein technischer Fehler ist aufgetreten.</span></li>
+        </ul>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none" checked> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="admin"> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="all"> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">5</span></h2></div>
+                        <p class="dashboard-hint">5 von 6 aktiven Konten. Bis zur Einrichtung schützt sie nur das Passwort.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>E-Mail</th>
+                                    <th>Typ</th>
+                                    <th>Zwei-Faktor-Anmeldung</th>
+                                    <th>Mandanten</th>
+                                    <th>Letzter Login</th>
+                                </tr>
+                                <tr>
+                                    <td>—</td>
+                                    <td>dora@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>—</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Admin Test</td>
+                                    <td>admin@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Anna Test &lt;b&gt;</td>
+                                    <td>anna@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant, Zweiter &amp; Co</td>
+                                    <td>03.02.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Ben Test &lt;b&gt;</td>
+                                    <td>ben@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Vorbei Test &lt;b&gt;</td>
+                                    <td>vorbei@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Stufe als Liste
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <ul class="page-error">
+            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Ein technischer Fehler ist aufgetreten.</span></li>
+        </ul>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none" checked> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="admin"> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="all"> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">5</span></h2></div>
+                        <p class="dashboard-hint">5 von 6 aktiven Konten. Bis zur Einrichtung schützt sie nur das Passwort.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>E-Mail</th>
+                                    <th>Typ</th>
+                                    <th>Zwei-Faktor-Anmeldung</th>
+                                    <th>Mandanten</th>
+                                    <th>Letzter Login</th>
+                                </tr>
+                                <tr>
+                                    <td>—</td>
+                                    <td>dora@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>—</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Admin Test</td>
+                                    <td>admin@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Anna Test &lt;b&gt;</td>
+                                    <td>anna@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant, Zweiter &amp; Co</td>
+                                    <td>03.02.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Ben Test &lt;b&gt;</td>
+                                    <td>ben@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Vorbei Test &lt;b&gt;</td>
+                                    <td>vorbei@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Pflicht für Admins
+302 http://test/admin/security/
+
+=== Pflicht für Admins: Übersicht
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <ul class="page-error page-success">
+            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg><span>Die Einstellung wurde gespeichert.</span></li>
+        </ul>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none"> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="admin" checked> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="all"> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">5</span></h2></div>
+                        <p class="dashboard-hint">5 von 6 aktiven Konten. Bis zur Einrichtung schützt sie nur das Passwort.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>E-Mail</th>
+                                    <th>Typ</th>
+                                    <th>Zwei-Faktor-Anmeldung</th>
+                                    <th>Mandanten</th>
+                                    <th>Letzter Login</th>
+                                </tr>
+                                <tr>
+                                    <td>—</td>
+                                    <td>dora@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-orange">Pflicht</span></td>
+                                    <td>—</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Admin Test</td>
+                                    <td>admin@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-orange">Pflicht</span></td>
+                                    <td>Testmandant</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Anna Test &lt;b&gt;</td>
+                                    <td>anna@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-orange">Pflicht</span></td>
+                                    <td>Testmandant, Zweiter &amp; Co</td>
+                                    <td>03.02.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Ben Test &lt;b&gt;</td>
+                                    <td>ben@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Vorbei Test &lt;b&gt;</td>
+                                    <td>vorbei@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Pflicht für alle
+302 http://test/admin/security/
+
+=== Pflicht für alle: Übersicht
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <ul class="page-error page-success">
+            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg><span>Die Einstellung wurde gespeichert.</span></li>
+        </ul>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none"> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="admin"> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="all" checked> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">5</span></h2></div>
+                        <p class="dashboard-hint">5 von 6 aktiven Konten. Bis zur Einrichtung schützt sie nur das Passwort.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>E-Mail</th>
+                                    <th>Typ</th>
+                                    <th>Zwei-Faktor-Anmeldung</th>
+                                    <th>Mandanten</th>
+                                    <th>Letzter Login</th>
+                                </tr>
+                                <tr>
+                                    <td>—</td>
+                                    <td>dora@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-orange">Pflicht</span></td>
+                                    <td>—</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Admin Test</td>
+                                    <td>admin@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-orange">Pflicht</span></td>
+                                    <td>Testmandant</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Anna Test &lt;b&gt;</td>
+                                    <td>anna@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-orange">Pflicht</span></td>
+                                    <td>Testmandant, Zweiter &amp; Co</td>
+                                    <td>03.02.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Ben Test &lt;b&gt;</td>
+                                    <td>ben@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-orange">Pflicht</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Vorbei Test &lt;b&gt;</td>
+                                    <td>vorbei@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-orange">Pflicht</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Datenbankfehler beim Speichern
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <ul class="page-error">
+            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Ein technischer Fehler ist aufgetreten.</span></li>
+        </ul>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none"> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="admin"> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="all" checked> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">5</span></h2></div>
+                        <p class="dashboard-hint">5 von 6 aktiven Konten. Bis zur Einrichtung schützt sie nur das Passwort.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>E-Mail</th>
+                                    <th>Typ</th>
+                                    <th>Zwei-Faktor-Anmeldung</th>
+                                    <th>Mandanten</th>
+                                    <th>Letzter Login</th>
+                                </tr>
+                                <tr>
+                                    <td>—</td>
+                                    <td>dora@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-orange">Pflicht</span></td>
+                                    <td>—</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Admin Test</td>
+                                    <td>admin@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-orange">Pflicht</span></td>
+                                    <td>Testmandant</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Anna Test &lt;b&gt;</td>
+                                    <td>anna@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-orange">Pflicht</span></td>
+                                    <td>Testmandant, Zweiter &amp; Co</td>
+                                    <td>03.02.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Ben Test &lt;b&gt;</td>
+                                    <td>ben@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-orange">Pflicht</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Vorbei Test &lt;b&gt;</td>
+                                    <td>vorbei@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-orange">Pflicht</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Eigene Einrichtung fehlt bei Pflicht: nur das Profil
+302 http://test/admin/profile/
+
+=== Speichern ohne eigene Einrichtung
+302 http://test/admin/profile/
+
+=== Seite 1 von mehreren
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none" checked> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0; opacity: 0.5"><input class="form-checkbox" type="radio" name="policy" value="admin" disabled> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0; opacity: 0.5"><input class="form-checkbox" type="radio" name="policy" value="all" disabled> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                        <div class="card-plaintext">
+                                            <p>Damit Sie sich nicht selbst aussperren, richten Sie die Zwei-Faktor-Anmeldung zuerst für Ihr eigenes Konto ein. <a href="http://test/admin/profile/?action=twoFactor">Zwei-Faktor-Anmeldung einrichten</a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">66</span></h2></div>
+                        <p class="dashboard-hint">66 von 66 aktiven Konten. Bis zur Einrichtung schützt sie nur das Passwort.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>E-Mail</th>
+                                    <th>Typ</th>
+                                    <th>Zwei-Faktor-Anmeldung</th>
+                                    <th>Mandanten</th>
+                                    <th>Letzter Login</th>
+                                </tr>
+                                <tr>
+                                    <td>—</td>
+                                    <td>dora@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>—</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Super Test</td>
+                                    <td>super@example.test</td>
+                                    <td class="type"><span class="badge badge-violet badge-superadmin">Superadmin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>—</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Admin Test</td>
+                                    <td>admin@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>04.03.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Anna Test &lt;b&gt;</td>
+                                    <td>anna@example.test</td>
+                                    <td class="type"><span class="badge badge-red badge-admin">Admin</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant, Zweiter &amp; Co</td>
+                                    <td>03.02.2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Ben Test &lt;b&gt;</td>
+                                    <td>ben@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele01 Test &lt;b&gt;</td>
+                                    <td>viele01@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele02 Test &lt;b&gt;</td>
+                                    <td>viele02@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele03 Test &lt;b&gt;</td>
+                                    <td>viele03@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele04 Test &lt;b&gt;</td>
+                                    <td>viele04@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele05 Test &lt;b&gt;</td>
+                                    <td>viele05@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele06 Test &lt;b&gt;</td>
+                                    <td>viele06@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele07 Test &lt;b&gt;</td>
+                                    <td>viele07@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele08 Test &lt;b&gt;</td>
+                                    <td>viele08@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele09 Test &lt;b&gt;</td>
+                                    <td>viele09@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele10 Test &lt;b&gt;</td>
+                                    <td>viele10@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele11 Test &lt;b&gt;</td>
+                                    <td>viele11@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele12 Test &lt;b&gt;</td>
+                                    <td>viele12@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele13 Test &lt;b&gt;</td>
+                                    <td>viele13@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele14 Test &lt;b&gt;</td>
+                                    <td>viele14@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele15 Test &lt;b&gt;</td>
+                                    <td>viele15@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele16 Test &lt;b&gt;</td>
+                                    <td>viele16@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele17 Test &lt;b&gt;</td>
+                                    <td>viele17@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele18 Test &lt;b&gt;</td>
+                                    <td>viele18@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele19 Test &lt;b&gt;</td>
+                                    <td>viele19@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele20 Test &lt;b&gt;</td>
+                                    <td>viele20@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="card-footer card-footer-pagination">
+                            <div class="col first"></div>
+                            <div class="col">
+                                        <ul>
+                                            <li>66 Einträge &nbsp; &ndash; &nbsp; Seite</li>
+                                            <li><a href="http://test/admin/security/?page=1" class="a"><span>1</span></a></li>
+                                            <li><a href="http://test/admin/security/?page=2"><span>2</span></a></li>
+                                            <li><a href="http://test/admin/security/?page=3"><span>3</span></a></li>
+                                        </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Seite 3
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none" checked> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0; opacity: 0.5"><input class="form-checkbox" type="radio" name="policy" value="admin" disabled> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0; opacity: 0.5"><input class="form-checkbox" type="radio" name="policy" value="all" disabled> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                        <div class="card-plaintext">
+                                            <p>Damit Sie sich nicht selbst aussperren, richten Sie die Zwei-Faktor-Anmeldung zuerst für Ihr eigenes Konto ein. <a href="http://test/admin/profile/?action=twoFactor">Zwei-Faktor-Anmeldung einrichten</a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">66</span></h2></div>
+                        <p class="dashboard-hint">66 von 66 aktiven Konten. Bis zur Einrichtung schützt sie nur das Passwort.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>E-Mail</th>
+                                    <th>Typ</th>
+                                    <th>Zwei-Faktor-Anmeldung</th>
+                                    <th>Mandanten</th>
+                                    <th>Letzter Login</th>
+                                </tr>
+                                <tr>
+                                    <td>Viele46 Test &lt;b&gt;</td>
+                                    <td>viele46@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele47 Test &lt;b&gt;</td>
+                                    <td>viele47@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele48 Test &lt;b&gt;</td>
+                                    <td>viele48@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele49 Test &lt;b&gt;</td>
+                                    <td>viele49@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele50 Test &lt;b&gt;</td>
+                                    <td>viele50@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele51 Test &lt;b&gt;</td>
+                                    <td>viele51@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele52 Test &lt;b&gt;</td>
+                                    <td>viele52@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele53 Test &lt;b&gt;</td>
+                                    <td>viele53@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele54 Test &lt;b&gt;</td>
+                                    <td>viele54@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele55 Test &lt;b&gt;</td>
+                                    <td>viele55@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele56 Test &lt;b&gt;</td>
+                                    <td>viele56@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele57 Test &lt;b&gt;</td>
+                                    <td>viele57@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele58 Test &lt;b&gt;</td>
+                                    <td>viele58@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele59 Test &lt;b&gt;</td>
+                                    <td>viele59@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Viele60 Test &lt;b&gt;</td>
+                                    <td>viele60@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Vorbei Test &lt;b&gt;</td>
+                                    <td>vorbei@example.test</td>
+                                    <td class="type"><span class="badge badge-blue badge-user">Benutzer</span></td>
+                                    <td class="type"><span class="badge badge-lightgrey">Freiwillig</span></td>
+                                    <td>Testmandant</td>
+                                    <td>—</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="card-footer card-footer-pagination">
+                            <div class="col first"></div>
+                            <div class="col">
+                                        <ul>
+                                            <li>66 Einträge &nbsp; &ndash; &nbsp; Seite</li>
+                                            <li><a href="http://test/admin/security/?page=1"><span>1</span></a></li>
+                                            <li><a href="http://test/admin/security/?page=2"><span>2</span></a></li>
+                                            <li><a href="http://test/admin/security/?page=3" class="a"><span>3</span></a></li>
+                                        </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Seite, die es nicht gibt
+302 http://test/admin/security/
+
+=== Alle Konten geschützt
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none" checked> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="admin"> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="all"> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">0</span></h2></div>
+                        <p class="dashboard-hint">Alle aktiven Konten nutzen die Zwei-Faktor-Anmeldung.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Unbekannte Aktion
+302 http://test/admin/security/
+
+=== Mit ID
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="active">
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-header">
+            <div class="col">
+                <h1>Sicherheit</h1>
+            </div>
+            <div class="col">
+                <div class="buttons">
+                    <a href="javascript:;" class="btn btn-green btn-icon" data-submit="formSubmit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Speichern</a>
+                    <span data-cb="shortcut" data-cb-options="{&quot;save&quot;:&quot;formSubmit&quot;}" hidden></span>
+                </div>
+            </div>
+        </div>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <form accept-charset="utf-8" action="http://test/admin/security/" class="card" id="formSubmit" method="post">
+                        <input type="hidden" name="hash" value="[hash]">
+                        <input type="hidden" name="submitForm" value="1">
+                        <div class="card-body">
+                            <div class="card-fieldset">
+                                <div class="card-field card-field-inline">
+                                    <div class="card-label"><span class="label" id="policyLabel">Zwei-Faktor-Anmeldung</span></div>
+                                    <div class="card-content" role="radiogroup" aria-labelledby="policyLabel">
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="none" checked> <span>Freiwillig</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="admin"> <span>Pflicht für Admins und Superadmins</span></label>
+                                        <label style="align-items: center; display: flex; gap: 10px; margin: 8px 0"><input class="form-checkbox" type="radio" name="policy" value="all"> <span>Pflicht für alle</span></label>
+                                        <small class="form-hint">Gilt für alle Mandanten. Betroffene ohne Zwei-Faktor-Anmeldung müssen sie beim nächsten Seitenaufruf einrichten und können erst danach weiterarbeiten.</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Konten ohne Zwei-Faktor-Anmeldung <span class="badge badge-grey">0</span></h2></div>
+                        <p class="dashboard-hint">Alle aktiven Konten nutzen die Zwei-Faktor-Anmeldung.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Admin: kein Zugriff
+302 http://test/admin/dashboard/
+
+=== Abgemeldet
+302 http://test/admin/
+

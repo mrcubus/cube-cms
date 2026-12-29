@@ -1,0 +1,132 @@
+// Schrift
+$fontFamily: "Roboto", Arial, sans-serif;
+$fontSize-base: 16px;
+
+$bg-blue: #0049B0;
+$bg-white: #FFF;
+$bg-second: #F6F8FB;
+
+// Schrittschnitt
+$normal: 400;
+$medium: 500;
+$bold: 700;
+$black: 900;
+
+// Schatten
+$button-shadow: 0 1px 0 #DDD;
+$button-shadow: 0 1px 1px rgba(200, 200, 200, .25);
+// $button-shadow-checkbox: 0 1px 0 #CCC;
+$serp-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+$thumbnail-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+// $draggable-shadow: 0 1px 0 rgba(0, 0, 0, 0.15);
+$modal-shadow: 0 16px 24px  2px rgba(0, 0, 0, 0.07),
+               0  6px 30px  5px rgba(0, 0, 0, 0.06),
+               0  8px 10px -5px rgba(0, 0, 0, 0.1);
+
+// Radius
+$border-radius: 4px;
+
+// Farben
+$black: #182433;
+$lightgrey: #b1b2b5;
+$grey: #6c7a91;
+$darkgrey: #6c7a91;
+$white: #fff;
+
+$lightbrown: #E5D9BF;
+$brown: #960;
+$darkbrown: #630;
+
+$lightyellow: #FFF9E5;
+$yellow: #ffd700;
+$orange: #f59f00;
+$darkorange: #dc5a03;
+
+$lightred: #FDEDEE;
+$red: #e91b2d;
+$darkred: #900;
+
+$lightgreen: #BDDE59;
+$lightgreen:#9CD14E;
+$green: #2fb344;
+$darkgreen: #1b8d2e;
+
+$teal: #0ca678;
+$aqua: #38aec0;
+$azure: #4299e1;
+$cyan: #17a2b8;
+
+$lightblue: #8ebfec;
+$blue: #066fd1;
+$darkblue: #0759a5;
+
+// $main: #066fd1;
+// $accent: #c5f207;
+// $hell: #82aacf;
+// $dunkel: #022950;
+
+$indigo: #4263eb;
+$purple: #ae3ec9;
+$pink: #d6336c;
+
+$input-border: #DDD;
+
+$diff-old-bg: #FFEBE9;
+$diff-old-block: #ffb3b3;
+$diff-new-bg: #e6ffec;
+$diff-new-block: #abf2bc;
+
+// Badge
+$badge-aqua-bg: $aqua;
+$badge-aqua-text: #FFF;
+
+$badge-black-bg: $black;
+$badge-black-text: #FFF;
+
+$badge-blue-bg: $blue;
+$badge-blue-text: #FFF;
+
+$badge-lightblue-bg: $lightblue;
+$badge-lightblue-text: #FFF;
+
+$badge-lightgreen-bg: $lightgreen;
+$badge-lightgreen-text: #FFF;
+
+$badge-darkblue-bg: $darkblue;
+$badge-darkblue-text: #FFF;
+
+$badge-grey-bg: $grey;
+$badge-grey-text: #FFF;
+
+$badge-lightbrown-bg: $lightbrown;
+$badge-lightbrown-text: rgba(0, 0, 0, .65);
+
+$badge-lightgrey-bg: $lightgrey;
+$badge-lightgrey-text: #FFF;
+
+$badge-green-bg: $green;
+$badge-green-text: #FFF;
+
+$badge-darkgreen-bg: $darkgreen;
+$badge-darkgreen-text: #FFF;
+
+$badge-orange-bg: $orange;
+$badge-orange-text: #FFF;
+
+$badge-pink-bg: $pink;
+$badge-pink-text: #FFF;
+
+$badge-red-bg: $red;
+$badge-red-text: #FFF;
+
+$badge-violet-bg: $purple;
+$badge-violet-text: #FFF;
+
+$badge-yellow-bg: $yellow;
+$badge-yellow-text: rgba(0, 0, 0, .65);
+
+$badge-azure-bg: $azure;
+$badge-azure-text: #FFF;
+
+$badge-brown-bg: $brown;
+$badge-brown-text: #FFF;

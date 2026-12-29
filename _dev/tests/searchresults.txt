@@ -1,0 +1,939 @@
+=== settingsRole
+changed (datetime)
+    equal 2026-04-01: AB | ausgeschlossen: LN
+    equal 2026-04-01 12:00: A | ausgeschlossen: BLN
+    like 2026-04-01: AB | ausgeschlossen: LN
+    like 2026-04-01 12:00: A | ausgeschlossen: BLN
+    start 2026-04-01: AB | ausgeschlossen: LN
+    start 2026-04-01 12:00: A | ausgeschlossen: BLN
+    end 2026-04-01: AB | ausgeschlossen: LN
+    end 2026-04-01 12:00: A | ausgeschlossen: BLN
+    greater 2026-04-01: - | ausgeschlossen: ABLN
+    greater 2026-04-01 12:00: B | ausgeschlossen: ALN
+    greaterEqual 2026-04-01: AB | ausgeschlossen: LN
+    greaterEqual 2026-04-01 12:00: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+changedBy (integer)
+    equal 101: A | ausgeschlossen: BLN
+    like 10: AB | ausgeschlossen: LN
+    start 10: AB | ausgeschlossen: LN
+    end 10: - | ausgeschlossen: ABLN
+    greater 101: B | ausgeschlossen: ALN
+    greaterEqual 101: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^1: Maske: Der Wert für „Geändert von“ darf nur Zahlen enthalten. | ausgeschlossen: Maske: Der Wert für „Geändert von“ darf nur Zahlen enthalten.
+    in 101, gibt es nicht: A | ausgeschlossen: BLN
+comment (text)
+    equal ALPHA 100%_comment \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_comment \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_comment \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_comment \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+created (datetime)
+    equal 2026-03-01: AL | ausgeschlossen: BN
+    equal 2026-03-01 08:30: AL | ausgeschlossen: BN
+    like 2026-03-01: AL | ausgeschlossen: BN
+    like 2026-03-01 08:30: AL | ausgeschlossen: BN
+    start 2026-03-01: AL | ausgeschlossen: BN
+    start 2026-03-01 08:30: AL | ausgeschlossen: BN
+    end 2026-03-01: AL | ausgeschlossen: BN
+    end 2026-03-01 08:30: AL | ausgeschlossen: BN
+    greater 2026-03-01: B | ausgeschlossen: ALN
+    greater 2026-03-01 08:30: B | ausgeschlossen: ALN
+    greaterEqual 2026-03-01: ABL | ausgeschlossen: N
+    greaterEqual 2026-03-01 08:30: ABL | ausgeschlossen: N
+    empty : N | ausgeschlossen: ABL
+createdBy (integer)
+    equal 101: AL | ausgeschlossen: BN
+    like 10: ABL | ausgeschlossen: N
+    start 10: ABL | ausgeschlossen: N
+    end 10: - | ausgeschlossen: ABLN
+    greater 101: B | ausgeschlossen: ALN
+    greaterEqual 101: ABL | ausgeschlossen: N
+    empty : N | ausgeschlossen: ABL
+    regex ^1: Maske: Der Wert für „Erstellt von“ darf nur Zahlen enthalten. | ausgeschlossen: Maske: Der Wert für „Erstellt von“ darf nur Zahlen enthalten.
+    in 101, gibt es nicht: AL | ausgeschlossen: BN
+id (integer)
+    equal 12: B | ausgeschlossen: ALN
+    like 1: ABLN | ausgeschlossen: -
+    start 1: ABLN | ausgeschlossen: -
+    end 1: A | ausgeschlossen: BLN
+    greater 12: LN | ausgeschlossen: AB
+    greaterEqual 12: BLN | ausgeschlossen: A
+    empty : - | ausgeschlossen: ABLN
+    regex ^1: Maske: Der Wert für „ID“ darf nur Zahlen enthalten. | ausgeschlossen: Maske: Der Wert für „ID“ darf nur Zahlen enthalten.
+    in 12, gibt es nicht: B | ausgeschlossen: ALN
+name (text)
+    equal ALPHA 100%_name \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_name \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_name \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_name \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+
+=== settingsWorkflow
+changed (datetime)
+    equal 2026-04-01: AB | ausgeschlossen: LN
+    equal 2026-04-01 12:00: A | ausgeschlossen: BLN
+    like 2026-04-01: AB | ausgeschlossen: LN
+    like 2026-04-01 12:00: A | ausgeschlossen: BLN
+    start 2026-04-01: AB | ausgeschlossen: LN
+    start 2026-04-01 12:00: A | ausgeschlossen: BLN
+    end 2026-04-01: AB | ausgeschlossen: LN
+    end 2026-04-01 12:00: A | ausgeschlossen: BLN
+    greater 2026-04-01: - | ausgeschlossen: ABLN
+    greater 2026-04-01 12:00: B | ausgeschlossen: ALN
+    greaterEqual 2026-04-01: AB | ausgeschlossen: LN
+    greaterEqual 2026-04-01 12:00: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+changedBy (integer)
+    equal 101: A | ausgeschlossen: BLN
+    like 10: AB | ausgeschlossen: LN
+    start 10: AB | ausgeschlossen: LN
+    end 10: - | ausgeschlossen: ABLN
+    greater 101: B | ausgeschlossen: ALN
+    greaterEqual 101: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^1: Maske: Der Wert für „Geändert von“ darf nur Zahlen enthalten. | ausgeschlossen: Maske: Der Wert für „Geändert von“ darf nur Zahlen enthalten.
+    in 101, gibt es nicht: A | ausgeschlossen: BLN
+comment (text)
+    equal ALPHA 100%_comment \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_comment \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_comment \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_comment \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+created (datetime)
+    equal 2026-03-01: AL | ausgeschlossen: BN
+    equal 2026-03-01 08:30: AL | ausgeschlossen: BN
+    like 2026-03-01: AL | ausgeschlossen: BN
+    like 2026-03-01 08:30: AL | ausgeschlossen: BN
+    start 2026-03-01: AL | ausgeschlossen: BN
+    start 2026-03-01 08:30: AL | ausgeschlossen: BN
+    end 2026-03-01: AL | ausgeschlossen: BN
+    end 2026-03-01 08:30: AL | ausgeschlossen: BN
+    greater 2026-03-01: B | ausgeschlossen: ALN
+    greater 2026-03-01 08:30: B | ausgeschlossen: ALN
+    greaterEqual 2026-03-01: ABL | ausgeschlossen: N
+    greaterEqual 2026-03-01 08:30: ABL | ausgeschlossen: N
+    empty : N | ausgeschlossen: ABL
+createdBy (integer)
+    equal 101: AL | ausgeschlossen: BN
+    like 10: ABL | ausgeschlossen: N
+    start 10: ABL | ausgeschlossen: N
+    end 10: - | ausgeschlossen: ABLN
+    greater 101: B | ausgeschlossen: ALN
+    greaterEqual 101: ABL | ausgeschlossen: N
+    empty : N | ausgeschlossen: ABL
+    regex ^1: Maske: Der Wert für „Erstellt von“ darf nur Zahlen enthalten. | ausgeschlossen: Maske: Der Wert für „Erstellt von“ darf nur Zahlen enthalten.
+    in 101, gibt es nicht: AL | ausgeschlossen: BN
+id (integer)
+    equal 12: B | ausgeschlossen: ALN
+    like 1: ABLN | ausgeschlossen: -
+    start 1: ABLN | ausgeschlossen: -
+    end 1: A | ausgeschlossen: BLN
+    greater 12: LN | ausgeschlossen: AB
+    greaterEqual 12: BLN | ausgeschlossen: A
+    empty : - | ausgeschlossen: ABLN
+    regex ^1: Maske: Der Wert für „ID“ darf nur Zahlen enthalten. | ausgeschlossen: Maske: Der Wert für „ID“ darf nur Zahlen enthalten.
+    in 12, gibt es nicht: B | ausgeschlossen: ALN
+name (text)
+    equal ALPHA 100%_name \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_name \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_name \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_name \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+
+=== settingsApi
+changed (datetime)
+    equal 2026-04-01: AB | ausgeschlossen: LN
+    equal 2026-04-01 12:00: A | ausgeschlossen: BLN
+    like 2026-04-01: AB | ausgeschlossen: LN
+    like 2026-04-01 12:00: A | ausgeschlossen: BLN
+    start 2026-04-01: AB | ausgeschlossen: LN
+    start 2026-04-01 12:00: A | ausgeschlossen: BLN
+    end 2026-04-01: AB | ausgeschlossen: LN
+    end 2026-04-01 12:00: A | ausgeschlossen: BLN
+    greater 2026-04-01: - | ausgeschlossen: ABLN
+    greater 2026-04-01 12:00: B | ausgeschlossen: ALN
+    greaterEqual 2026-04-01: AB | ausgeschlossen: LN
+    greaterEqual 2026-04-01 12:00: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+changedBy (integer)
+    equal 101: A | ausgeschlossen: BLN
+    like 10: AB | ausgeschlossen: LN
+    start 10: AB | ausgeschlossen: LN
+    end 10: - | ausgeschlossen: ABLN
+    greater 101: B | ausgeschlossen: ALN
+    greaterEqual 101: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^1: Maske: Der Wert für „Geändert von“ darf nur Zahlen enthalten. | ausgeschlossen: Maske: Der Wert für „Geändert von“ darf nur Zahlen enthalten.
+    in 101, gibt es nicht: A | ausgeschlossen: BLN
+comment (text)
+    equal ALPHA 100%_comment \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_comment \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_comment \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_comment \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+created (datetime)
+    equal 2026-03-01: AL | ausgeschlossen: BN
+    equal 2026-03-01 08:30: AL | ausgeschlossen: BN
+    like 2026-03-01: AL | ausgeschlossen: BN
+    like 2026-03-01 08:30: AL | ausgeschlossen: BN
+    start 2026-03-01: AL | ausgeschlossen: BN
+    start 2026-03-01 08:30: AL | ausgeschlossen: BN
+    end 2026-03-01: AL | ausgeschlossen: BN
+    end 2026-03-01 08:30: AL | ausgeschlossen: BN
+    greater 2026-03-01: B | ausgeschlossen: ALN
+    greater 2026-03-01 08:30: B | ausgeschlossen: ALN
+    greaterEqual 2026-03-01: ABL | ausgeschlossen: N
+    greaterEqual 2026-03-01 08:30: ABL | ausgeschlossen: N
+    empty : N | ausgeschlossen: ABL
+createdBy (integer)
+    equal 101: AL | ausgeschlossen: BN
+    like 10: ABL | ausgeschlossen: N
+    start 10: ABL | ausgeschlossen: N
+    end 10: - | ausgeschlossen: ABLN
+    greater 101: B | ausgeschlossen: ALN
+    greaterEqual 101: ABL | ausgeschlossen: N
+    empty : N | ausgeschlossen: ABL
+    regex ^1: Maske: Der Wert für „Erstellt von“ darf nur Zahlen enthalten. | ausgeschlossen: Maske: Der Wert für „Erstellt von“ darf nur Zahlen enthalten.
+    in 101, gibt es nicht: AL | ausgeschlossen: BN
+id (integer)
+    equal 12: B | ausgeschlossen: ALN
+    like 1: ABLN | ausgeschlossen: -
+    start 1: ABLN | ausgeschlossen: -
+    end 1: A | ausgeschlossen: BLN
+    greater 12: LN | ausgeschlossen: AB
+    greaterEqual 12: BLN | ausgeschlossen: A
+    empty : - | ausgeschlossen: ABLN
+    regex ^1: Maske: Der Wert für „ID“ darf nur Zahlen enthalten. | ausgeschlossen: Maske: Der Wert für „ID“ darf nur Zahlen enthalten.
+    in 12, gibt es nicht: B | ausgeschlossen: ALN
+issuer (text)
+    equal ALPHA 100%_issuer \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_issuer \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_issuer \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_issuer \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+name (text)
+    equal ALPHA 100%_name \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_name \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_name \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_name \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+
+=== settingsClient
+changed (datetime)
+    equal 2026-04-01: AB | ausgeschlossen: LN
+    equal 2026-04-01 12:00: A | ausgeschlossen: BLN
+    like 2026-04-01: AB | ausgeschlossen: LN
+    like 2026-04-01 12:00: A | ausgeschlossen: BLN
+    start 2026-04-01: AB | ausgeschlossen: LN
+    start 2026-04-01 12:00: A | ausgeschlossen: BLN
+    end 2026-04-01: AB | ausgeschlossen: LN
+    end 2026-04-01 12:00: A | ausgeschlossen: BLN
+    greater 2026-04-01: - | ausgeschlossen: ABLN
+    greater 2026-04-01 12:00: B | ausgeschlossen: ALN
+    greaterEqual 2026-04-01: AB | ausgeschlossen: LN
+    greaterEqual 2026-04-01 12:00: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+changedBy (integer)
+    equal 101: A | ausgeschlossen: BLN
+    like 10: AB | ausgeschlossen: LN
+    start 10: AB | ausgeschlossen: LN
+    end 10: - | ausgeschlossen: ABLN
+    greater 101: B | ausgeschlossen: ALN
+    greaterEqual 101: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^1: Maske: Der Wert für „Geändert von“ darf nur Zahlen enthalten. | ausgeschlossen: Maske: Der Wert für „Geändert von“ darf nur Zahlen enthalten.
+    in 101, gibt es nicht: A | ausgeschlossen: BLN
+comment (text)
+    equal ALPHA 100%_comment \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_comment \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_comment \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_comment \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+created (datetime)
+    equal 2026-03-01: AL | ausgeschlossen: BN
+    equal 2026-03-01 08:30: AL | ausgeschlossen: BN
+    like 2026-03-01: AL | ausgeschlossen: BN
+    like 2026-03-01 08:30: AL | ausgeschlossen: BN
+    start 2026-03-01: AL | ausgeschlossen: BN
+    start 2026-03-01 08:30: AL | ausgeschlossen: BN
+    end 2026-03-01: AL | ausgeschlossen: BN
+    end 2026-03-01 08:30: AL | ausgeschlossen: BN
+    greater 2026-03-01: B | ausgeschlossen: ALN
+    greater 2026-03-01 08:30: B | ausgeschlossen: ALN
+    greaterEqual 2026-03-01: ABL | ausgeschlossen: N
+    greaterEqual 2026-03-01 08:30: ABL | ausgeschlossen: N
+    empty : N | ausgeschlossen: ABL
+createdBy (integer)
+    equal 101: AL | ausgeschlossen: BN
+    like 10: ABL | ausgeschlossen: N
+    start 10: ABL | ausgeschlossen: N
+    end 10: - | ausgeschlossen: ABLN
+    greater 101: B | ausgeschlossen: ALN
+    greaterEqual 101: ABL | ausgeschlossen: N
+    empty : N | ausgeschlossen: ABL
+    regex ^1: Maske: Der Wert für „Erstellt von“ darf nur Zahlen enthalten. | ausgeschlossen: Maske: Der Wert für „Erstellt von“ darf nur Zahlen enthalten.
+    in 101, gibt es nicht: AL | ausgeschlossen: BN
+domain (text)
+    equal ALPHA 100%_domain \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_domain \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_domain \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_domain \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+id (integer)
+    equal 12: B | ausgeschlossen: ALN
+    like 1: ABLN | ausgeschlossen: -
+    start 1: ABLN | ausgeschlossen: -
+    end 1: A | ausgeschlossen: BLN
+    greater 12: LN | ausgeschlossen: AB
+    greaterEqual 12: BLN | ausgeschlossen: A
+    empty : - | ausgeschlossen: ABLN
+    regex ^1: Maske: Der Wert für „ID“ darf nur Zahlen enthalten. | ausgeschlossen: Maske: Der Wert für „ID“ darf nur Zahlen enthalten.
+    in 12, gibt es nicht: B | ausgeschlossen: ALN
+name (text)
+    equal ALPHA 100%_name \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_name \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_name \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_name \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+port (text)
+    equal ALPHA 100%_port \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_port \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_port \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_port \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+protocol (text)
+    equal ALPHA 100%_protocol \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_protocol \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_protocol \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_protocol \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+status (select)
+    equal active: AL | ausgeschlossen: BN
+    equal inactive: BN | ausgeschlossen: AL
+    empty : - | ausgeschlossen: ABLN
+
+=== rule
+changed (datetime)
+    equal 2026-04-01: AB | ausgeschlossen: LN
+    equal 2026-04-01 12:00: A | ausgeschlossen: BLN
+    like 2026-04-01: AB | ausgeschlossen: LN
+    like 2026-04-01 12:00: A | ausgeschlossen: BLN
+    start 2026-04-01: AB | ausgeschlossen: LN
+    start 2026-04-01 12:00: A | ausgeschlossen: BLN
+    end 2026-04-01: AB | ausgeschlossen: LN
+    end 2026-04-01 12:00: A | ausgeschlossen: BLN
+    greater 2026-04-01: - | ausgeschlossen: ABLN
+    greater 2026-04-01 12:00: B | ausgeschlossen: ALN
+    greaterEqual 2026-04-01: AB | ausgeschlossen: LN
+    greaterEqual 2026-04-01 12:00: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+changedBy (select)
+    equal 101: A | ausgeschlossen: BLN
+    equal 102: B | ausgeschlossen: ALN
+    empty : LN | ausgeschlossen: AB
+comment (text)
+    equal ALPHA 100%_comment \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_comment \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_comment \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_comment \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+created (datetime)
+    equal 2026-03-01: AL | ausgeschlossen: BN
+    equal 2026-03-01 08:30: AL | ausgeschlossen: BN
+    like 2026-03-01: AL | ausgeschlossen: BN
+    like 2026-03-01 08:30: AL | ausgeschlossen: BN
+    start 2026-03-01: AL | ausgeschlossen: BN
+    start 2026-03-01 08:30: AL | ausgeschlossen: BN
+    end 2026-03-01: AL | ausgeschlossen: BN
+    end 2026-03-01 08:30: AL | ausgeschlossen: BN
+    greater 2026-03-01: B | ausgeschlossen: ALN
+    greater 2026-03-01 08:30: B | ausgeschlossen: ALN
+    greaterEqual 2026-03-01: ABL | ausgeschlossen: N
+    greaterEqual 2026-03-01 08:30: ABL | ausgeschlossen: N
+    empty : N | ausgeschlossen: ABL
+createdBy (select)
+    equal 101: AL | ausgeschlossen: BN
+    equal 102: B | ausgeschlossen: ALN
+    empty : N | ausgeschlossen: ABL
+function (text)
+    equal ALPHA 100%_function \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_function \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_function \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_function \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+name (text)
+    equal ALPHA 100%_name \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_name \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_name \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_name \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+
+=== template
+cachetime (text)
+    equal 60: A | ausgeschlossen: BLN
+    like 60: AB | ausgeschlossen: LN
+    start 60: AB | ausgeschlossen: LN
+    end 60: A | ausgeschlossen: BLN
+    greater 60: B | ausgeschlossen: ALN
+    greaterEqual 60: AB | ausgeschlossen: LN
+    empty : N | ausgeschlossen: ABL
+    regex ^1: - | ausgeschlossen: ABLN
+    in 60, gibt es nicht: AL | ausgeschlossen: BN
+changed (datetime)
+    equal 2026-04-01: AB | ausgeschlossen: LN
+    equal 2026-04-01 12:00: A | ausgeschlossen: BLN
+    like 2026-04-01: AB | ausgeschlossen: LN
+    like 2026-04-01 12:00: A | ausgeschlossen: BLN
+    start 2026-04-01: AB | ausgeschlossen: LN
+    start 2026-04-01 12:00: A | ausgeschlossen: BLN
+    end 2026-04-01: AB | ausgeschlossen: LN
+    end 2026-04-01 12:00: A | ausgeschlossen: BLN
+    greater 2026-04-01: - | ausgeschlossen: ABLN
+    greater 2026-04-01 12:00: B | ausgeschlossen: ALN
+    greaterEqual 2026-04-01: AB | ausgeschlossen: LN
+    greaterEqual 2026-04-01 12:00: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+changedBy (select)
+    equal 101: A | ausgeschlossen: BLN
+    equal 102: B | ausgeschlossen: ALN
+    empty : LN | ausgeschlossen: AB
+comment (text)
+    equal ALPHA 100%_comment \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_comment \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_comment \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_comment \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+contentContainers (select)
+    equal 1: B | ausgeschlossen: ALN
+    equal 4: B | ausgeschlossen: ALN
+    empty : AL | ausgeschlossen: BN
+created (datetime)
+    equal 2026-03-01: AL | ausgeschlossen: BN
+    equal 2026-03-01 08:30: AL | ausgeschlossen: BN
+    like 2026-03-01: AL | ausgeschlossen: BN
+    like 2026-03-01 08:30: AL | ausgeschlossen: BN
+    start 2026-03-01: AL | ausgeschlossen: BN
+    start 2026-03-01 08:30: AL | ausgeschlossen: BN
+    end 2026-03-01: AL | ausgeschlossen: BN
+    end 2026-03-01 08:30: AL | ausgeschlossen: BN
+    greater 2026-03-01: B | ausgeschlossen: ALN
+    greater 2026-03-01 08:30: B | ausgeschlossen: ALN
+    greaterEqual 2026-03-01: ABL | ausgeschlossen: N
+    greaterEqual 2026-03-01 08:30: ABL | ausgeschlossen: N
+    empty : N | ausgeschlossen: ABL
+createdBy (select)
+    equal 101: AL | ausgeschlossen: BN
+    equal 102: B | ausgeschlossen: ALN
+    empty : N | ausgeschlossen: ABL
+filename (text)
+    equal ALPHA 100%_filename \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_filename \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_filename \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_filename \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+id (integer)
+    equal 12: B | ausgeschlossen: ALN
+    like 1: ABLN | ausgeschlossen: -
+    start 1: ABLN | ausgeschlossen: -
+    end 1: A | ausgeschlossen: BLN
+    greater 12: LN | ausgeschlossen: AB
+    greaterEqual 12: BLN | ausgeschlossen: A
+    empty : - | ausgeschlossen: ABLN
+    regex ^1: Maske: Der Wert für „ID“ darf nur Zahlen enthalten. | ausgeschlossen: Maske: Der Wert für „ID“ darf nur Zahlen enthalten.
+    in 12, gibt es nicht: B | ausgeschlossen: ALN
+label (text)
+    equal ALPHA 100%_label \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_label \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_label \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_label \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+mediaContainers (select)
+    equal 1: B | ausgeschlossen: ALN
+    equal 4: B | ausgeschlossen: ALN
+    empty : AL | ausgeschlossen: BN
+type (select)
+    equal query: BN | ausgeschlossen: AL
+    equal code: AL | ausgeschlossen: BN
+    empty : - | ausgeschlossen: ABLN
+
+=== user
+changed (datetime)
+    equal 2026-04-01: AB | ausgeschlossen: LN
+    equal 2026-04-01 12:00: A | ausgeschlossen: BLN
+    like 2026-04-01: AB | ausgeschlossen: LN
+    like 2026-04-01 12:00: A | ausgeschlossen: BLN
+    start 2026-04-01: AB | ausgeschlossen: LN
+    start 2026-04-01 12:00: A | ausgeschlossen: BLN
+    end 2026-04-01: AB | ausgeschlossen: LN
+    end 2026-04-01 12:00: A | ausgeschlossen: BLN
+    greater 2026-04-01: - | ausgeschlossen: ABLN
+    greater 2026-04-01 12:00: B | ausgeschlossen: ALN
+    greaterEqual 2026-04-01: AB | ausgeschlossen: LN
+    greaterEqual 2026-04-01 12:00: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+changedBy (select)
+    equal 101: A | ausgeschlossen: BLN
+    equal 102: B | ausgeschlossen: ALN
+    empty : LN | ausgeschlossen: AB
+city (text)
+    equal ALPHA 100%_city \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_city \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_city \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_city \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+created (datetime)
+    equal 2026-03-01: AL | ausgeschlossen: BN
+    equal 2026-03-01 08:30: AL | ausgeschlossen: BN
+    like 2026-03-01: AL | ausgeschlossen: BN
+    like 2026-03-01 08:30: AL | ausgeschlossen: BN
+    start 2026-03-01: AL | ausgeschlossen: BN
+    start 2026-03-01 08:30: AL | ausgeschlossen: BN
+    end 2026-03-01: AL | ausgeschlossen: BN
+    end 2026-03-01 08:30: AL | ausgeschlossen: BN
+    greater 2026-03-01: B | ausgeschlossen: ALN
+    greater 2026-03-01 08:30: B | ausgeschlossen: ALN
+    greaterEqual 2026-03-01: ABL | ausgeschlossen: N
+    greaterEqual 2026-03-01 08:30: ABL | ausgeschlossen: N
+    empty : N | ausgeschlossen: ABL
+createdBy (select)
+    equal 101: AL | ausgeschlossen: BN
+    equal 102: B | ausgeschlossen: ALN
+    empty : N | ausgeschlossen: ABL
+dateFormat (select)
+    equal d F, Y: - | ausgeschlossen: ABLN
+    equal d M Y: - | ausgeschlossen: ABLN
+    equal d.m.Y: AL | ausgeschlossen: BN
+    empty : N | ausgeschlossen: ABL
+department (text)
+    equal ALPHA 100%_department \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_department \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_department \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_department \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+email (text)
+    equal ALPHA 100%_email \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_email \ ärger: BN | ausgeschlossen: AL
+    greaterEqual ALPHA 100%_email \ ärger: ABN | ausgeschlossen: L
+    empty : L | ausgeschlossen: ABN
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_email \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+emailPending (boolean)
+    booleanTrue : A | ausgeschlossen: BLN
+    booleanFalse : BLN | ausgeschlossen: A
+firstname (text)
+    equal ALPHA 100%_firstname \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_firstname \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_firstname \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_firstname \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+hnr (text)
+    equal 12A: A | ausgeschlossen: BLN
+    like 2: A | ausgeschlossen: BLN
+    start 2: - | ausgeschlossen: ABLN
+    end 2: - | ausgeschlossen: ABLN
+    greater 12A: B | ausgeschlossen: ALN
+    greaterEqual 12A: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: - | ausgeschlossen: ABLN
+    in 12A, gibt es nicht: A | ausgeschlossen: BLN
+id (text)
+    equal 12: B | ausgeschlossen: ALN
+    like 1: ABLN | ausgeschlossen: -
+    start 1: ABLN | ausgeschlossen: -
+    end 1: A | ausgeschlossen: BLN
+    greater 12: LN | ausgeschlossen: AB
+    greaterEqual 12: BLN | ausgeschlossen: A
+    empty : - | ausgeschlossen: ABLN
+    regex ^1: ABLN | ausgeschlossen: -
+    in 12, gibt es nicht: B | ausgeschlossen: ALN
+language (select)
+    equal 1: AL | ausgeschlossen: BN
+    equal 2: B | ausgeschlossen: ALN
+    empty : N | ausgeschlossen: ABL
+lastAction (datetime)
+    equal 2026-04-01: AB | ausgeschlossen: LN
+    equal 2026-04-01 12:00: A | ausgeschlossen: BLN
+    like 2026-04-01: AB | ausgeschlossen: LN
+    like 2026-04-01 12:00: A | ausgeschlossen: BLN
+    start 2026-04-01: AB | ausgeschlossen: LN
+    start 2026-04-01 12:00: A | ausgeschlossen: BLN
+    end 2026-04-01: AB | ausgeschlossen: LN
+    end 2026-04-01 12:00: A | ausgeschlossen: BLN
+    greater 2026-04-01: - | ausgeschlossen: ABLN
+    greater 2026-04-01 12:00: B | ausgeschlossen: ALN
+    greaterEqual 2026-04-01: AB | ausgeschlossen: LN
+    greaterEqual 2026-04-01 12:00: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+lastLogin (datetime)
+    equal 2026-03-01: AL | ausgeschlossen: BN
+    equal 2026-03-01 08:30: AL | ausgeschlossen: BN
+    like 2026-03-01: AL | ausgeschlossen: BN
+    like 2026-03-01 08:30: AL | ausgeschlossen: BN
+    start 2026-03-01: AL | ausgeschlossen: BN
+    start 2026-03-01 08:30: AL | ausgeschlossen: BN
+    end 2026-03-01: AL | ausgeschlossen: BN
+    end 2026-03-01 08:30: AL | ausgeschlossen: BN
+    greater 2026-03-01: B | ausgeschlossen: ALN
+    greater 2026-03-01 08:30: B | ausgeschlossen: ALN
+    greaterEqual 2026-03-01: ABL | ausgeschlossen: N
+    greaterEqual 2026-03-01 08:30: ABL | ausgeschlossen: N
+    empty : N | ausgeschlossen: ABL
+lastname (text)
+    equal ALPHA 100%_lastname \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_lastname \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_lastname \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_lastname \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+organization (text)
+    equal ALPHA 100%_organization \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_organization \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_organization \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_organization \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+phone (text)
+    equal ALPHA 100%_phone \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_phone \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_phone \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_phone \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+position (text)
+    equal ALPHA 100%_position \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_position \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_position \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_position \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+postalCode (text)
+    equal 01234: A | ausgeschlossen: BLN
+    like 0: AB | ausgeschlossen: LN
+    start 0: A | ausgeschlossen: BLN
+    end 0: B | ausgeschlossen: ALN
+    greater 01234: B | ausgeschlossen: ALN
+    greaterEqual 01234: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: - | ausgeschlossen: ABLN
+    in 01234, gibt es nicht: A | ausgeschlossen: BLN
+status (select)
+    equal active: ABL | ausgeschlossen: N
+    equal inactive: - | ausgeschlossen: ABLN
+    equal unconfirmed: N | ausgeschlossen: ABL
+    empty : - | ausgeschlossen: ABLN
+street (text)
+    equal ALPHA 100%_street \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_street \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_street \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_street \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+timeFormat (select)
+    equal 24h: AL | ausgeschlossen: BN
+    equal 12h: B | ausgeschlossen: ALN
+    empty : N | ausgeschlossen: ABL
+type (select)
+    equal admin: B | ausgeschlossen: ALN
+    equal user: ALN | ausgeschlossen: B
+    empty : - | ausgeschlossen: ABLN
+verified (boolean)
+    booleanTrue : AB | ausgeschlossen: LN
+    booleanFalse : LN | ausgeschlossen: AB
+
+=== settingsSuperadmin
+changed (datetime)
+    equal 2026-04-01: AB | ausgeschlossen: LN
+    equal 2026-04-01 12:00: A | ausgeschlossen: BLN
+    like 2026-04-01: AB | ausgeschlossen: LN
+    like 2026-04-01 12:00: A | ausgeschlossen: BLN
+    start 2026-04-01: AB | ausgeschlossen: LN
+    start 2026-04-01 12:00: A | ausgeschlossen: BLN
+    end 2026-04-01: AB | ausgeschlossen: LN
+    end 2026-04-01 12:00: A | ausgeschlossen: BLN
+    greater 2026-04-01: - | ausgeschlossen: ABLN
+    greater 2026-04-01 12:00: B | ausgeschlossen: ALN
+    greaterEqual 2026-04-01: AB | ausgeschlossen: LN
+    greaterEqual 2026-04-01 12:00: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+changedBy (select)
+    equal 101: A | ausgeschlossen: BLN
+    equal 102: B | ausgeschlossen: ALN
+    empty : LN | ausgeschlossen: AB
+city (text)
+    equal ALPHA 100%_city \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_city \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_city \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_city \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+created (datetime)
+    equal 2026-03-01: AL | ausgeschlossen: BN
+    equal 2026-03-01 08:30: AL | ausgeschlossen: BN
+    like 2026-03-01: AL | ausgeschlossen: BN
+    like 2026-03-01 08:30: AL | ausgeschlossen: BN
+    start 2026-03-01: AL | ausgeschlossen: BN
+    start 2026-03-01 08:30: AL | ausgeschlossen: BN
+    end 2026-03-01: AL | ausgeschlossen: BN
+    end 2026-03-01 08:30: AL | ausgeschlossen: BN
+    greater 2026-03-01: B | ausgeschlossen: ALN
+    greater 2026-03-01 08:30: B | ausgeschlossen: ALN
+    greaterEqual 2026-03-01: ABL | ausgeschlossen: N
+    greaterEqual 2026-03-01 08:30: ABL | ausgeschlossen: N
+    empty : N | ausgeschlossen: ABL
+createdBy (select)
+    equal 101: AL | ausgeschlossen: BN
+    equal 102: B | ausgeschlossen: ALN
+    empty : N | ausgeschlossen: ABL
+dateFormat (select)
+    equal d F, Y: - | ausgeschlossen: ABLN
+    equal d M Y: - | ausgeschlossen: ABLN
+    equal d.m.Y: AL | ausgeschlossen: BN
+    empty : N | ausgeschlossen: ABL
+department (text)
+    equal ALPHA 100%_department \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_department \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_department \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_department \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+email (text)
+    equal ALPHA 100%_email \ ärger: - | ausgeschlossen: ABLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: - | ausgeschlossen: ABLN
+    greater ALPHA 100%_email \ ärger: ABN | ausgeschlossen: L
+    greaterEqual ALPHA 100%_email \ ärger: ABN | ausgeschlossen: L
+    empty : - | ausgeschlossen: ABLN
+    regex ^Al.*r$: - | ausgeschlossen: ABLN
+    in ALPHA 100%_email \ ärger, gibt es nicht: - | ausgeschlossen: ABLN
+emailPending (boolean)
+    booleanTrue : A | ausgeschlossen: BLN
+    booleanFalse : BLN | ausgeschlossen: A
+firstname (text)
+    equal ALPHA 100%_firstname \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_firstname \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_firstname \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_firstname \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+hnr (text)
+    equal 12A: A | ausgeschlossen: BLN
+    like 2: A | ausgeschlossen: BLN
+    start 2: - | ausgeschlossen: ABLN
+    end 2: - | ausgeschlossen: ABLN
+    greater 12A: B | ausgeschlossen: ALN
+    greaterEqual 12A: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: - | ausgeschlossen: ABLN
+    in 12A, gibt es nicht: A | ausgeschlossen: BLN
+id (integer)
+    equal 32: B | ausgeschlossen: ALN
+    like 1: A | ausgeschlossen: BLN
+    start 1: - | ausgeschlossen: ABLN
+    end 1: A | ausgeschlossen: BLN
+    greater 32: LN | ausgeschlossen: AB
+    greaterEqual 32: BLN | ausgeschlossen: A
+    empty : - | ausgeschlossen: ABLN
+    regex ^1: Maske: Der Wert für „ID“ darf nur Zahlen enthalten. | ausgeschlossen: Maske: Der Wert für „ID“ darf nur Zahlen enthalten.
+    in 32, gibt es nicht: B | ausgeschlossen: ALN
+language (select)
+    equal 1: AL | ausgeschlossen: BN
+    equal 2: B | ausgeschlossen: ALN
+    empty : N | ausgeschlossen: ABL
+lastname (text)
+    equal ALPHA 100%_lastname \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_lastname \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_lastname \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_lastname \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+organization (text)
+    equal ALPHA 100%_organization \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_organization \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_organization \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_organization \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+phone (text)
+    equal ALPHA 100%_phone \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_phone \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_phone \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_phone \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+position (text)
+    equal ALPHA 100%_position \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_position \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_position \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_position \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+postalCode (text)
+    equal 01234: A | ausgeschlossen: BLN
+    like 0: AB | ausgeschlossen: LN
+    start 0: A | ausgeschlossen: BLN
+    end 0: B | ausgeschlossen: ALN
+    greater 01234: B | ausgeschlossen: ALN
+    greaterEqual 01234: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: - | ausgeschlossen: ABLN
+    in 01234, gibt es nicht: A | ausgeschlossen: BLN
+status (select)
+    equal active: ABL | ausgeschlossen: N
+    equal inactive: - | ausgeschlossen: ABLN
+    empty : - | ausgeschlossen: ABLN
+street (text)
+    equal ALPHA 100%_street \ ärger: A | ausgeschlossen: BLN
+    like 0%_: A | ausgeschlossen: BLN
+    start alpha 100%: A | ausgeschlossen: BLN
+    end \ ärger: A | ausgeschlossen: BLN
+    greater ALPHA 100%_street \ ärger: B | ausgeschlossen: ALN
+    greaterEqual ALPHA 100%_street \ ärger: AB | ausgeschlossen: LN
+    empty : LN | ausgeschlossen: AB
+    regex ^Al.*r$: A | ausgeschlossen: BLN
+    in ALPHA 100%_street \ ärger, gibt es nicht: A | ausgeschlossen: BLN
+timeFormat (select)
+    equal 24h: AL | ausgeschlossen: BN
+    equal 12h: B | ausgeschlossen: ALN
+    empty : N | ausgeschlossen: ABL
+verified (boolean)
+    booleanTrue : AB | ausgeschlossen: LN
+    booleanFalse : LN | ausgeschlossen: AB
+
+=== Mehrere Zeilen und Blöcke
+oder: AB
+oder, zwei Felder: AB
+und: B
+und, kein Treffer: -
+oder mit (LEER): ALN
+oder mit nicht (LEER): AB
+nicht (LEER) oder leerer Name: ABLN
+zweimal ausgeschlossen: LN
+Name des Blocks mit Sonderzeichen: A
+
+

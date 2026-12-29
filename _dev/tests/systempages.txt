@@ -1,0 +1,1335 @@
+=== Einstellungen: Admin
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<header>
+    <div class="wrap">
+        <div class="logo">
+            <a href="http://test/admin/dashboard/"><img src="http://test/admin/img/logo.svg" alt="CUBE CMS"></a>
+        </div>
+        <nav class="search">
+            <form action="http://test/admin/search/" method="get">
+                <input id="globalSearch" data-cb="focusKey" data-cb-options="{&quot;key&quot;:&quot;/&quot;}" name="s" type="search" placeholder="Suchen" value="" maxlength="200" required>
+                <button type="submit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>search</title></svg></button>
+            </form>
+        </nav>
+        <div class="meta">
+            <div class="clients">
+                <span class="btn btn-white">Testmandant</span>
+            </div>
+            <div class="icons">
+                <a href="javascript:;"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>help</title></svg></a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/content/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>file</title></svg>
+                            </span>
+                            <span class="title">Beiträge</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/media/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>photo</title></svg>
+                            </span>
+                            <span class="title">Medien</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/template/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>code</title></svg>
+                            </span>
+                            <span class="title">Templates</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/rule/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>status-change</title></svg>
+                            </span>
+                            <span class="title">Regeln</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>folder</title></svg>
+                        </span>
+                        <a href="http://test/admin/settingsContent/" class="text">Beitragsarten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>photo</title></svg>
+                        </span>
+                        <a href="http://test/admin/settingsMedia/" class="text">Medien</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>code</title></svg>
+                        </span>
+                        <a href="http://test/admin/settingsTemplate/" class="text">Templates</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>status-change</title></svg>
+                        </span>
+                        <a href="http://test/admin/settingsRule/" class="text">Regeln</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user-circle</title></svg>
+                        </span>
+                        <a href="http://test/admin/role/" class="text">Rollen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>route-x</title></svg>
+                        </span>
+                        <a href="http://test/admin/workflow/" class="text">Workflow</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>circle-dashed-check</title></svg>
+                        </span>
+                        <a href="http://test/admin/approval/" class="text">Freigabe-Prozesse</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>terminal-2</title></svg>
+                        </span>
+                        <a href="http://test/admin/apis/" class="text">API</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="row">
+            <div class="col">
+                <div class="page-empty">
+                    <div class="page-empty-img">
+                        <svg class="img" xmlns="http://www.w3.org/2000/svg" height="256" fill="none" viewBox="0 0 400 300">
+  <circle cx="200" cy="150" r="136" fill="#F7F8FC"/>
+  <rect x="116" y="58" width="168" height="52" rx="8" fill="#DADBE0"/>
+  <rect x="100" y="80" width="200" height="60" rx="8" fill="#fff" stroke="#DADBE0" stroke-width="2"/>
+  <rect x="116" y="96" width="28" height="28" rx="5" fill="#066fd1"/>
+  <path d="M158 104H232M158 117H206" stroke="#A7AAB3" stroke-width="6" stroke-linecap="round"/>
+  <rect x="80" y="126" width="240" height="72" rx="8" fill="#fff" stroke="#DADBE0" stroke-width="2"/>
+  <rect x="98" y="144" width="36" height="36" rx="6" fill="#0759a5"/>
+  <path d="M150 154H250M150 171H214" stroke="#DADBE0" stroke-width="7" stroke-linecap="round"/>
+  <rect x="80" y="212" width="240" height="56" rx="8" fill="#F7F8FC" stroke="#066fd1" stroke-width="3" stroke-dasharray="8 7" stroke-linecap="round"/>
+  <path d="M200 229V251M189 240H211" stroke="#066fd1" stroke-width="4" stroke-linecap="round"/>
+</svg>                    </div>
+                    <h2>Einstellungen</h2>
+                    <p>Hier können Sie alle Einstellungen verwalten.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Einstellungen: Superadmin
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-sub">
+        <div class="sticky">
+            <h4>Einstellungen</h4>
+            <ul>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                        </span>
+                        <a href="http://test/admin/group/" class="text">Gruppen</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>buildings</title></svg>
+                        </span>
+                        <a href="http://test/admin/client/" class="text">Mandanten</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>tower</title></svg>
+                        </span>
+                        <a href="http://test/admin/superadmin/" class="text">Superadmins</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <span class="icon">
+                            <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>shield</title></svg>
+                        </span>
+                        <a href="http://test/admin/security/" class="text">Sicherheit</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="row">
+            <div class="col">
+                <div class="page-empty">
+                    <div class="page-empty-img">
+                        <svg class="img" xmlns="http://www.w3.org/2000/svg" height="256" fill="none" viewBox="0 0 400 300">
+  <circle cx="200" cy="150" r="136" fill="#F7F8FC"/>
+  <rect x="116" y="58" width="168" height="52" rx="8" fill="#DADBE0"/>
+  <rect x="100" y="80" width="200" height="60" rx="8" fill="#fff" stroke="#DADBE0" stroke-width="2"/>
+  <rect x="116" y="96" width="28" height="28" rx="5" fill="#066fd1"/>
+  <path d="M158 104H232M158 117H206" stroke="#A7AAB3" stroke-width="6" stroke-linecap="round"/>
+  <rect x="80" y="126" width="240" height="72" rx="8" fill="#fff" stroke="#DADBE0" stroke-width="2"/>
+  <rect x="98" y="144" width="36" height="36" rx="6" fill="#0759a5"/>
+  <path d="M150 154H250M150 171H214" stroke="#DADBE0" stroke-width="7" stroke-linecap="round"/>
+  <rect x="80" y="212" width="240" height="56" rx="8" fill="#F7F8FC" stroke="#066fd1" stroke-width="3" stroke-dasharray="8 7" stroke-linecap="round"/>
+  <path d="M200 229V251M189 240H211" stroke="#066fd1" stroke-width="4" stroke-linecap="round"/>
+</svg>                    </div>
+                    <h2>Einstellungen</h2>
+                    <p>Hier können Sie alle Einstellungen verwalten.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Einstellungen: nicht angemeldet
+0
+""
+
+=== Einstellungen: ohne Rechte
+0
+"dashboard/"
+
+=== Einstellungen: nur Content New
+0
+{"settingsContent/":"Beitragsarten"}
+
+=== Einstellungen: nur Content Edit
+0
+{"settingsContent/":"Beitragsarten"}
+
+=== Einstellungen: nur Content Delete
+0
+{"settingsContent/":"Beitragsarten"}
+
+=== Einstellungen: nur Media New
+0
+{"settingsMedia/":"Medien"}
+
+=== Einstellungen: nur Media Edit
+0
+{"settingsMedia/":"Medien"}
+
+=== Einstellungen: nur Media Delete
+0
+{"settingsMedia/":"Medien"}
+
+=== Einstellungen: nur Template New
+0
+{"settingsTemplate/":"Templates"}
+
+=== Einstellungen: nur Template Edit
+0
+{"settingsTemplate/":"Templates"}
+
+=== Einstellungen: nur Template Delete
+0
+{"settingsTemplate/":"Templates"}
+
+=== Einstellungen: nur Rule New
+0
+{"settingsRule/":"Regeln"}
+
+=== Einstellungen: nur Rule Edit
+0
+{"settingsRule/":"Regeln"}
+
+=== Einstellungen: nur Rule Delete
+0
+{"settingsRule/":"Regeln"}
+
+=== Einstellungen: nur Group New
+0
+{"group/":"Gruppen"}
+
+=== Einstellungen: nur Group Edit
+0
+{"group/":"Gruppen"}
+
+=== Einstellungen: nur Group Delete
+0
+{"group/":"Gruppen"}
+
+=== Einstellungen: nur Role New
+0
+{"role/":"Rollen"}
+
+=== Einstellungen: nur Role Edit
+0
+{"role/":"Rollen"}
+
+=== Einstellungen: nur Role Delete
+0
+{"role/":"Rollen"}
+
+=== Einstellungen: nur Workflow New
+0
+{"workflow/":"Workflow"}
+
+=== Einstellungen: nur Workflow Edit
+0
+{"workflow/":"Workflow"}
+
+=== Einstellungen: nur Workflow Delete
+0
+{"workflow/":"Workflow"}
+
+=== Einstellungen: nur Approval New
+0
+{"approval/":"Freigabe-Prozesse"}
+
+=== Einstellungen: nur Approval Edit
+0
+{"approval/":"Freigabe-Prozesse"}
+
+=== Einstellungen: nur Approval Delete
+0
+{"approval/":"Freigabe-Prozesse"}
+
+=== Einstellungen: letzte Aktion gemerkt
+0
+1
+
+=== Mandant: vorher
+0
+{"angezeigt":"Testmandant","Sitzung":["Testmandant"],"zuletzt":"Testmandant"}
+
+=== Mandant: zu Zweiter
+0
+{"0":302,"1":"dashboard/","angezeigt":"Zweiter","Sitzung":["Zweiter"],"zuletzt":"Zweiter"}
+
+=== Mandant: zu Zweiter nochmal
+0
+{"0":302,"1":"dashboard/","angezeigt":"Zweiter","Sitzung":["Zweiter"],"zuletzt":"Zweiter"}
+
+=== Mandant: zu Dritter
+0
+{"0":302,"1":"dashboard/","angezeigt":"Zweiter","Sitzung":["Zweiter"],"zuletzt":"Zweiter"}
+
+=== Mandant: zu Inaktiv
+0
+{"0":302,"1":"dashboard/","angezeigt":"Zweiter","Sitzung":["Zweiter"],"zuletzt":"Zweiter"}
+
+=== Mandant: zu Abgelaufen
+0
+{"0":302,"1":"dashboard/","angezeigt":"Zweiter","Sitzung":["Zweiter"],"zuletzt":"Zweiter"}
+
+=== Mandant: zu Gelöscht
+0
+{"0":302,"1":"dashboard/","angezeigt":"Zweiter","Sitzung":["Zweiter"],"zuletzt":"Zweiter"}
+
+=== Mandant: zu Ohne Gruppe
+0
+{"0":302,"1":"dashboard/","angezeigt":"Zweiter","Sitzung":["Zweiter"],"zuletzt":"Zweiter"}
+
+=== Mandant: zu Fremd
+0
+{"0":302,"1":"dashboard/","angezeigt":"Zweiter","Sitzung":["Zweiter"],"zuletzt":"Zweiter"}
+
+=== Mandant: zu Testmandant
+0
+{"0":302,"1":"dashboard/","angezeigt":"Testmandant","Sitzung":["Testmandant"],"zuletzt":"Testmandant"}
+
+=== Mandant: ohne ID
+0
+{"0":302,"1":"dashboard/","angezeigt":"Testmandant","Sitzung":["Testmandant"],"zuletzt":"Testmandant"}
+
+=== Mandant: unbekannt
+0
+{"0":302,"1":"dashboard/","angezeigt":"Testmandant","Sitzung":["Testmandant"],"zuletzt":"Testmandant"}
+
+=== Mandant: Text
+0
+{"0":302,"1":"dashboard/","angezeigt":"Testmandant","Sitzung":["Testmandant"],"zuletzt":"Testmandant"}
+
+=== Mandant: Liste
+0
+{"0":302,"1":"dashboard/","angezeigt":"Testmandant","Sitzung":["Testmandant"],"zuletzt":"Testmandant"}
+
+=== Mandant: negativ
+0
+{"0":302,"1":"dashboard/","angezeigt":"Testmandant","Sitzung":["Testmandant"],"zuletzt":"Testmandant"}
+
+=== Mandant: nicht angemeldet
+0
+""
+
+=== Mandant: Fehler beim Speichern
+0
+{"0":302,"1":"dashboard/","angezeigt":"Testmandant","Sitzung":["Testmandant"],"zuletzt":"Testmandant"}
+
+=== Mandant: Superadmin zu Zweiter
+0
+["Zweiter","Zweiter"]
+
+=== Mandant: Superadmin zu Inaktiv
+0
+["Inaktiv","Inaktiv"]
+
+=== Mandant: Superadmin zu Gelöscht
+0
+["Inaktiv","Inaktiv"]
+
+=== Mandant: Superadmin zu Testmandant
+0
+["Testmandant","Testmandant"]
+
+=== Private Key: nicht angemeldet
+0
+""
+
+=== Private Key: andere Person
+0
+"apis/"
+
+=== Private Key: Länge stimmt
+0
+true
+
+=== Private Key
+0
+[200,{"cache-control":"no-store","content-disposition":"attachment; filename=\"private_key_api[id].pem\"","content-type":"application/x-pem-file","x-content-type-options":"nosniff"},1]
+
+=== Private Key: ein zweites Mal
+0
+"apis/"
+
+=== Aktion: Admin
+200
+application/json; charset=utf-8
+{"ok":true,"message":"3 Feld(er) aktualisiert.","fields":{"[antwort]":{"type":"text","value":"POST"},"[title]":{"type":"text","value":"Neu"},"[zahl]":{"type":"integer","value":"7"}},"changed":3,"skipped":[]}
+
+=== Aktion: ohne Werte
+200
+application/json; charset=utf-8
+{"ok":true,"message":"3 Feld(er) aktualisiert.","fields":{"[antwort]":{"type":"text","value":"POST"},"[title]":{"type":"text","value":"Neu"},"[zahl]":{"type":"integer","value":"7"}},"changed":3,"skipped":[]}
+
+=== Aktion: Werte kein JSON
+200
+application/json; charset=utf-8
+{"ok":true,"message":"3 Feld(er) aktualisiert.","fields":{"[antwort]":{"type":"text","value":"POST"},"[title]":{"type":"text","value":"Neu"},"[zahl]":{"type":"integer","value":"7"}},"changed":3,"skipped":[]}
+
+=== Aktion: Werte als Liste
+200
+application/json; charset=utf-8
+{"ok":true,"message":"3 Feld(er) aktualisiert.","fields":{"[antwort]":{"type":"text","value":"POST"},"[title]":{"type":"text","value":"Neu"},"[zahl]":{"type":"integer","value":"7"}},"changed":3,"skipped":[]}
+
+=== Aktion: ohne Werte im Aufruf
+200
+application/json; charset=utf-8
+{"ok":true,"message":"3 Feld(er) aktualisiert.","fields":{"[antwort]":{"type":"text","value":"POST"},"[title]":{"type":"text","value":"Neu"},"[zahl]":{"type":"integer","value":"7"}},"changed":3,"skipped":[]}
+
+=== Aktion: GET
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: hash falsch 1
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: field falsch 1
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: field falsch 2
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: field falsch 3
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: field falsch 4
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: field falsch 5
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: container falsch 1
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: container falsch 2
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: container falsch 3
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: zone falsch 1
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: zone falsch 2
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: zone falsch 3
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: ohne Hash
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: nicht angemeldet
+401
+text/html; charset=UTF-8
+
+=== Aktion: Hash einer anderen Person
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: Hash einer anderen Person mit Recht
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: nur bearbeiten
+200
+application/json; charset=utf-8
+{"ok":true,"message":"3 Feld(er) aktualisiert.","fields":{"[antwort]":{"type":"text","value":"POST"},"[title]":{"type":"text","value":"Neu"},"[zahl]":{"type":"integer","value":"7"}},"changed":3,"skipped":[]}
+
+=== Aktion: nur anlegen
+200
+application/json; charset=utf-8
+{"ok":true,"message":"3 Feld(er) aktualisiert.","fields":{"[antwort]":{"type":"text","value":"POST"},"[title]":{"type":"text","value":"Neu"},"[zahl]":{"type":"integer","value":"7"}},"changed":3,"skipped":[]}
+
+=== Aktion: nur lesen
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: anderer Container
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: IDs als Zahl
+200
+application/json; charset=utf-8
+{"ok":true,"message":"3 Feld(er) aktualisiert.","fields":{"[antwort]":{"type":"text","value":"POST"},"[title]":{"type":"text","value":"Neu"},"[zahl]":{"type":"integer","value":"7"}},"changed":3,"skipped":[]}
+
+=== Aktion: per GET
+200
+application/json; charset=utf-8
+{"ok":true,"message":"1 Feld(er) aktualisiert.","fields":{"[antwort]":{"type":"text","value":"Alt"}},"changed":1,"skipped":[]}
+
+=== Aktion: der Dienst bekommt anfrage.2.title
+200
+application/json; charset=utf-8
+{"ok":true,"message":"1 Feld(er) aktualisiert.","fields":{"[antwort]":{"type":"text","value":"Alt"}},"changed":1,"skipped":[]}
+
+=== Aktion: der Dienst bekommt anfrage.2.zahl
+200
+application/json; charset=utf-8
+{"ok":true,"message":"1 Feld(er) aktualisiert.","fields":{"[antwort]":{"type":"text","value":"3"}},"changed":1,"skipped":[]}
+
+=== Aktion: der Dienst bekommt anfrage.2.notiz
+200
+application/json; charset=utf-8
+{"ok":true,"message":"Keine Felder geändert.","fields":[],"changed":0,"skipped":[]}
+
+=== Aktion: der Dienst bekommt anfrage.3
+200
+application/json; charset=utf-8
+{"ok":true,"message":"1 Feld(er) aktualisiert.","fields":{"[antwort]":{"type":"text","value":"ja"}},"changed":1,"skipped":[]}
+
+=== Aktion: unpassender Wert
+200
+application/json; charset=utf-8
+{"ok":true,"message":"Keine Felder geändert. Übersprungen (ungültiger Wert): Zahl","fields":[],"changed":0,"skipped":["Zahl"]}
+
+=== Aktion: Antwort kein JSON
+200
+application/json; charset=utf-8
+{"ok":false,"message":"Die Antwort konnte nicht verarbeitet werden.","fields":[],"changed":0,"skipped":[]}
+
+=== Aktion: Dienst meldet Fehler
+200
+application/json; charset=utf-8
+{"ok":false,"message":"Die Anfrage ist fehlgeschlagen. (HTTP 500)","fields":[],"changed":0,"skipped":[]}
+
+=== Aktion: Fehler des Dienstes im Protokoll
+0
+1
+
+=== Aktion: ohne Adresse
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: nicht eingerichtet
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: Feld nicht bearbeitbar
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: Container im Papierkorb
+403
+application/json; charset=utf-8
+{"ok":false,"message":"Keine Berechtigung oder Sitzung abgelaufen. Bitte laden Sie die Seite neu."}
+
+=== Aktion: letzte Aktion gemerkt
+0
+1
+
+=== Update: nichts zu tun, nicht angemeldet
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/update/" method="post" accept-charset="utf-8">
+                <label><strong>Datenbank-Update</strong></label>
+                <div>Die Datenbank ist auf dem aktuellen Stand.</div>
+                <div class="center">
+                    <a class="btn btn-blue" href="http://test/admin/">Einloggen</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Update: nichts zu tun, Superadmin
+200
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/update/" method="post" accept-charset="utf-8">
+                <label><strong>Datenbank-Update</strong></label>
+                <div>Die Datenbank ist auf dem aktuellen Stand.</div>
+                <div class="center">
+                    <a class="btn btn-blue" href="http://test/admin/dashboard/">Zum Dashboard</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Update: andere Seiten führen dorthin
+0
+["update/","update/","update/"]
+
+=== Update: nicht angemeldet
+200
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/update/" method="post" accept-charset="utf-8">
+                <label><strong>Datenbank-Update</strong></label>
+                <div>Für die installierte Version ist ein Datenbank-Update erforderlich (Stand der Datenbank: 900, benötigt: 903). Bis dahin ist die Website im Wartungsmodus.</div>
+                <div>
+                    Ausstehende Änderungen:
+                    <ul class="password-criteria">
+                        <li>901 – Erste &lt;b&gt;Tabelle&lt;/b&gt;</li>
+                        <li>902 – Zweite, ohne Nummer im Titel</li>
+                        <li>903 – 903_test_c.sql</li>
+                    </ul>
+                </div>
+                <div>Das Update kann nur ein Superadmin ausführen. Bitte melden Sie sich als Superadmin an.</div>
+                <div class="center">
+                    <a class="btn btn-blue" href="http://test/admin/">Einloggen</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Update: Admin
+200
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/update/" method="post" accept-charset="utf-8">
+                <label><strong>Datenbank-Update</strong></label>
+                <div>Für die installierte Version ist ein Datenbank-Update erforderlich (Stand der Datenbank: 900, benötigt: 903). Bis dahin ist die Website im Wartungsmodus.</div>
+                <div>
+                    Ausstehende Änderungen:
+                    <ul class="password-criteria">
+                        <li>901 – Erste &lt;b&gt;Tabelle&lt;/b&gt;</li>
+                        <li>902 – Zweite, ohne Nummer im Titel</li>
+                        <li>903 – 903_test_c.sql</li>
+                    </ul>
+                </div>
+                <div>Das Update kann nur ein Superadmin ausführen. Bitte wenden Sie sich an ihn.</div>
+            </form>
+            <!-- Abmelden, z. B. um sich als Superadmin anzumelden (das Dashboard ist im Wartungsmodus nicht erreichbar) -->
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <div class="center">
+                    <input type="hidden" name="action" value="logout">
+                    <input type="hidden" name="hash" value="[hash]">
+                    <button type="submit" class="btn btn-grey">Ausloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Update: Superadmin
+200
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/update/" method="post" accept-charset="utf-8">
+                <label><strong>Datenbank-Update</strong></label>
+                <div>Für die installierte Version ist ein Datenbank-Update erforderlich (Stand der Datenbank: 900, benötigt: 903). Bis dahin ist die Website im Wartungsmodus.</div>
+                <div>
+                    Ausstehende Änderungen:
+                    <ul class="password-criteria">
+                        <li>901 – Erste &lt;b&gt;Tabelle&lt;/b&gt;</li>
+                        <li>902 – Zweite, ohne Nummer im Titel</li>
+                        <li>903 – 903_test_c.sql</li>
+                    </ul>
+                </div>
+                <div><strong>Bitte sichern Sie vorher die Datenbank. Änderungen an der Tabellenstruktur lassen sich nicht automatisch rückgängig machen.</strong></div>
+                <div class="center">
+                    <input type="hidden" name="action" value="run">
+                    <input type="hidden" name="hash" value="[hash]">
+                    <button type="submit" class="btn btn-blue">Update ausführen</button>
+                </div>
+            </form>
+            <!-- Abmelden, z. B. um sich als Superadmin anzumelden (das Dashboard ist im Wartungsmodus nicht erreichbar) -->
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <div class="center">
+                    <input type="hidden" name="action" value="logout">
+                    <input type="hidden" name="hash" value="[hash]">
+                    <button type="submit" class="btn btn-grey">Ausloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Update starten, ohne Hash
+0
+["update/",[900,0]]
+
+=== Update: Meldung, ohne Hash
+200
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/update/" method="post" accept-charset="utf-8">
+                <label><strong>Datenbank-Update</strong></label>
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Das Formular ist abgelaufen oder Sie haben keine Berechtigung. Bitte versuchen Sie es erneut.</span></li>
+                </ul>
+                <div>Für die installierte Version ist ein Datenbank-Update erforderlich (Stand der Datenbank: 900, benötigt: 903). Bis dahin ist die Website im Wartungsmodus.</div>
+                <div>
+                    Ausstehende Änderungen:
+                    <ul class="password-criteria">
+                        <li>901 – Erste &lt;b&gt;Tabelle&lt;/b&gt;</li>
+                        <li>902 – Zweite, ohne Nummer im Titel</li>
+                        <li>903 – 903_test_c.sql</li>
+                    </ul>
+                </div>
+                <div><strong>Bitte sichern Sie vorher die Datenbank. Änderungen an der Tabellenstruktur lassen sich nicht automatisch rückgängig machen.</strong></div>
+                <div class="center">
+                    <input type="hidden" name="action" value="run">
+                    <input type="hidden" name="hash" value="[hash]">
+                    <button type="submit" class="btn btn-blue">Update ausführen</button>
+                </div>
+            </form>
+            <!-- Abmelden, z. B. um sich als Superadmin anzumelden (das Dashboard ist im Wartungsmodus nicht erreichbar) -->
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <div class="center">
+                    <input type="hidden" name="action" value="logout">
+                    <input type="hidden" name="hash" value="[hash]">
+                    <button type="submit" class="btn btn-grey">Ausloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Update starten, nicht angemeldet
+0
+["update/",[900,0]]
+
+=== Update: Meldung, nicht angemeldet
+200
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/update/" method="post" accept-charset="utf-8">
+                <label><strong>Datenbank-Update</strong></label>
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Das Formular ist abgelaufen oder Sie haben keine Berechtigung. Bitte versuchen Sie es erneut.</span></li>
+                </ul>
+                <div>Für die installierte Version ist ein Datenbank-Update erforderlich (Stand der Datenbank: 900, benötigt: 903). Bis dahin ist die Website im Wartungsmodus.</div>
+                <div>
+                    Ausstehende Änderungen:
+                    <ul class="password-criteria">
+                        <li>901 – Erste &lt;b&gt;Tabelle&lt;/b&gt;</li>
+                        <li>902 – Zweite, ohne Nummer im Titel</li>
+                        <li>903 – 903_test_c.sql</li>
+                    </ul>
+                </div>
+                <div>Das Update kann nur ein Superadmin ausführen. Bitte melden Sie sich als Superadmin an.</div>
+                <div class="center">
+                    <a class="btn btn-blue" href="http://test/admin/">Einloggen</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Update starten, Admin
+0
+["update/",[900,0]]
+
+=== Update: Meldung, Admin
+200
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/update/" method="post" accept-charset="utf-8">
+                <label><strong>Datenbank-Update</strong></label>
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Das Formular ist abgelaufen oder Sie haben keine Berechtigung. Bitte versuchen Sie es erneut.</span></li>
+                </ul>
+                <div>Für die installierte Version ist ein Datenbank-Update erforderlich (Stand der Datenbank: 900, benötigt: 903). Bis dahin ist die Website im Wartungsmodus.</div>
+                <div>
+                    Ausstehende Änderungen:
+                    <ul class="password-criteria">
+                        <li>901 – Erste &lt;b&gt;Tabelle&lt;/b&gt;</li>
+                        <li>902 – Zweite, ohne Nummer im Titel</li>
+                        <li>903 – 903_test_c.sql</li>
+                    </ul>
+                </div>
+                <div>Das Update kann nur ein Superadmin ausführen. Bitte wenden Sie sich an ihn.</div>
+            </form>
+            <!-- Abmelden, z. B. um sich als Superadmin anzumelden (das Dashboard ist im Wartungsmodus nicht erreichbar) -->
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <div class="center">
+                    <input type="hidden" name="action" value="logout">
+                    <input type="hidden" name="hash" value="[hash]">
+                    <button type="submit" class="btn btn-grey">Ausloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Update starten, Hash als Liste
+0
+["update/",[900,0]]
+
+=== Update: Meldung, Hash als Liste
+200
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/update/" method="post" accept-charset="utf-8">
+                <label><strong>Datenbank-Update</strong></label>
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Das Formular ist abgelaufen oder Sie haben keine Berechtigung. Bitte versuchen Sie es erneut.</span></li>
+                </ul>
+                <div>Für die installierte Version ist ein Datenbank-Update erforderlich (Stand der Datenbank: 900, benötigt: 903). Bis dahin ist die Website im Wartungsmodus.</div>
+                <div>
+                    Ausstehende Änderungen:
+                    <ul class="password-criteria">
+                        <li>901 – Erste &lt;b&gt;Tabelle&lt;/b&gt;</li>
+                        <li>902 – Zweite, ohne Nummer im Titel</li>
+                        <li>903 – 903_test_c.sql</li>
+                    </ul>
+                </div>
+                <div><strong>Bitte sichern Sie vorher die Datenbank. Änderungen an der Tabellenstruktur lassen sich nicht automatisch rückgängig machen.</strong></div>
+                <div class="center">
+                    <input type="hidden" name="action" value="run">
+                    <input type="hidden" name="hash" value="[hash]">
+                    <button type="submit" class="btn btn-blue">Update ausführen</button>
+                </div>
+            </form>
+            <!-- Abmelden, z. B. um sich als Superadmin anzumelden (das Dashboard ist im Wartungsmodus nicht erreichbar) -->
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <div class="center">
+                    <input type="hidden" name="action" value="logout">
+                    <input type="hidden" name="hash" value="[hash]">
+                    <button type="submit" class="btn btn-grey">Ausloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Update: Superadmin inzwischen inaktiv
+0
+"logout"
+
+=== Update: Superadmin nach der Befristung wieder aktiv
+0
+"run"
+
+=== Update: Zugang des Superadmins abgelaufen
+0
+"logout"
+
+=== Update: läuft schon
+200
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/update/" method="post" accept-charset="utf-8">
+                <label><strong>Datenbank-Update</strong></label>
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Es läuft bereits ein Update. Bitte warten Sie einen Moment und laden Sie die Seite neu.</span></li>
+                </ul>
+                <div>Für die installierte Version ist ein Datenbank-Update erforderlich (Stand der Datenbank: 900, benötigt: 903). Bis dahin ist die Website im Wartungsmodus.</div>
+                <div>
+                    Ausstehende Änderungen:
+                    <ul class="password-criteria">
+                        <li>901 – Erste &lt;b&gt;Tabelle&lt;/b&gt;</li>
+                        <li>902 – Zweite, ohne Nummer im Titel</li>
+                        <li>903 – 903_test_c.sql</li>
+                    </ul>
+                </div>
+                <div><strong>Bitte sichern Sie vorher die Datenbank. Änderungen an der Tabellenstruktur lassen sich nicht automatisch rückgängig machen.</strong></div>
+                <div class="center">
+                    <input type="hidden" name="action" value="run">
+                    <input type="hidden" name="hash" value="[hash]">
+                    <button type="submit" class="btn btn-blue">Update ausführen</button>
+                </div>
+            </form>
+            <!-- Abmelden, z. B. um sich als Superadmin anzumelden (das Dashboard ist im Wartungsmodus nicht erreichbar) -->
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <div class="center">
+                    <input type="hidden" name="action" value="logout">
+                    <input type="hidden" name="hash" value="[hash]">
+                    <button type="submit" class="btn btn-grey">Ausloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Update: zweite Migration scheitert
+0
+[901,1]
+
+=== Update: Meldung nach dem Fehler
+200
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/update/" method="post" accept-charset="utf-8">
+                <label><strong>Datenbank-Update</strong></label>
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Änderung 902 ist fehlgeschlagen. Details stehen im PHP-Fehlerprotokoll. Bereits eingespielte Änderungen bleiben erhalten; nach Behebung der Ursache kann das Update erneut gestartet werden.</span></li>
+                </ul>
+                <div>Für die installierte Version ist ein Datenbank-Update erforderlich (Stand der Datenbank: 901, benötigt: 903). Bis dahin ist die Website im Wartungsmodus.</div>
+                <div>
+                    Ausstehende Änderungen:
+                    <ul class="password-criteria">
+                        <li>902 – Zweite, ohne Nummer im Titel</li>
+                        <li>903 – 903_test_c.sql</li>
+                    </ul>
+                </div>
+                <div><strong>Bitte sichern Sie vorher die Datenbank. Änderungen an der Tabellenstruktur lassen sich nicht automatisch rückgängig machen.</strong></div>
+                <div class="center">
+                    <input type="hidden" name="action" value="run">
+                    <input type="hidden" name="hash" value="[hash]">
+                    <button type="submit" class="btn btn-blue">Update ausführen</button>
+                </div>
+            </form>
+            <!-- Abmelden, z. B. um sich als Superadmin anzumelden (das Dashboard ist im Wartungsmodus nicht erreichbar) -->
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <div class="center">
+                    <input type="hidden" name="action" value="logout">
+                    <input type="hidden" name="hash" value="[hash]">
+                    <button type="submit" class="btn btn-grey">Ausloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Update: läuft durch
+0
+["update/",[903,1],[2,3]]
+
+=== Update: Meldung nach dem Erfolg
+200
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/update/" method="post" accept-charset="utf-8">
+                <label><strong>Datenbank-Update</strong></label>
+                <ul class="success">
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg><span>Das Update wurde ausgeführt. Eingespielte Änderungen: 2</span></li>
+                </ul>
+                <div>Die Datenbank ist auf dem aktuellen Stand.</div>
+                <div class="center">
+                    <a class="btn btn-blue" href="http://test/admin/dashboard/">Zum Dashboard</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Update: Meldung nur einmal
+200
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/update/" method="post" accept-charset="utf-8">
+                <label><strong>Datenbank-Update</strong></label>
+                <div>Die Datenbank ist auf dem aktuellen Stand.</div>
+                <div class="center">
+                    <a class="btn btn-blue" href="http://test/admin/dashboard/">Zum Dashboard</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+

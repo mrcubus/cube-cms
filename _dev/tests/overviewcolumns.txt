@@ -1,0 +1,818 @@
+=== Verfügbar: Beiträge
+{
+    "id": {
+        "name": "[table.id&]",
+        "label": "[sortBy.id&]",
+        "secondary": true
+    },
+    "title": {
+        "name": "[table.title&]",
+        "label": "[sortBy.title&]",
+        "class": "main-cell",
+        "link": true,
+        "sortable": true,
+        "required": true
+    },
+    "workflow": {
+        "name": "[table.status&]",
+        "label": "[sortBy.workflow&]",
+        "sortable": true
+    },
+    "online": {
+        "name": "[table.online&]",
+        "label": "[sortBy.online&]",
+        "sortable": true,
+        "type": "date"
+    },
+    "offline": {
+        "name": "[table.offline&]",
+        "label": "[sortBy.offline&]",
+        "sortable": true,
+        "type": "date"
+    },
+    "changed": {
+        "name": "[table.changed&]",
+        "label": "[sortBy.changed&]",
+        "type": "date"
+    },
+    "changedBy": {
+        "name": "[table.changedBy&]",
+        "label": "[sortBy.changedBy&]"
+    },
+    "created": {
+        "name": "[table.created&]",
+        "label": "[sortBy.created&]",
+        "type": "date"
+    },
+    "createdBy": {
+        "name": "[table.createdBy&]",
+        "label": "[sortBy.createdBy&]"
+    },
+    "f_124": {
+        "name": "ohnelabel",
+        "label": "ohnelabel",
+        "fieldname": "ohnelabel",
+        "sortable": true,
+        "field": {
+            "id": 124,
+            "fieldname": "ohnelabel",
+            "type": "text",
+            "decimalsView": null,
+            "mode": null,
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        }
+    },
+    "f_107": {
+        "name": "Anteil",
+        "label": "Anteil",
+        "fieldname": "anteil",
+        "sortable": true,
+        "field": {
+            "id": 107,
+            "fieldname": "anteil",
+            "type": "integer",
+            "decimalsView": null,
+            "mode": "percent",
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        },
+        "type": "percent",
+        "decimals": 0
+    },
+    "f_109": {
+        "name": "Anteil0",
+        "label": "Anteil0",
+        "fieldname": "anteil0",
+        "sortable": true,
+        "field": {
+            "id": 109,
+            "fieldname": "anteil0",
+            "type": "float",
+            "decimalsView": 0,
+            "mode": "percent",
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        },
+        "type": "percent",
+        "decimals": 0
+    },
+    "f_108": {
+        "name": "Anteil2",
+        "label": "Anteil2",
+        "fieldname": "anteil2",
+        "sortable": true,
+        "field": {
+            "id": 108,
+            "fieldname": "anteil2",
+            "type": "float",
+            "decimalsView": 3,
+            "mode": "percent",
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        },
+        "type": "percent",
+        "decimals": 1
+    },
+    "f_111": {
+        "name": "Bild",
+        "label": "Bild",
+        "fieldname": "bild",
+        "sortable": false,
+        "field": {
+            "id": 111,
+            "fieldname": "bild",
+            "type": "thumbnail",
+            "decimalsView": null,
+            "mode": null,
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        },
+        "type": "image"
+    },
+    "f_112": {
+        "name": "Datei",
+        "label": "Datei",
+        "fieldname": "datei",
+        "sortable": false,
+        "field": {
+            "id": 112,
+            "fieldname": "datei",
+            "type": "upload",
+            "decimalsView": null,
+            "mode": null,
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        }
+    },
+    "f_113": {
+        "name": "Editor",
+        "label": "Editor",
+        "fieldname": "editor",
+        "sortable": true,
+        "field": {
+            "id": 113,
+            "fieldname": "editor",
+            "type": "text",
+            "decimalsView": null,
+            "mode": null,
+            "prefix": null,
+            "rte": 1,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        }
+    },
+    "f_110": {
+        "name": "Farbe",
+        "label": "Farbe",
+        "fieldname": "farbe",
+        "sortable": false,
+        "field": {
+            "id": 110,
+            "fieldname": "farbe",
+            "type": "select",
+            "decimalsView": null,
+            "mode": "checkbox",
+            "prefix": null,
+            "rte": null,
+            "selectItems": "rot=Rot & <b>\r\nblau = Blau\r\ngelb\r\n1=Eins=1",
+            "suffix": null,
+            "time": null
+        }
+    },
+    "f_106": {
+        "name": "Genau",
+        "label": "Genau",
+        "fieldname": "genau",
+        "sortable": true,
+        "field": {
+            "id": 106,
+            "fieldname": "genau",
+            "type": "float",
+            "decimalsView": 4,
+            "mode": null,
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        }
+    },
+    "f_101": {
+        "name": "Haken",
+        "label": "Haken",
+        "fieldname": "haken",
+        "sortable": true,
+        "field": {
+            "id": 101,
+            "fieldname": "haken",
+            "type": "checkbox",
+            "decimalsView": null,
+            "mode": null,
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        },
+        "type": "boolean"
+    },
+    "f_104": {
+        "name": "Menge",
+        "label": "Menge",
+        "fieldname": "menge",
+        "sortable": true,
+        "field": {
+            "id": 104,
+            "fieldname": "menge",
+            "type": "integer",
+            "decimalsView": null,
+            "mode": null,
+            "prefix": "ca.",
+            "rte": null,
+            "selectItems": null,
+            "suffix": "Stück",
+            "time": null
+        }
+    },
+    "f_122": {
+        "name": "Online",
+        "label": "Online",
+        "fieldname": "online",
+        "sortable": false,
+        "field": {
+            "id": 122,
+            "fieldname": "online",
+            "type": "text",
+            "decimalsView": null,
+            "mode": null,
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        }
+    },
+    "f_105": {
+        "name": "Preis",
+        "label": "Preis",
+        "fieldname": "preis",
+        "sortable": true,
+        "field": {
+            "id": 105,
+            "fieldname": "preis",
+            "type": "float",
+            "decimalsView": null,
+            "mode": null,
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": "€",
+            "time": null
+        }
+    },
+    "f_102": {
+        "name": "Tag",
+        "label": "Tag",
+        "fieldname": "tag",
+        "sortable": true,
+        "field": {
+            "id": 102,
+            "fieldname": "tag",
+            "type": "date",
+            "decimalsView": null,
+            "mode": null,
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        }
+    },
+    "f_100": {
+        "name": "Zeile & <b>",
+        "label": "Zeile & <b>",
+        "fieldname": "text",
+        "sortable": true,
+        "field": {
+            "id": 100,
+            "fieldname": "text",
+            "type": "text",
+            "decimalsView": null,
+            "mode": null,
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        }
+    },
+    "f_103": {
+        "name": "Zeitpunkt",
+        "label": "Zeitpunkt",
+        "fieldname": "zeitpunkt",
+        "sortable": true,
+        "field": {
+            "id": 103,
+            "fieldname": "zeitpunkt",
+            "type": "date",
+            "decimalsView": null,
+            "mode": null,
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": 1
+        }
+    }
+}
+
+=== Verfügbar: Medien
+{
+    "id": {
+        "name": "[table.id&]",
+        "label": "[sortBy.id&]",
+        "secondary": true
+    },
+    "title": {
+        "name": "[table.title&]",
+        "label": "[sortBy.title&]",
+        "class": "main-cell",
+        "link": true,
+        "sortable": true,
+        "required": true
+    },
+    "workflow": {
+        "name": "[table.status&]",
+        "label": "[sortBy.workflow&]",
+        "sortable": true
+    },
+    "filesize": {
+        "name": "[table.filesize&]",
+        "label": "[sortBy.filesize&]",
+        "sortable": true,
+        "type": "filesize"
+    },
+    "width": {
+        "name": "[table.width&]",
+        "label": "[sortBy.width&]",
+        "sortable": true,
+        "type": "dimensions"
+    },
+    "height": {
+        "name": "[table.height&]",
+        "label": "[sortBy.height&]",
+        "sortable": true,
+        "type": "dimensions"
+    },
+    "online": {
+        "name": "[table.online&]",
+        "label": "[sortBy.online&]",
+        "sortable": true,
+        "type": "date"
+    },
+    "offline": {
+        "name": "[table.offline&]",
+        "label": "[sortBy.offline&]",
+        "sortable": true,
+        "type": "date"
+    },
+    "changed": {
+        "name": "[table.changed&]",
+        "label": "[sortBy.changed&]",
+        "type": "date"
+    },
+    "changedBy": {
+        "name": "[table.changedBy&]",
+        "label": "[sortBy.changedBy&]"
+    },
+    "created": {
+        "name": "[table.created&]",
+        "label": "[sortBy.created&]",
+        "type": "date"
+    },
+    "createdBy": {
+        "name": "[table.createdBy&]",
+        "label": "[sortBy.createdBy&]"
+    },
+    "f_131": {
+        "name": "Autor",
+        "label": "Autor",
+        "fieldname": "autor",
+        "sortable": true,
+        "field": {
+            "id": 131,
+            "fieldname": "autor",
+            "type": "text",
+            "decimalsView": null,
+            "mode": null,
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        }
+    },
+    "f_130": {
+        "name": "Preview",
+        "label": "Preview",
+        "fieldname": "preview",
+        "sortable": false,
+        "field": {
+            "id": 130,
+            "fieldname": "preview",
+            "type": "thumbnail",
+            "decimalsView": null,
+            "mode": null,
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        },
+        "type": "image"
+    },
+    "f_132": {
+        "name": "Preview2",
+        "label": "Preview2",
+        "fieldname": "preview2",
+        "sortable": false,
+        "field": {
+            "id": 132,
+            "fieldname": "preview2",
+            "type": "thumbnail",
+            "decimalsView": null,
+            "mode": null,
+            "prefix": null,
+            "rte": null,
+            "selectItems": null,
+            "suffix": null,
+            "time": null
+        },
+        "type": "image"
+    }
+}
+
+=== Verfügbar: Container ohne Struktur
+{
+    "id": {
+        "name": "[table.id&]",
+        "label": "[sortBy.id&]",
+        "secondary": true
+    },
+    "title": {
+        "name": "[table.title&]",
+        "label": "[sortBy.title&]",
+        "class": "main-cell",
+        "link": true,
+        "sortable": true,
+        "required": true
+    },
+    "workflow": {
+        "name": "[table.status&]",
+        "label": "[sortBy.workflow&]",
+        "sortable": true
+    },
+    "online": {
+        "name": "[table.online&]",
+        "label": "[sortBy.online&]",
+        "sortable": true,
+        "type": "date"
+    },
+    "offline": {
+        "name": "[table.offline&]",
+        "label": "[sortBy.offline&]",
+        "sortable": true,
+        "type": "date"
+    },
+    "changed": {
+        "name": "[table.changed&]",
+        "label": "[sortBy.changed&]",
+        "type": "date"
+    },
+    "changedBy": {
+        "name": "[table.changedBy&]",
+        "label": "[sortBy.changedBy&]"
+    },
+    "created": {
+        "name": "[table.created&]",
+        "label": "[sortBy.created&]",
+        "type": "date"
+    },
+    "createdBy": {
+        "name": "[table.createdBy&]",
+        "label": "[sortBy.createdBy&]"
+    }
+}
+
+=== Auswahl: Beiträge
+id title workflow changed changedBy created createdBy
+Herkunft: default, Standard des Containers: nein
+
+=== Auswahl: Medien
+id title workflow filesize width height changed changedBy created createdBy
+Herkunft: default, Standard des Containers: nein
+
+=== Auswahl: Dialog
+id title workflow
+Herkunft: default, Standard des Containers: nein
+
+=== Auswahl: Container
+title f_104 changed
+Herkunft: container, Standard des Containers: ja
+
+=== Auswahl: Benutzer vor Container
+f_105 title id
+Herkunft: user, Standard des Containers: ja
+
+=== Auswahl: ohne Titel, mit ID
+workflow id title f_100
+Herkunft: user, Standard des Containers: nein
+
+=== Auswahl: ohne Titel und ID
+title workflow f_100
+Herkunft: user, Standard des Containers: nein
+
+=== Auswahl: doppelt, unbekannt, gesperrt, kein Text
+title id
+Herkunft: user, Standard des Containers: nein
+
+=== Auswahl: früher mit Feldnamen gespeichert
+title f_104
+Herkunft: user, Standard des Containers: nein
+
+=== Auswahl: nichts mehr davon da
+title online
+Herkunft: container, Standard des Containers: ja
+
+=== Auswahl: kein gültiges JSON
+id title workflow changed changedBy created createdBy
+Herkunft: default, Standard des Containers: nein
+
+=== Auswahl: leer
+id title workflow changed changedBy created createdBy
+Herkunft: default, Standard des Containers: nein
+
+=== Auswahl: anderer Benutzer
+title online
+Herkunft: container, Standard des Containers: ja
+
+=== Auswahl: Dialog trotz Auswahl
+id title workflow
+Herkunft: default, Standard des Containers: nein
+
+=== Auswahl: Tabelle content_container fehlt
+id title workflow changed changedBy created createdBy
+Herkunft: default, Standard des Containers: nein
+Protokoll: PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_content_container' doesn't exist
+
+=== Auswahl: Tabelle overview_columns fehlt
+id title workflow changed changedBy created createdBy
+Herkunft: default, Standard des Containers: nein
+Protokoll: PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_overview_columns' doesn't exist
+
+=== Werte: text, text
+"Text" => "Text"
+" " => null
+null => null
+"<p>Erster</p><p>Zweiter<br>Dritter</p><ul><li>A</li><li>B</li></ul>" => "<p>Erster</p><p>Zweiter<br>Dritter</p><ul><li>A</li><li>B</li></ul>"
+"A &amp; B &lt;b&gt;\n\n  C&nbsp;D" => "A &amp; B &lt;b&gt; C&nbsp;D"
+"Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü " => "Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü…"
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" => "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+"Kaputt ? hier" => "Kaputt ? hier"
+"0" => "0"
+"<h2>Titel</h2>Text" => "<h2>Titel</h2>Text"
+"<img src=\"x\">" => "<img src=\"x\">"
+
+=== Werte: editor, text
+"Text" => "Text"
+" " => null
+null => null
+"<p>Erster</p><p>Zweiter<br>Dritter</p><ul><li>A</li><li>B</li></ul>" => "Erster Zweiter Dritter A B"
+"A &amp; B &lt;b&gt;\n\n  C&nbsp;D" => "A & B <b> C D"
+"Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü " => "Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü Wort äöü…"
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" => "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+"Kaputt ? hier" => "Kaputt ? hier"
+"0" => "0"
+"<h2>Titel</h2>Text" => "Titel Text"
+"<img src=\"x\">" => null
+
+=== Werte: haken, checkbox
+"1" => "1"
+"0" => null
+null => null
+"ja" => null
+
+=== Werte: tag, date
+"2026-03-01 08:30:15" => "01.03.2026"
+"unsinn" => "unsinn"
+"" => null
+
+=== Werte: zeitpunkt, date
+"2026-03-01 08:30:15" => "01.03.2026, 08:30"
+"2026-03-01" => "01.03.2026, 00:00"
+
+=== Werte: menge, integer
+"1234567" => "ca. 1.234.567 Stück"
+"0" => "ca. 0 Stück"
+"-5" => "ca. -5 Stück"
+"viele" => "viele"
+
+=== Werte: preis, float
+"1234.5" => "1.234,50 €"
+"1.999" => "2,00 €"
+"0" => "0,00 €"
+"-0.001" => "0,00 €"
+"x" => "x"
+
+=== Werte: genau, float
+"1.23456" => "1,2346"
+"2" => "2,0000"
+
+=== Werte: anteil, integer
+"45" => "45"
+"x" => "x"
+
+=== Werte: anteil2, float
+"45.678" => "45.678"
+
+=== Werte: anteil0, float
+"45.678" => "45.678"
+
+=== Werte: farbe, select
+"[\"rot\",\"blau\"]" => "Rot & <b>, Blau"
+"[\"gelb\",\"weg\"]" => "gelb, weg"
+"[\"1\"]" => "Eins=1"
+"[1]" => "Eins=1"
+"[null]" => null
+"[]" => null
+"rot" => "Rot & <b>"
+"\"\"" => "\"\""
+
+=== Werte: bild, thumbnail
+"1/bild.jpg" => "1/bild.jpg"
+"" => null
+
+=== Werte: datei, upload
+"1/ordner/Datei äöü.pdf" => "Datei äöü.pdf"
+"ohne.pdf" => "ohne.pdf"
+
+=== Werte: ohnelabel, text
+"Text" => "Text"
+
+=== Werte: Meldungen
+
+
+=== Werte: Zeile ohne Inhalte, Spalten ohne Feld
+{
+    "710": {
+        "id": 710,
+        "title": "Eintrag 10",
+        "f_101": null,
+        "f_104": null
+    },
+    "799": {
+        "id": 799,
+        "f_101": null,
+        "f_104": null
+    }
+}
+
+=== Werte: keine Einträge
+[]
+
+=== Werte: keine Felder
+{
+    "700": {
+        "id": 700,
+        "title": "Eintrag 0"
+    }
+}
+
+=== Werte: anderer Mandant
+{
+    "701": {
+        "id": 701,
+        "title": "Eintrag 1",
+        "f_104": null
+    }
+}
+
+=== Werte: Tabelle content fehlt
+{
+    "700": {
+        "id": 700,
+        "title": "Eintrag 0"
+    }
+}
+Protokoll: PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_content' doesn't exist
+
+=== Speichern: Benutzer, vorher leer
+gespeichert
+Container: null, Benutzer: ["1 container [\"f_104\",\"id\",\"title\"]"]
+
+=== Speichern: Benutzer, vorher gefüllt
+gespeichert
+Container: "[\"title\",\"online\"]", Benutzer: ["1 container [\"f_104\",\"id\",\"title\"]"]
+
+=== Speichern: Benutzer, nichts gewählt, vorher leer
+nicht gespeichert
+Container: null, Benutzer: []
+
+=== Speichern: Benutzer, nichts gewählt, vorher gefüllt
+nicht gespeichert
+Container: "[\"title\",\"online\"]", Benutzer: ["1 container [\"title\",\"id\"]"]
+
+=== Speichern: Benutzer, kein Array, vorher leer
+nicht gespeichert
+Container: null, Benutzer: []
+
+=== Speichern: Benutzer, kein Array, vorher gefüllt
+nicht gespeichert
+Container: "[\"title\",\"online\"]", Benutzer: ["1 container [\"title\",\"id\"]"]
+
+=== Speichern: zurücksetzen, vorher leer
+gespeichert
+Container: null, Benutzer: []
+
+=== Speichern: zurücksetzen, vorher gefüllt
+gespeichert
+Container: "[\"title\",\"online\"]", Benutzer: []
+
+=== Speichern: als Standard, vorher leer
+gespeichert
+Container: "[\"title\",\"f_100\"]", Benutzer: []
+
+=== Speichern: als Standard, vorher gefüllt
+gespeichert
+Container: "[\"title\",\"f_100\"]", Benutzer: []
+
+=== Speichern: als Standard, nichts gewählt, vorher leer
+nicht gespeichert
+Container: null, Benutzer: []
+
+=== Speichern: als Standard, nichts gewählt, vorher gefüllt
+nicht gespeichert
+Container: "[\"title\",\"online\"]", Benutzer: ["1 container [\"title\",\"id\"]"]
+
+=== Speichern: Standard entfernen, vorher leer
+gespeichert
+Container: null, Benutzer: []
+
+=== Speichern: Standard entfernen, vorher gefüllt
+gespeichert
+Container: null, Benutzer: ["1 container [\"title\",\"id\"]"]
+
+=== Speichern: unbekannt, vorher leer
+nicht gespeichert
+Container: null, Benutzer: []
+
+=== Speichern: unbekannt, vorher gefüllt
+nicht gespeichert
+Container: "[\"title\",\"online\"]", Benutzer: ["1 container [\"title\",\"id\"]"]
+
+=== Speichern: zurücksetzen lässt andere stehen
+Container: "[\"title\",\"online\"]", Benutzer: ["2 container [\"title\"]","1 group [\"name\"]"]
+
+=== Speichern: Container eines anderen Mandanten
+Container: null, Benutzer: []
+
+=== Speichern: Fehler beim Standard
+nicht gespeichert
+Container: null, Benutzer: ["1 container [\"title\",\"id\"]"]
+Protokoll: PDO error: SQLSTATE[45000]: <<Unknown error>>: 1644 gesperrt
+
+=== Feld gelöscht: enthalten
+Container: "[\"title\",\"id\"]", Benutzer: ["1 container [\"title\"]"]
+
+=== Feld gelöscht: nicht enthalten
+Container: "[\"title\"]", Benutzer: ["1 container [\"title\",\"f_1040\"]"]
+
+=== Feld gelöscht: nichts gespeichert
+Container: null, Benutzer: []
+
+=== Feld gelöscht: kein gültiges JSON
+Container: "kaputt", Benutzer: ["1 container 5"]
+
+=== Feld gelöscht: Tabelle overview_columns fehlt
+Protokoll: PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_overview_columns' doesn't exist
+

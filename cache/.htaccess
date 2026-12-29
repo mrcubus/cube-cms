@@ -1,0 +1,13 @@
+# Cache-Dateien werden ausschließlich von PHP gelesen (siehe admin/frontend/function.cbCache.php).
+# Jeder direkte Aufruf über den Webserver wird abgelehnt – für alle Dateien und Unterordner
+# (auch die Ordnerauflistung).
+#
+# Gilt für Apache 2.4 mit AllowOverride AuthConfig (oder All).
+# IIS: siehe web.config in diesem Ordner.
+# nginx liest keine .htaccess. Dort im server-Block ergänzen (Pfad anpassen):
+#
+#   location ^~ /cache/ {
+#       deny all;
+#   }
+
+Require all denied

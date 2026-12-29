@@ -1,0 +1,38 @@
+# Lokale Error Log Datei
+# php_flag display_errors Off
+
+# Enable error logging
+# php_flag log_errors On
+
+# Specify the log file path
+#php_value error_log "./log/__errorlog.txt"
+# Nur bei PHP als Apache-Modul: Mit PHP-FPM/CGI führt php_value sonst zu "500 Internal Server Error"
+<IfModule php_module>
+    php_value error_log __errorlog.txt
+</IfModule>
+<IfModule mod_php7.c>
+    php_value error_log __errorlog.txt
+</IfModule>
+
+# PHP-Fehlerprotokolle nicht ausliefern (gilt für alle Unterordner)
+<FilesMatch "^__errorlog\.txt$">
+    Require all denied
+</FilesMatch>
+
+# Schlüssel, Zertifikate und Composer-Dateien niemals ausliefern (gilt für alle Unterordner)
+<FilesMatch "\.(pem|key|crt|p12|pfx)$|^composer\.(json|lock)$">
+    Require all denied
+</FilesMatch>
+
+# Git-Verzeichnis und Git-Dateien (.git/, .gitignore, …) nie ausliefern
+RedirectMatch 404 /\.git
+
+# Datenbank-Dumps im Hauptordner nie ausliefern (auch gepackt, z. B. .sql.gz). Nur dieser Ordner:
+# .sql-Dateien, die Redakteure nach media/ hochladen, bleiben abrufbar.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^[^/]+\.sql(\.[^/]+)?$ - [F,NC]
+</IfModule>
+
+# Composer-Abhängigkeiten nie direkt aufrufbar
+RedirectMatch 403 /vendor/

@@ -1,0 +1,380 @@
+=== Benutzer: Seite
+0
+{"Rechte":{"clientId":1,"groupId":2,"roleId":1,"previewKey":100,"type":"user","ugcId":3,"userId":3,"content":{"searchGlobal":1,"view":["1","3"],"edit":["1"],"delete":null,"deleteOwn":null,"new":null,"searchLocal":null},"media":{"searchGlobal":null,"view":null,"edit":null,"delete":null,"deleteOwn":null,"new":null,"searchLocal":null},"template":{"searchGlobal":null,"view":null,"edit":null,"delete":null,"deleteOwn":null,"new":null,"searchLocal":null},"rule":{"searchGlobal":null,"view":null,"edit":null,"delete":null,"deleteOwn":null,"new":null,"searchLocal":null},"group":{"searchGlobal":null,"view":null,"edit":null,"delete":null,"deleteOwn":null,"new":null,"searchLocal":null},"admin":{"content":{"view":null,"new":null,"edit":null,"delete":null},"media":{"view":null,"new":null,"edit":null,"delete":null},"template":{"view":null,"new":null,"edit":null,"delete":null},"rule":{"view":1,"new":1,"edit":null,"delete":null},"group":{"view":null,"new":null,"edit":null,"delete":null},"role":{"view":null,"new":null,"edit":null,"delete":null},"workflow":{"view":null,"new":null,"edit":null,"delete":null},"approval":{"view":null,"new":null,"edit":null,"delete":null}},"clients":{"1":"Testmandant"},"twoFactorSetup":false},"Sprache":{"structure":["firstname","lastname"],"divider":" "},"Titel":"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","Zeitformat":"H:i","Session":{"email":"eva@example.test","name":"Eva Eva","dateFormat":"d.m.Y","timeFormat":"24h"}}
+
+=== Benutzer: Cookies werden verlängert
+0
+["login; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"]
+
+=== Benutzer: AJAX
+0
+"gleich"
+
+=== Admin: Seite
+0
+{"Rechte":{"clientId":1,"groupId":1,"roleId":null,"previewKey":100,"type":"admin","ugcId":2,"userId":2,"content":{"searchGlobal":null,"view":null,"edit":null,"delete":null,"deleteOwn":null,"new":null,"searchLocal":null},"media":{"searchGlobal":null,"view":null,"edit":null,"delete":null,"deleteOwn":null,"new":null,"searchLocal":null},"template":{"searchGlobal":null,"view":null,"edit":null,"delete":null,"deleteOwn":null,"new":null,"searchLocal":null},"rule":{"searchGlobal":null,"view":null,"edit":null,"delete":null,"deleteOwn":null,"new":null,"searchLocal":null},"group":{"searchGlobal":null,"view":null,"edit":null,"delete":null,"deleteOwn":null,"new":null,"searchLocal":null},"admin":{"content":{"view":null,"new":null,"edit":null,"delete":null},"media":{"view":null,"new":null,"edit":null,"delete":null},"template":{"view":null,"new":null,"edit":null,"delete":null},"rule":{"view":null,"new":null,"edit":null,"delete":null},"group":{"view":null,"new":null,"edit":null,"delete":null},"role":{"view":null,"new":null,"edit":null,"delete":null},"workflow":{"view":null,"new":null,"edit":null,"delete":null},"approval":{"view":null,"new":null,"edit":null,"delete":null}},"clients":{"1":"Testmandant"},"twoFactorSetup":false},"Sprache":{"structure":["firstname","lastname"],"divider":" "},"Titel":"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","Zeitformat":"H:i","Session":{"email":"admin@example.test","name":"Admin Test","dateFormat":"d.m.Y","timeFormat":"24h"}}
+
+=== Admin: Cookies werden verlängert
+0
+["login; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"]
+
+=== Admin: AJAX
+0
+"gleich"
+
+=== Superadmin: Seite
+0
+{"Rechte":{"clients":{"1":"Testmandant"},"ugcId":1,"userId":1,"clientId":1,"type":"superadmin","previewKey":100,"twoFactorSetup":false},"Sprache":{"structure":["firstname","lastname"],"divider":" "},"Titel":"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","Zeitformat":"H:i","Session":{"email":"super@example.test","name":"Super Test","dateFormat":"d.m.Y","timeFormat":"24h"}}
+
+=== Superadmin: Cookies werden verlängert
+0
+["login; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"]
+
+=== Superadmin: AJAX
+0
+"gleich"
+
+=== Meldungen
+0
+[]
+
+=== Konto: englisch
+0
+{"Sprache":{"structure":["firstname","lastname"],"divider":" "},"Titel":"Unable to log in. Please contact your administrator.","Zeitformat":"H:i","Session":{"email":"eva@example.test","name":"Eva Eva","dateFormat":"d.m.Y","timeFormat":"24h"}}
+
+=== Konto: Sprache deaktiviert
+0
+{"Sprache":{"structure":["firstname","lastname"],"divider":" "},"Titel":"Unable to log in. Please contact your administrator.","Zeitformat":"H:i","Session":{"email":"eva@example.test","name":"Eva Eva","dateFormat":"d.m.Y","timeFormat":"24h"}}
+
+=== Konto: Sprache ohne Datei
+0
+{"Sprache":{"structure":["firstname","lastname"],"divider":" "},"Titel":"Unable to log in. Please contact your administrator.","Zeitformat":"H:i","Session":{"email":"eva@example.test","name":"Eva Eva","dateFormat":"d.m.Y","timeFormat":"24h"}}
+
+=== Konto: Sprache fehlt
+0
+{"Sprache":{"structure":["firstname","lastname"],"divider":" "},"Titel":"Unable to log in. Please contact your administrator.","Zeitformat":"H:i","Session":{"email":"eva@example.test","name":"Eva Eva","dateFormat":"d.m.Y","timeFormat":"24h"}}
+
+=== Konto: ohne Datumsformat
+0
+{"Sprache":{"structure":["firstname","lastname"],"divider":" "},"Titel":"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","Zeitformat":"H:i","Session":{"email":"eva@example.test","name":"Eva Eva","dateFormat":"Y-m-d","timeFormat":"24h"}}
+
+=== Konto: Zeitformat 12h
+0
+{"Sprache":{"structure":["firstname","lastname"],"divider":" "},"Titel":"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","Zeitformat":"h:i a","Session":{"email":"eva@example.test","name":"Eva Eva","dateFormat":"d.m.Y","timeFormat":"12h"}}
+
+=== Konto: Zeitformat unbekannt
+0
+{"Sprache":{"structure":["firstname","lastname"],"divider":" "},"Titel":"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","Zeitformat":"H:i","Session":{"email":"eva@example.test","name":"Eva Eva","dateFormat":"d.m.Y","timeFormat":"24h"}}
+
+=== Konto: ohne Vorname
+0
+{"Sprache":{"structure":["firstname","lastname"],"divider":" "},"Titel":"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","Zeitformat":"H:i","Session":{"email":"eva@example.test","name":"Eva","dateFormat":"d.m.Y","timeFormat":"24h"}}
+
+=== Konto: Vorname leer
+0
+{"Sprache":{"structure":["firstname","lastname"],"divider":" "},"Titel":"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","Zeitformat":"H:i","Session":{"email":"eva@example.test","name":"Eva","dateFormat":"d.m.Y","timeFormat":"24h"}}
+
+=== Konto: Zeichen im Namen
+0
+{"Sprache":{"structure":["firstname","lastname"],"divider":" "},"Titel":"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","Zeitformat":"H:i","Session":{"email":"eva@example.test","name":"&lt;b&gt;&quot;A&quot;&lt;/b&gt; Ä &amp; Ö","dateFormat":"d.m.Y","timeFormat":"24h"}}
+
+=== Zeitformat 12h gleich nach dem Anmelden
+0
+{"Zeitformat":"h:i a","Session":{"email":"eva@example.test","name":"Eva Eva","dateFormat":"d.m.Y","timeFormat":"12h"}}
+
+=== Meldungen bei den Angaben
+0
+[]
+
+=== Benutzer inaktiv
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Gruppe inaktiv
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Mandant inaktiv
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Superadmin inaktiv
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Superadmin, Mandant inaktiv
+0
+["darf weiter","superadmin",2,{"2":"Eigener","1":"Testmandant"}]
+
+=== Benutzer abgelaufen
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Gruppe abgelaufen
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Mandant abgelaufen
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Superadmin abgelaufen
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Superadmin, Mandant abgelaufen
+0
+["darf weiter","superadmin",2,{"2":"Eigener","1":"Testmandant"}]
+
+=== Benutzer befristet
+0
+["darf weiter","user",2,{"2":"Eigener"}]
+
+=== Gruppe befristet
+0
+["darf weiter","user",2,{"2":"Eigener"}]
+
+=== Mandant befristet
+0
+["darf weiter","user",2,{"2":"Eigener"}]
+
+=== Superadmin befristet
+0
+["darf weiter","superadmin",2,{"2":"Eigener","1":"Testmandant"}]
+
+=== Superadmin, Mandant befristet
+0
+["darf weiter","superadmin",2,{"2":"Eigener","1":"Testmandant"}]
+
+=== Benutzer inaktiv und abgelaufen
+0
+["darf weiter","user",2,{"2":"Eigener"}]
+
+=== Gruppe inaktiv und abgelaufen
+0
+["darf weiter","user",2,{"2":"Eigener"}]
+
+=== Mandant inaktiv und abgelaufen
+0
+["darf weiter","user",2,{"2":"Eigener"}]
+
+=== Superadmin inaktiv und abgelaufen
+0
+["darf weiter","superadmin",2,{"2":"Eigener","1":"Testmandant"}]
+
+=== Superadmin, Mandant inaktiv und abgelaufen
+0
+["darf weiter","superadmin",2,{"2":"Eigener","1":"Testmandant"}]
+
+=== Benutzer inaktiv und befristet
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Gruppe inaktiv und befristet
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Mandant inaktiv und befristet
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Superadmin inaktiv und befristet
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Superadmin, Mandant inaktiv und befristet
+0
+["darf weiter","superadmin",2,{"2":"Eigener","1":"Testmandant"}]
+
+=== Benutzer im Papierkorb
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Gruppe im Papierkorb
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Mandant im Papierkorb
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Superadmin im Papierkorb
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Superadmin, Mandant im Papierkorb
+0
+["darf weiter","superadmin",null,{"1":"Testmandant"}]
+
+=== E-Mail-Adresse nicht bestätigt
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Gruppe aus einem anderen Mandanten
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Ohne Gruppe
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Rolle im Papierkorb
+0
+["darf weiter","user",2,{"2":"Eigener"}]
+
+=== Woanders angemeldet
+0
+[302,"admin/","","Session eingetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Andere Adresse eingetragen
+0
+[302,"admin/","","Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],302]
+
+=== Superadmin ohne Mandant
+0
+["darf weiter","superadmin",null,{"2":"Eigener","1":"Testmandant"}]
+
+=== Meldungen beim Verlust des Zugangs
+0
+[]
+
+=== Dashboard als Superadmin, ohne Mandant
+0
+[200,"—selector",[]]
+
+=== Dashboard als Superadmin, gelöschter Mandant
+0
+[200,"—selector",[]]
+
+=== Unterwegs: anderer Browser
+0
+[[302,"admin/",""],"Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],[]]
+
+=== Unterwegs: ohne Angabe des Browsers
+0
+[[302,"admin/",""],"Session ausgetragen",["login; [ablauf]; [sofort]; path=/; HttpOnly","session; [ablauf]; [dauer]; path=/; HttpOnly; SameSite=Lax"],[]]
+
+=== Unterwegs: andere Adresse
+0
+[[302,"admin/",""],"Session ausgetragen",[]]
+
+=== Unterwegs: andere Adresse, AJAX
+0
+[[401,"",""],"Session ausgetragen"]
+
+=== Immer ohne Angabe des Browsers
+0
+[["Titel"],[]]
+
+=== Merken: Seite
+0
+[302,"admin/","danach","admin/content/?container=1&page=2"]
+
+=== Merken: Formular
+0
+[302,"admin/","danach","admin/content/?id=5&action=edit"]
+
+=== Merken: AJAX
+0
+[401,"","danach","admin/dashboard/"]
+
+=== Merken: fremde Adresse
+0
+[302,"admin/","danach","admin/dashboard/"]
+
+=== Merken: vollständige Adresse
+0
+[302,"admin/","danach","admin/dashboard/"]
+
+=== Merken: nach dem Rauswurf
+0
+[302,"admin/","danach","admin/content/?container=1"]
+
+=== Meldungen beim Merken
+0
+[]
+
+=== freiwillig: eva
+0
+[{"Einrichtung fehlt":false},{"Einrichtung fehlt":false},200,"mit Suche"]
+
+=== freiwillig: admin
+0
+[{"Einrichtung fehlt":false},{"Einrichtung fehlt":false},200,"mit Suche"]
+
+=== freiwillig: super
+0
+[{"Einrichtung fehlt":false},{"Einrichtung fehlt":false},200,"mit Suche"]
+
+=== Pflicht für Admins: eva
+0
+[{"Einrichtung fehlt":false},{"Einrichtung fehlt":false},200,"mit Suche"]
+
+=== Pflicht für Admins: admin
+0
+[[302,"admin/profile/",""],[401,"",""],200,"ohne Suche"]
+
+=== Pflicht für Admins: super
+0
+[[302,"admin/profile/",""],[401,"",""],200,"ohne Suche"]
+
+=== Pflicht für alle: eva
+0
+[[302,"admin/profile/",""],[401,"",""],200,"ohne Suche"]
+
+=== Pflicht für alle: admin
+0
+[[302,"admin/profile/",""],[401,"",""],200,"ohne Suche"]
+
+=== Pflicht für alle: super
+0
+[[302,"admin/profile/",""],[401,"",""],200,"ohne Suche"]
+
+=== Pflicht: Formular abschicken
+0
+[302,"admin/profile/",""]
+
+=== Pflicht: eingerichtet, gemerkt ist der letzte normale Aufruf
+0
+{"Session":{"email":"eva@example.test","name":"Eva Eva","dateFormat":"d.m.Y","timeFormat":"24h","redirectTo":"/admin/probe.php?id=3"}}
+
+=== Fehler bei user_totp
+0
+[[503,"","An error occurred. Please try again later."],[503,"","An error occurred. Please try again later."],["PDO error SQLSTATE[42S02]"]]
+
+=== Fehler bei user_recovery
+0
+[[503,"","An error occurred. Please try again later."],[503,"","An error occurred. Please try again later."],["PDO error SQLSTATE[42S02]"]]
+
+=== Fehler bei system
+0
+[[302,"admin/update/",""],[302,"admin/update/",""],[]]
+
+=== Fehler bei languages
+0
+[[503,"","An error occurred. Please try again later."],[503,"","An error occurred. Please try again later."],["PDO error SQLSTATE[42S02]"]]
+
+=== Fehler bei role
+0
+[[503,"","An error occurred. Please try again later."],[503,"","An error occurred. Please try again later."],["PDO error SQLSTATE[42S02]"]]
+
+=== Fehler bei client
+0
+[[503,"","An error occurred. Please try again later."],[503,"","An error occurred. Please try again later."],["PDO error SQLSTATE[42S02]"]]
+
+=== Fehler bei group
+0
+[[503,"","An error occurred. Please try again later."],[503,"","An error occurred. Please try again later."],["PDO error SQLSTATE[42S02]"]]
+
+=== Fehler bei user
+0
+[[503,"","An error occurred. Please try again later."],[503,"","An error occurred. Please try again later."],["PDO error SQLSTATE[42S02]"]]
+
+=== Danach noch angemeldet
+0
+{"Zeitformat":"H:i"}
+
+=== Ordner der Installation vorhanden
+0
+[200,"","The installation folder is still present and urgently needs to be deleted!"]
+

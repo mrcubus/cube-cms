@@ -1,0 +1,1104 @@
+=== Adresse: Ohne Angaben
+404
+Content-type: text/html; charset=UTF-8
+
+Client ID missing or invalid
+
+=== Adresse: Mandant fehlt
+404
+Content-type: text/html; charset=UTF-8
+
+Client ID missing or invalid
+
+=== Adresse: Mandant 0
+404
+Content-type: text/html; charset=UTF-8
+
+Client ID missing or invalid
+
+=== Adresse: Mandant negativ
+404
+Content-type: text/html; charset=UTF-8
+
+Client ID missing or invalid
+
+=== Adresse: Mandant als Text
+404
+Content-type: text/html; charset=UTF-8
+
+Client ID missing or invalid
+
+=== Adresse: Mandant mit Nachkommastelle
+404
+Content-type: text/html; charset=UTF-8
+
+Client ID missing or invalid
+
+=== Adresse: Mandant als Liste
+404
+Content-type: text/html; charset=UTF-8
+
+Client ID missing or invalid
+
+=== Adresse: Mandant unbekannt
+404
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Adresse: Weder ID noch Adresse noch Template
+404
+Content-type: text/html; charset=UTF-8
+
+ID, URL or template missing
+
+=== Adresse: ID leer
+404
+Content-type: text/html; charset=UTF-8
+
+ID, URL or template missing
+
+=== Adresse: ID 0
+404
+Content-type: text/html; charset=UTF-8
+
+Invalid ID
+
+=== Adresse: ID negativ
+404
+Content-type: text/html; charset=UTF-8
+
+Invalid ID
+
+=== Adresse: ID als Text
+404
+Content-type: text/html; charset=UTF-8
+
+Invalid ID
+
+=== Adresse: ID als Liste
+404
+Content-type: text/html; charset=UTF-8
+
+Invalid ID
+
+=== Adresse: ID unbekannt
+404
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Adresse: url als Liste
+404
+Content-type: text/html; charset=UTF-8
+
+ID, URL or template missing
+
+=== Adresse: Template als Liste
+404
+Content-type: text/html; charset=UTF-8
+
+ID, URL or template missing
+
+=== Adresse: Template als Liste, mit ID
+200
+Content-type: text/html; charset=UTF-8
+
+zugewiesen: Zugewiesen
+
+=== Adresse: url leer
+404
+Content-type: text/html; charset=UTF-8
+
+ID, URL or template missing
+
+=== Adresse: url leer, mit ID
+200
+Content-type: text/html; charset=UTF-8
+
+zugewiesen: Zugewiesen
+
+=== Adresse: url 0
+404
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Adresse: url leer, mit Template
+200
+Content-type: text/html; charset=UTF-8
+
+frei: 
+
+=== Adresse: Template 0
+200
+Content-type: text/html; charset=UTF-8
+
+null: Zugewiesen
+
+=== Adresse: Template leer
+404
+Content-type: text/html; charset=UTF-8
+
+ID, URL or template missing
+
+=== Adresse: Template leer, mit ID
+200
+Content-type: text/html; charset=UTF-8
+
+zugewiesen: Zugewiesen
+
+=== Beitrag: über die ID
+200
+Content-type: text/html; charset=UTF-8
+
+zugewiesen: Zugewiesen
+
+=== Beitrag: über die Adresse
+200
+Content-type: text/html; charset=UTF-8
+
+zugewiesen: Zugewiesen
+
+=== Beitrag: Adresse in Großbuchstaben
+200
+Content-type: text/html; charset=UTF-8
+
+zugewiesen: Zugewiesen
+
+=== Beitrag: ID und passende Adresse
+200
+Content-type: text/html; charset=UTF-8
+
+zugewiesen: Zugewiesen
+
+=== Beitrag: ID und Adresse eines anderen
+404
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Beitrag: unbekannte Adresse
+404
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Beitrag: Entwurf
+404
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Beitrag: geplant
+404
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Beitrag: abgelaufen
+404
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Beitrag: ohne Datum
+404
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Beitrag: gelöscht
+404
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Beitrag: privat
+404
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Beitrag: fremder Mandant
+404
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Beitrag: Entwurf über die Adresse
+404
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Beitrag: läuft noch
+200
+Content-type: text/html; charset=UTF-8
+
+zugewiesen: Läuft noch
+
+=== Beitrag: ohne Adresse
+200
+Content-type: text/html; charset=UTF-8
+
+zugewiesen: Ohne Adresse
+
+=== Beitrag: gleiche Adresse beim anderen Mandanten
+200
+Content-type: text/html; charset=UTF-8
+
+fremd: Gleiche Adresse
+
+=== Template: keines
+404
+Content-type: text/html; charset=UTF-8
+
+Template missing
+
+=== Template: Standard des Containers
+200
+Content-type: text/html; charset=UTF-8
+
+standard: Standard
+
+=== Template: zugewiesenes vor Standard
+200
+Content-type: text/html; charset=UTF-8
+
+zugewiesen: Beides
+
+=== Template: Datei fehlt
+404
+Content-type: text/html; charset=UTF-8
+
+Template missing
+
+=== Template: Datei fehlt, Standard vorhanden
+200
+Content-type: text/html; charset=UTF-8
+
+standard: Datei fehlt, mit Standard
+
+=== Template: im Papierkorb
+404
+Content-type: text/html; charset=UTF-8
+
+Template missing
+
+=== Template: im Papierkorb, Standard vorhanden
+200
+Content-type: text/html; charset=UTF-8
+
+standard: Template im Papierkorb, mit Standard
+
+=== Template: Standard im Papierkorb
+404
+Content-type: text/html; charset=UTF-8
+
+Template missing
+
+=== Template: Abfrage statt Code zugewiesen
+404
+Content-type: text/html; charset=UTF-8
+
+Template missing
+
+=== Template: zugewiesen, aber nicht freigegeben
+200
+Content-type: text/html; charset=UTF-8
+
+gesperrt: Gesperrtes zugewiesen
+
+=== Template: aus der Adresse
+200
+Content-type: text/html; charset=UTF-8
+
+frei: Zugewiesen
+
+=== Template: aus der Adresse, nicht freigegeben
+404
+Content-type: text/html; charset=UTF-8
+
+Template forbidden
+
+=== Template: aus der Adresse, nicht freigegeben, aber zugewiesen
+200
+Content-type: text/html; charset=UTF-8
+
+gesperrt: Gesperrtes zugewiesen
+
+=== Template: aus der Adresse, nicht freigegeben, aber Standard
+200
+Content-type: text/html; charset=UTF-8
+
+standard: Standard
+
+=== Template: aus der Adresse, Freigabe ungültig
+404
+Content-type: text/html; charset=UTF-8
+
+Template forbidden
+
+=== Template: aus der Adresse, ohne Freigabe
+404
+Content-type: text/html; charset=UTF-8
+
+Template forbidden
+
+=== Template: aus der Adresse, im Papierkorb
+404
+Content-type: text/html; charset=UTF-8
+
+Template doesn't exist
+
+=== Template: aus der Adresse, Datei fehlt
+404
+Content-type: text/html; charset=UTF-8
+
+Template doesn't exist
+
+=== Template: aus der Adresse, Abfrage
+404
+Content-type: text/html; charset=UTF-8
+
+Template doesn't exist
+
+=== Template: aus der Adresse, Abfrage mit Datei
+404
+Content-type: text/html; charset=UTF-8
+
+Template doesn't exist
+
+=== Template: aus der Adresse, fremder Mandant
+404
+Content-type: text/html; charset=UTF-8
+
+Template doesn't exist
+
+=== Template: aus der Adresse, unbekannt
+404
+Content-type: text/html; charset=UTF-8
+
+Template doesn't exist
+
+=== Template: aus der Adresse, Pfad
+404
+Content-type: text/html; charset=UTF-8
+
+Template doesn't exist
+
+=== Template: aus der Adresse, Beitrag ohne Template
+200
+Content-type: text/html; charset=UTF-8
+
+frei: Ohne Template
+
+=== Template: aus der Adresse, Beitrag unbekannt
+404
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Template: aus der Adresse, Beitrag über url
+200
+Content-type: text/html; charset=UTF-8
+
+frei: Ohne Template
+
+=== Template: ohne Beitrag
+200
+Content-type: text/html; charset=UTF-8
+
+frei: 
+
+=== Template: ohne Beitrag, nicht freigegeben
+200
+Content-type: text/html; charset=UTF-8
+
+gesperrt: 
+
+=== Template: ohne Beitrag, unbekannt
+404
+Content-type: text/html; charset=UTF-8
+
+Template doesn't exist
+
+=== Antwort: Fehler im Code
+500
+Content-type: text/html; charset=UTF-8
+
+vorher
+
+=== Antwort: Fehler im Code, mit Cache
+500
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+vorher
+
+=== Antwort: exit mit eigenem Status
+410
+X-Eigener: ja
+Content-type: text/html; charset=UTF-8
+
+vorher
+
+=== Antwort: Weiterleitung
+301
+Location: /neu
+Content-type: text/html; charset=UTF-8
+
+
+
+=== Antwort: Ausnahme im Code, mit Cache
+500
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{1}
+--- zweiter Aufruf
+500
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{2}
+
+=== Antwort mit Cache: XML und eigene Kopfzeilen
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-Type: application/xml; charset=utf-8
+X-Eigener: eins
+X-Eigener: zwei
+
+<a>{1}</a>
+--- zweiter Aufruf
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-Type: application/xml; charset=utf-8
+X-Eigener: eins
+X-Eigener: zwei
+
+<a>{1}</a>
+
+=== Antwort mit Cache: eigener Status
+410
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{1}
+--- zweiter Aufruf
+410
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{2}
+
+=== Antwort mit Cache: Weiterleitung
+301
+Location: /ziel
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{1}
+--- zweiter Aufruf
+301
+Location: /ziel
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{2}
+
+=== Antwort mit Cache: Cookie
+200
+Set-Cookie: farbe=rot
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{1}
+--- zweiter Aufruf
+200
+Set-Cookie: farbe=rot
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{2}
+
+=== Antwort mit Cache: eigene Angabe für den Browser
+200
+Expires: in 10 min
+Cache-Control: no-cache
+Content-type: text/html; charset=UTF-8
+
+{1}
+--- zweiter Aufruf
+200
+Expires: in 10 min
+Cache-Control: no-cache
+Content-type: text/html; charset=UTF-8
+
+{1}
+
+=== Antwort mit Cache: XML aus einem Teil
+200
+Content-Type: application/xml; charset=utf-8
+X-Eigener: eins
+X-Eigener: zwei
+
+{1}<a>{2}</a>
+--- zweiter Aufruf
+200
+Content-Type: application/xml; charset=utf-8
+X-Eigener: eins
+X-Eigener: zwei
+
+{3}<a>{2}</a>
+
+=== Antwort mit Cache: Status aus einem Teil
+410
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{1}{2}
+--- zweiter Aufruf
+410
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{3}{4}
+
+=== Cache und tempvar: über gecachte Teile hinweg
+200
+Content-type: text/html; charset=UTF-8
+
+{1}{2}{3} liest {"liste":["a","b"]}{4} liest {"liste":["c"]} am Ende {"liste":["c",1,2]}
+--- zweiter Aufruf
+200
+Content-type: text/html; charset=UTF-8
+
+{5}{2}{3} liest {"liste":["a","b"]}{4} liest {"liste":["c"]} am Ende {"liste":["c",1,2]}
+
+=== Cache und tempvar: in einem Teil, der nie gecacht wird
+200
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{1}{2} liest {"x":"vorher"}
+--- zweiter Aufruf
+200
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{1}{3} liest {"x":"vorher"}
+
+=== Cache und tempvar: mit einem Objekt
+200
+Content-type: text/html; charset=UTF-8
+
+{1}{2}1{3}1{4}ArrayObject
+--- zweiter Aufruf
+200
+Content-type: text/html; charset=UTF-8
+
+{5}{6}1{7}1{8}ArrayObject
+
+=== Cache und tempvar: aus einem Teil im Teil
+200
+Content-type: text/html; charset=UTF-8
+
+{1}{2}{3} am Ende {"liste":["a","b"]}
+--- zweiter Aufruf
+200
+Content-type: text/html; charset=UTF-8
+
+{4}{2}{3} am Ende {"liste":["a","b"]}
+
+=== Variablen: Seiten-Template
+200
+Content-type: text/html; charset=UTF-8
+
+cachetime cbOutput cbPage cbParam cbRenderError cbRequest cbState cbWebsite clientId contentArray listval pdo postId postId_TEMP templateArray tempvar
+
+=== Variablen: Seiten-Template ohne Beitrag
+200
+Content-type: text/html; charset=UTF-8
+
+cachetime cbOutput cbPage cbParam cbRenderError cbRequest cbState cbWebsite clientId contentArray listval pdo postId postId_TEMP templateArray tempvar
+
+=== Variablen: eingebettetes Template
+200
+Content-type: text/html; charset=UTF-8
+
+array cachetime cbRenderError pdo postId_TEMP query template tempvar
+
+=== Variablen: Liste
+200
+Content-type: text/html; charset=UTF-8
+
+__cb __cbAlt array hits ids listval postId_TEMP template tempvar total__cb __cbAlt array hits ids listval postId_TEMP template tempvar total__cb __cbAlt array hits ids listval postId_TEMP template tempvar total__cb __cbAlt array hits ids listval postId_TEMP template tempvar total
+
+=== Variablen: Werte
+200
+Content-type: text/html; charset=UTF-8
+
+[{"clientId":1,"postId":1,"skip":"5","template":"werte","url":null},1,1,1,true,45,1,1,false]
+
+=== Variablen: Werte über url
+200
+Content-type: text/html; charset=UTF-8
+
+[{"clientId":1,"postId":null,"skip":null,"template":"werte","url":"seite-1"},1,1,null,true,45,1,1,false]
+
+=== Variablen: Werte ohne Beitrag
+200
+Content-type: text/html; charset=UTF-8
+
+[{"clientId":1,"postId":null,"skip":null,"template":"werte","url":null},null,1,null,true,45,null,null,false]
+
+=== Variablen: global in eigener Funktion
+200
+Content-type: text/html; charset=UTF-8
+
+a b 1
+
+=== Variablen: tempvar und lokale Variablen
+200
+Content-type: text/html; charset=UTF-8
+
+vorher|geändert Zugewiesen unsichtbar
+
+=== Variablen: Template wechselt den Beitrag
+200
+Content-type: text/html; charset=UTF-8
+
+Standard|frei: Standard|{"title":"Standard"}
+
+=== Vorschau: Entwurf
+200
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+zugewiesen: Entwurf
+
+=== Vorschau: Entwurf mit Adresse
+200
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+zugewiesen: Entwurf
+
+=== Vorschau: gelöscht
+404
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Vorschau: veröffentlicht
+200
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+zugewiesen: Zugewiesen
+
+=== Vorschau: ohne Anmeldung
+404
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Vorschau: Hash eines anderen Beitrags
+404
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Vorschau: Hash eines anderen Mandanten
+404
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Vorschau: Entwurf beim anderen Mandanten
+200
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+fremd: Fremder Entwurf
+
+=== Vorschau: Hash für Mandant 1 beim anderen Mandanten
+404
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Vorschau: Hash leer
+404
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Vorschau: Hash als Liste
+404
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Content-type: text/html; charset=UTF-8
+
+Post doesn't exist
+
+=== Vorschau: Werte
+200
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+[{"clientId":1,"postId":1,"skip":null,"template":"werte","url":null},1,1,1,true,45,1,1,true]
+
+=== Vorschau: nie aus dem Cache
+200
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{1}Entwurf mit Cache
+--- zweiter Aufruf
+200
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{2}Entwurf mit Cache
+
+=== Cache: zugewiesenes Template
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}Cache
+--- zweiter Aufruf
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}Cache
+
+=== Cache: Standard-Template
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}Cache über Standard
+--- zweiter Aufruf
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}Cache über Standard
+
+=== Cache: Template aus der Adresse
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}Zugewiesen
+--- zweiter Aufruf
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}Zugewiesen
+
+=== Cache: im Ordner ausgeschaltet
+200
+Content-type: text/html; charset=UTF-8
+
+{1}Cache aus
+--- zweiter Aufruf
+200
+Content-type: text/html; charset=UTF-8
+
+{2}Cache aus
+
+=== Cache: Teil wird nie gecacht
+200
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{1}{2}
+--- zweiter Aufruf
+200
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{1}{3}
+
+=== Cache: Cachezeit 0
+200
+Content-type: text/html; charset=UTF-8
+
+{1}Zugewiesen
+--- zweiter Aufruf
+200
+Content-type: text/html; charset=UTF-8
+
+{2}Zugewiesen
+
+=== Cache: ohne Beitrag
+200
+Content-type: text/html; charset=UTF-8
+
+{1}
+--- zweiter Aufruf
+200
+Content-type: text/html; charset=UTF-8
+
+{2}
+
+=== Cache: über id und url getrennt
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}Cache
+--- zweiter Aufruf
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{2}Cache
+
+=== Cache: Reihenfolge der Angaben egal
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}Ohne Template
+--- zweiter Aufruf
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}Ohne Template
+
+=== Cache: andere Seite einer Liste
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}Cache
+--- zweiter Aufruf
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{2}Cache
+
+=== Cache: gleiche Seite, anders geschrieben
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}Cache
+--- zweiter Aufruf
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}Cache
+
+=== Cache: ungültige Seite einer Liste
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}Cache
+--- zweiter Aufruf
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{2}Cache
+
+=== Cache: unbekannte Angabe in der Adresse zählt nicht
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}eins
+--- zweiter Aufruf
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}eins
+
+=== Cache: zu lange Angabe
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{1}Cache
+--- zweiter Aufruf
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{2}Cache
+
+=== Cache: anderer Rechnername bekommt eigene Seite
+ja
+
+=== Cache: Einträge in der Datenbank
+Mandant 1, Beitrag 1, Template 20, Art 1, client=1&id=1&template=cache, Datei vorhanden
+Mandant 1, Beitrag 1, Template 25, Art 1, client=1&id=1&q=eins&template=suche, Datei vorhanden
+Mandant 1, Beitrag 1, Template 60, Art 1, client=1&id=1&template=xmlcache, Datei vorhanden
+Mandant 1, Beitrag 1, Template 60, Art 2, client=1&id=1&template=xmlteil, Datei vorhanden
+Mandant 1, Beitrag 1, Template 64, Art 1, client=1&id=1&template=eigenercache, Datei vorhanden
+Mandant 1, Beitrag 1, Template 68, Art 2, client=1&id=1&template=tempvarcache, Datei vorhanden
+Mandant 1, Beitrag 1, Template 69, Art 2, client=1&id=1&template=tempvarcache, Datei vorhanden
+Mandant 1, Beitrag 1, Template 69, Art 2, client=1&id=1&template=tempvarcache, Datei vorhanden
+Mandant 1, Beitrag 1, Template 70, Art 2, client=1&id=1&template=tempvarcache, Datei vorhanden
+Mandant 1, Beitrag 1, Template 70, Art 2, client=1&id=1&template=tempvarcache, Datei vorhanden
+Mandant 1, Beitrag 1, Template 72, Art 1, client=1&id=1&template=tempvarnie, Datei vorhanden
+Mandant 1, Beitrag 1, Template 77, Art 2, client=1&id=1&template=tempvarverschachtelt, Datei vorhanden
+Mandant 1, Beitrag 2, Template 20, Art 1, client=1&id=2&template=cache, Datei vorhanden
+Mandant 1, Beitrag 20, Template 20, Art 1, client=1&id=20, Datei vorhanden
+Mandant 1, Beitrag 20, Template 20, Art 1, client=1&id=20&skip=03, Datei vorhanden
+Mandant 1, Beitrag 20, Template 20, Art 1, client=1&id=20&skip=1, Datei vorhanden
+Mandant 1, Beitrag 20, Template 20, Art 1, client=1&id=20&skip=2, Datei vorhanden
+Mandant 1, Beitrag 20, Template 20, Art 1, client=1&id=20&skip=77, Datei vorhanden
+Mandant 1, Beitrag 20, Template 20, Art 1, client=1&id=20&skip=77, Datei vorhanden
+Mandant 1, Beitrag 20, Template 20, Art 1, client=1&id=20&url=seite-20, Datei vorhanden
+Mandant 1, Beitrag 20, Template 20, Art 1, client=1&url=seite-20, Datei vorhanden
+Mandant 1, Beitrag 21, Template 20, Art 1, client=1&id=21, Datei vorhanden
+Mandant 1, Beitrag 23, Template 22, Art 1, client=1&id=23, Datei vorhanden
+
+=== Störung: Datenbank-Update steht aus
+503
+Retry-After: 600
+Content-Type: text/html; charset=utf-8
+
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Maintenance</title></head><body style="font-family:sans-serif;text-align:center;padding:80px 20px;color:#333"><h1 style="font-weight:500">Wartungsarbeiten / Maintenance</h1><p>Diese Website wird gerade aktualisiert. Bitte versuchen Sie es in wenigen Minuten erneut.</p><p>This website is being updated. Please try again in a few minutes.</p></body></html>
+
+=== Störung: Datenbank-Update steht aus, Adresse ungültig
+404
+Content-type: text/html; charset=UTF-8
+
+Invalid ID
+
+=== Störung: Tabelle nicht lesbar, Beiträge
+503
+Retry-After: 600
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+An error occurred. Please try again later.
+
+=== Störung: Tabelle nicht lesbar, Templates
+503
+Retry-After: 600
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+An error occurred. Please try again later.
+
+=== Störung: Tabelle nicht lesbar, Inhalte
+200
+Content-type: text/html; charset=UTF-8
+
+zugewiesen: 
+
+=== Störung: Tabelle nicht lesbar, Cache
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{…}Cache
+
+=== Störung: Inhalte einer Seite mit Cache nicht lesbar
+200
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{…}
+--- danach
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{…}Cache
+
+=== Störung: eingebettetes Template einer Seite mit Cache nicht lesbar
+200
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+{…}
+--- danach
+200
+Cache-Control: public, max-age=10 min
+Expires: in 10 min
+Content-type: text/html; charset=UTF-8
+
+{…}frei: Zugewiesen
+
+=== Störung: keine Verbindung zur Datenbank
+503
+Retry-After: 600
+Cache-Control: private, no-store
+Content-type: text/html; charset=UTF-8
+
+An error occurred. Please try again later.
+
+=== Störung: nicht installiert, ohne Installer
+503
+Content-type: text/html; charset=UTF-8
+
+CUBE CMS is not installed yet.
+
+=== Störung: nicht installiert
+302
+Location: /install/
+Content-type: text/html; charset=UTF-8
+
+
+

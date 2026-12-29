@@ -1,0 +1,12 @@
+# SQL-Dateien des Installers (Schema, Startdaten, Migrationen) werden nur von PHP gelesen.
+# Jeder direkte Aufruf über den Webserver wird abgelehnt – für alle Dateien und Unterordner.
+#
+# Gilt für Apache 2.4 mit AllowOverride AuthConfig (oder All).
+# IIS: siehe web.config in diesem Ordner.
+# nginx liest keine .htaccess. Dort im server-Block ergänzen (Pfad anpassen):
+#
+#   location ^~ /install/sql/ {
+#       deny all;
+#   }
+
+Require all denied

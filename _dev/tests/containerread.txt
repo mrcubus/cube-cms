@@ -1,0 +1,165 @@
+=== alle Angaben
+cachedrop: "forced"
+checkout: 1
+defaultTemplate: 1
+defaultWorkflow: 1
+deleted: 0
+export: ["json","csv"]
+id: 10
+itemsPerPage: 50
+maxVersions: "50"
+name: "Alles <b> & \"mehr\""
+order: "asc"
+sort: "title"
+trash: "enabled"
+type: "content"
+versionControl: "optional"
+versionControlDefault: "new"
+
+=== nur Vorgaben
+cachedrop: null
+checkout: null
+defaultTemplate: null
+defaultWorkflow: null
+deleted: 0
+export: []
+id: 11
+itemsPerPage: null
+maxVersions: "10"
+name: "Container 11"
+order: "asc"
+sort: null
+trash: "disabled"
+type: "content"
+versionControl: "disabled"
+versionControlDefault: "keep"
+
+=== Medien-Ordner
+cachedrop: null
+checkout: null
+defaultTemplate: null
+defaultWorkflow: null
+deleted: 0
+export: []
+id: 12
+itemsPerPage: null
+maxVersions: "10"
+name: "Ordner"
+order: "asc"
+sort: null
+trash: "disabled"
+type: "media"
+versionControl: "disabled"
+versionControlDefault: "keep"
+
+=== gelöschtes Template und gelöschter Workflow
+cachedrop: null
+checkout: null
+defaultTemplate: null
+defaultWorkflow: null
+deleted: 0
+export: []
+id: 13
+itemsPerPage: null
+maxVersions: "10"
+name: "Gelöschte Vorgaben"
+order: "asc"
+sort: null
+trash: "disabled"
+type: "content"
+versionControl: "disabled"
+versionControlDefault: "keep"
+
+=== Template eines anderen Mandanten
+cachedrop: null
+checkout: null
+defaultTemplate: 9
+defaultWorkflow: null
+deleted: 0
+export: []
+id: 14
+itemsPerPage: null
+maxVersions: "10"
+name: "Fremdes Template"
+order: "asc"
+sort: null
+trash: "disabled"
+type: "content"
+versionControl: "disabled"
+versionControlDefault: "keep"
+
+=== im Papierkorb
+cachedrop: null
+checkout: null
+defaultTemplate: null
+defaultWorkflow: null
+deleted: 1
+export: []
+id: 15
+itemsPerPage: null
+maxVersions: "10"
+name: "Im Papierkorb"
+order: "asc"
+sort: null
+trash: "disabled"
+type: "content"
+versionControl: "disabled"
+versionControlDefault: "keep"
+
+=== anderer Mandant
+nicht gefunden
+
+=== gibt es nicht
+nicht gefunden
+
+=== ID 0
+nicht gefunden
+
+=== Rechte spielen keine Rolle
+cachedrop: null
+checkout: null
+defaultTemplate: null
+defaultWorkflow: null
+deleted: 0
+export: []
+id: 11
+itemsPerPage: null
+maxVersions: "10"
+name: "Container 11"
+order: "asc"
+sort: null
+trash: "disabled"
+type: "content"
+versionControl: "disabled"
+versionControlDefault: "keep"
+
+=== anderer Mandant liest eigenen
+cachedrop: null
+checkout: null
+defaultTemplate: null
+defaultWorkflow: null
+deleted: 0
+export: []
+id: 16
+itemsPerPage: null
+maxVersions: "10"
+name: "Anderer Mandant"
+order: "asc"
+sort: null
+trash: "disabled"
+type: "content"
+versionControl: "disabled"
+versionControlDefault: "keep"
+
+=== Tabelle content_container fehlt
+nicht gefunden
+PDO error cbContentContainerRead #01: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_content_container' doesn't exist
+
+=== Tabelle workflow fehlt
+nicht gefunden
+PDO error cbContentContainerRead #01: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_workflow' doesn't exist
+
+=== Tabelle template fehlt
+nicht gefunden
+PDO error cbContentContainerRead #01: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_template' doesn't exist
+

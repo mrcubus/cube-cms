@@ -1,0 +1,872 @@
+=== Neu mit allem
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/102 {"type":"text","fieldname":"url","content":"meine-seite","url":"Meine Seite"}
+    new-1/103 {"type":"checkbox","fieldname":"haken","content":1}
+    new-1/104 {"type":"coordinates","fieldname":"ort","content":{"lat":48.5,"lng":9.25,"zoom":null}}
+    new-1/105 {"type":"date","fieldname":"tag","content":{"date":"2026-05-01","time":null}}
+    new-1/106 {"type":"float","fieldname":"preis","content":7.5}
+    new-1/107 {"type":"integer","fieldname":"zahl","content":"7"}
+    new-1/108 {"type":"select","fieldname":"wahl","content":"[\"a\"]"}
+    new-1/109 {"type":"link","fieldname":"links","content":{"30":{"containerId":3,"title":"Berta & Co"}}}
+    new-1/110 {"type":"relation","fieldname":"bezug","content":{"30":{"containerId":3,"title":"Berta & Co"},"33":{"containerId":3,"title":"Anton"}}}
+    new-1/111 {"type":"relation","fieldname":"absatz","inherit":1,"mode":"embed","content":{"new-1":{"20":{"type":"text","fieldname":"titel","content":"Absatz"},"21":{"type":"date","fieldname":"datum","content":{"date":"2026-05-01","time":null}},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"24":{"type":"select","fieldname":"workflow","content":null}}}}
+    new-1/112 {"type":"password","fieldname":"geheim","password":{"stored":false,"new":"geheim","delete":false},"content":"geheim"}
+    new-1/113 {"type":"upload","fieldname":"datei","content":null,"error":true,"errorCode":55,"errorMsg":"[content.error.42 Datei&]","focus":null}
+    new-1/114 {"type":"index","fieldname":"verzeichnis"}
+    new-1/115 {"type":"note","fieldname":"hinweis"}
+    new-1/116 {"type":"thumbnail","fieldname":"bild"}
+error:
+    new-1/113 "[content.error.42 Datei&]"
+files: null
+Adressen und Werte im Formular: [{"new-1":"meine-seite"},{"101":{"new-1":"Titel"},"102":{"new-1":"meine-seite"},"104":{"new-1":{"lat":48.5,"lng":9.25,"zoom":null}},"105":{"new-1":{"date":"2026-05-01","time":null}},"106":{"new-1":7.5},"107":{"new-1":"7"},"20":{"new-1":"Absatz"},"21":{"new-1":{"date":"2026-05-01","time":null}},"113":{"new-1":null}}]
+
+=== Bearbeiten mit allem
+data:
+    50/101 {"type":"text","fieldname":"title","content":"Titel"}
+    50/102 {"type":"text","fieldname":"url","content":"meine-seite","url":"Meine Seite"}
+    50/103 {"type":"checkbox","fieldname":"haken","content":1}
+    50/104 {"type":"coordinates","fieldname":"ort","content":{"lat":48.5,"lng":9.25,"zoom":null}}
+    50/105 {"type":"date","fieldname":"tag","content":{"date":"2026-05-01","time":null}}
+    50/106 {"type":"float","fieldname":"preis","content":7.5}
+    50/107 {"type":"integer","fieldname":"zahl","content":"7"}
+    50/108 {"type":"select","fieldname":"wahl","content":"[\"a\"]"}
+    50/109 {"type":"link","fieldname":"links","content":{"30":{"containerId":3,"title":"Berta & Co"}}}
+    50/110 {"type":"relation","fieldname":"bezug","content":{"30":{"containerId":3,"title":"Berta & Co"},"33":{"containerId":3,"title":"Anton"}}}
+    50/111 {"type":"relation","fieldname":"absatz","inherit":1,"mode":"embed","content":{"new-1":{"20":{"type":"text","fieldname":"titel","content":"Absatz"},"21":{"type":"date","fieldname":"datum","content":{"date":"2026-05-01","time":null}},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"24":{"type":"select","fieldname":"workflow","content":null}}}}
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"geheim","delete":false},"content":"geheim"}
+    50/113 {"type":"upload","fieldname":"datei","content":null,"error":true,"errorCode":55,"errorMsg":"[content.error.42 Datei&]","focus":null}
+    50/114 {"type":"index","fieldname":"verzeichnis"}
+    50/115 {"type":"note","fieldname":"hinweis"}
+    50/116 {"type":"thumbnail","fieldname":"bild"}
+error:
+    50/113 "[content.error.42 Datei&]"
+files: null
+Adressen und Werte im Formular: [{"50":"meine-seite"},{"101":{"50":"Titel"},"102":{"50":"meine-seite"},"104":{"50":{"lat":48.5,"lng":9.25,"zoom":null}},"105":{"50":{"date":"2026-05-01","time":null}},"106":{"50":7.5},"107":{"50":"7"},"20":{"new-1":"Absatz"},"21":{"new-1":{"date":"2026-05-01","time":null}},"113":{"50":null}}]
+
+=== Neu, nichts ausgefüllt
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":null,"error":true,"errorCode":37,"errorMsg":"[content.error.7 Title&]"}
+    new-1/102 {"type":"text","fieldname":"url","content":"","url":null}
+    new-1/103 {"type":"checkbox","fieldname":"haken","content":null}
+    new-1/104 {"type":"coordinates","fieldname":"ort","content":{"lat":null,"lng":null,"zoom":null}}
+    new-1/105 {"type":"date","fieldname":"tag","content":{"date":null,"time":null}}
+    new-1/106 {"type":"float","fieldname":"preis","content":null}
+    new-1/107 {"type":"integer","fieldname":"zahl","content":null}
+    new-1/108 {"type":"select","fieldname":"wahl","content":null}
+    new-1/109 {"type":"link","fieldname":"links","content":null}
+    new-1/110 {"type":"relation","fieldname":"bezug","content":null}
+    new-1/111 {"type":"relation","fieldname":"absatz","inherit":1,"mode":"embed","content":null}
+    new-1/112 {"type":"password","fieldname":"geheim","password":{"stored":false,"new":"","delete":false},"content":null,"error":true,"errorCode":28,"errorMsg":"[content.error.15 Geheim 4&]"}
+    new-1/113 {"type":"upload","fieldname":"datei","content":null,"focus":null}
+    new-1/114 {"type":"index","fieldname":"verzeichnis"}
+    new-1/115 {"type":"note","fieldname":"hinweis"}
+    new-1/116 {"type":"thumbnail","fieldname":"bild"}
+error:
+    new-1/101 "[content.error.7 Title&]"
+    new-1/112 "[content.error.15 Geheim 4&]"
+files: null
+Adressen und Werte im Formular: [[],{"101":{"new-1":null},"102":{"new-1":""},"104":{"new-1":{"lat":null,"lng":null,"zoom":null}},"105":{"new-1":{"date":null,"time":null}},"106":{"new-1":null},"107":{"new-1":null},"113":{"new-1":null}}]
+
+=== Bearbeiten, nichts geschickt
+data:
+    50/101 {"type":"text","fieldname":"title","content":null,"error":true,"errorCode":37,"errorMsg":"[content.error.7 Title&]"}
+    50/102 {"type":"text","fieldname":"url","content":"","url":null}
+    50/103 {"type":"checkbox","fieldname":"haken","content":null}
+    50/104 {"type":"coordinates","fieldname":"ort","content":{"lat":null,"lng":null,"zoom":null}}
+    50/105 {"type":"date","fieldname":"tag","content":{"date":null,"time":null}}
+    50/106 {"type":"float","fieldname":"preis","content":null}
+    50/107 {"type":"integer","fieldname":"zahl","content":null}
+    50/108 {"type":"select","fieldname":"wahl","content":null}
+    50/109 {"type":"link","fieldname":"links","content":null}
+    50/110 {"type":"relation","fieldname":"bezug","content":null}
+    50/111 {"type":"relation","fieldname":"absatz","inherit":1,"mode":"embed","content":null}
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"","delete":true},"content":null,"error":true,"errorCode":28,"errorMsg":"[content.error.15 Geheim 4&]"}
+    50/113 {"type":"upload","fieldname":"datei","content":null,"focus":null}
+    50/114 {"type":"index","fieldname":"verzeichnis"}
+    50/115 {"type":"note","fieldname":"hinweis"}
+    50/116 {"type":"thumbnail","fieldname":"bild"}
+error:
+    50/101 "[content.error.7 Title&]"
+    50/112 "[content.error.15 Geheim 4&]"
+files: null
+Adressen und Werte im Formular: [[],{"101":{"50":null},"102":{"50":""},"104":{"50":{"lat":null,"lng":null,"zoom":null}},"105":{"50":{"date":null,"time":null}},"106":{"50":null},"107":{"50":null},"113":{"50":null}}]
+
+=== Jedes Feld falsch
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"","error":true,"errorCode":37,"errorMsg":"[content.error.7 Title&]"}
+    new-1/102 {"type":"text","fieldname":"url","content":"","url":null}
+    new-1/103 {"type":"checkbox","fieldname":"haken","content":null}
+    new-1/104 {"type":"coordinates","fieldname":"ort","content":{"lat":"abc","lng":"","zoom":null},"error":true,"errorCode":3,"errorMsg":"[content.error.30 Ort&]"}
+    new-1/105 {"type":"date","fieldname":"tag","content":{"date":"morgen","time":null},"error":true,"errorCode":8,"errorMsg":"[content.error.8 Tag&]"}
+    new-1/106 {"type":"float","fieldname":"preis","content":"abc","error":true,"errorCode":12,"errorMsg":"[content.error.14 Preis&]"}
+    new-1/107 {"type":"integer","fieldname":"zahl","content":"12","error":true,"errorCode":20,"errorMsg":"[content.error.4 Zahl 9&]"}
+    new-1/108 {"type":"select","fieldname":"wahl","content":"[null]","error":true,"errorCode":58,"errorMsg":"[content.error.5 Wahl&]"}
+    new-1/109 {"type":"link","fieldname":"links","content":[]}
+    new-1/110 {"type":"relation","fieldname":"bezug","content":[]}
+    new-1/111 {"type":"relation","fieldname":"absatz","inherit":1,"mode":"embed","content":{"new-2":{"20":{"type":"text","fieldname":"titel","content":"","error":true,"errorCode":37,"errorMsg":"[content.error.7 Titel&]"},"21":{"type":"date","fieldname":"datum","content":{"date":null,"time":null}},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"24":{"type":"select","fieldname":"workflow","content":null}}},"error":true,"errorCode":32,"errorMsg":{"new-2/20":"[content.error.7 Titel&]"}}
+    new-1/112 {"type":"password","fieldname":"geheim","password":{"stored":false,"new":"abc","delete":false},"content":"abc","error":true,"errorCode":28,"errorMsg":"[content.error.15 Geheim 4&]"}
+    new-1/113 {"type":"upload","fieldname":"datei","content":null,"focus":null}
+    new-1/114 {"type":"index","fieldname":"verzeichnis"}
+    new-1/115 {"type":"note","fieldname":"hinweis"}
+    new-1/116 {"type":"thumbnail","fieldname":"bild"}
+error:
+    new-1/101 "[content.error.7 Title&]"
+    new-1/104 "[content.error.30 Ort&]"
+    new-1/105 "[content.error.8 Tag&]"
+    new-1/106 "[content.error.14 Preis&]"
+    new-1/107 "[content.error.4 Zahl 9&]"
+    new-1/108 "[content.error.5 Wahl&]"
+    new-2/20 "[content.error.7 Titel&]"
+    new-1/112 "[content.error.15 Geheim 4&]"
+files: null
+Adressen und Werte im Formular: [[],{"101":{"new-1":""},"102":{"new-1":""},"104":{"new-1":{"lat":"abc","lng":"","zoom":null}},"105":{"new-1":{"date":"morgen","time":null}},"106":{"new-1":"abc"},"107":{"new-1":"12"},"20":{"new-2":""},"21":{"new-2":{"date":null,"time":null}},"113":{"new-1":null}}]
+
+=== Ganz leer
+data:
+    DUMMY/101 {"type":"text","fieldname":"title","content":null,"error":true,"errorCode":37,"errorMsg":"[content.error.7 Title&]"}
+    DUMMY/102 {"type":"text","fieldname":"url","content":"","url":null}
+    DUMMY/103 {"type":"checkbox","fieldname":"haken","content":null}
+    DUMMY/104 {"type":"coordinates","fieldname":"ort","content":{"lat":null,"lng":null,"zoom":null}}
+    DUMMY/105 {"type":"date","fieldname":"tag","content":{"date":null,"time":null}}
+    DUMMY/106 {"type":"float","fieldname":"preis","content":null}
+    DUMMY/107 {"type":"integer","fieldname":"zahl","content":null}
+    DUMMY/108 {"type":"select","fieldname":"wahl","content":null}
+    DUMMY/109 {"type":"link","fieldname":"links","content":null}
+    DUMMY/110 {"type":"relation","fieldname":"bezug","content":null}
+    DUMMY/111 {"type":"relation","fieldname":"absatz","inherit":1,"mode":"embed","content":null}
+    DUMMY/112 {"type":"password","fieldname":"geheim","password":{"stored":false,"new":"","delete":false},"content":null,"error":true,"errorCode":28,"errorMsg":"[content.error.15 Geheim 4&]"}
+    DUMMY/113 {"type":"upload","fieldname":"datei","content":null,"focus":null}
+    DUMMY/114 {"type":"index","fieldname":"verzeichnis"}
+    DUMMY/115 {"type":"note","fieldname":"hinweis"}
+    DUMMY/116 {"type":"thumbnail","fieldname":"bild"}
+error:
+    DUMMY/101 "[content.error.7 Title&]"
+    DUMMY/112 "[content.error.15 Geheim 4&]"
+files: null
+Adressen und Werte im Formular: [[],{"101":{"DUMMY":null},"102":{"DUMMY":""},"104":{"DUMMY":{"lat":null,"lng":null,"zoom":null}},"105":{"DUMMY":{"date":null,"time":null}},"106":{"DUMMY":null},"107":{"DUMMY":null},"113":{"DUMMY":null}}]
+
+=== Struktur leer
+data: []
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Nur ein Teil der Felder in der Struktur
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/107 {"type":"integer","fieldname":"zahl","content":"7"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"107":{"new-1":"7"}}]
+
+=== Kommentar in der Struktur
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/107 {"type":"integer","fieldname":"zahl","content":"7"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"107":{"new-1":"7"}}]
+
+=== Doppelt in der Struktur
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Feld der Struktur ist nicht bearbeitbar
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"A"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"A"}}]
+
+=== Nur lesbare Felder
+data: []
+error: []
+files: null
+Adressen und Werte im Formular: [[],[]]
+
+=== Index zuerst
+data:
+    new-1/114 {"type":"index","fieldname":"verzeichnis"}
+    new-1/122 {"type":"index","fieldname":"leer"}
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Vorhandene Adressen und Werte
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/102 {"type":"text","fieldname":"url","content":"meine-seite","url":"Meine Seite","error":true,"errorCode":41,"errorMsg":"[content.error.6 Url&]"}
+    new-1/104 {"type":"coordinates","fieldname":"ort","content":{"lat":48.5,"lng":9.25,"zoom":null},"error":true,"errorCode":6,"errorMsg":"[content.error.6 Ort&]"}
+    new-1/107 {"type":"integer","fieldname":"zahl","content":"7"}
+error:
+    new-1/102 "[content.error.6 Url&]"
+    new-1/104 "[content.error.6 Ort&]"
+files: []
+Adressen und Werte im Formular: [{"new-2":"meine-seite","new-1":"meine-seite"},{"104":{"new-2":{"lat":"48.5","lng":"9.25","zoom":null},"new-1":{"lat":48.5,"lng":9.25,"zoom":null}},"101":{"new-1":"Titel"},"102":{"new-1":"meine-seite"},"107":{"new-1":"7"}}]
+
+=== Zwei Absätze mit Fehlern
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"","error":true,"errorCode":37,"errorMsg":"[content.error.7 Title&]"}
+    new-1/111 {"type":"relation","fieldname":"absatz","inherit":1,"mode":"embed","content":{"new-2":{"20":{"type":"text","fieldname":"titel","content":"","error":true,"errorCode":37,"errorMsg":"[content.error.7 Titel&]"},"21":{"type":"date","fieldname":"datum","content":{"date":null,"time":null}},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"24":{"type":"select","fieldname":"workflow","content":null}},"new-3":{"20":{"type":"text","fieldname":"titel","content":"","error":true,"errorCode":37,"errorMsg":"[content.error.7 Titel&]"},"21":{"type":"date","fieldname":"datum","content":{"date":"x","time":null},"error":true,"errorCode":8,"errorMsg":"[content.error.8 Datum&]"},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"24":{"type":"select","fieldname":"workflow","content":null}}},"error":true,"errorCode":32,"errorMsg":{"new-2/20":"[content.error.7 Titel&]","new-3/20":"[content.error.7 Titel&]","new-3/21":"[content.error.8 Datum&]"}}
+error:
+    new-1/101 "[content.error.7 Title&]"
+    new-2/20 "[content.error.7 Titel&]"
+    new-3/20 "[content.error.7 Titel&]"
+    new-3/21 "[content.error.8 Datum&]"
+files: null
+Adressen und Werte im Formular: [[],{"101":{"new-1":""},"20":{"new-2":"","new-3":""},"21":{"new-2":{"date":null,"time":null},"new-3":{"date":"x","time":null}}}]
+
+=== Erster Absatz mit Fehler, zweiter richtig
+data:
+    new-1/111 {"type":"relation","fieldname":"absatz","inherit":1,"mode":"embed","content":{"new-2":{"20":{"type":"text","fieldname":"titel","content":"","error":true,"errorCode":37,"errorMsg":"[content.error.7 Titel&]"},"21":{"type":"date","fieldname":"datum","content":{"date":null,"time":null}},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"24":{"type":"select","fieldname":"workflow","content":null}},"new-3":{"20":{"type":"text","fieldname":"titel","content":"A"},"21":{"type":"date","fieldname":"datum","content":{"date":null,"time":null}},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"24":{"type":"select","fieldname":"workflow","content":null}}},"error":true,"errorCode":32,"errorMsg":{"new-2/20":"[content.error.7 Titel&]"}}
+error:
+    new-2/20 "[content.error.7 Titel&]"
+files: null
+Adressen und Werte im Formular: [[],{"20":{"new-2":"","new-3":"A"},"21":{"new-2":{"date":null,"time":null},"new-3":{"date":null,"time":null}}}]
+
+=== Absatz im Absatz mit Fehler
+data:
+    new-1/111 {"type":"relation","fieldname":"absatz","inherit":1,"mode":"embed","content":{"new-2":{"20":{"type":"text","fieldname":"titel","content":"A"},"21":{"type":"date","fieldname":"datum","content":{"date":null,"time":null}},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":{"new-5":{"25":{"type":"integer","fieldname":"zahl","content":"9","error":true,"errorCode":20,"errorMsg":"[content.error.4 Zahl 5&]"}}},"error":true,"errorCode":32,"errorMsg":{"new-5/25":"[content.error.4 Zahl 5&]"}},"24":{"type":"select","fieldname":"workflow","content":null}}},"error":true,"errorCode":32,"errorMsg":{"new-5/25":"[content.error.4 Zahl 5&]"}}
+error:
+    new-5/25 "[content.error.4 Zahl 5&]"
+files: null
+Adressen und Werte im Formular: [[],{"20":{"new-2":"A"},"21":{"new-2":{"date":null,"time":null}},"25":{"new-5":"9"}}]
+
+=== Zwei Absätze mit gleicher Adresse
+data:
+    new-1/111 {"type":"relation","fieldname":"absatz","inherit":1,"mode":"embed","content":{"new-2":{"20":{"type":"text","fieldname":"titel","content":"A"},"21":{"type":"date","fieldname":"datum","content":{"date":null,"time":null}},"28":{"type":"text","fieldname":"url","content":"ueber-uns","url":"Über uns"},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"24":{"type":"select","fieldname":"workflow","content":null}},"new-3":{"20":{"type":"text","fieldname":"titel","content":"B"},"21":{"type":"date","fieldname":"datum","content":{"date":null,"time":null}},"28":{"type":"text","fieldname":"url","content":"ueber-uns","url":"über  uns","error":true,"errorCode":41,"errorMsg":"[content.error.6 Adresse&]"},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"24":{"type":"select","fieldname":"workflow","content":null}}},"error":true,"errorCode":32,"errorMsg":{"new-3/28":"[content.error.6 Adresse&]"}}
+error:
+    new-3/28 "[content.error.6 Adresse&]"
+files: null
+Adressen und Werte im Formular: [{"new-2":"ueber-uns","new-3":"ueber-uns"},{"20":{"new-2":"A","new-3":"B"},"21":{"new-2":{"date":null,"time":null},"new-3":{"date":null,"time":null}},"28":{"new-2":"ueber-uns","new-3":"ueber-uns"}}]
+
+=== Passwort unverändert
+data:
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"","delete":false},"content":"alt"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Passwort unverändert, mit Regel
+data:
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"","delete":false},"content":"alt"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Passwort unverändert eingegeben
+data:
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"","delete":false},"content":"alt"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Passwort unverändert eingegeben, mit Regel
+data:
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"","delete":false},"content":"alt"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Passwort neu
+data:
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"neues","delete":false},"content":"neues"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Passwort neu, mit Regel
+data:
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"neues","delete":false},"content":"neues-neu"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Passwort zu kurz
+data:
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"ab","delete":false},"content":"ab","error":true,"errorCode":28,"errorMsg":"[content.error.15 Geheim 4&]"}
+error:
+    50/112 "[content.error.15 Geheim 4&]"
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Passwort zu kurz, mit Regel
+data:
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"ab","delete":false},"content":"ab-neu"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Passwort löschen
+data:
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"","delete":true},"content":null,"error":true,"errorCode":28,"errorMsg":"[content.error.15 Geheim 4&]"}
+error:
+    50/112 "[content.error.15 Geheim 4&]"
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Passwort löschen, mit Regel
+data:
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"","delete":true},"content":null,"error":true,"errorCode":28,"errorMsg":"[content.error.15 Geheim 4&]"}
+error:
+    50/112 "[content.error.15 Geheim 4&]"
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Passwort als Text
+data:
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"neues","delete":false},"content":"neues"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Passwort als Text, mit Regel
+data:
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"neues","delete":false},"content":"neues-neu"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Passwort als Text unverändert
+data:
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"","delete":false},"content":"alt"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Passwort als Text unverändert, mit Regel
+data:
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"","delete":false},"content":"alt"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Passwort nicht geschickt
+data:
+    50/101 {"type":"text","fieldname":"title","content":"A"}
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"","delete":true},"content":null,"error":true,"errorCode":28,"errorMsg":"[content.error.15 Geheim 4&]"}
+error:
+    50/112 "[content.error.15 Geheim 4&]"
+files: []
+Adressen und Werte im Formular: [[],{"101":{"50":"A"}}]
+
+=== Datei
+data:
+    new-1/113 {"type":"upload","fieldname":"datei","content":{"name":"a.pdf","full_path":"a.pdf","type":"x/y","tmp_name":"datei","error":0,"size":5}}
+error: []
+files:
+    name "a.pdf"
+    full_path "a.pdf"
+    type "x/y"
+    tmp_name "datei"
+    error 0
+    size 5
+Adressen und Werte im Formular: [[],{"113":{"new-1":{"name":"a.pdf","full_path":"a.pdf","type":"x/y","tmp_name":"datei","error":0,"size":5}}}]
+
+=== Datei mit Vorschaubild
+data:
+    new-1/113 {"type":"upload","fieldname":"datei","content":{"name":"a.pdf","full_path":"a.pdf","type":"x/y","tmp_name":"datei","error":0,"size":5,"pdfPreview":{"tmp_name":"datei","error":0,"size":5}}}
+error: []
+files:
+    name "a.pdf"
+    full_path "a.pdf"
+    type "x/y"
+    tmp_name "datei"
+    error 0
+    size 5
+    pdfPreview {"tmp_name":"datei","error":0,"size":5}
+Adressen und Werte im Formular: [[],{"113":{"new-1":{"name":"a.pdf","full_path":"a.pdf","type":"x/y","tmp_name":"datei","error":0,"size":5,"pdfPreview":{"tmp_name":"datei","error":0,"size":5}}}}]
+
+=== Nur eine Datei geschickt
+data:
+    new-1/113 {"type":"upload","fieldname":"datei","content":{"name":"a.pdf","full_path":"a.pdf","type":"x/y","tmp_name":"datei","error":0,"size":5}}
+    new-1/101 {"type":"text","fieldname":"title","content":null,"error":true,"errorCode":37,"errorMsg":"[content.error.7 Title&]"}
+error:
+    new-1/101 "[content.error.7 Title&]"
+files:
+    name "a.pdf"
+    full_path "a.pdf"
+    type "x/y"
+    tmp_name "datei"
+    error 0
+    size 5
+Adressen und Werte im Formular: [[],{"113":{"new-1":{"name":"a.pdf","full_path":"a.pdf","type":"x/y","tmp_name":"datei","error":0,"size":5}},"101":{"new-1":null}}]
+
+=== Datei in einem Absatz
+data:
+    new-1/111 {"type":"relation","fieldname":"absatz","inherit":1,"mode":"embed","content":{"new-2":{"20":{"type":"text","fieldname":"titel","content":"A"},"21":{"type":"date","fieldname":"datum","content":{"date":null,"time":null}},"28":{"type":"text","fieldname":"url","content":"","url":null},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"24":{"type":"select","fieldname":"workflow","content":null}}}}
+error: []
+files:
+    name {"new-2":{"23":{"file":"a.pdf"}}}
+    full_path {"new-2":{"23":{"file":"a.pdf"}}}
+    type {"new-2":{"23":{"file":"x/y"}}}
+    tmp_name {"new-2":{"23":{"file":"datei"}}}
+    error {"new-2":{"23":{"file":0}}}
+    size {"new-2":{"23":{"file":5}}}
+Adressen und Werte im Formular: [[],{"20":{"new-2":"A"},"21":{"new-2":{"date":null,"time":null}},"28":{"new-2":""}}]
+
+=== Datei vor einem Feld ohne Datei
+data:
+    new-1/113 {"type":"upload","fieldname":"datei","content":{"name":"a.pdf","full_path":"a.pdf","type":"x/y","tmp_name":"datei","error":0,"size":5}}
+    new-1/101 {"type":"text","fieldname":"title","content":"A"}
+error: []
+files:
+    name "a.pdf"
+    full_path "a.pdf"
+    type "x/y"
+    tmp_name "datei"
+    error 0
+    size 5
+Adressen und Werte im Formular: [[],{"113":{"new-1":{"name":"a.pdf","full_path":"a.pdf","type":"x/y","tmp_name":"datei","error":0,"size":5}},"101":{"new-1":"A"}}]
+
+=== Regel always/always: eingeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"TITEL"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"TITEL"}}]
+
+=== Regel always/always: ausgeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/119 {"type":"text","fieldname":"versteckt","content":"aus der Regel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"119":{"new-1":"aus der Regel"}}]
+
+=== Regel always/always: nur lesbar
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/117 {"type":"text","fieldname":"fest","content":"aus der Regel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"117":{"new-1":"aus der Regel"}}]
+
+=== Regel always/visible: eingeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"TITEL"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"TITEL"}}]
+
+=== Regel always/visible: ausgeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel always/visible: nur lesbar
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/117 {"type":"text","fieldname":"fest","content":"aus der Regel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"117":{"new-1":"aus der Regel"}}]
+
+=== Regel always/hidden: eingeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel always/hidden: ausgeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/119 {"type":"text","fieldname":"versteckt","content":"aus der Regel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"119":{"new-1":"aus der Regel"}}]
+
+=== Regel always/hidden: nur lesbar
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel always/all: eingeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"TITEL"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"TITEL"}}]
+
+=== Regel always/all: ausgeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/119 {"type":"text","fieldname":"versteckt","content":"aus der Regel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"119":{"new-1":"aus der Regel"}}]
+
+=== Regel always/all: nur lesbar
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/117 {"type":"text","fieldname":"fest","content":"aus der Regel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"117":{"new-1":"aus der Regel"}}]
+
+=== Regel backend/always: eingeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"TITEL"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"TITEL"}}]
+
+=== Regel backend/always: ausgeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/119 {"type":"text","fieldname":"versteckt","content":"aus der Regel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"119":{"new-1":"aus der Regel"}}]
+
+=== Regel backend/always: nur lesbar
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/117 {"type":"text","fieldname":"fest","content":"aus der Regel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"117":{"new-1":"aus der Regel"}}]
+
+=== Regel backend/visible: eingeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"TITEL"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"TITEL"}}]
+
+=== Regel backend/visible: ausgeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel backend/visible: nur lesbar
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/117 {"type":"text","fieldname":"fest","content":"aus der Regel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"117":{"new-1":"aus der Regel"}}]
+
+=== Regel backend/hidden: eingeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel backend/hidden: ausgeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/119 {"type":"text","fieldname":"versteckt","content":"aus der Regel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"119":{"new-1":"aus der Regel"}}]
+
+=== Regel backend/hidden: nur lesbar
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel backend/all: eingeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"TITEL"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"TITEL"}}]
+
+=== Regel backend/all: ausgeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/119 {"type":"text","fieldname":"versteckt","content":"aus der Regel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"119":{"new-1":"aus der Regel"}}]
+
+=== Regel backend/all: nur lesbar
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/117 {"type":"text","fieldname":"fest","content":"aus der Regel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"117":{"new-1":"aus der Regel"}}]
+
+=== Regel api/always: eingeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel api/always: ausgeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel api/always: nur lesbar
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel api/visible: eingeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel api/visible: ausgeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel api/visible: nur lesbar
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel api/hidden: eingeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel api/hidden: ausgeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel api/hidden: nur lesbar
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel api/all: eingeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel api/all: ausgeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel api/all: nur lesbar
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel: ausgeblendetes Feld mitgeschickt
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/119 {"type":"text","fieldname":"versteckt","content":""}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"119":{"new-1":""}}]
+
+=== Regel: Feld ohne Recht zum Bearbeiten
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/120 {"type":"text","fieldname":"gesperrt","content":"aus der Regel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"},"120":{"new-1":"aus der Regel"}}]
+
+=== Regel: Feld nicht in der Struktur
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel: Feld eingeblendet, aber nicht mitgeschickt
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"A"}
+    new-1/107 {"type":"integer","fieldname":"zahl","content":1}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"A"},"107":{"new-1":1}}]
+
+=== Regel: Häkchen nur lesbar
+data:
+    new-1/118 {"type":"checkbox","fieldname":"festhaken","content":1}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Regel: Häkchen ausgeblendet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+    new-1/103 {"type":"checkbox","fieldname":"haken","content":1}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel: mehrere nacheinander
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"TITEL!!"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"TITEL!!"}}]
+
+=== Regel: sieht frühere Änderungen
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"TITEL"}
+    new-1/119 {"type":"text","fieldname":"versteckt","content":"Titel ist TITEL in 1 bei new-1"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"TITEL"},"119":{"new-1":"Titel ist TITEL in 1 bei new-1"}}]
+
+=== Regel: Ergebnis ist ungültig
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":null,"error":true,"errorCode":37,"errorMsg":"[content.error.7 Title&]"}
+error:
+    new-1/101 "[content.error.7 Title&]"
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":null}}]
+
+=== Regel: mehrere Meldungen
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":null,"error":true,"errorCode":37,"errorMsg":"[content.error.7 Title&]"}
+    new-1/107 {"type":"integer","fieldname":"zahl","content":"aus der Regel","error":true,"errorCode":18,"errorMsg":"[content.error.2 Zahl&]"}
+error:
+    new-1/101 "[content.error.7 Title&]"
+    new-1/107 "[content.error.2 Zahl&]"
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":null},"107":{"new-1":"aus der Regel"}}]
+
+=== Regel: Zuweisung ausgeschaltet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel: Datei fehlt
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel: Funktion fehlt
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel: Name des CMS
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel: Link ohne Leserecht gesetzt
+data:
+    new-1/109 {"type":"link","fieldname":"links","content":{"33":{"containerId":3,"title":"Anton"}}}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Regel: Link vom Benutzer ohne Leserecht
+data:
+    new-1/109 {"type":"link","fieldname":"links","content":[]}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Regel: Relation ohne Leserecht gesetzt
+data:
+    new-1/110 {"type":"relation","fieldname":"bezug","content":{"33":{"containerId":3,"title":"Anton"}}}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Regel: Relation vom Benutzer ohne Leserecht
+data:
+    new-1/110 {"type":"relation","fieldname":"bezug","content":[]}
+error: []
+files: []
+Adressen und Werte im Formular: [[],[]]
+
+=== Regel: Regel ausgeschaltet
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Regel: Regel im Papierkorb
+data:
+    new-1/101 {"type":"text","fieldname":"title","content":"Titel"}
+error: []
+files: []
+Adressen und Werte im Formular: [[],{"101":{"new-1":"Titel"}}]
+
+=== Datenbankfehler: rule
+data:
+    50/101 {"type":"text","fieldname":"title","content":"Titel"}
+    50/102 {"type":"text","fieldname":"url","content":"meine-seite","url":"Meine Seite"}
+    50/111 {"type":"relation","fieldname":"absatz","inherit":1,"mode":"embed","content":{"new-1":{"20":{"type":"text","fieldname":"titel","content":"Absatz"},"21":{"type":"date","fieldname":"datum","content":{"date":"2026-05-01","time":null}},"28":{"type":"text","fieldname":"url","content":"","url":null},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"24":{"type":"select","fieldname":"workflow","content":null}}}}
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"geheim","delete":false},"content":"geheim"}
+error: []
+files: null
+Adressen und Werte im Formular: [{"50":"meine-seite"},{"101":{"50":"Titel"},"102":{"50":"meine-seite"},"20":{"new-1":"Absatz"},"21":{"new-1":{"date":"2026-05-01","time":null}},"28":{"new-1":""}}]
+PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_rule' doesn't exist
+PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_rule' doesn't exist
+
+=== Datenbankfehler: fields
+Fehler: "cbSaveException: cbContentContainerEmbed: Container 2 nicht lesbar"
+Adressen und Werte im Formular: [{"50":"meine-seite"},{"101":{"50":"Titel"},"102":{"50":"meine-seite"}}]
+PDO error cbContentContainerFields #02: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_fields' doesn't exist
+
+=== Datenbankfehler: content
+Fehler: "PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_content' doesn't exist"
+Adressen und Werte im Formular: [[],[]]
+
+=== Datenbankfehler: posts
+data:
+    50/101 {"type":"text","fieldname":"title","content":"Titel"}
+    50/102 {"type":"text","fieldname":"url","content":"meine-seite","url":"Meine Seite"}
+    50/111 {"type":"relation","fieldname":"absatz","inherit":1,"mode":"embed","content":{"new-1":{"20":{"type":"text","fieldname":"titel","content":"Absatz"},"21":{"type":"date","fieldname":"datum","content":{"date":"2026-05-01","time":null}},"28":{"type":"text","fieldname":"url","content":"","url":null},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"24":{"type":"select","fieldname":"workflow","content":null}}}}
+    50/112 {"type":"password","fieldname":"geheim","password":{"stored":true,"new":"geheim","delete":false},"content":"geheim"}
+error: []
+files: null
+Adressen und Werte im Formular: [{"50":"meine-seite"},{"101":{"50":"Titel"},"102":{"50":"meine-seite"},"20":{"new-1":"Absatz"},"21":{"new-1":{"date":"2026-05-01","time":null}},"28":{"new-1":""}}]
+PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_posts' doesn't exist
+PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_posts' doesn't exist
+

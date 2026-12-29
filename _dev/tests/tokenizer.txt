@@ -1,0 +1,228 @@
+=== Leer
+
+Eingebettet: keine
+
+=== Nur HTML
+<span class="hellgruen">&lt;p class=&quot;a&quot;&gt;Müller &amp; Söhne&lt;/p&gt;<br>
+&nbsp; &lt;b&gt;eingerückt&lt;/b&gt;<br>
+</span>
+Eingebettet: keine
+
+=== Leerzeichen und Tabs
+<span class="hellgruen">a b&nbsp; c&nbsp; &nbsp;d&nbsp; &nbsp; e<br>
+&nbsp;f<br>
+&nbsp; g<br>
+&nbsp;&nbsp; h<br>
+&nbsp; i<br>
+&nbsp; &nbsp; j&nbsp; <br>
+<br>
+<br>
+</span>
+Eingebettet: keine
+
+=== Windows-Zeilenenden
+<span class="hellgruen">a<br>
+&nbsp; b<br>
+</span>
+Eingebettet: keine
+
+=== HTML und PHP
+<span class="hellgruen">&lt;h1&gt;</span><span class="white">&lt;?=</span> <span class="lachs">$titel</span> <span class="white">?&gt;</span><span class="hellgruen">&lt;/h1&gt;<br>
+</span><span class="white">&lt;?php </span><span class="violet">if</span>( <span class="lachs">$a</span> ): <span class="white">?&gt;<br>
+</span><span class="hellgruen">&lt;b&gt;x&lt;/b&gt;<br>
+</span><span class="white">&lt;?php </span><span class="violet">endif</span>; <span class="white">?&gt;<br>
+</span>
+Eingebettet: keine
+
+=== Platzhalter ohne PHP
+<span class="hellgruen">&#039;template&#039; =&gt; &#039;kopf&#039;</span>
+Eingebettet: keine
+
+=== Code mit Fehlern
+<span class="white">&lt;?php </span><span class="violet">if</span>( { <span class="hellgruen">&#039;offen</span>
+Eingebettet: keine
+
+=== Kein UTF-8
+<span class="white">&lt;?php </span><span class="dunkelblau">// Gr��e</span><br>
+<span class="lachs">$a</span> = <span class="hellgruen">&#039;M�ller&#039;</span>;
+Eingebettet: keine
+Text weicht vom Code ab
+
+=== Schlüsselwörter: Steuerung
+<span class="white">&lt;?php<br>
+</span><span class="violet">if</span>( <span class="lachs">$a</span> ) {} <span class="violet">elseif</span>( <span class="lachs">$b</span> ) {} <span class="violet">else</span> {} <span class="violet">for</span>(;;) { <span class="violet">break</span>; } <span class="violet">foreach</span>( <span class="lachs">$a</span> <span class="violet">as</span> <span class="lachs">$b</span> ) { <span class="violet">continue</span>; } <span class="violet">while</span>( <span class="orange">1</span> ) {} <span class="violet">do</span> {} <span class="violet">while</span>( <span class="orange">0</span> ); <span class="violet">switch</span>( <span class="lachs">$a</span> ) { <span class="violet">case</span> <span class="orange">1</span>: <span class="violet">default</span>: } <span class="violet">goto</span> <span class="yellow">x</span>; <span class="violet">try</span> {} <span class="violet">catch</span>( <span class="yellow">E</span> <span class="lachs">$e</span> ) {} <span class="violet">finally</span> {} <span class="violet">throw</span> <span class="lachs">$e</span>; <span class="violet">match</span>( <span class="lachs">$a</span> ) { <span class="violet">default</span> <span class="aqua">=&gt;</span> <span class="orange">1</span> }; <span class="violet">yield</span> <span class="orange">1</span>; <span class="violet">yield from</span> <span class="lachs">$a</span>;
+Eingebettet: keine
+
+=== Schlüsselwörter: Kurzform
+<span class="white">&lt;?php<br>
+</span><span class="violet">if</span>( <span class="orange">1</span> ): <span class="violet">endif</span>; <span class="violet">for</span>(;;): <span class="violet">endfor</span>; <span class="violet">foreach</span>( <span class="lachs">$a</span> <span class="violet">as</span> <span class="lachs">$b</span> ): <span class="violet">endforeach</span>; <span class="violet">while</span>( <span class="orange">1</span> ): <span class="violet">endwhile</span>; <span class="violet">switch</span>( <span class="lachs">$a</span> ): <span class="violet">endswitch</span>; <span class="violet">declare</span>(<span class="yellow">ticks</span>=<span class="orange">1</span>): <span class="violet">enddeclare</span>;
+Eingebettet: keine
+
+=== Schlüsselwörter: Klassen
+<span class="white">&lt;?php<br>
+</span><span class="violet">namespace</span> <span class="yellow">A</span>; <span class="violet">use</span> <span class="yellow">B</span> <span class="violet">as</span> <span class="yellow">C</span>; <span class="violet">abstract</span> <span class="violet">class</span> <span class="yellow">D</span> <span class="violet">extends</span> <span class="yellow">E</span> <span class="violet">implements</span> <span class="yellow">F</span> { <span class="violet">use</span> <span class="yellow">T</span>; <span class="violet">const</span> <span class="yellow">X</span> = <span class="orange">1</span>; <span class="violet">public</span> <span class="violet">static</span> <span class="lachs">$a</span>; <span class="violet">protected</span> <span class="lachs">$b</span>; <span class="violet">private</span> <span class="violet">readonly</span> <span class="yellow">int</span> <span class="lachs">$c</span>; <span class="violet">var</span> <span class="lachs">$d</span>; <span class="violet">final</span> <span class="violet">function</span> <span class="yellow">f</span>(): <span class="violet">callable</span> { <span class="blue">return</span> <span class="violet">new</span> <span class="violet">static</span>; } } <span class="violet">interface</span> <span class="yellow">G</span> {} <span class="violet">trait</span> <span class="yellow">H</span> {} <span class="violet">enum</span> <span class="yellow">I</span> {}
+Eingebettet: keine
+
+=== Schlüsselwörter: Funktionen
+<span class="white">&lt;?php<br>
+</span><span class="violet">function</span> <span class="yellow">a</span>( <span class="white">...</span><span class="lachs">$b</span> ) { <span class="violet">global</span> <span class="lachs">$c</span>; <span class="violet">static</span> <span class="lachs">$d</span>; <span class="blue">return</span> <span class="white">fn</span>(<span class="lachs">$e</span>) <span class="aqua">=&gt;</span> <span class="violet">clone</span> <span class="lachs">$e</span>; } <span class="blue">isset</span>(<span class="lachs">$a</span>); <span class="blue">empty</span>(<span class="lachs">$a</span>); <span class="blue">unset</span>(<span class="lachs">$a</span>); <span class="blue">list</span>(<span class="lachs">$a</span>) = <span class="violet">array</span>(<span class="orange">1</span>); <span class="blue">exit</span>; <span class="blue">eval</span>(<span class="orange">1</span>); <span class="blue">print</span> <span class="orange">1</span>; <span class="blue">echo</span> <span class="orange">1</span>; <span class="blue">include</span> <span class="orange">1</span>; <span class="blue">include_once</span> <span class="orange">1</span>; <span class="blue">require</span> <span class="orange">1</span>; <span class="blue">require_once</span> <span class="orange">1</span>;
+Eingebettet: keine
+
+=== Operatoren
+<span class="white">&lt;?php<br>
+</span><span class="lachs">$a</span> <span class="violet">and</span> <span class="lachs">$b</span> <span class="violet">or</span> <span class="lachs">$c</span> <span class="violet">xor</span> <span class="lachs">$d</span> <span class="aqua">&amp;&amp;</span> <span class="lachs">$e</span> <span class="aqua">||</span> <span class="lachs">$f</span> <span class="aqua">??</span> <span class="lachs">$g</span>; <span class="lachs">$a</span> <span class="aqua">??=</span> <span class="orange">1</span>; <span class="lachs">$a</span> <span class="aqua">.=</span> <span class="orange">1</span>; <span class="lachs">$a</span><span class="aqua">++</span>; <span class="lachs">$a</span><span class="aqua">--</span>; <span class="lachs">$a</span> <span class="aqua">+=</span> <span class="orange">1</span>; <span class="lachs">$a</span> <span class="aqua">-=</span> <span class="orange">1</span>; <span class="lachs">$a</span> <span class="aqua">*=</span> <span class="orange">1</span>; <span class="lachs">$a</span> <span class="aqua">/=</span> <span class="orange">1</span>; <span class="lachs">$a</span> <span class="aqua">%=</span> <span class="orange">1</span>; <span class="lachs">$a</span> <span class="aqua">**=</span> <span class="orange">2</span> <span class="aqua">**</span> <span class="orange">2</span>; <span class="lachs">$a</span> <span class="aqua">|=</span> <span class="orange">1</span>; <span class="lachs">$a</span> <span class="aqua">&amp;=</span> <span class="orange">1</span>; <span class="lachs">$a</span> <span class="aqua">^=</span> <span class="orange">1</span>; <span class="lachs">$a</span> <span class="aqua">&lt;&lt;=</span> <span class="orange">1</span> <span class="aqua">&lt;&lt;</span> <span class="orange">1</span>; <span class="lachs">$a</span> <span class="aqua">&gt;&gt;=</span> <span class="orange">1</span> <span class="aqua">&gt;&gt;</span> <span class="orange">1</span>;
+Eingebettet: keine
+
+=== Vergleiche
+<span class="white">&lt;?php<br>
+</span><span class="lachs">$a</span> <span class="aqua">==</span> <span class="lachs">$b</span>; <span class="lachs">$a</span> <span class="aqua">===</span> <span class="lachs">$b</span>; <span class="lachs">$a</span> <span class="aqua">!=</span> <span class="lachs">$b</span>; <span class="lachs">$a</span> <span class="aqua">!==</span> <span class="lachs">$b</span>; <span class="lachs">$a</span> <span class="aqua">&lt;=</span> <span class="lachs">$b</span>; <span class="lachs">$a</span> <span class="aqua">&gt;=</span> <span class="lachs">$b</span>; <span class="lachs">$a</span> <span class="aqua">&lt;=&gt;</span> <span class="lachs">$b</span>; <span class="lachs">$a</span> &lt; <span class="lachs">$b</span>; <span class="lachs">$a</span> &gt; <span class="lachs">$b</span>; <span class="lachs">$a</span> <span class="violet">instanceof</span> <span class="yellow">B</span>; <span class="lachs">$a</span> &amp; <span class="lachs">$b</span>; !<span class="lachs">$a</span>;
+Eingebettet: keine
+
+=== Zugriffe
+<span class="white">&lt;?php<br>
+</span><span class="lachs">$a</span><span class="aqua">-&gt;</span><span class="yellow">b</span>; <span class="lachs">$a</span><span class="aqua">?-&gt;</span><span class="yellow">b</span>; <span class="yellow">A</span><span class="white">::</span><span class="yellow">b</span>; <span class="yellow">A\B</span><span class="white">::</span><span class="yellow">c</span>; <span class="yellow">\A\B</span>; <span class="yellow">namespace\C</span>; <span class="lachs">$a</span>[<span class="hellgruen">&#039;b&#039;</span>]; [<span class="orange">1</span>, <span class="orange">2</span>]; &amp;<span class="lachs">$a</span>;
+Eingebettet: keine
+
+=== Umwandlungen
+<span class="white">&lt;?php<br>
+</span><span class="violet">(array)</span><span class="lachs">$a</span>; <span class="violet">(object)</span><span class="lachs">$a</span>; <span class="violet">(string)</span><span class="lachs">$a</span>; <span class="violet">(float)</span><span class="lachs">$a</span>; <span class="violet">(int)</span><span class="lachs">$a</span>; <span class="violet">(bool)</span><span class="lachs">$a</span>;
+Eingebettet: keine
+
+=== Zahlen und Namen
+<span class="white">&lt;?php<br>
+</span><span class="orange">12</span> <span class="orange">1.5</span> <span class="orange">0x1F</span> <span class="yellow">true</span> <span class="yellow">NULL</span> <span class="yellow">C_KONSTANTE</span> <span class="yellow">strlen</span>(<span class="orange">1</span>); <span class="orange">__DIR__</span> . <span class="orange">__FILE__</span> . <span class="orange">__LINE__</span> . <span class="violet">__CLASS__</span> . <span class="orange">__TRAIT__</span> . <span class="orange">__FUNCTION__</span> . <span class="orange">__METHOD__</span> . <span class="white">__NAMESPACE__</span>;
+Eingebettet: keine
+
+=== Texte
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;a &lt;b&gt; &quot;x&quot;&#039;</span>; &quot;<span class="hellgruen">b </span><span class="lachs">$c</span><span class="hellgruen"> </span><span class="hellgruen">{</span><span class="lachs">$d</span>}<span class="hellgruen"> </span><span class="hellgruen">${</span><span class="white">e</span>}<span class="hellgruen"> </span><span class="lachs">$f</span>[<span class="white">0</span>]<span class="hellgruen"> </span><span class="lachs">$g</span>[<span class="yellow">h</span>]<span class="hellgruen"> ü</span>&quot;; <span class="white">&lt;&lt;&lt;EOT<br>
+</span><span class="hellgruen">&nbsp; Text </span><span class="lachs">$a</span><span class="hellgruen"><br>
+</span><span class="white">EOT</span>;<br>
+`<span class="hellgruen">ls</span>`;
+Eingebettet: keine
+
+=== Kommentare
+<span class="white">&lt;?php<br>
+</span><span class="dunkelblau">// eins</span><br>
+<span class="dunkelblau"># zwei</span><br>
+<span class="dunkelblau">/* drei<br>
+&nbsp; vier */</span><br>
+<span class="dunkelblau">/** fünf */</span><br>
+<span class="white">#[</span><span class="yellow">Attribut</span>]<br>
+
+Eingebettet: keine
+
+=== Ende des Codes
+<span class="white">&lt;?php </span><span class="yellow">__halt_compiler</span>();<span class="hellgruen"> rest &lt;b&gt;</span>
+Eingebettet: keine
+
+=== Schreibweisen
+<span class="white">&lt;?php<br>
+</span><a href="http://backend.test/template/?id=100"><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span></a>; <a href="http://backend.test/template/?id=100"><span class="hellgruen">&#039;template&#039;</span><span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span></a>; <a href="http://backend.test/template/?id=100"><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span><span class="hellgruen">&#039;kopf&#039;</span></a>; <a href="http://backend.test/template/?id=100"><span class="hellgruen">&#039;template&#039;</span><span class="aqua">=&gt;</span><span class="hellgruen">&#039;kopf&#039;</span></a>; <a href="http://backend.test/template/?id=100"><span class="hellgruen">&quot;template&quot;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&quot;kopf&quot;</span></a>; <a href="http://backend.test/template/?id=100"><span class="hellgruen">&#039;template&#039;</span><br>
+&nbsp; <span class="aqua">=&gt;</span><br>
+&nbsp; <span class="hellgruen">&#039;kopf&#039;</span></a>;
+Eingebettet: 100, 100, 100, 100, 100, 100
+
+=== Abfragen
+<span class="white">&lt;?php<br>
+</span><a href="http://backend.test/template/?id=101"><span class="hellgruen">&#039;query&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;liste&#039;</span></a>; <a href="http://backend.test/template/?id=101"><span class="hellgruen">&quot;query&quot;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&quot;liste&quot;</span></a>; <span class="hellgruen">&#039;query&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span>; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;liste&#039;</span>; <a href="http://backend.test/template/?id=103"><span class="hellgruen">&#039;query&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;beides&#039;</span></a>; <a href="http://backend.test/template/?id=102"><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;beides&#039;</span></a>;
+Eingebettet: 101, 101, 103, 102
+
+=== Keine Treffer
+<span class="white">&lt;?php<br>
+</span><a href="http://backend.test/template/?id=100"><span class="hellgruen">&quot;nothingFound&quot;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&quot;kopf&quot;</span></a>; <a href="http://backend.test/template/?id=100"><span class="hellgruen">&#039;nothingFound&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span></a>; <span class="hellgruen">&#039;nothingFound&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;gibtesnicht&#039;</span>;
+Eingebettet: 100, 100
+
+=== Anderer Schlüssel
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;templates&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span>; <span class="hellgruen">&#039;Template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span>; <span class="yellow">template</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span>;
+Eingebettet: keine
+
+=== Kein Text als Name
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="lachs">$name</span>; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> &quot;<span class="hellgruen">kopf</span><span class="lachs">$a</span>&quot;; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;ko&#039;</span> . <span class="hellgruen">&#039;pf&#039;</span>; <span class="hellgruen">&#039;template&#039;</span>, <span class="hellgruen">&#039;kopf&#039;</span>; [<span class="hellgruen">&#039;template&#039;</span>]; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> [<span class="hellgruen">&#039;kopf&#039;</span>];
+Eingebettet: keine
+
+=== Kommentar dazwischen
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="dunkelblau">/* x */</span> <span class="hellgruen">&#039;kopf&#039;</span>;
+Eingebettet: keine
+
+=== Nicht verlinkt
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;versteckt&#039;</span>; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;weg&#039;</span>; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;fremd&#039;</span>; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;ohneordner&#039;</span>; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;gibtesnicht&#039;</span>; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;&#039;</span>;
+Eingebettet: keine
+
+=== Sonderzeichen im Namen
+<span class="white">&lt;?php<br>
+</span><a href="http://backend.test/template/?id=108"><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;mit-strich.x&#039;</span></a>; <a href="http://backend.test/template/?id=100"><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;KOPF&#039;</span></a>; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf\&#039; OR 1=1&#039;</span>; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;a&quot;b&#039;</span>;
+Eingebettet: 108, 100
+
+=== Mehrere, gemischt
+<span class="white">&lt;?php<br>
+</span><span class="blue">echo</span> <span class="yellow">cbTemplate</span>([<a href="http://backend.test/template/?id=100"><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span></a>, <a href="http://backend.test/template/?id=101"><span class="hellgruen">&#039;query&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;liste&#039;</span></a>]);<br>
+<span class="yellow">cbTemplate</span>([<a href="http://backend.test/template/?id=100"><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span></a>]);
+Eingebettet: 100, 101, 100
+
+=== Verkettet
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <a href="http://backend.test/template/?id=100"><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span></a>;
+Eingebettet: 100
+
+=== Ende nach 'template'
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;template&#039;</span>
+Eingebettet: keine
+
+=== Ende nach 'template' 
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;template&#039;</span> 
+Eingebettet: keine
+
+=== Ende nach 'template' =>
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span>
+Eingebettet: keine
+
+=== Ende nach 'template' => 
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> 
+Eingebettet: keine
+
+=== Ende nach 'template'=>
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;template&#039;</span><span class="aqua">=&gt;</span>
+Eingebettet: keine
+
+=== Administrator
+<span class="white">&lt;?php<br>
+</span><a href="http://backend.test/template/?id=100"><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span></a>; <a href="http://backend.test/template/?id=105"><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;gesperrt&#039;</span></a>;
+Eingebettet: 100, 105
+
+=== Benutzer
+<span class="white">&lt;?php<br>
+</span><a href="http://backend.test/template/?id=100"><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span></a>; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;gesperrt&#039;</span>;
+Eingebettet: 100
+
+=== Benutzer ohne Ordner
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span>; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;gesperrt&#039;</span>;
+Eingebettet: keine
+
+=== Benutzer mit leerer Liste
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span>; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;gesperrt&#039;</span>;
+Eingebettet: keine
+
+=== Anderer Mandant
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span>; <a href="http://backend.test/template/?id=107"><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;fremd&#039;</span></a>;
+Eingebettet: 107
+
+=== Datenbankfehler
+<span class="white">&lt;?php<br>
+</span><span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;kopf&#039;</span>; <span class="hellgruen">&#039;template&#039;</span> <span class="aqua">=&gt;</span> <span class="hellgruen">&#039;gesperrt&#039;</span>;
+Eingebettet: keine
+PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_template' doesn't exist
+PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_template' doesn't exist
+

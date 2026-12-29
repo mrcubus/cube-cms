@@ -1,0 +1,292 @@
+/* Installer – ergänzt admin/css/style.css (Farben, Schrift, .btn, .form-input, .form-select) */
+
+html {
+  display: block;
+}
+body {
+  height: auto;
+  min-height: 100%;
+}
+
+.install {
+  box-sizing: border-box;
+  margin: 0 auto;
+  max-width: 680px;
+  padding: 40px 20px;
+}
+
+.install-logo {
+  display: block;
+  margin: 0 auto 30px auto;
+  max-height: 50px;
+  max-width: 150px;
+}
+
+/* Schrittanzeige */
+.install-steps {
+  color: rgba(255, 255, 255, 0.6);
+  display: flex;
+  gap: 6px;
+  justify-content: space-between;
+  margin: 0 0 20px 0;
+  padding: 0;
+}
+.install-steps li {
+  flex: 1;
+  font-size: 12px;
+  text-align: center;
+}
+.install-steps li a,
+.install-steps li > span {
+  display: block;
+}
+.install-steps .install-step-number {
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  display: block;
+  font-weight: 500;
+  height: 24px;
+  line-height: 24px;
+  margin: 0 auto 6px auto;
+  width: 24px;
+}
+.install-steps li.is-done {
+  color: rgba(255, 255, 255, 0.85);
+}
+.install-steps li.is-done .install-step-number {
+  border-color: rgba(255, 255, 255, 0.85);
+}
+.install-steps li.is-done a:hover .install-step-label {
+  text-decoration: underline;
+}
+.install-steps li.is-current {
+  color: #fff;
+  font-weight: 500;
+}
+.install-steps li.is-current .install-step-number {
+  background: #fff;
+  border-color: #fff;
+  color: #0049B0;
+}
+
+/* Inhalt */
+.install-content {
+  background: #fff;
+  border-radius: 4px;
+  box-sizing: border-box;
+  color: #182433;
+  line-height: 1.5;
+  padding: 40px;
+}
+.install-content h1 {
+  font-size: 22px;
+  font-weight: 500;
+  margin: 0 0 10px 0;
+}
+.install-content h2 {
+  border-top: 1px solid #eee;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 30px 0 10px 0;
+  padding: 20px 0 0 0;
+}
+.install-content h1 + h2,
+.install-content form > h2:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+.install-content p {
+  margin: 0 0 15px 0;
+}
+.install-content code {
+  background: #f2f4f7;
+  border-radius: 3px;
+  font-family: "Roboto Mono", Consolas, monospace;
+  font-size: 13px;
+  padding: 1px 4px;
+}
+.install-content small,
+.install-hint {
+  color: #6b7280;
+  display: block;
+  font-size: 12px;
+  margin: 5px 0 0 0;
+}
+
+/* Formulare */
+.install-field {
+  flex: 1;
+  margin: 0 0 15px 0;
+  min-width: 0;
+}
+.install-field label {
+  display: block;
+  font-weight: 500;
+  margin: 0 0 6px 0;
+}
+.install-row {
+  display: flex;
+  gap: 15px;
+}
+.install-checkbox {
+  align-items: flex-start;
+  display: flex;
+  gap: 10px;
+  margin: 5px 0 15px 0;
+}
+.install-checkbox input {
+  margin: 3px 0 0 0;
+}
+.install-advanced {
+  margin: 20px 0 0 0;
+}
+.install-advanced summary {
+  cursor: pointer;
+  font-weight: 500;
+  margin: 0 0 15px 0;
+}
+.install-buttons {
+  align-items: center;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0 0 0;
+  padding: 20px 0 0 0;
+}
+.install-buttons button {
+  border: none;
+}
+.install-buttons button[disabled] {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/* Fehlermeldungen */
+.install-errors {
+  background: #FDEDEE;
+  border: 1px solid #e91b2d;
+  border-radius: 4px;
+  color: #b3121f;
+  list-style: none;
+  margin: 0 0 25px 0;
+  padding: 10px 15px;
+}
+.install-errors li {
+  padding: 3px 0;
+}
+
+/* Hinweise */
+.install-note {
+  background: #f2f6fc;
+  border-left: 4px solid #0049B0;
+  border-radius: 4px;
+  margin: 20px 0;
+  padding: 12px 15px;
+}
+.install-note p:last-child,
+.install-note form {
+  margin-bottom: 0;
+}
+.install-note.is-warn {
+  background: #FFF8E6;
+  border-color: #f59f00;
+}
+.install-note.is-error {
+  background: #FDEDEE;
+  border-color: #e91b2d;
+}
+
+/* Systemprüfung */
+.install-checks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.install-checks li {
+  border-bottom: 1px solid #f2f2f2;
+  padding: 8px 0 8px 28px;
+  position: relative;
+}
+.install-checks li::before {
+  border-radius: 50%;
+  color: #fff;
+  content: "";
+  font-size: 11px;
+  font-weight: 700;
+  height: 18px;
+  left: 0;
+  line-height: 18px;
+  position: absolute;
+  text-align: center;
+  top: 9px;
+  width: 18px;
+}
+.install-checks li.is-ok::before {
+  background: #2fb344;
+  content: "\2713";
+}
+.install-checks li.is-warn::before {
+  background: #f59f00;
+  content: "!";
+}
+.install-checks li.is-error::before {
+  background: #e91b2d;
+  content: "\2715";
+}
+.install-checks li.is-error .install-check-label {
+  color: #b3121f;
+  font-weight: 500;
+}
+.install-checks small {
+  margin: 2px 0 0 0;
+}
+
+.install-accounts {
+  margin: 0 0 15px 0;
+  padding: 0 0 0 20px;
+  list-style: disc;
+}
+.install-accounts li {
+  padding: 2px 0;
+}
+
+/* Zusammenfassung */
+.install-summary {
+  margin: 0 0 10px 0;
+  width: 100%;
+}
+.install-summary th,
+.install-summary td {
+  border-bottom: 1px solid #f2f2f2;
+  padding: 8px 10px 8px 0;
+  text-align: left;
+  vertical-align: top;
+}
+.install-summary th {
+  color: #6b7280;
+  font-weight: 400;
+  white-space: nowrap;
+  width: 150px;
+}
+.install-summary td {
+  overflow-wrap: anywhere;
+}
+
+.install-footer {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 12px;
+  margin: 20px 0 0 0;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .install-content {
+    padding: 25px 20px;
+  }
+  .install-row {
+    display: block;
+  }
+  .install-step-label {
+    display: none !important;
+  }
+}

@@ -1,0 +1,39 @@
+# Medien-Ordner: hochgeladene Dateien werden nur ausgeliefert, nie ausgeführt.
+# Gegenstück für IIS: web.config im selben Ordner. Beim Deployment mitnehmen!
+
+# Keine Verzeichnisauflistung, kein CGI, kein SSI
+Options -Indexes -ExecCGI -Includes
+
+# PHP in diesem Ordner abschalten
+<IfModule php_module>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php7.c>
+    php_flag engine off
+</IfModule>
+
+# Handler für Skripte entfernen und alle Dateien als statische Dateien behandeln
+RemoveHandler .php .phtml .php3 .php4 .php5 .php7 .php8 .phar .pht .phps .cgi .pl .py .shtml
+<FilesMatch ".+">
+    SetHandler None
+</FilesMatch>
+
+# Gefährliche Dateitypen und versteckte Dateien (.htaccess, .user.ini) gar nicht ausliefern
+<FilesMatch "(?i)(^\.|\.(php\d?|phtml|pht|phar|phps|pgif|inc|cgi|pl|py|rb|sh|bash|aspx?|asa|ashx|asmx|cer|jspx?|cfm|cfc|shtml?|stm|htaccess|htpasswd|ini|config|html?|xhtml|xht|xml|xslt?|js|mjs|swf|mht|mhtml|hta|exe|msi|bat|cmd|com|scr|pif|ps1|psm1|vbs|vbe|wsf|wsh|jar|lnk|reg|dll|cpl|msc|application|gadget)$)">
+    Require all denied
+</FilesMatch>
+
+# PHP-Fehlerprotokolle (error_log in der .htaccess im Hauptordner) nicht ausliefern
+<FilesMatch "^__errorlog\.txt$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    # Browser darf den Dateityp nicht erraten (verhindert z. B. HTML in einer .jpg)
+    Header always set X-Content-Type-Options "nosniff"
+
+    # SVG direkt aufgerufen: keine Skripte, keine externen Inhalte
+    <FilesMatch "(?i)\.svgz?$">
+        Header always set Content-Security-Policy "default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox"
+    </FilesMatch>
+</IfModule>

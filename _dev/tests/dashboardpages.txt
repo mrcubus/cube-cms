@@ -1,0 +1,1430 @@
+=== Nur alte Beiträge
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<header>
+    <div class="wrap">
+        <div class="logo">
+            <a href="http://test/admin/dashboard/"><img src="http://test/admin/img/logo.svg" alt="CUBE CMS"></a>
+        </div>
+        <nav class="search">
+            <form action="http://test/admin/search/" method="get">
+                <input id="globalSearch" data-cb="focusKey" data-cb-options="{&quot;key&quot;:&quot;/&quot;}" name="s" type="search" placeholder="Suchen" value="" maxlength="200" required>
+                <button type="submit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>search</title></svg></button>
+            </form>
+        </nav>
+        <div class="meta">
+            <div class="clients">
+                <span class="btn btn-white">Testmandant</span>
+            </div>
+            <div class="icons">
+                <a href="javascript:;"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>help</title></svg></a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/content/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>file</title></svg>
+                            </span>
+                            <span class="title">Beiträge</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/media/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>photo</title></svg>
+                            </span>
+                            <span class="title">Medien</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/template/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>code</title></svg>
+                            </span>
+                            <span class="title">Templates</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/rule/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>status-change</title></svg>
+                            </span>
+                            <span class="title">Regeln</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <div class="page">
+        <div class="sticky">
+            <div class="page-header">
+                <div class="col">
+                    <h1>Dashboard</h1>
+                </div>
+            </div>
+        </div>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Zuletzt bearbeitet</h2></div>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Titel</th>
+                                    <th>Beitragsart / Ordner</th>
+                                    <th>Status</th>
+                                    <th>Bearbeitet von</th>
+                                    <th>Bearbeitet am</th>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=2">Artikel</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>01.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=1">Seite</a></td>
+                                    <td>Seite</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>01.01.2020 10:00</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Ohne Rechte
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <div class="page">
+        <div class="page-empty">
+            <div class="page-empty-img">
+                <svg class="img" xmlns="http://www.w3.org/2000/svg" height="256" fill="none" viewBox="0 0 400 300">
+  <circle cx="200" cy="150" r="136" fill="#F7F8FC"/>
+  <rect x="116" y="58" width="168" height="52" rx="8" fill="#DADBE0"/>
+  <rect x="100" y="80" width="200" height="60" rx="8" fill="#fff" stroke="#DADBE0" stroke-width="2"/>
+  <rect x="116" y="96" width="28" height="28" rx="5" fill="#066fd1"/>
+  <rect x="80" y="126" width="240" height="72" rx="8" fill="#fff" stroke="#DADBE0" stroke-width="2"/>
+  <rect x="98" y="144" width="36" height="36" rx="6" fill="#0759a5"/>
+  <rect x="80" y="212" width="240" height="56" rx="8" fill="#F7F8FC" stroke="#066fd1" stroke-width="3" stroke-dasharray="8 7" stroke-linecap="round"/>
+</svg>            </div>
+            <h2>Dashboard</h2>
+            <p>Hier erscheinen Ihre Freigaben und Arbeitskopien, zuletzt bearbeitete Beiträge und anstehende Termine.</p>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Unbekannte Aktion
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/content/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>file</title></svg>
+                            </span>
+                            <span class="title">Beiträge</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/media/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>photo</title></svg>
+                            </span>
+                            <span class="title">Medien</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/template/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>code</title></svg>
+                            </span>
+                            <span class="title">Templates</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/rule/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>status-change</title></svg>
+                            </span>
+                            <span class="title">Regeln</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <div class="page">
+        <div class="sticky">
+            <div class="page-header">
+                <div class="col">
+                    <h1>Dashboard</h1>
+                </div>
+            </div>
+        </div>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Zuletzt bearbeitet</h2></div>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Titel</th>
+                                    <th>Beitragsart / Ordner</th>
+                                    <th>Status</th>
+                                    <th>Bearbeitet von</th>
+                                    <th>Bearbeitet am</th>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=2">Artikel</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>01.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=1">Seite</a></td>
+                                    <td>Seite</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>01.01.2020 10:00</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Nicht angemeldet
+302 http://test/admin/
+
+=== Alles: Admin
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/content/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>file</title></svg>
+                            </span>
+                            <span class="title">Beiträge</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/media/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>photo</title></svg>
+                            </span>
+                            <span class="title">Medien</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/template/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>code</title></svg>
+                            </span>
+                            <span class="title">Templates</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/rule/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>status-change</title></svg>
+                            </span>
+                            <span class="title">Regeln</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <div class="page">
+        <div class="sticky">
+            <div class="page-header">
+                <div class="col">
+                    <h1>Dashboard</h1>
+                </div>
+            </div>
+        </div>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Zur Freigabe bei mir <span class="badge badge-grey">3</span></h2></div>
+                        <p class="dashboard-hint">Beiträge, bei denen Sie in der aktuellen Stufe zustimmen, ablehnen oder zur Überarbeitung zurückgeben können.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Beitrag</th>
+                                    <th>Beitragsart</th>
+                                    <th>Änderung</th>
+                                    <th>Stufe</th>
+                                    <th>Angefragt von</th>
+                                    <th>Angefragt am</th>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=11">Inhalt und Status</a></td>
+                                    <td>Artikel</td>
+                                    <td>Inhalt (Arbeitskopie) + Entwurf → Aktiv</td>
+                                    <td>Stufe 1 von 2 – Fach &amp; Prüfung</td>
+                                    <td>Ben &lt;i&gt;Test&lt;/i&gt;</td>
+                                    <td>01.03.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/media/?id=13">[ Unbenannt ]</a></td>
+                                    <td>Bilder &amp; Co</td>
+                                    <td>Neu erstellen → Aktiv</td>
+                                    <td>Stufe 1 von 2 – Fach &amp; Prüfung</td>
+                                    <td>Ben &lt;i&gt;Test&lt;/i&gt;</td>
+                                    <td>03.03.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=15">Person gelöscht</a></td>
+                                    <td>Artikel</td>
+                                    <td>Entwurf → Aktiv</td>
+                                    <td>Stufe 1 von 2 – Fach &amp; Prüfung</td>
+                                    <td>—</td>
+                                    <td>05.03.2020 10:00</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Meine Arbeitskopien <span class="badge badge-grey">4</span></h2></div>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Beitrag</th>
+                                    <th>Beitragsart</th>
+                                    <th>Ausgecheckt am</th>
+                                    <th>Stand</th>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=25">Unverändert</a></td>
+                                    <td>Artikel</td>
+                                    <td>01.04.2020 10:00</td>
+                                    <td>Es sind noch keine Änderungen gespeichert.</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=26">Geändert</a></td>
+                                    <td>Artikel</td>
+                                    <td>02.04.2020 10:00</td>
+                                    <td>Zuletzt gespeichert: 03.04.2020 11:12</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=27">Geändert ohne Datum</a></td>
+                                    <td>Artikel</td>
+                                    <td>03.04.2020 10:00</td>
+                                    <td>Zuletzt gespeichert: 03.04.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=28">Überarbeiten</a></td>
+                                    <td>Artikel</td>
+                                    <td>04.04.2020 10:00</td>
+                                    <td><span class="badge badge-fuchsia">Zur Überarbeitung zurückgegeben</span></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Meine offenen Anfragen <span class="badge badge-grey">4</span></h2></div>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Beitrag</th>
+                                    <th>Beitragsart</th>
+                                    <th>Änderung</th>
+                                    <th>Stufe</th>
+                                    <th>Angefragt am</th>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=12">Nur Inhalt</a></td>
+                                    <td>Artikel</td>
+                                    <td>Inhalt (Arbeitskopie)</td>
+                                    <td>Stufe 2 von 2</td>
+                                    <td>02.03.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=14">Prozess gelöscht</a></td>
+                                    <td>Artikel</td>
+                                    <td>—</td>
+                                    <td>Stufe 1 von 0</td>
+                                    <td>04.03.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=16">Stufe entschieden</a></td>
+                                    <td>Artikel</td>
+                                    <td>Entwurf → Aktiv</td>
+                                    <td>Stufe 2 von 2</td>
+                                    <td>06.03.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=17">Ohne Recht für Ben</a></td>
+                                    <td>Seite</td>
+                                    <td>Entwurf → Aktiv</td>
+                                    <td>Stufe 2 von 2</td>
+                                    <td>07.03.2020 10:00</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Kürzlich entschieden <span class="badge badge-grey">4</span></h2></div>
+                        <p class="dashboard-hint">Ihre Anfragen der letzten 14 Tage, die abgeschlossen wurden.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Beitrag</th>
+                                    <th>Änderung</th>
+                                    <th>Ergebnis</th>
+                                    <th>Entschieden von</th>
+                                    <th>Abgeschlossen am</th>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=19">Freigegeben</a></td>
+                                    <td>Inhalt (Arbeitskopie) + Entwurf → Aktiv</td>
+                                    <td><span class="badge badge-green">Freigegeben</span><br><span class="dashboard-comment">Nicht übernommen: Titel &lt;b&gt;, Text</span></td>
+                                    <td>Admin Test<br><span class="dashboard-comment">„Sieht &lt;b&gt;gut&lt;/b&gt; aus“</span></td>
+                                    <td>[-1 Tage]</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=20">Abgelehnt</a></td>
+                                    <td>Entwurf → Aktiv</td>
+                                    <td><span class="badge badge-red">Abgelehnt</span></td>
+                                    <td>—</td>
+                                    <td>[-2 Tage]</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=21">Zurückgegeben</a></td>
+                                    <td>Entwurf → Aktiv</td>
+                                    <td><span class="badge badge-fuchsia">Zur Überarbeitung</span></td>
+                                    <td>Ben &lt;i&gt;Test&lt;/i&gt;<br><span class="dashboard-comment">„Bitte kürzen“</span></td>
+                                    <td>[-3 Tage]</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=22">Ohne Entscheidung</a></td>
+                                    <td>Entwurf → Aktiv</td>
+                                    <td><span class="badge badge-green">Freigegeben</span></td>
+                                    <td>—</td>
+                                    <td>[-4 Tage]</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Zuletzt bearbeitet</h2></div>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Titel</th>
+                                    <th>Beitragsart / Ordner</th>
+                                    <th>Status</th>
+                                    <th>Bearbeitet von</th>
+                                    <th>Bearbeitet am</th>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/media/?id=7">Bild</a></td>
+                                    <td>Bilder &amp; Co</td>
+                                    <td><span class="badge badge-lightbrown badge-draft">Entwurf</span></td>
+                                    <td>Ben &lt;i&gt;Test&lt;/i&gt;</td>
+                                    <td>03.02.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=6">[ Unbenannt ]</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>—</td>
+                                    <td>02.02.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=5">Titel &lt;b&gt;fett&lt;/b&gt; &amp; mehr</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Ben &lt;i&gt;Test&lt;/i&gt;</td>
+                                    <td>01.02.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=28">Überarbeiten</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=27">Geändert ohne Datum</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=26">Geändert</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=25">Unverändert</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=24">Zu lange her</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=23">Zurückgezogen</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=22">Ohne Entscheidung</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Geplant und bald ablaufend</h2></div>
+                        <p class="dashboard-hint">Was in den nächsten 14 Tagen online oder offline geht (höchstens 20 Einträge).</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Titel</th>
+                                    <th>Beitragsart / Ordner</th>
+                                    <th>Status</th>
+                                    <th>Ereignis</th>
+                                    <th>Termin</th>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/media/?id=8">Bild &amp; Termin</a></td>
+                                    <td>Bilder &amp; Co</td>
+                                    <td><span class="badge badge-azure badge-planned">Geplant</span></td>
+                                    <td>Geht online</td>
+                                    <td>[2 Tage]</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=9">Geht &lt;b&gt;offline&lt;/b&gt;</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Geht offline</td>
+                                    <td>[3 Tage]</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/media/?id=8">Bild &amp; Termin</a></td>
+                                    <td>Bilder &amp; Co</td>
+                                    <td><span class="badge badge-azure badge-planned">Geplant</span></td>
+                                    <td>Geht offline</td>
+                                    <td>[5 Tage]</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Alles: Ben
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/content/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>file</title></svg>
+                            </span>
+                            <span class="title">Beiträge</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/media/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>photo</title></svg>
+                            </span>
+                            <span class="title">Medien</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <div class="page">
+        <div class="sticky">
+            <div class="page-header">
+                <div class="col">
+                    <h1>Dashboard</h1>
+                </div>
+            </div>
+        </div>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Zur Freigabe bei mir <span class="badge badge-grey">1</span></h2></div>
+                        <p class="dashboard-hint">Beiträge, bei denen Sie in der aktuellen Stufe zustimmen, ablehnen oder zur Überarbeitung zurückgeben können.</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Beitrag</th>
+                                    <th>Beitragsart</th>
+                                    <th>Änderung</th>
+                                    <th>Stufe</th>
+                                    <th>Angefragt von</th>
+                                    <th>Angefragt am</th>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=12">Nur Inhalt</a></td>
+                                    <td>Artikel</td>
+                                    <td>Inhalt (Arbeitskopie)</td>
+                                    <td>Stufe 2 von 2</td>
+                                    <td>Admin Test</td>
+                                    <td>02.03.2020 10:00</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Meine offenen Anfragen <span class="badge badge-grey">2</span></h2></div>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Beitrag</th>
+                                    <th>Beitragsart</th>
+                                    <th>Änderung</th>
+                                    <th>Stufe</th>
+                                    <th>Angefragt am</th>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=11">Inhalt und Status</a></td>
+                                    <td>Artikel</td>
+                                    <td>Inhalt (Arbeitskopie) + Entwurf → Aktiv</td>
+                                    <td>Stufe 1 von 2 – Fach &amp; Prüfung</td>
+                                    <td>01.03.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/media/?id=13">[ Unbenannt ]</a></td>
+                                    <td>Bilder &amp; Co</td>
+                                    <td>Neu erstellen → Aktiv</td>
+                                    <td>Stufe 1 von 2 – Fach &amp; Prüfung</td>
+                                    <td>03.03.2020 10:00</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Zuletzt bearbeitet</h2></div>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Titel</th>
+                                    <th>Beitragsart / Ordner</th>
+                                    <th>Status</th>
+                                    <th>Bearbeitet von</th>
+                                    <th>Bearbeitet am</th>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/media/?id=7">Bild</a></td>
+                                    <td>Bilder &amp; Co</td>
+                                    <td><span class="badge badge-lightbrown badge-draft">Entwurf</span></td>
+                                    <td>Ben &lt;i&gt;Test&lt;/i&gt;</td>
+                                    <td>03.02.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=6">[ Unbenannt ]</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>—</td>
+                                    <td>02.02.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=5">Titel &lt;b&gt;fett&lt;/b&gt; &amp; mehr</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Ben &lt;i&gt;Test&lt;/i&gt;</td>
+                                    <td>01.02.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=28">Überarbeiten</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=27">Geändert ohne Datum</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=26">Geändert</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=25">Unverändert</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=24">Zu lange her</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=23">Zurückgezogen</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=22">Ohne Entscheidung</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Geplant und bald ablaufend</h2></div>
+                        <p class="dashboard-hint">Was in den nächsten 14 Tagen online oder offline geht (höchstens 20 Einträge).</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Titel</th>
+                                    <th>Beitragsart / Ordner</th>
+                                    <th>Status</th>
+                                    <th>Ereignis</th>
+                                    <th>Termin</th>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/media/?id=8">Bild &amp; Termin</a></td>
+                                    <td>Bilder &amp; Co</td>
+                                    <td><span class="badge badge-azure badge-planned">Geplant</span></td>
+                                    <td>Geht online</td>
+                                    <td>[2 Tage]</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=9">Geht &lt;b&gt;offline&lt;/b&gt;</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Geht offline</td>
+                                    <td>[3 Tage]</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/media/?id=8">Bild &amp; Termin</a></td>
+                                    <td>Bilder &amp; Co</td>
+                                    <td><span class="badge badge-azure badge-planned">Geplant</span></td>
+                                    <td>Geht offline</td>
+                                    <td>[5 Tage]</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Alles: Cora
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <div class="page">
+        <div class="page-empty">
+            <div class="page-empty-img">
+                <svg class="img" xmlns="http://www.w3.org/2000/svg" height="256" fill="none" viewBox="0 0 400 300">
+  <circle cx="200" cy="150" r="136" fill="#F7F8FC"/>
+  <rect x="116" y="58" width="168" height="52" rx="8" fill="#DADBE0"/>
+  <rect x="100" y="80" width="200" height="60" rx="8" fill="#fff" stroke="#DADBE0" stroke-width="2"/>
+  <rect x="116" y="96" width="28" height="28" rx="5" fill="#066fd1"/>
+  <rect x="80" y="126" width="240" height="72" rx="8" fill="#fff" stroke="#DADBE0" stroke-width="2"/>
+  <rect x="98" y="144" width="36" height="36" rx="6" fill="#0759a5"/>
+  <rect x="80" y="212" width="240" height="56" rx="8" fill="#F7F8FC" stroke="#066fd1" stroke-width="3" stroke-dasharray="8 7" stroke-linecap="round"/>
+</svg>            </div>
+            <h2>Dashboard</h2>
+            <p>Hier erscheinen Ihre Freigaben und Arbeitskopien, zuletzt bearbeitete Beiträge und anstehende Termine.</p>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Alles: Dora
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/content/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>file</title></svg>
+                            </span>
+                            <span class="title">Beiträge</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <div class="page">
+        <div class="sticky">
+            <div class="page-header">
+                <div class="col">
+                    <h1>Dashboard</h1>
+                </div>
+            </div>
+        </div>
+        <div class="page-body">
+            <div class="row">
+                <div class="col">
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Zuletzt bearbeitet</h2></div>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Titel</th>
+                                    <th>Beitragsart / Ordner</th>
+                                    <th>Status</th>
+                                    <th>Bearbeitet von</th>
+                                    <th>Bearbeitet am</th>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=6">[ Unbenannt ]</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>—</td>
+                                    <td>02.02.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=5">Titel &lt;b&gt;fett&lt;/b&gt; &amp; mehr</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Ben &lt;i&gt;Test&lt;/i&gt;</td>
+                                    <td>01.02.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=28">Überarbeiten</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=27">Geändert ohne Datum</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=26">Geändert</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=25">Unverändert</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=24">Zu lange her</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=23">Zurückgezogen</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=22">Ohne Entscheidung</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=21">Zurückgegeben</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Admin Test</td>
+                                    <td>02.01.2020 10:00</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="card dashboard-card">
+                        <div class="card-header"><h2>Geplant und bald ablaufend</h2></div>
+                        <p class="dashboard-hint">Was in den nächsten 14 Tagen online oder offline geht (höchstens 20 Einträge).</p>
+                        <div class="card-table">
+                            <table>
+                                <tr>
+                                    <th>Titel</th>
+                                    <th>Beitragsart / Ordner</th>
+                                    <th>Status</th>
+                                    <th>Ereignis</th>
+                                    <th>Termin</th>
+                                </tr>
+                                <tr>
+                                    <td><a href="http://test/admin/content/?id=9">Geht &lt;b&gt;offline&lt;/b&gt;</a></td>
+                                    <td>Artikel</td>
+                                    <td><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td>Geht offline</td>
+                                    <td>[3 Tage]</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Alles: Superadmin
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<header>
+    <div class="wrap">
+        <div class="logo">
+            <a href="http://test/admin/dashboard/"><img src="http://test/admin/img/logo.svg" alt="CUBE CMS"></a>
+        </div>
+        <nav class="search">
+            <form action="http://test/admin/search/" method="get">
+                <input id="globalSearch" data-cb="focusKey" data-cb-options="{&quot;key&quot;:&quot;/&quot;}" name="s" type="search" placeholder="Suchen" value="" maxlength="200" required>
+                <button type="submit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>search</title></svg></button>
+            </form>
+        </nav>
+        <div class="meta">
+            <div class="clients">
+                <a href="javascript:;" class="btn btn-white btn-icon-right">Testmandant<?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>selector</title></svg></a>
+                <ul class="dropdown x">
+                    <li><a href="http://test/admin/changeClient/?id=1">Testmandant <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="16" height="16" fill="#FFF"/><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M18.333 2c1.96 0 3.56 1.537 3.662 3.472l.005 .195v12.666c0 1.96 -1.537 3.56 -3.472 3.662l-.195 .005h-12.666a3.667 3.667 0 0 1 -3.662 -3.472l-.005 -.195v-12.666c0 -1.96 1.537 -3.56 3.472 -3.662l.195 -.005h12.666zm-2.626 7.293a1 1 0 0 0 -1.414 0l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.32 1.497l2 2l.094 .083a1 1 0 0 0 1.32 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z"/></svg></span></a></li>
+                    <li><a href="http://test/admin/changeClient/?id=2">Zweiter</a></li>
+                </ul>
+            </div>
+            <div class="icons">
+                <a href="javascript:;"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>help</title></svg></a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item active">
+                        <a href="http://test/admin/dashboard/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/settings/">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="javascript:;" data-submit="formLogout">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </a>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <div class="page">
+        <div class="page-empty">
+            <div class="page-empty-img">
+                <svg class="img" xmlns="http://www.w3.org/2000/svg" height="256" fill="none" viewBox="0 0 400 300">
+  <circle cx="200" cy="150" r="136" fill="#F7F8FC"/>
+  <rect x="116" y="58" width="168" height="52" rx="8" fill="#DADBE0"/>
+  <rect x="100" y="80" width="200" height="60" rx="8" fill="#fff" stroke="#DADBE0" stroke-width="2"/>
+  <rect x="116" y="96" width="28" height="28" rx="5" fill="#066fd1"/>
+  <rect x="80" y="126" width="240" height="72" rx="8" fill="#fff" stroke="#DADBE0" stroke-width="2"/>
+  <rect x="98" y="144" width="36" height="36" rx="6" fill="#0759a5"/>
+  <rect x="80" y="212" width="240" height="56" rx="8" fill="#F7F8FC" stroke="#066fd1" stroke-width="3" stroke-dasharray="8 7" stroke-linecap="round"/>
+</svg>            </div>
+            <h2>Dashboard</h2>
+            <p>Hier erscheinen Ihre Freigaben und Arbeitskopien, zuletzt bearbeitete Beiträge und anstehende Termine.</p>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+

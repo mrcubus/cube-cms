@@ -1,0 +1,749 @@
+=== Tab in content: vorher
+0
+"Eins"
+
+=== Tab in content
+200
+
+=== Tab in content: danach
+0
+["Zwei","Eins"]
+
+=== Tab in media: vorher
+0
+"Eins"
+
+=== Tab in media
+200
+
+=== Tab in media: danach
+0
+["Zwei","Eins"]
+
+=== Tab in der Maske eines neuen Beitrags: Angaben
+0
+{"area":"content","post":""}
+
+=== Tab in der Maske eines neuen Beitrags
+200
+
+=== Tab in einem neuen Absatz
+200
+
+=== Tab eines Beitrags ohne Container
+400
+
+=== Tab in settingsRule: vorher
+0
+"Allgemein"
+
+=== Tab in settingsRule
+200
+
+=== Tab in settingsRule: danach
+0
+"Einstellungen"
+
+=== Tab in profile: vorher
+0
+"Persönliche Daten"
+
+=== Tab in profile
+200
+
+=== Tab in profile: danach
+0
+"Einstellungen"
+
+=== Tab in fields: vorher
+0
+"Allgemein"
+
+=== Tab in fields
+200
+
+=== Tab in fields: danach
+0
+"Anzeige"
+
+=== Tab der Struktur ohne Container
+400
+
+=== Tab in unbekanntem Bereich
+400
+
+=== Tab ohne Bereich
+400
+
+=== Tab ohne Tab
+400
+
+=== Tab mit unerlaubten Zeichen
+400
+
+=== Tab mit zu langem Namen
+400
+
+=== Navigation: vorher
+0
+null
+
+=== Navigation: open
+200
+
+=== Navigation: nach open
+0
+"open"
+
+=== Navigation: close
+200
+
+=== Navigation: nach close
+0
+null
+
+=== Navigation: unbekannter Bereich
+400
+
+=== Navigation: unbekannter Zustand
+400
+
+=== Navigation: ohne ID
+400
+
+=== Absätze: vorher
+0
+["offen","offen"]
+
+=== Absatz zuklappen
+200
+
+=== Absätze: nach dem Zuklappen
+0
+["zu","offen"]
+
+=== Absatz aufklappen
+200
+
+=== Absätze: nach dem Aufklappen
+0
+["offen","offen"]
+
+=== Absatz ohne Kennung
+400
+
+=== Absatz ohne Zustand
+400
+
+=== Beiträge: vorher
+0
+1
+
+=== Beiträge aufklappen
+200
+                                <tr data-area="content" data-container-id="4" data-item-id="7" data-parent-id="5">
+                                    <td><span class="secondary">7</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="http://test/admin/content/?id=7">Unten 2</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td>02.01.2026, 03:04</td>
+                                    <td>Admin Test</td>
+                                    <td class="end"><a href="http://test/admin/content/?id=7" class="btn btn-white">Öffnen</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="4" data-item-id="6" data-parent-id="5">
+                                    <td><span class="secondary">6</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="closed" class="toggle open"></a><a href="http://test/admin/content/?id=6">Unten &lt;1&gt;</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td>02.01.2026, 03:04</td>
+                                    <td>Admin Test</td>
+                                    <td class="end"><a href="http://test/admin/content/?id=6" class="btn btn-white">Öffnen</a></td>
+                                </tr>
+
+=== Beiträge: nach dem Aufklappen
+0
+3
+
+=== Zweite Ebene aufklappen
+200
+                                <tr data-area="content" data-container-id="4" data-item-id="8" data-parent-id="6">
+                                    <td><span class="secondary">8</span></td>
+                                    <td class="text parent" style="padding-left: 80px"><div class="flexbox"><span class="root" style="left: 65px"></span><a href="http://test/admin/content/?id=8">Ganz unten</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td>02.01.2026, 03:04</td>
+                                    <td>Admin Test</td>
+                                    <td class="end"><a href="http://test/admin/content/?id=8" class="btn btn-white">Öffnen</a></td>
+                                </tr>
+
+=== Erste Ebene bei offener zweiter Ebene
+200
+                                <tr data-area="content" data-container-id="4" data-item-id="7" data-parent-id="5">
+                                    <td><span class="secondary">7</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="http://test/admin/content/?id=7">Unten 2</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td>02.01.2026, 03:04</td>
+                                    <td>Admin Test</td>
+                                    <td class="end"><a href="http://test/admin/content/?id=7" class="btn btn-white">Öffnen</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="4" data-item-id="6" data-parent-id="5">
+                                    <td><span class="secondary">6</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="open" class="toggle close"></a><a href="http://test/admin/content/?id=6">Unten &lt;1&gt;</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td>02.01.2026, 03:04</td>
+                                    <td>Admin Test</td>
+                                    <td class="end"><a href="http://test/admin/content/?id=6" class="btn btn-white">Öffnen</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="4" data-item-id="8" data-parent-id="6">
+                                    <td><span class="secondary">8</span></td>
+                                    <td class="text parent" style="padding-left: 80px"><div class="flexbox"><span class="root" style="left: 65px"></span><a href="http://test/admin/content/?id=8">Ganz unten</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td>02.01.2026, 03:04</td>
+                                    <td>Admin Test</td>
+                                    <td class="end"><a href="http://test/admin/content/?id=8" class="btn btn-white">Öffnen</a></td>
+                                </tr>
+
+=== Beiträge: beide Ebenen offen
+0
+4
+
+=== Beiträge zuklappen
+200
+
+=== Beiträge: nach dem Zuklappen
+0
+1
+
+=== Beitrag ohne Unterbeiträge aufklappen
+200
+                        <div class="page-empty">
+                            <div class="page-empty-img">
+                                <svg class="img" xmlns="http://www.w3.org/2000/svg" height="256" fill="none" viewBox="0 0 400 300">
+  <circle cx="200" cy="150" r="136" fill="#F7F8FC"/>
+  <rect x="116" y="58" width="168" height="52" rx="8" fill="#DADBE0"/>
+  <rect x="100" y="80" width="200" height="60" rx="8" fill="#fff" stroke="#DADBE0" stroke-width="2"/>
+  <rect x="116" y="96" width="28" height="28" rx="5" fill="#066fd1"/>
+  <path d="M158 104H232M158 117H206" stroke="#A7AAB3" stroke-width="6" stroke-linecap="round"/>
+  <rect x="80" y="126" width="240" height="72" rx="8" fill="#fff" stroke="#DADBE0" stroke-width="2"/>
+  <rect x="98" y="144" width="36" height="36" rx="6" fill="#0759a5"/>
+  <path d="M150 154H250M150 171H214" stroke="#DADBE0" stroke-width="7" stroke-linecap="round"/>
+  <rect x="80" y="212" width="240" height="56" rx="8" fill="#F7F8FC" stroke="#066fd1" stroke-width="3" stroke-dasharray="8 7" stroke-linecap="round"/>
+  <path d="M200 229V251M189 240H211" stroke="#066fd1" stroke-width="4" stroke-linecap="round"/>
+</svg>
+                            </div>
+                            <p>Es sind noch keine Inhalte vorhanden.</p>
+                        </div>
+
+=== Medien aufklappen
+200
+                                <tr data-area="media" data-container-id="9" data-item-id="27" data-parent-id="25">
+                                    <td><span class="secondary">27</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="http://test/admin/media/?id=27">Unten 2</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td>02.01.2026, 03:04</td>
+                                    <td>Admin Test</td>
+                                    <td class="end"><a href="http://test/admin/media/?id=27" class="btn btn-white">Öffnen</a></td>
+                                </tr>
+                                <tr data-area="media" data-container-id="9" data-item-id="26" data-parent-id="25">
+                                    <td><span class="secondary">26</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="closed" class="toggle open"></a><a href="http://test/admin/media/?id=26">Unten &lt;1&gt;</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td>02.01.2026, 03:04</td>
+                                    <td>Admin Test</td>
+                                    <td class="end"><a href="http://test/admin/media/?id=26" class="btn btn-white">Öffnen</a></td>
+                                </tr>
+
+=== Im Auswahl-Dialog aufklappen
+200
+                                <tr data-area="content" data-container-id="4" data-item-id="7" data-parent-id="5" data-lightbox="1">
+                                    <td><span class="secondary">7</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" class="selectPost" data-attr="7">Unten 2</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="7">Auswählen</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="4" data-item-id="6" data-parent-id="5" data-lightbox="1">
+                                    <td><span class="secondary">6</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="open" class="toggle close"></a><a href="javascript:;" class="selectPost" data-attr="6">Unten &lt;1&gt;</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="6">Auswählen</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="4" data-item-id="8" data-parent-id="6" data-lightbox="1">
+                                    <td><span class="secondary">8</span></td>
+                                    <td class="text parent" style="padding-left: 80px"><div class="flexbox"><span class="root" style="left: 65px"></span><a href="javascript:;" class="selectPost" data-attr="8">Ganz unten</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="8">Auswählen</a></td>
+                                </tr>
+
+=== Im Auswahl-Dialog Medien aufklappen
+200
+                                <tr data-area="media" data-container-id="9" data-item-id="27" data-parent-id="25" data-lightbox="1">
+                                    <td><span class="secondary">27</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" class="selectPost" data-attr="27">Unten 2</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="27">Auswählen</a></td>
+                                </tr>
+                                <tr data-area="media" data-container-id="9" data-item-id="26" data-parent-id="25" data-lightbox="1">
+                                    <td><span class="secondary">26</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="closed" class="toggle open"></a><a href="javascript:;" class="selectPost" data-attr="26">Unten &lt;1&gt;</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="26">Auswählen</a></td>
+                                </tr>
+
+=== Regel-Ordner aufklappen
+200
+                                <tr data-area="settingsRule" data-container-id="1" data-item-id="2" data-parent-id="1">
+                                    <td><span class="secondary">2</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="http://test/admin/settingsRule/?id=2">Unterordner</a></div></td>
+                                    <td><span class="badge badge-green badge-visible">Sichtbar</span></td>
+                                    <td class="end"><a href="http://test/admin/settingsRule/?id=2" class="btn btn-white">Öffnen</a></td>
+                                </tr>
+
+=== Ausgeblendeten Container aufklappen (Auswahl-Dialog)
+200
+                                <tr data-area="content" data-container-id="6" data-item-id="15" data-parent-id="13" data-lightbox="1">
+                                    <td><span class="secondary">15</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" class="selectPost" data-attr="15">Unten 2</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="15">Auswählen</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="6" data-item-id="14" data-parent-id="13" data-lightbox="1">
+                                    <td><span class="secondary">14</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="closed" class="toggle open"></a><a href="javascript:;" class="selectPost" data-attr="14">Unten &lt;1&gt;</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="14">Auswählen</a></td>
+                                </tr>
+
+=== Beiträge aufklappen: Cora
+200
+                                <tr data-area="content" data-container-id="4" data-item-id="7" data-parent-id="5">
+                                    <td><span class="secondary">7</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="http://test/admin/content/?id=7">Unten 2</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td>02.01.2026, 03:04</td>
+                                    <td>Admin Test</td>
+                                    <td class="end"><a href="http://test/admin/content/?id=7" class="btn btn-white">Öffnen</a></td>
+                                </tr>
+                                <tr data-area="content" data-container-id="4" data-item-id="6" data-parent-id="5">
+                                    <td><span class="secondary">6</span></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="closed" class="toggle open"></a><a href="http://test/admin/content/?id=6">Unten &lt;1&gt;</a></div></td>
+                                    <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td>02.01.2026, 03:04</td>
+                                    <td>Admin Test</td>
+                                    <td class="end"><a href="http://test/admin/content/?id=6" class="btn btn-white">Öffnen</a></td>
+                                </tr>
+
+=== Beiträge aufklappen: Dora
+403
+
+=== Beiträge aufklappen: Superadmin
+403
+
+=== Beiträge aufklappen: Nicht angemeldet
+401
+
+=== Beiträge aufklappen: Container ohne Recht
+403
+
+=== Beiträge aufklappen: Container im Papierkorb
+403
+
+=== Beiträge aufklappen: Container fremd
+403
+
+=== Regel-Ordner aufklappen ohne Recht
+403
+
+=== Aufklappen ohne container
+400
+
+=== Aufklappen ohne id
+400
+
+=== Aufklappen ohne set
+400
+
+=== Aufklappen ohne area
+400
+
+=== Zuklappen ohne ID
+400
+
+=== Aufklappen mit ID 0
+400
+
+=== Aufklappen in unbekanntem Bereich
+400
+
+=== Neuer Absatz
+200
+<div class="card-embed"><div class="card-embed-controls">
+            <a href="javascript:;" class="open-close close"></a>
+            <span class="space"></span>
+            <a href="javascript:;" class="delete"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></a>
+        </div><div class="toggle-class">                                <div class="card-tabs">
+                                    <ul>
+                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></a></li>
+                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung1]"><span>Zwei</span></a></li>
+                                    </ul>
+                                </div>
+                                <div class="card-body">
+                                    <div class="card-fieldset _tab-[kennung0]"><!-- Tab ID: [kennung0] -->
+                                        <div class="card-field card-field-inline" data-field-id="22">
+                                            <div class="card-label"><label for="_[kennung2]">Titel</label></div>
+                                            <div class="card-content">
+                                                <textarea class="form-textarea" name="content[77][new-[zufall]][22]" id="_[kennung2]" rows=""></textarea>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="card-fieldset _tab-[kennung1] x"><!-- Tab ID: [kennung1] -->
+                                        <div class="card-field card-field-inline" data-field-id="23">
+                                            <div class="card-label"><label for="_[kennung3]">Zahl</label></div>
+                                            <div class="card-content">
+                                                <input class="form-input" id="_[kennung3]" name="content[77][new-[zufall]][23]" type="text" value="">
+                                            </div>
+                                        </div>
+
+                                        <div class="card-field card-field-inline" data-field-id="24">
+                                            <div class="card-label"><label for="_[kennung4]">Ärger &lt;b&gt;</label></div>
+                                            <div class="card-content">
+                                                <textarea class="form-textarea" name="content[77][new-[zufall]][24]" id="_[kennung4]" rows=""></textarea>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div><!--card-body-->
+</div></div>
+
+=== Neuer Absatz in einem Absatz
+200
+<div class="card-embed"><div class="card-embed-controls">
+            <a href="javascript:;" class="open-close close"></a>
+            <span class="space"></span>
+            <a href="javascript:;" class="delete"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></a>
+        </div><div class="toggle-class">                                <div class="card-tabs">
+                                    <ul>
+                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></a></li>
+                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung1]"><span>Zwei</span></a></li>
+                                    </ul>
+                                </div>
+                                <div class="card-body">
+                                    <div class="card-fieldset _tab-[kennung0]"><!-- Tab ID: [kennung0] -->
+                                        <div class="card-field card-field-inline" data-field-id="22">
+                                            <div class="card-label"><label for="_[kennung2]">Titel</label></div>
+                                            <div class="card-content">
+                                                <textarea class="form-textarea" name="content[77][new-[zufall]][88][new-[zufall]][22]" id="_[kennung2]" rows=""></textarea>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="card-fieldset _tab-[kennung1] x"><!-- Tab ID: [kennung1] -->
+                                        <div class="card-field card-field-inline" data-field-id="23">
+                                            <div class="card-label"><label for="_[kennung3]">Zahl</label></div>
+                                            <div class="card-content">
+                                                <input class="form-input" id="_[kennung3]" name="content[77][new-[zufall]][88][new-[zufall]][23]" type="text" value="">
+                                            </div>
+                                        </div>
+
+                                        <div class="card-field card-field-inline" data-field-id="24">
+                                            <div class="card-label"><label for="_[kennung4]">Ärger &lt;b&gt;</label></div>
+                                            <div class="card-content">
+                                                <textarea class="form-textarea" name="content[77][new-[zufall]][88][new-[zufall]][24]" id="_[kennung4]" rows=""></textarea>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div><!--card-body-->
+</div></div>
+
+=== Neuer Absatz: Medien
+200
+<div class="card-embed"><div class="card-embed-controls">
+            <a href="javascript:;" class="open-close close"></a>
+            <span class="space"></span>
+            <a href="javascript:;" class="delete"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></a>
+        </div><div class="toggle-class">                                <div class="card-tabs">
+                                    <ul>
+                                        <li><a href="javascript:;" data-area="media" data-container="9" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></a></li>
+                                        <li><a href="javascript:;" data-area="media" data-container="9" data-post="" data-tab="[kennung1]"><span>Zwei</span></a></li>
+                                    </ul>
+                                </div>
+                                <div class="card-body">
+                                    <div class="card-fieldset _tab-[kennung0]"><!-- Tab ID: [kennung0] -->
+                                        <div class="card-field card-field-inline" data-field-id="47">
+                                            <div class="card-label"><label for="_[kennung2]">Titel</label></div>
+                                            <div class="card-content">
+                                                <textarea class="form-textarea" name="content[77][new-[zufall]][47]" id="_[kennung2]" rows=""></textarea>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="card-fieldset _tab-[kennung1] x"><!-- Tab ID: [kennung1] -->
+                                        <div class="card-field card-field-inline" data-field-id="48">
+                                            <div class="card-label"><label for="_[kennung3]">Zahl</label></div>
+                                            <div class="card-content">
+                                                <input class="form-input" id="_[kennung3]" name="content[77][new-[zufall]][48]" type="text" value="">
+                                            </div>
+                                        </div>
+
+                                        <div class="card-field card-field-inline" data-field-id="49">
+                                            <div class="card-label"><label for="_[kennung4]">Ärger &lt;b&gt;</label></div>
+                                            <div class="card-content">
+                                                <textarea class="form-textarea" name="content[77][new-[zufall]][49]" id="_[kennung4]" rows=""></textarea>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div><!--card-body-->
+</div></div>
+
+=== Neuer Absatz: Anna
+200
+<div class="card-embed"><div class="card-embed-controls">
+            <a href="javascript:;" class="open-close close"></a>
+            <span class="space"></span>
+            <a href="javascript:;" class="delete"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></a>
+        </div><div class="toggle-class">                                <div class="card-tabs">
+                                    <ul>
+                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></a></li>
+                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung1]"><span>Zwei</span></a></li>
+                                    </ul>
+                                </div>
+                                <div class="card-body">
+                                    <div class="card-fieldset _tab-[kennung0]"><!-- Tab ID: [kennung0] -->
+                                        <div class="card-field card-field-inline" data-field-id="22">
+                                            <div class="card-label"><label for="_[kennung2]">Titel</label></div>
+                                            <div class="card-content">
+                                                <textarea class="form-textarea" name="content[77][new-[zufall]][22]" id="_[kennung2]" rows=""></textarea>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="card-fieldset _tab-[kennung1] x"><!-- Tab ID: [kennung1] -->
+                                        <div class="card-field card-field-inline" data-field-id="23">
+                                            <div class="card-label"><label for="_[kennung3]">Zahl</label></div>
+                                            <div class="card-content">
+                                                <input class="form-input" id="_[kennung3]" name="content[77][new-[zufall]][23]" type="text" value="">
+                                            </div>
+                                        </div>
+
+                                        <div class="card-field card-field-inline" data-field-id="24">
+                                            <div class="card-label"><label for="_[kennung4]">Ärger &lt;b&gt;</label></div>
+                                            <div class="card-content">
+                                                <textarea class="form-textarea" name="content[77][new-[zufall]][24]" id="_[kennung4]" rows=""></textarea>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div><!--card-body-->
+</div></div>
+
+=== Neuer Absatz: Ben
+200
+<div class="card-embed"><div class="card-embed-controls">
+            <a href="javascript:;" class="open-close close"></a>
+            <span class="space"></span>
+            <a href="javascript:;" class="delete"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></a>
+        </div><div class="toggle-class">                                <div class="card-tabs">
+                                    <ul>
+                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></a></li>
+                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung1]"><span>Zwei</span></a></li>
+                                    </ul>
+                                </div>
+                                <div class="card-body">
+                                    <div class="card-fieldset _tab-[kennung0]"><!-- Tab ID: [kennung0] -->
+                                        <div class="card-field card-field-inline" data-field-id="22">
+                                            <div class="card-label"><label for="_[kennung2]">Titel</label></div>
+                                            <div class="card-content">
+                                                <textarea class="form-textarea" name="content[77][new-[zufall]][22]" id="_[kennung2]" rows=""></textarea>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="card-fieldset _tab-[kennung1] x"><!-- Tab ID: [kennung1] -->
+                                        <div class="card-field card-field-inline" data-field-id="23">
+                                            <div class="card-label"><label for="_[kennung3]">Zahl</label></div>
+                                            <div class="card-content">
+                                                <input class="form-input" id="_[kennung3]" name="content[77][new-[zufall]][23]" type="text" value="">
+                                            </div>
+                                        </div>
+
+                                        <div class="card-field card-field-inline" data-field-id="24">
+                                            <div class="card-label"><label for="_[kennung4]">Ärger &lt;b&gt;</label></div>
+                                            <div class="card-content">
+                                                <textarea class="form-textarea" name="content[77][new-[zufall]][24]" id="_[kennung4]" rows=""></textarea>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div><!--card-body-->
+</div></div>
+
+=== Neuer Absatz: Cora
+403
+
+=== Neuer Absatz: Dora
+403
+
+=== Neuer Absatz: Emil
+403
+
+=== Neuer Absatz: Finn
+403
+
+=== Neuer Absatz: Superadmin
+403
+
+=== Neuer Absatz: Nicht angemeldet
+401
+
+=== Neuer Absatz: Container ohne Recht
+403
+
+=== Neuer Absatz: Container ausgeblendet
+200
+<div class="card-embed"><div class="card-embed-controls">
+            <a href="javascript:;" class="open-close close"></a>
+            <span class="space"></span>
+            <a href="javascript:;" class="delete"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></a>
+        </div><div class="toggle-class">                                <div class="card-tabs">
+                                    <ul>
+                                        <li><a href="javascript:;" data-area="content" data-container="6" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></a></li>
+                                        <li><a href="javascript:;" data-area="content" data-container="6" data-post="" data-tab="[kennung1]"><span>Zwei</span></a></li>
+                                    </ul>
+                                </div>
+                                <div class="card-body">
+                                    <div class="card-fieldset _tab-[kennung0]"><!-- Tab ID: [kennung0] -->
+                                        <div class="card-field card-field-inline" data-field-id="32">
+                                            <div class="card-label"><label for="_[kennung2]">Titel</label></div>
+                                            <div class="card-content">
+                                                <textarea class="form-textarea" name="content[77][new-[zufall]][32]" id="_[kennung2]" rows=""></textarea>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="card-fieldset _tab-[kennung1] x"><!-- Tab ID: [kennung1] -->
+                                        <div class="card-field card-field-inline" data-field-id="33">
+                                            <div class="card-label"><label for="_[kennung3]">Zahl</label></div>
+                                            <div class="card-content">
+                                                <input class="form-input" id="_[kennung3]" name="content[77][new-[zufall]][33]" type="text" value="">
+                                            </div>
+                                        </div>
+
+                                        <div class="card-field card-field-inline" data-field-id="34">
+                                            <div class="card-label"><label for="_[kennung4]">Ärger &lt;b&gt;</label></div>
+                                            <div class="card-content">
+                                                <textarea class="form-textarea" name="content[77][new-[zufall]][34]" id="_[kennung4]" rows=""></textarea>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div><!--card-body-->
+</div></div>
+
+=== Neuer Absatz: Container im Papierkorb
+403
+
+=== Neuer Absatz: Container fremd
+403
+
+=== Neuer Absatz: Container fremd, Admin
+403
+
+=== Neuer Absatz ohne Container
+400
+
+=== Neuer Absatz ohne Pfad
+400
+
+=== Felder einer Relation: Admin
+200
+                                                    <option value="0">– Nichts ausgewählt –</option>
+                                                    <option value="24">Ärger &lt;b&gt;</option>
+                                                    <option value="26">Intern</option>
+                                                    <option value="22">Titel</option>
+                                                    <option value="23">Zahl</option>
+
+=== Felder einer Relation: Anna
+403
+
+=== Felder einer Relation: Ben
+403
+
+=== Felder einer Relation: Cora
+403
+
+=== Felder einer Relation: Dora
+403
+
+=== Felder einer Relation: Emil
+200
+                                                    <option value="0">– Nichts ausgewählt –</option>
+                                                    <option value="24">Ärger &lt;b&gt;</option>
+                                                    <option value="26">Intern</option>
+                                                    <option value="22">Titel</option>
+                                                    <option value="23">Zahl</option>
+
+=== Felder einer Relation: Finn
+403
+
+=== Felder einer Relation: Superadmin
+403
+
+=== Felder einer Relation: Nicht angemeldet
+401
+
+=== Felder einer Relation: Container ohne Recht
+200
+                                                    <option value="0">– Nichts ausgewählt –</option>
+
+=== Felder einer Relation: Container ausgeblendet
+200
+                                                    <option value="0">– Nichts ausgewählt –</option>
+                                                    <option value="34">Ärger &lt;b&gt;</option>
+                                                    <option value="36">Intern</option>
+                                                    <option value="32">Titel</option>
+                                                    <option value="33">Zahl</option>
+
+=== Felder einer Relation: Container im Papierkorb
+403
+
+=== Felder einer Relation: Container fremd
+403
+
+=== Felder einer Relation ohne Container
+400
+
+=== Felder einer Relation: in der Maske
+0
+" – Nichts ausgewählt – Ärger &lt;b&gt; Intern Titel Zahl "
+
+=== Ohne Aktion
+400
+
+=== Unbekannte Aktion
+400
+

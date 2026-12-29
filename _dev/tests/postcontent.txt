@@ -1,0 +1,2295 @@
+=== Ohne Inhalt
+[]
+
+=== Beitrag gibt es nicht
+[]
+
+=== Einfache Felder, Lesen
+{
+    "200": {
+        "containers": null,
+        "content": "Text & <b>",
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    },
+    "201": {
+        "containers": null,
+        "content": "12",
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "integer",
+        "zoom": null
+    },
+    "202": {
+        "containers": null,
+        "content": null,
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    },
+    "203": {
+        "containers": null,
+        "content": "1/a.jpg",
+        "fieldname": "feld",
+        "fileHeight": 30,
+        "fileWidth": 40,
+        "filesize": 1234,
+        "focus": "50% 50%",
+        "hash": "abc",
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "upload",
+        "zoom": null
+    },
+    "204": {
+        "containers": null,
+        "content": null,
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": 1.5,
+        "lng": 2.5,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "coordinates",
+        "zoom": 7
+    },
+    "205": {
+        "containers": null,
+        "content": "nur lesen",
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    }
+}
+
+=== Einfache Felder, Bearbeiten
+{
+    "200": {
+        "containers": null,
+        "content": "Text & <b>",
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    },
+    "201": {
+        "containers": null,
+        "content": "12",
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "integer",
+        "zoom": null
+    },
+    "202": {
+        "containers": null,
+        "content": null,
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    },
+    "203": {
+        "containers": null,
+        "content": "1/a.jpg",
+        "fieldname": "feld",
+        "fileHeight": 30,
+        "fileWidth": 40,
+        "filesize": 1234,
+        "focus": "50% 50%",
+        "hash": "abc",
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "upload",
+        "zoom": null
+    },
+    "204": {
+        "containers": null,
+        "content": null,
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": 1.5,
+        "lng": 2.5,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "coordinates",
+        "zoom": 7
+    },
+    "206": {
+        "containers": null,
+        "content": "nur bearbeiten",
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    }
+}
+
+=== Anderer Mandant
+{
+    "207": {
+        "containers": null,
+        "content": "fremd",
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    }
+}
+
+=== Datum
+{
+    "208": {
+        "containers": null,
+        "content": {
+            "date": "2026-05-06",
+            "time": "07:08:09"
+        },
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "209": {
+        "containers": null,
+        "content": {
+            "date": "2026-05-06",
+            "time": "00:00:00"
+        },
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "210": {
+        "containers": null,
+        "content": {
+            "date": "-0001-11-30",
+            "time": "00:00:00"
+        },
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "211": {
+        "containers": null,
+        "content": "",
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "212": {
+        "containers": null,
+        "content": null,
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    }
+}
+
+=== Template
+{
+    "213": {
+        "containers": null,
+        "content": "[\"1\"]",
+        "fieldname": "template",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "select",
+        "zoom": null
+    },
+    "214": {
+        "containers": null,
+        "content": null,
+        "fieldname": "template",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "select",
+        "zoom": null
+    },
+    "215": {
+        "containers": null,
+        "content": "[\"99\"]",
+        "fieldname": "template",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "select",
+        "zoom": null
+    },
+    "216": {
+        "containers": null,
+        "content": "[]",
+        "fieldname": "template",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "select",
+        "zoom": null
+    },
+    "217": {
+        "containers": null,
+        "content": "",
+        "fieldname": "template",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "select",
+        "zoom": null
+    },
+    "218": {
+        "containers": null,
+        "content": "kein JSON",
+        "fieldname": "template",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "select",
+        "zoom": null
+    },
+    "219": {
+        "containers": null,
+        "content": null,
+        "fieldname": "template",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "select",
+        "zoom": null
+    },
+    "220": {
+        "containers": null,
+        "content": "[\"4\"]",
+        "fieldname": "anderes",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "select",
+        "zoom": null
+    }
+}
+
+=== Verknüpfte Beiträge
+{
+    "221": {
+        "containers": null,
+        "content": {
+            "30": {
+                "containerId": 3,
+                "title": "Berta & Co"
+            },
+            "31": {
+                "containerId": 3,
+                "title": "Kind <b>"
+            },
+            "33": {
+                "containerId": 3,
+                "title": "Anton"
+            },
+            "36": {
+                "containerId": 3,
+                "title": null
+            },
+            "38": {
+                "containerId": 3,
+                "title": "Gelöscht"
+            },
+            "39": {
+                "containerId": 3,
+                "title": "Anderer Mandant"
+            },
+            "999": {
+                "containerId": null,
+                "title": null
+            }
+        },
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": "lookup",
+        "subfield": null,
+        "targetField": null,
+        "type": "relation",
+        "zoom": null
+    },
+    "222": {
+        "containers": null,
+        "content": {
+            "33": {
+                "containerId": 3,
+                "title": "Anton"
+            },
+            "30": {
+                "containerId": 3,
+                "title": "Berta & Co"
+            }
+        },
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": "select",
+        "subfield": null,
+        "targetField": null,
+        "type": "link",
+        "zoom": null
+    },
+    "223": {
+        "containers": null,
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": "lookup",
+        "subfield": null,
+        "targetField": null,
+        "type": "relation",
+        "zoom": null
+    }
+}
+
+=== Zusatzfeld: preis, float
+{
+    "225": {
+        "containers": null,
+        "content": {
+            "30": {
+                "containerId": 3,
+                "title": "Berta & Co",
+                "subfield": {
+                    "content": "12.5",
+                    "fieldname": "preis",
+                    "type": "float"
+                }
+            },
+            "31": {
+                "containerId": 3,
+                "title": "Kind <b>",
+                "subfield": {
+                    "content": "12.5",
+                    "fieldname": "preis",
+                    "type": "float"
+                }
+            },
+            "33": {
+                "containerId": 3,
+                "title": "Anton"
+            }
+        },
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": "lookup",
+        "subfield": 224,
+        "targetField": null,
+        "type": "relation",
+        "zoom": null
+    }
+}
+
+=== Zusatzfeld: tag, date
+{
+    "227": {
+        "containers": null,
+        "content": {
+            "30": {
+                "containerId": 3,
+                "title": "Berta & Co",
+                "subfield": {
+                    "content": "2026-05-06 07:08:09",
+                    "fieldname": "tag",
+                    "type": "date"
+                }
+            },
+            "33": {
+                "containerId": 3,
+                "title": "Anton"
+            }
+        },
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": "lookup",
+        "subfield": 226,
+        "targetField": null,
+        "type": "relation",
+        "zoom": null
+    }
+}
+
+=== Zusatzfeld: created, date
+{
+    "229": {
+        "containers": null,
+        "content": {
+            "111": {
+                "containerId": 3,
+                "title": "Von 1",
+                "subfield": {
+                    "content": "2026-01-02 03:04:05",
+                    "fieldname": "created",
+                    "type": "date"
+                }
+            },
+            "122": {
+                "containerId": 3,
+                "title": "Beitrag 122",
+                "subfield": {
+                    "content": null,
+                    "fieldname": "created",
+                    "type": "date"
+                }
+            },
+            "33": {
+                "containerId": 3,
+                "title": "Anton"
+            }
+        },
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": "lookup",
+        "subfield": 228,
+        "targetField": null,
+        "type": "relation",
+        "zoom": null
+    }
+}
+
+=== Zusatzfeld: changed, date
+{
+    "231": {
+        "containers": null,
+        "content": {
+            "111": {
+                "containerId": 3,
+                "title": "Von 1",
+                "subfield": {
+                    "content": "2026-02-03 04:05:06",
+                    "fieldname": "changed",
+                    "type": "date"
+                }
+            },
+            "122": {
+                "containerId": 3,
+                "title": "Beitrag 122",
+                "subfield": {
+                    "content": null,
+                    "fieldname": "changed",
+                    "type": "date"
+                }
+            },
+            "33": {
+                "containerId": 3,
+                "title": "Anton"
+            }
+        },
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": "lookup",
+        "subfield": 230,
+        "targetField": null,
+        "type": "relation",
+        "zoom": null
+    }
+}
+
+=== Zusatzfeld: createdBy, text
+{
+    "233": {
+        "containers": null,
+        "content": {
+            "111": {
+                "containerId": 3,
+                "title": "Von 1",
+                "subfield": {
+                    "content": {
+                        "id": 201,
+                        "deleted": null,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Anna Muster & <b>",
+                        "status": "active",
+                        "type": "user",
+                        "ugcId": 1
+                    },
+                    "fieldname": "createdBy",
+                    "type": "text"
+                }
+            },
+            "112": {
+                "containerId": 3,
+                "title": "Von 2",
+                "subfield": {
+                    "content": {
+                        "id": 202,
+                        "deleted": null,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Bernd",
+                        "status": "inactive",
+                        "type": "user",
+                        "ugcId": 2
+                    },
+                    "fieldname": "createdBy",
+                    "type": "text"
+                }
+            },
+            "113": {
+                "containerId": 3,
+                "title": "Von 3",
+                "subfield": {
+                    "content": {
+                        "id": 203,
+                        "deleted": 1,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Clara Muster & <b>",
+                        "status": "active",
+                        "type": "user",
+                        "ugcId": 3
+                    },
+                    "fieldname": "createdBy",
+                    "type": "text"
+                }
+            },
+            "114": {
+                "containerId": 3,
+                "title": "Von 4",
+                "subfield": {
+                    "content": {
+                        "id": 204,
+                        "deleted": null,
+                        "groupId": 5,
+                        "groupDeleted": 1,
+                        "name": "Dora Muster & <b>",
+                        "status": "active",
+                        "type": "user",
+                        "ugcId": 4
+                    },
+                    "fieldname": "createdBy",
+                    "type": "text"
+                }
+            },
+            "115": {
+                "containerId": 3,
+                "title": "Von 5",
+                "subfield": {
+                    "content": {
+                        "id": 205,
+                        "deleted": null,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Emil Muster & <b>",
+                        "status": "inactive",
+                        "type": "user",
+                        "ugcId": 5
+                    },
+                    "fieldname": "createdBy",
+                    "type": "text"
+                }
+            },
+            "116": {
+                "containerId": 3,
+                "title": "Von 6",
+                "subfield": {
+                    "content": {
+                        "id": 206,
+                        "deleted": null,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Frida Muster & <b>",
+                        "status": "inactive",
+                        "type": "user",
+                        "ugcId": 6
+                    },
+                    "fieldname": "createdBy",
+                    "type": "text"
+                }
+            },
+            "117": {
+                "containerId": 3,
+                "title": "Von 7",
+                "subfield": {
+                    "content": {
+                        "id": 207,
+                        "deleted": null,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Gustav Muster & <b>",
+                        "status": "active",
+                        "type": "user",
+                        "ugcId": 7
+                    },
+                    "fieldname": "createdBy",
+                    "type": "text"
+                }
+            },
+            "118": {
+                "containerId": 3,
+                "title": "Von 8",
+                "subfield": {
+                    "content": {
+                        "id": 208,
+                        "deleted": null,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Hans Muster & <b>",
+                        "status": "active",
+                        "type": "user",
+                        "ugcId": 8
+                    },
+                    "fieldname": "createdBy",
+                    "type": "text"
+                }
+            },
+            "119": {
+                "containerId": 3,
+                "title": "Von 9",
+                "subfield": {
+                    "content": {
+                        "id": 209,
+                        "deleted": null,
+                        "groupId": null,
+                        "groupDeleted": null,
+                        "name": "Super Muster & <b>",
+                        "status": "active",
+                        "type": "superadmin",
+                        "ugcId": 9
+                    },
+                    "fieldname": "createdBy",
+                    "type": "text"
+                }
+            },
+            "120": {
+                "containerId": 3,
+                "title": "Von 10",
+                "subfield": {
+                    "content": null,
+                    "fieldname": "createdBy",
+                    "type": "text"
+                }
+            },
+            "121": {
+                "containerId": 3,
+                "title": "Von 11",
+                "subfield": {
+                    "content": {
+                        "id": 211,
+                        "deleted": null,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "",
+                        "status": "active",
+                        "type": "user",
+                        "ugcId": 11
+                    },
+                    "fieldname": "createdBy",
+                    "type": "text"
+                }
+            },
+            "122": {
+                "containerId": 3,
+                "title": "Beitrag 122",
+                "subfield": {
+                    "content": null,
+                    "fieldname": "createdBy",
+                    "type": "text"
+                }
+            },
+            "33": {
+                "containerId": 3,
+                "title": "Anton"
+            }
+        },
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": "lookup",
+        "subfield": 232,
+        "targetField": null,
+        "type": "relation",
+        "zoom": null
+    }
+}
+
+=== Zusatzfeld: changedBy, text
+{
+    "235": {
+        "containers": null,
+        "content": {
+            "111": {
+                "containerId": 3,
+                "title": "Von 1",
+                "subfield": {
+                    "content": {
+                        "id": 201,
+                        "deleted": null,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Anna Muster & <b>",
+                        "status": "active",
+                        "type": "user",
+                        "ugcId": 1
+                    },
+                    "fieldname": "changedBy",
+                    "type": "text"
+                }
+            },
+            "112": {
+                "containerId": 3,
+                "title": "Von 2",
+                "subfield": {
+                    "content": {
+                        "id": 202,
+                        "deleted": null,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Bernd",
+                        "status": "inactive",
+                        "type": "user",
+                        "ugcId": 2
+                    },
+                    "fieldname": "changedBy",
+                    "type": "text"
+                }
+            },
+            "113": {
+                "containerId": 3,
+                "title": "Von 3",
+                "subfield": {
+                    "content": {
+                        "id": 203,
+                        "deleted": 1,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Clara Muster & <b>",
+                        "status": "active",
+                        "type": "user",
+                        "ugcId": 3
+                    },
+                    "fieldname": "changedBy",
+                    "type": "text"
+                }
+            },
+            "114": {
+                "containerId": 3,
+                "title": "Von 4",
+                "subfield": {
+                    "content": {
+                        "id": 204,
+                        "deleted": null,
+                        "groupId": 5,
+                        "groupDeleted": 1,
+                        "name": "Dora Muster & <b>",
+                        "status": "active",
+                        "type": "user",
+                        "ugcId": 4
+                    },
+                    "fieldname": "changedBy",
+                    "type": "text"
+                }
+            },
+            "115": {
+                "containerId": 3,
+                "title": "Von 5",
+                "subfield": {
+                    "content": {
+                        "id": 205,
+                        "deleted": null,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Emil Muster & <b>",
+                        "status": "inactive",
+                        "type": "user",
+                        "ugcId": 5
+                    },
+                    "fieldname": "changedBy",
+                    "type": "text"
+                }
+            },
+            "116": {
+                "containerId": 3,
+                "title": "Von 6",
+                "subfield": {
+                    "content": {
+                        "id": 206,
+                        "deleted": null,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Frida Muster & <b>",
+                        "status": "inactive",
+                        "type": "user",
+                        "ugcId": 6
+                    },
+                    "fieldname": "changedBy",
+                    "type": "text"
+                }
+            },
+            "117": {
+                "containerId": 3,
+                "title": "Von 7",
+                "subfield": {
+                    "content": {
+                        "id": 207,
+                        "deleted": null,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Gustav Muster & <b>",
+                        "status": "active",
+                        "type": "user",
+                        "ugcId": 7
+                    },
+                    "fieldname": "changedBy",
+                    "type": "text"
+                }
+            },
+            "118": {
+                "containerId": 3,
+                "title": "Von 8",
+                "subfield": {
+                    "content": {
+                        "id": 208,
+                        "deleted": null,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Hans Muster & <b>",
+                        "status": "active",
+                        "type": "user",
+                        "ugcId": 8
+                    },
+                    "fieldname": "changedBy",
+                    "type": "text"
+                }
+            },
+            "119": {
+                "containerId": 3,
+                "title": "Von 9",
+                "subfield": {
+                    "content": {
+                        "id": 209,
+                        "deleted": null,
+                        "groupId": null,
+                        "groupDeleted": null,
+                        "name": "Super Muster & <b>",
+                        "status": "active",
+                        "type": "superadmin",
+                        "ugcId": 9
+                    },
+                    "fieldname": "changedBy",
+                    "type": "text"
+                }
+            },
+            "120": {
+                "containerId": 3,
+                "title": "Von 10",
+                "subfield": {
+                    "content": null,
+                    "fieldname": "changedBy",
+                    "type": "text"
+                }
+            },
+            "121": {
+                "containerId": 3,
+                "title": "Von 11",
+                "subfield": {
+                    "content": {
+                        "id": 211,
+                        "deleted": null,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "",
+                        "status": "active",
+                        "type": "user",
+                        "ugcId": 11
+                    },
+                    "fieldname": "changedBy",
+                    "type": "text"
+                }
+            },
+            "122": {
+                "containerId": 3,
+                "title": "Beitrag 122",
+                "subfield": {
+                    "content": null,
+                    "fieldname": "changedBy",
+                    "type": "text"
+                }
+            },
+            "33": {
+                "containerId": 3,
+                "title": "Anton"
+            }
+        },
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": "lookup",
+        "subfield": 234,
+        "targetField": null,
+        "type": "relation",
+        "zoom": null
+    }
+}
+
+=== Ersteller 1, Änderer 2
+{
+    "236": {
+        "containers": null,
+        "content": {
+            "date": "2026-01-02",
+            "time": "03:04:05"
+        },
+        "fieldname": "created",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "237": {
+        "containers": null,
+        "content": {
+            "date": "2026-02-03",
+            "time": "04:05:06"
+        },
+        "fieldname": "changed",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "238": {
+        "containers": null,
+        "content": {
+            "id": 201,
+            "deleted": null,
+            "groupId": 4,
+            "groupDeleted": null,
+            "name": "Anna Muster & <b>",
+            "status": "active",
+            "type": "user",
+            "ugcId": 1
+        },
+        "fieldname": "createdBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    },
+    "239": {
+        "containers": null,
+        "content": {
+            "id": 202,
+            "deleted": null,
+            "groupId": 4,
+            "groupDeleted": null,
+            "name": "Bernd",
+            "status": "inactive",
+            "type": "user",
+            "ugcId": 2
+        },
+        "fieldname": "changedBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    }
+}
+
+=== Ersteller 3, Änderer 4
+{
+    "236": {
+        "containers": null,
+        "content": {
+            "date": "2026-01-02",
+            "time": "03:04:05"
+        },
+        "fieldname": "created",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "237": {
+        "containers": null,
+        "content": {
+            "date": "2026-02-03",
+            "time": "04:05:06"
+        },
+        "fieldname": "changed",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "238": {
+        "containers": null,
+        "content": {
+            "id": 203,
+            "deleted": 1,
+            "groupId": 4,
+            "groupDeleted": null,
+            "name": "Clara Muster & <b>",
+            "status": "active",
+            "type": "user",
+            "ugcId": 3
+        },
+        "fieldname": "createdBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    },
+    "239": {
+        "containers": null,
+        "content": {
+            "id": 204,
+            "deleted": null,
+            "groupId": 5,
+            "groupDeleted": 1,
+            "name": "Dora Muster & <b>",
+            "status": "active",
+            "type": "user",
+            "ugcId": 4
+        },
+        "fieldname": "changedBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    }
+}
+
+=== Ersteller 5, Änderer 6
+{
+    "236": {
+        "containers": null,
+        "content": {
+            "date": "2026-01-02",
+            "time": "03:04:05"
+        },
+        "fieldname": "created",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "237": {
+        "containers": null,
+        "content": {
+            "date": "2026-02-03",
+            "time": "04:05:06"
+        },
+        "fieldname": "changed",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "238": {
+        "containers": null,
+        "content": {
+            "id": 205,
+            "deleted": null,
+            "groupId": 4,
+            "groupDeleted": null,
+            "name": "Emil Muster & <b>",
+            "status": "inactive",
+            "type": "user",
+            "ugcId": 5
+        },
+        "fieldname": "createdBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    },
+    "239": {
+        "containers": null,
+        "content": {
+            "id": 206,
+            "deleted": null,
+            "groupId": 4,
+            "groupDeleted": null,
+            "name": "Frida Muster & <b>",
+            "status": "inactive",
+            "type": "user",
+            "ugcId": 6
+        },
+        "fieldname": "changedBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    }
+}
+
+=== Ersteller 7, Änderer 8
+{
+    "236": {
+        "containers": null,
+        "content": {
+            "date": "2026-01-02",
+            "time": "03:04:05"
+        },
+        "fieldname": "created",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "237": {
+        "containers": null,
+        "content": {
+            "date": "2026-02-03",
+            "time": "04:05:06"
+        },
+        "fieldname": "changed",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "238": {
+        "containers": null,
+        "content": {
+            "id": 207,
+            "deleted": null,
+            "groupId": 4,
+            "groupDeleted": null,
+            "name": "Gustav Muster & <b>",
+            "status": "active",
+            "type": "user",
+            "ugcId": 7
+        },
+        "fieldname": "createdBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    },
+    "239": {
+        "containers": null,
+        "content": {
+            "id": 208,
+            "deleted": null,
+            "groupId": 4,
+            "groupDeleted": null,
+            "name": "Hans Muster & <b>",
+            "status": "active",
+            "type": "user",
+            "ugcId": 8
+        },
+        "fieldname": "changedBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    }
+}
+
+=== Ersteller 9, Änderer 9
+{
+    "236": {
+        "containers": null,
+        "content": {
+            "date": "2026-01-02",
+            "time": "03:04:05"
+        },
+        "fieldname": "created",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "237": {
+        "containers": null,
+        "content": {
+            "date": "2026-02-03",
+            "time": "04:05:06"
+        },
+        "fieldname": "changed",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "238": {
+        "containers": null,
+        "content": {
+            "id": 209,
+            "deleted": null,
+            "groupId": null,
+            "groupDeleted": null,
+            "name": "Super Muster & <b>",
+            "status": "active",
+            "type": "superadmin",
+            "ugcId": 9
+        },
+        "fieldname": "createdBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    },
+    "239": {
+        "containers": null,
+        "content": {
+            "id": 209,
+            "deleted": null,
+            "groupId": null,
+            "groupDeleted": null,
+            "name": "Super Muster & <b>",
+            "status": "active",
+            "type": "superadmin",
+            "ugcId": 9
+        },
+        "fieldname": "changedBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    }
+}
+
+=== Ersteller 10, Änderer 10
+{
+    "236": {
+        "containers": null,
+        "content": {
+            "date": "2026-01-02",
+            "time": "03:04:05"
+        },
+        "fieldname": "created",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "237": {
+        "containers": null,
+        "content": {
+            "date": "2026-02-03",
+            "time": "04:05:06"
+        },
+        "fieldname": "changed",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "238": {
+        "containers": null,
+        "content": "1",
+        "fieldname": "createdBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    },
+    "239": {
+        "containers": null,
+        "content": "1",
+        "fieldname": "changedBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    }
+}
+
+=== Ersteller 11, Änderer 11
+{
+    "236": {
+        "containers": null,
+        "content": {
+            "date": "2026-01-02",
+            "time": "03:04:05"
+        },
+        "fieldname": "created",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "237": {
+        "containers": null,
+        "content": {
+            "date": "2026-02-03",
+            "time": "04:05:06"
+        },
+        "fieldname": "changed",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "238": {
+        "containers": null,
+        "content": {
+            "id": 211,
+            "deleted": null,
+            "groupId": 4,
+            "groupDeleted": null,
+            "name": "",
+            "status": "active",
+            "type": "user",
+            "ugcId": 11
+        },
+        "fieldname": "createdBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    },
+    "239": {
+        "containers": null,
+        "content": {
+            "id": 211,
+            "deleted": null,
+            "groupId": 4,
+            "groupDeleted": null,
+            "name": "",
+            "status": "active",
+            "type": "user",
+            "ugcId": 11
+        },
+        "fieldname": "changedBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    }
+}
+
+=== Ersteller 99, Änderer keiner
+{
+    "236": {
+        "containers": null,
+        "content": {
+            "date": "2026-01-02",
+            "time": "03:04:05"
+        },
+        "fieldname": "created",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "237": {
+        "containers": null,
+        "content": {
+            "date": "2000-01-01",
+            "time": "00:00:00"
+        },
+        "fieldname": "changed",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "date",
+        "zoom": null
+    },
+    "238": {
+        "containers": null,
+        "content": "1",
+        "fieldname": "createdBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    },
+    "239": {
+        "containers": null,
+        "content": "1",
+        "fieldname": "changedBy",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": null,
+        "subfield": null,
+        "targetField": null,
+        "type": "text",
+        "zoom": null
+    }
+}
+
+=== Andere Reihenfolge des Namens
+Muster & <b>, Anna
+Bernd
+
+=== Absätze, Lesen
+{
+    "240": {
+        "containers": "[\"2\"]",
+        "content": {
+            "102": {
+                "25": {
+                    "containers": null,
+                    "content": "7",
+                    "fieldname": "zahl",
+                    "fileHeight": null,
+                    "fileWidth": null,
+                    "filesize": null,
+                    "focus": null,
+                    "hash": null,
+                    "lat": null,
+                    "lng": null,
+                    "mode": null,
+                    "subfield": null,
+                    "targetField": null,
+                    "type": "integer",
+                    "zoom": null
+                },
+                "241": {
+                    "containers": null,
+                    "content": {
+                        "id": 203,
+                        "deleted": 1,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Clara Muster & <b>",
+                        "status": "active",
+                        "type": "user",
+                        "ugcId": 3
+                    },
+                    "fieldname": "createdBy",
+                    "fileHeight": null,
+                    "fileWidth": null,
+                    "filesize": null,
+                    "focus": null,
+                    "hash": null,
+                    "lat": null,
+                    "lng": null,
+                    "mode": null,
+                    "subfield": null,
+                    "targetField": null,
+                    "type": "createdBy",
+                    "zoom": null
+                }
+            },
+            "101": {
+                "20": {
+                    "containers": null,
+                    "content": "Titel",
+                    "fieldname": "titel",
+                    "fileHeight": null,
+                    "fileWidth": null,
+                    "filesize": null,
+                    "focus": null,
+                    "hash": null,
+                    "lat": null,
+                    "lng": null,
+                    "mode": null,
+                    "subfield": null,
+                    "targetField": null,
+                    "type": "text",
+                    "zoom": null
+                },
+                "21": {
+                    "containers": null,
+                    "content": {
+                        "date": "2026-05-06",
+                        "time": "07:08:09"
+                    },
+                    "fieldname": "datum",
+                    "fileHeight": null,
+                    "fileWidth": null,
+                    "filesize": null,
+                    "focus": null,
+                    "hash": null,
+                    "lat": null,
+                    "lng": null,
+                    "mode": null,
+                    "subfield": null,
+                    "targetField": null,
+                    "type": "date",
+                    "zoom": null
+                },
+                "22": {
+                    "containers": "[\"5\"]",
+                    "content": {
+                        "102": {
+                            "25": {
+                                "containers": null,
+                                "content": "7",
+                                "fieldname": "zahl",
+                                "fileHeight": null,
+                                "fileWidth": null,
+                                "filesize": null,
+                                "focus": null,
+                                "hash": null,
+                                "lat": null,
+                                "lng": null,
+                                "mode": null,
+                                "subfield": null,
+                                "targetField": null,
+                                "type": "integer",
+                                "zoom": null
+                            },
+                            "241": {
+                                "containers": null,
+                                "content": {
+                                    "id": 203,
+                                    "deleted": 1,
+                                    "groupId": 4,
+                                    "groupDeleted": null,
+                                    "name": "Clara Muster & <b>",
+                                    "status": "active",
+                                    "type": "user",
+                                    "ugcId": 3
+                                },
+                                "fieldname": "createdBy",
+                                "fileHeight": null,
+                                "fileWidth": null,
+                                "filesize": null,
+                                "focus": null,
+                                "hash": null,
+                                "lat": null,
+                                "lng": null,
+                                "mode": null,
+                                "subfield": null,
+                                "targetField": null,
+                                "type": "createdBy",
+                                "zoom": null
+                            }
+                        }
+                    },
+                    "fieldname": "unter",
+                    "fileHeight": null,
+                    "fileWidth": null,
+                    "filesize": null,
+                    "focus": null,
+                    "hash": null,
+                    "lat": null,
+                    "lng": null,
+                    "mode": "embed",
+                    "subfield": null,
+                    "targetField": null,
+                    "type": "relation",
+                    "zoom": null
+                },
+                "23": {
+                    "containers": null,
+                    "content": "nur lesen",
+                    "fieldname": "unsichtbar",
+                    "fileHeight": null,
+                    "fileWidth": null,
+                    "filesize": null,
+                    "focus": null,
+                    "hash": null,
+                    "lat": null,
+                    "lng": null,
+                    "mode": null,
+                    "subfield": null,
+                    "targetField": null,
+                    "type": "text",
+                    "zoom": null
+                }
+            },
+            "999": []
+        },
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": "embed",
+        "subfield": null,
+        "targetField": null,
+        "type": "relation",
+        "zoom": null
+    }
+}
+
+=== Absätze, Bearbeiten
+{
+    "240": {
+        "containers": "[\"2\"]",
+        "content": {
+            "102": {
+                "25": {
+                    "containers": null,
+                    "content": "7",
+                    "fieldname": "zahl",
+                    "fileHeight": null,
+                    "fileWidth": null,
+                    "filesize": null,
+                    "focus": null,
+                    "hash": null,
+                    "lat": null,
+                    "lng": null,
+                    "mode": null,
+                    "subfield": null,
+                    "targetField": null,
+                    "type": "integer",
+                    "zoom": null
+                },
+                "241": {
+                    "containers": null,
+                    "content": {
+                        "id": 203,
+                        "deleted": 1,
+                        "groupId": 4,
+                        "groupDeleted": null,
+                        "name": "Clara Muster & <b>",
+                        "status": "active",
+                        "type": "user",
+                        "ugcId": 3
+                    },
+                    "fieldname": "createdBy",
+                    "fileHeight": null,
+                    "fileWidth": null,
+                    "filesize": null,
+                    "focus": null,
+                    "hash": null,
+                    "lat": null,
+                    "lng": null,
+                    "mode": null,
+                    "subfield": null,
+                    "targetField": null,
+                    "type": "createdBy",
+                    "zoom": null
+                }
+            },
+            "101": {
+                "20": {
+                    "containers": null,
+                    "content": "Titel",
+                    "fieldname": "titel",
+                    "fileHeight": null,
+                    "fileWidth": null,
+                    "filesize": null,
+                    "focus": null,
+                    "hash": null,
+                    "lat": null,
+                    "lng": null,
+                    "mode": null,
+                    "subfield": null,
+                    "targetField": null,
+                    "type": "text",
+                    "zoom": null
+                },
+                "21": {
+                    "containers": null,
+                    "content": {
+                        "date": "2026-05-06",
+                        "time": "07:08:09"
+                    },
+                    "fieldname": "datum",
+                    "fileHeight": null,
+                    "fileWidth": null,
+                    "filesize": null,
+                    "focus": null,
+                    "hash": null,
+                    "lat": null,
+                    "lng": null,
+                    "mode": null,
+                    "subfield": null,
+                    "targetField": null,
+                    "type": "date",
+                    "zoom": null
+                },
+                "22": {
+                    "containers": "[\"5\"]",
+                    "content": {
+                        "102": {
+                            "25": {
+                                "containers": null,
+                                "content": "7",
+                                "fieldname": "zahl",
+                                "fileHeight": null,
+                                "fileWidth": null,
+                                "filesize": null,
+                                "focus": null,
+                                "hash": null,
+                                "lat": null,
+                                "lng": null,
+                                "mode": null,
+                                "subfield": null,
+                                "targetField": null,
+                                "type": "integer",
+                                "zoom": null
+                            },
+                            "241": {
+                                "containers": null,
+                                "content": {
+                                    "id": 203,
+                                    "deleted": 1,
+                                    "groupId": 4,
+                                    "groupDeleted": null,
+                                    "name": "Clara Muster & <b>",
+                                    "status": "active",
+                                    "type": "user",
+                                    "ugcId": 3
+                                },
+                                "fieldname": "createdBy",
+                                "fileHeight": null,
+                                "fileWidth": null,
+                                "filesize": null,
+                                "focus": null,
+                                "hash": null,
+                                "lat": null,
+                                "lng": null,
+                                "mode": null,
+                                "subfield": null,
+                                "targetField": null,
+                                "type": "createdBy",
+                                "zoom": null
+                            }
+                        }
+                    },
+                    "fieldname": "unter",
+                    "fileHeight": null,
+                    "fileWidth": null,
+                    "filesize": null,
+                    "focus": null,
+                    "hash": null,
+                    "lat": null,
+                    "lng": null,
+                    "mode": "embed",
+                    "subfield": null,
+                    "targetField": null,
+                    "type": "relation",
+                    "zoom": null
+                }
+            },
+            "999": []
+        },
+        "fieldname": "feld",
+        "fileHeight": null,
+        "fileWidth": null,
+        "filesize": null,
+        "focus": null,
+        "hash": null,
+        "lat": null,
+        "lng": null,
+        "mode": "embed",
+        "subfield": null,
+        "targetField": null,
+        "type": "relation",
+        "zoom": null
+    }
+}
+
+=== Tabelle content fehlt
+PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_content' doesn't exist
+
+=== Tabelle fields fehlt
+PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_fields' doesn't exist
+
+=== Tabelle relation fehlt
+PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_relation' doesn't exist
+
+=== Tabelle template fehlt
+PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_template' doesn't exist
+
+=== Tabelle posts fehlt
+PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_posts' doesn't exist
+
+=== Tabelle user_group_client fehlt
+PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_user_group_client' doesn't exist
+

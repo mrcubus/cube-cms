@@ -1,0 +1,3245 @@
+=== Formular
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" name="email" type="text" value="">
+                </div>
+                <div>
+                    <label for="password">Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Einloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Formular: englisch
+200
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="You are no longer logged in. Please copy any unsaved input and log in again." data-form-unsaved="{&quot;headline&quot;:&quot;Unsaved changes&quot;,&quot;text&quot;:&quot;You have made changes that have not been saved yet. Do you want to leave this form and discard the changes?&quot;,&quot;stay&quot;:&quot;Continue editing&quot;,&quot;discard&quot;:&quot;Discard changes&quot;,&quot;close&quot;:&quot;Close&quot;}">
+
+<noscript id="jsalert">
+  <p>You have disabled JavaScript. To use CUBE CMS, JavaScript must be enabled.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <div>
+                    <label for="email">Email address</label>
+                    <input class="form-input" id="email" name="email" type="text" value="">
+                </div>
+                <div>
+                    <label for="password">Password</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Log in</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Formular: unbekannte Sprache
+200
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="You are no longer logged in. Please copy any unsaved input and log in again." data-form-unsaved="{&quot;headline&quot;:&quot;Unsaved changes&quot;,&quot;text&quot;:&quot;You have made changes that have not been saved yet. Do you want to leave this form and discard the changes?&quot;,&quot;stay&quot;:&quot;Continue editing&quot;,&quot;discard&quot;:&quot;Discard changes&quot;,&quot;close&quot;:&quot;Close&quot;}">
+
+<noscript id="jsalert">
+  <p>You have disabled JavaScript. To use CUBE CMS, JavaScript must be enabled.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <div>
+                    <label for="email">Email address</label>
+                    <input class="form-input" id="email" name="email" type="text" value="">
+                </div>
+                <div>
+                    <label for="password">Password</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Log in</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Formular: ungültige Sprache
+200
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="You are no longer logged in. Please copy any unsaved input and log in again." data-form-unsaved="{&quot;headline&quot;:&quot;Unsaved changes&quot;,&quot;text&quot;:&quot;You have made changes that have not been saved yet. Do you want to leave this form and discard the changes?&quot;,&quot;stay&quot;:&quot;Continue editing&quot;,&quot;discard&quot;:&quot;Discard changes&quot;,&quot;close&quot;:&quot;Close&quot;}">
+
+<noscript id="jsalert">
+  <p>You have disabled JavaScript. To use CUBE CMS, JavaScript must be enabled.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <div>
+                    <label for="email">Email address</label>
+                    <input class="form-input" id="email" name="email" type="text" value="">
+                </div>
+                <div>
+                    <label for="password">Password</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Log in</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Formular: Sprache als Liste
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" name="email" type="text" value="">
+                </div>
+                <div>
+                    <label for="password">Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Einloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Falsches Passwort
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.</span></li>
+                </ul>
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" name="email" type="text" value="A&quot;b@example.test">
+                </div>
+                <div>
+                    <label for="password">Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Einloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Falsches Passwort, englisch
+200
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="You are no longer logged in. Please copy any unsaved input and log in again." data-form-unsaved="{&quot;headline&quot;:&quot;Unsaved changes&quot;,&quot;text&quot;:&quot;You have made changes that have not been saved yet. Do you want to leave this form and discard the changes?&quot;,&quot;stay&quot;:&quot;Continue editing&quot;,&quot;discard&quot;:&quot;Discard changes&quot;,&quot;close&quot;:&quot;Close&quot;}">
+
+<noscript id="jsalert">
+  <p>You have disabled JavaScript. To use CUBE CMS, JavaScript must be enabled.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Unable to log in. Please contact your administrator.</span></li>
+                </ul>
+                <div>
+                    <label for="email">Email address</label>
+                    <input class="form-input" id="email" name="email" type="text" value="admin@example.test">
+                </div>
+                <div>
+                    <label for="password">Password</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Log in</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Ohne Token
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Das Formular ist abgelaufen. Bitte versuchen Sie es erneut.</span></li>
+                </ul>
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" name="email" type="text" value="admin@example.test">
+                </div>
+                <div>
+                    <label for="password">Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Einloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Falscher Token
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Das Formular ist abgelaufen. Bitte versuchen Sie es erneut.</span></li>
+                </ul>
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" name="email" type="text" value="admin@example.test">
+                </div>
+                <div>
+                    <label for="password">Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Einloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Token als Liste
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Das Formular ist abgelaufen. Bitte versuchen Sie es erneut.</span></li>
+                </ul>
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" name="email" type="text" value="admin@example.test">
+                </div>
+                <div>
+                    <label for="password">Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Einloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== E-Mail-Adresse und Passwort als Liste
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.</span></li>
+                </ul>
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" name="email" type="text" value="">
+                </div>
+                <div>
+                    <label for="password">Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Einloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Leere Eingaben
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.</span></li>
+                </ul>
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" name="email" type="text" value=" ">
+                </div>
+                <div>
+                    <label for="password">Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Einloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Seite ohne Anmeldung
+0
+[302,""]
+
+=== Anmeldung führt zur gewünschten Seite
+0
+[302,"content\/?container=1",true]
+
+=== Cookies
+0
+["session; [ablauf]; [dauer]; path=\/; HttpOnly; SameSite=Lax","login; [ablauf]; [dauer]; path=\/; HttpOnly; SameSite=Lax","session; [ablauf]; [dauer]; path=\/; HttpOnly; SameSite=Lax"]
+
+=== Anmeldeseite, wenn man schon angemeldet ist
+0
+[302,"dashboard\/"]
+
+=== Code abschicken, wenn man schon angemeldet ist
+0
+[302,"dashboard\/"]
+
+=== Falscher Versuch, während man angemeldet ist
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.",true]
+
+=== Abmelden ohne Hash
+0
+[302,"dashboard\/",true]
+
+=== Abmelden falscher Hash
+0
+[302,"dashboard\/",true]
+
+=== Abmelden
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Sie haben sich erfolgreich ausgeloggt.</span></li>
+                </ul>
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" name="email" type="text" value="">
+                </div>
+                <div>
+                    <label for="password">Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Einloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Nach dem Abmelden
+0
+[false,1,1]
+
+=== Nochmal abmelden
+0
+[200,null]
+
+=== Als jemand anderes anmelden, ohne sich abzumelden
+0
+[302,"dashboard\/",true]
+
+=== Anmelden: aktiv
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: inaktiv
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: abgelaufen
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: befristet
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: inaktiv-abgelaufen
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: inaktiv-befristet
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: papierkorb
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: unbestaetigt
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: ohne-passwort
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: gruppe-inaktiv
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: gruppe-abgelaufen
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: gruppe-befristet
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: gruppe-geloescht
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: verwalter
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: mandant-geloescht
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: super-inaktiv
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: super-neu
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: api
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: Groß geschrieben
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: Leerzeichen am Ende
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: unbekannt
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: Nummer des Mandanten wird bei nur einem nicht beachtet
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Formular bei mehreren Mandanten
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" name="email" type="text" value="">
+                </div>
+                <div>
+                    <label for="client">Mandanten-ID</label>
+                    <input class="form-input" id="client" name="clientId" type="text" value="">
+                </div>
+                <div>
+                    <label for="password">Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Einloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Falsches Passwort bei mehreren Mandanten
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.</span></li>
+                </ul>
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" name="email" type="text" value="admin@example.test">
+                </div>
+                <div>
+                    <label for="client">Mandanten-ID</label>
+                    <input class="form-input" id="client" name="clientId" type="text" value="&lt;1&gt;">
+                </div>
+                <div>
+                    <label for="password">Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Einloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Anmelden: mehrere, ohne Angabe
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: mehrere, Angabe Testmandant
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: mehrere, Angabe Zweiter
+0
+[302,"dashboard\/","angemeldet","Zweiter"]
+
+=== Anmelden: mehrere, Angabe Dritter
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: mehrere, Angabe Inaktiv
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: mehrere, Angabe Abgelaufen
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: mehrere, Angabe Befristet
+0
+[302,"dashboard\/","angemeldet","Befristet"]
+
+=== Anmelden: mehrere, zuletzt Zweiter
+0
+[302,"dashboard\/","angemeldet","Zweiter"]
+
+=== Anmelden: mehrere, zuletzt Dritter (dort inaktiv)
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: mehrere, zuletzt Inaktiv
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: mehrere, zuletzt Gelöscht
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: mehrere, Nummer mit Leerzeichen
+0
+[302,"dashboard\/","angemeldet","Zweiter"]
+
+=== Anmelden: mehrere, Nummer mit Buchstaben
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: mehrere, Nummer negativ
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: mehrere, Nummer null
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: mehrere, Nummer unbekannt
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: mehrere, Nummer gelöscht
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: mehrere, Nummer sehr groß
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: mehrere, falsches Passwort
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: Gruppe aus einem anderen Mandanten
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: Superadmin, zuletzt nie angemeldet
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: Superadmin, zuletzt Zweiter
+0
+[302,"dashboard\/","angemeldet","Zweiter"]
+
+=== Anmelden: Superadmin, zuletzt Inaktiv
+0
+[302,"dashboard\/","angemeldet","Inaktiv"]
+
+=== Anmelden: Superadmin, zuletzt Gelöscht
+0
+[302,"dashboard\/","angemeldet","Testmandant"]
+
+=== Anmelden: Superadmin, Angabe Dritter
+0
+[302,"dashboard\/","angemeldet","Dritter"]
+
+=== Anmelden: Superadmin, Angabe Inaktiv
+0
+[302,"dashboard\/","angemeldet","Inaktiv"]
+
+=== Anmelden: Superadmin, Angabe Gelöscht
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Anmelden: Superadmin, Angabe unbekannt
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.","nicht angemeldet"]
+
+=== Zähler nach zwei Fehlversuchen
+0
+[["acc:[ip]|aktiv@example.test",1,0],["acc:[ip]|mehrere@example.test",1,0],["aktiv@example.test",1,0],["ip:[ip]",2,0],["mehrere@example.test",1,0]]
+
+=== Zähler nach der Anmeldung: Konto gelöscht, Adresse bleibt
+0
+[["acc:[ip]|mehrere@example.test",1,0],["ip:[ip]",2,0],["mehrere@example.test",1,0]]
+
+=== Versuche bis zur Sperre
+0
+6
+
+=== Gesperrt: auch das richtige Passwort hilft nicht
+0
+[200,"Login nicht möglich. Bitte wenden Sie sich an Ihren Administrator.",false,[["acc:[ip]|aktiv@example.test",6,1],["aktiv@example.test",7,0],["ip:[ip]",7,0]]]
+
+=== Gesperrt: anderes Konto geht weiter
+0
+302
+
+=== Nach Ablauf der Sperre
+0
+302
+
+=== Mit Zwei-Faktor-Anmeldung
+0
+[302,"",false]
+
+=== Abfrage des Codes
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8" autocomplete="off">
+                <div>
+                    <label for="code">Code</label>
+                    <input class="form-input" id="code" name="code" type="text" value="" maxlength="20" autocomplete="one-time-code" autocapitalize="none" spellcheck="false" aria-describedby="codeHint" autofocus>
+                    <small class="form-hint" id="codeHint">Der aktuelle Code aus Ihrer Authenticator-App oder einer Ihrer Notfall-Codes.</small>
+                </div>
+                <div class="center">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" name="submitCode" value="1" class="btn btn-blue">Einloggen</button>
+                </div>
+                <div class="center">
+                    <button type="submit" name="cancelCode" value="1" class="btn btn-white btn-ghost">Abbrechen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Leerer Code
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8" autocomplete="off">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Bitte geben Sie einen Code ein.</span></li>
+                </ul>
+                <div>
+                    <label for="code">Code</label>
+                    <input class="form-input" id="code" name="code" type="text" value="" maxlength="20" autocomplete="one-time-code" autocapitalize="none" spellcheck="false" aria-describedby="codeHint" autofocus>
+                    <small class="form-hint" id="codeHint">Der aktuelle Code aus Ihrer Authenticator-App oder einer Ihrer Notfall-Codes.</small>
+                </div>
+                <div class="center">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" name="submitCode" value="1" class="btn btn-blue">Einloggen</button>
+                </div>
+                <div class="center">
+                    <button type="submit" name="cancelCode" value="1" class="btn btn-white btn-ghost">Abbrechen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Code als Liste
+0
+"Bitte geben Sie einen Code ein."
+
+=== Code ohne Token
+0
+"Das Formular ist abgelaufen. Bitte versuchen Sie es erneut."
+
+=== Abbrechen ohne Token
+0
+"Das Formular ist abgelaufen. Bitte versuchen Sie es erneut."
+
+=== Abbrechen
+0
+[302,""]
+
+=== Code ohne Passwort
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Die Eingabe hat zu lange gedauert oder ist nicht mehr gültig. Bitte beginnen Sie von vorn.</span></li>
+                </ul>
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" name="email" type="text" value="">
+                </div>
+                <div>
+                    <label for="client">Mandanten-ID</label>
+                    <input class="form-input" id="client" name="clientId" type="text" value="">
+                </div>
+                <div>
+                    <label for="password">Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Einloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Zwei-Faktor-Anmeldung inzwischen ausgeschaltet
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="post" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Die Eingabe hat zu lange gedauert oder ist nicht mehr gültig. Bitte beginnen Sie von vorn.</span></li>
+                </ul>
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" name="email" type="text" value="">
+                </div>
+                <div>
+                    <label for="client">Mandanten-ID</label>
+                    <input class="form-input" id="client" name="clientId" type="text" value="">
+                </div>
+                <div>
+                    <label for="password">Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="loginToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Einloggen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Passwort: ohne Token
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Der Link ist ungültig oder abgelaufen. Bitte wenden Sie sich an Ihren Administrator, um einen neuen Link zu erhalten.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Passwort: Token als Liste
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Der Link ist ungültig oder abgelaufen. Bitte wenden Sie sich an Ihren Administrator, um einen neuen Link zu erhalten.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Passwort: ungültiger Token
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Der Link ist ungültig oder abgelaufen. Bitte wenden Sie sich an Ihren Administrator, um einen neuen Link zu erhalten.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Passwort: englisch
+200
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="You are no longer logged in. Please copy any unsaved input and log in again." data-form-unsaved="{&quot;headline&quot;:&quot;Unsaved changes&quot;,&quot;text&quot;:&quot;You have made changes that have not been saved yet. Do you want to leave this form and discard the changes?&quot;,&quot;stay&quot;:&quot;Continue editing&quot;,&quot;discard&quot;:&quot;Discard changes&quot;,&quot;close&quot;:&quot;Close&quot;}">
+
+<noscript id="jsalert">
+  <p>You have disabled JavaScript. To use CUBE CMS, JavaScript must be enabled.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>The link is invalid or expired. Please contact your administrator to receive a new link.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Go to login</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Passwort: unbekannter Token
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Der Link ist ungültig oder abgelaufen. Bitte wenden Sie sich an Ihren Administrator, um einen neuen Link zu erhalten.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Passwort: Formular
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/password/?token=[link]" method="post" accept-charset="utf-8" data-cb="submitOnce">
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" type="text" value="anna@example.test" autocomplete="username" readonly>
+                </div>
+                <div>
+                    <label for="password">Neues Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="" autocomplete="new-password" aria-describedby="passwordCriteria" autofocus>
+                    <ul class="password-criteria" id="passwordCriteria" data-cb="passwordCriteria" data-cb-options="{&quot;password&quot;:&quot;password&quot;,&quot;repeat&quot;:&quot;passwordRepeat&quot;}">
+                        <li data-rule="length">Mindestens 8 Zeichen</li>
+                        <li data-rule="uppercase">Ein Großbuchstabe</li>
+                        <li data-rule="lowercase">Ein Kleinbuchstabe</li>
+                        <li data-rule="number">Eine Zahl</li>
+                        <li data-rule="symbol">Ein Sonderzeichen</li>
+                        <li data-rule="strength">Sicher genug (z. B. länger, ohne Wiederholungen)</li>
+                        <li data-rule="match">Wiederholung stimmt überein</li>
+                    </ul>
+                </div>
+                <div>
+                    <label for="passwordRepeat">Wiederholung</label>
+                    <input class="form-input password" id="passwordRepeat" name="passwordRepeat" type="password" value="" autocomplete="new-password">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="passwordToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Passwort speichern</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Passwort: Adresse geht nicht an andere Seiten
+0
+"no-referrer"
+
+=== Passwort: Link gilt nicht als Bestätigung einer Adresse
+0
+"Der Link ist ungültig oder abgelaufen. Bitte ändern Sie die E-Mail-Adresse erneut, um einen neuen Link zu erhalten."
+
+=== Passwort: abgelaufen
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Der Link ist ungültig oder abgelaufen. Bitte wenden Sie sich an Ihren Administrator, um einen neuen Link zu erhalten.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Passwort: ohne Token des Formulars
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/password/?token=[link]" method="post" accept-charset="utf-8" data-cb="submitOnce">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Das Formular ist abgelaufen. Bitte versuchen Sie es erneut.</span></li>
+                </ul>
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" type="text" value="anna@example.test" autocomplete="username" readonly>
+                </div>
+                <div>
+                    <label for="password">Neues Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="" autocomplete="new-password" aria-describedby="passwordCriteria" autofocus>
+                    <ul class="password-criteria" id="passwordCriteria" data-cb="passwordCriteria" data-cb-options="{&quot;password&quot;:&quot;password&quot;,&quot;repeat&quot;:&quot;passwordRepeat&quot;}">
+                        <li data-rule="length">Mindestens 8 Zeichen</li>
+                        <li data-rule="uppercase">Ein Großbuchstabe</li>
+                        <li data-rule="lowercase">Ein Kleinbuchstabe</li>
+                        <li data-rule="number">Eine Zahl</li>
+                        <li data-rule="symbol">Ein Sonderzeichen</li>
+                        <li data-rule="strength">Sicher genug (z. B. länger, ohne Wiederholungen)</li>
+                        <li data-rule="match">Wiederholung stimmt überein</li>
+                    </ul>
+                </div>
+                <div>
+                    <label for="passwordRepeat">Wiederholung</label>
+                    <input class="form-input password" id="passwordRepeat" name="passwordRepeat" type="password" value="" autocomplete="new-password">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="passwordToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Passwort speichern</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Passwort: leer
+0
+"Ihr neues Passwort muss mindestens 8 Zeichen lang sein."
+
+=== Passwort: nicht gleich
+0
+"Ihr neues Passwort stimmt nicht mit der Passwort-Wiederholung überein."
+
+=== Passwort: zu kurz
+0
+"Ihr neues Passwort muss mindestens 8 Zeichen lang sein."
+
+=== Passwort: ohne Großbuchstaben
+0
+"Ihr neues Passwort muss mindestens 1 Großbuchstaben enthalten."
+
+=== Passwort: als Liste
+0
+"Ihr neues Passwort muss mindestens 8 Zeichen lang sein."
+
+=== Passwort: bis hierher unverändert
+0
+[true,["passwordReset"]]
+
+=== Passwort: Fehler beim Speichern
+0
+["Ein technischer Fehler ist aufgetreten.",true,["passwordReset"]]
+
+=== Passwort: geändert
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul class="success">
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg><span>Ihr Passwort wurde geändert. Sie können sich jetzt mit dem neuen Passwort anmelden.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Passwort: Folgen
+0
+{"neu":true,"bestätigt":1,"vorgemerkt":null,"heute":true,"Links":[],"Anmeldung vorher und nachher":[true,false],"Zähler":[["acc:[ip]|mehrere@example.test",1,0],["ip:[ip]",2,0],["mehrere@example.test",1,0]]}
+
+=== Passwort: Link ein zweites Mal
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Der Link ist ungültig oder abgelaufen. Bitte wenden Sie sich an Ihren Administrator, um einen neuen Link zu erhalten.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Passwort: zweites Absenden
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Der Link ist ungültig oder abgelaufen. Bitte wenden Sie sich an Ihren Administrator, um einen neuen Link zu erhalten.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Passwort: Anmeldung damit
+0
+302
+
+=== Passwort: vorgemerkte Adresse von einem Admin
+0
+["anna.neu@example.test",["emailConfirm"]]
+
+=== Passwort: vorgemerkte Adresse unbekannt
+0
+[null,[]]
+
+=== Einladung: Formular
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/password/?token=[link]" method="post" accept-charset="utf-8" data-cb="submitOnce">
+                <div>
+                    <label for="email">E-Mail-Adresse</label>
+                    <input class="form-input" id="email" type="text" value="anna@example.test" autocomplete="username" readonly>
+                </div>
+                <div>
+                    <label for="password">Neues Passwort</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="" autocomplete="new-password" aria-describedby="passwordCriteria" autofocus>
+                    <ul class="password-criteria" id="passwordCriteria" data-cb="passwordCriteria" data-cb-options="{&quot;password&quot;:&quot;password&quot;,&quot;repeat&quot;:&quot;passwordRepeat&quot;}">
+                        <li data-rule="length">Mindestens 8 Zeichen</li>
+                        <li data-rule="uppercase">Ein Großbuchstabe</li>
+                        <li data-rule="lowercase">Ein Kleinbuchstabe</li>
+                        <li data-rule="number">Eine Zahl</li>
+                        <li data-rule="symbol">Ein Sonderzeichen</li>
+                        <li data-rule="strength">Sicher genug (z. B. länger, ohne Wiederholungen)</li>
+                        <li data-rule="match">Wiederholung stimmt überein</li>
+                    </ul>
+                </div>
+                <div>
+                    <label for="passwordRepeat">Wiederholung</label>
+                    <input class="form-input password" id="passwordRepeat" name="passwordRepeat" type="password" value="" autocomplete="new-password">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="passwordToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Passwort festlegen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Einladung: angenommen
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul class="success">
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg><span>Ihr Passwort wurde gespeichert und Ihre E-Mail-Adresse bestätigt. Sie können sich jetzt anmelden.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== Einladung: inaktiv
+0
+"Ihr Passwort wurde gespeichert und Ihre E-Mail-Adresse bestätigt. Sie können sich anmelden, sobald Ihr Zugang von einem Administrator freigeschaltet wurde."
+
+=== Einladung: abgelaufen
+0
+"Ihr Passwort wurde gespeichert und Ihre E-Mail-Adresse bestätigt. Sie können sich anmelden, sobald Ihr Zugang von einem Administrator freigeschaltet wurde."
+
+=== Einladung: inaktiv-abgelaufen
+0
+"Ihr Passwort wurde gespeichert und Ihre E-Mail-Adresse bestätigt. Sie können sich jetzt anmelden."
+
+=== Einladung: papierkorb
+0
+"Ihr Passwort wurde gespeichert und Ihre E-Mail-Adresse bestätigt. Sie können sich anmelden, sobald Ihr Zugang von einem Administrator freigeschaltet wurde."
+
+=== Einladung: unbestaetigt
+0
+"Ihr Passwort wurde gespeichert und Ihre E-Mail-Adresse bestätigt. Sie können sich jetzt anmelden."
+
+=== Einladung: gruppe-inaktiv
+0
+"Ihr Passwort wurde gespeichert und Ihre E-Mail-Adresse bestätigt. Sie können sich anmelden, sobald Ihr Zugang von einem Administrator freigeschaltet wurde."
+
+=== Einladung: gruppe-geloescht
+0
+"Ihr Passwort wurde gespeichert und Ihre E-Mail-Adresse bestätigt. Sie können sich anmelden, sobald Ihr Zugang von einem Administrator freigeschaltet wurde."
+
+=== Einladung: mandant-geloescht
+0
+"Ihr Passwort wurde gespeichert und Ihre E-Mail-Adresse bestätigt. Sie können sich anmelden, sobald Ihr Zugang von einem Administrator freigeschaltet wurde."
+
+=== Einladung: super-neu
+0
+"Ihr Passwort wurde gespeichert und Ihre E-Mail-Adresse bestätigt. Sie können sich jetzt anmelden."
+
+=== Einladung: super-inaktiv
+0
+"Ihr Passwort wurde gespeichert und Ihre E-Mail-Adresse bestätigt. Sie können sich anmelden, sobald Ihr Zugang von einem Administrator freigeschaltet wurde."
+
+=== Einladung: in der Sprache des Kontos
+200
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="You are no longer logged in. Please copy any unsaved input and log in again." data-form-unsaved="{&quot;headline&quot;:&quot;Unsaved changes&quot;,&quot;text&quot;:&quot;You have made changes that have not been saved yet. Do you want to leave this form and discard the changes?&quot;,&quot;stay&quot;:&quot;Continue editing&quot;,&quot;discard&quot;:&quot;Discard changes&quot;,&quot;close&quot;:&quot;Close&quot;}">
+
+<noscript id="jsalert">
+  <p>You have disabled JavaScript. To use CUBE CMS, JavaScript must be enabled.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/password/?token=[link]" method="post" accept-charset="utf-8" data-cb="submitOnce">
+                <div>
+                    <label for="email">Email address</label>
+                    <input class="form-input" id="email" type="text" value="anna@example.test" autocomplete="username" readonly>
+                </div>
+                <div>
+                    <label for="password">New password</label>
+                    <input class="form-input password" id="password" name="password" type="password" value="" autocomplete="new-password" aria-describedby="passwordCriteria" autofocus>
+                    <ul class="password-criteria" id="passwordCriteria" data-cb="passwordCriteria" data-cb-options="{&quot;password&quot;:&quot;password&quot;,&quot;repeat&quot;:&quot;passwordRepeat&quot;}">
+                        <li data-rule="length">At least 8 characters</li>
+                        <li data-rule="uppercase">One uppercase letter</li>
+                        <li data-rule="lowercase">One lowercase letter</li>
+                        <li data-rule="number">One number</li>
+                        <li data-rule="symbol">One special character</li>
+                        <li data-rule="strength">Strong enough (e.g. longer, without repetitions)</li>
+                        <li data-rule="match">Confirmation matches</li>
+                    </ul>
+                </div>
+                <div>
+                    <label for="passwordRepeat">Confirm</label>
+                    <input class="form-input password" id="passwordRepeat" name="passwordRepeat" type="password" value="" autocomplete="new-password">
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="passwordToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">Set password</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== E-Mail-Adresse: ohne Token
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Der Link ist ungültig oder abgelaufen. Bitte ändern Sie die E-Mail-Adresse erneut, um einen neuen Link zu erhalten.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== E-Mail-Adresse: englisch
+200
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="You are no longer logged in. Please copy any unsaved input and log in again." data-form-unsaved="{&quot;headline&quot;:&quot;Unsaved changes&quot;,&quot;text&quot;:&quot;You have made changes that have not been saved yet. Do you want to leave this form and discard the changes?&quot;,&quot;stay&quot;:&quot;Continue editing&quot;,&quot;discard&quot;:&quot;Discard changes&quot;,&quot;close&quot;:&quot;Close&quot;}">
+
+<noscript id="jsalert">
+  <p>You have disabled JavaScript. To use CUBE CMS, JavaScript must be enabled.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>The link is invalid or expired. Please change the email address again to receive a new link.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Go to login</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== E-Mail-Adresse: unbekannter Token
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Der Link ist ungültig oder abgelaufen. Bitte ändern Sie die E-Mail-Adresse erneut, um einen neuen Link zu erhalten.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== E-Mail-Adresse: Formular
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/emailConfirm/?token=[link]" method="post" accept-charset="utf-8" data-cb="submitOnce">
+                <div>
+                    <label for="email">Bitte bestätigen Sie, dass Sie diese E-Mail-Adresse künftig für die Anmeldung verwenden möchten:</label>
+                    <input class="form-input" id="email" type="text" value="anna&lt;neu&gt;@example.test" readonly>
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="emailConfirmToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">E-Mail-Adresse bestätigen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== E-Mail-Adresse: Adresse geht nicht an andere Seiten
+0
+"no-referrer"
+
+=== E-Mail-Adresse: ohne Token des Formulars
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/emailConfirm/?token=[link]" method="post" accept-charset="utf-8" data-cb="submitOnce">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Das Formular ist abgelaufen. Bitte versuchen Sie es erneut.</span></li>
+                </ul>
+                <div>
+                    <label for="email">Bitte bestätigen Sie, dass Sie diese E-Mail-Adresse künftig für die Anmeldung verwenden möchten:</label>
+                    <input class="form-input" id="email" type="text" value="anna&lt;neu&gt;@example.test" readonly>
+                </div>
+                <div class="center">
+                    <input type="hidden" name="submitForm" value="1">
+                    <input type="hidden" name="emailConfirmToken" value="[token]">
+                    <button type="submit" class="btn btn-blue">E-Mail-Adresse bestätigen</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== E-Mail-Adresse: Link gilt nicht für ein Passwort
+0
+"Der Link ist ungültig oder abgelaufen. Bitte wenden Sie sich an Ihren Administrator, um einen neuen Link zu erhalten."
+
+=== E-Mail-Adresse: Fehler beim Speichern
+0
+["Ein technischer Fehler ist aufgetreten.","anna@example.test",["emailConfirm"],[]]
+
+=== E-Mail-Adresse: übernommen
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul class="success">
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg><span>Ihre neue E-Mail-Adresse wurde bestätigt. Bitte melden Sie sich ab sofort mit dieser Adresse an.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== E-Mail-Adresse: Folgen
+0
+{"Adresse":"anna<neu>@example.test","vorgemerkt":null,"bestätigt":1,"Version":1,"Links":[],"Mails":["Test anna <anna@example.test>: Ihre E-Mail-Adresse wurde geändert"]}
+
+=== E-Mail-Adresse: Link ein zweites Mal
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Der Link ist ungültig oder abgelaufen. Bitte ändern Sie die E-Mail-Adresse erneut, um einen neuen Link zu erhalten.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== E-Mail-Adresse: nur andere Schreibweise
+0
+["ANNA<neu>@example.test",[]]
+
+=== E-Mail-Adresse: inzwischen vergeben
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Die E-Mail-Adresse wird inzwischen von einem anderen Benutzer verwendet und konnte nicht übernommen werden. Ihre bisherige Adresse bleibt gültig.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== E-Mail-Adresse: vergeben, Folgen
+0
+["ANNA<neu>@example.test",null,[],[]]
+
+=== E-Mail-Adresse: Änderung abgebrochen
+200
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>CUBE CMS</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="http://test/admin/css/style.css">
+<!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
+<link rel="stylesheet" href="http://test/admin/css/featherlight.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- JavaScript -->
+<script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
+<script src="http://test/admin/js/imask.js"></script>
+<script src="http://test/admin/js/jquery-ui.min.js"></script>
+<script src="http://test/admin/js/featherlight.js"></script>
+<script src="http://test/admin/js/Sortable.min.js"></script>
+
+<script type="importmap" nonce="[einmalig]">{
+    "imports": {
+        "pdfjs": "http://test/admin/js/pdfjs/pdf.min.mjs"
+    }
+}</script>
+<!-- Favicon -->
+<link rel="shortcut icon" href="http://test/admin/img/favicon.png">
+
+</head>
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+
+<noscript id="jsalert">
+  <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
+</noscript>
+
+<div class="login">
+    <div class="login-body">
+        <img src="http://test/admin/img/logo.svg" alt="CUBE CMS">
+        <div class="login-content">
+            <form action="http://test/admin/" method="get" accept-charset="utf-8">
+                <ul>
+                    <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Der Link ist ungültig oder abgelaufen. Bitte ändern Sie die E-Mail-Adresse erneut, um einen neuen Link zu erhalten.</span></li>
+                </ul>
+                <div class="center">
+                    <button type="submit" class="btn btn-blue">Zur Anmeldung</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
+
+=== E-Mail-Adresse: während des Ausfüllens abgebrochen
+0
+["Der Link ist ungültig oder abgelaufen. Bitte ändern Sie die E-Mail-Adresse erneut, um einen neuen Link zu erhalten.","ANNA<neu>@example.test"]
+

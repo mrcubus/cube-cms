@@ -1,0 +1,2 @@
+# Entwicklungswerkzeuge – nur per Kommandozeile, nie über den Webserver. Nicht ins Release-Paket.
+Require all denied

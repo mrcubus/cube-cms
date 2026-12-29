@@ -1,0 +1,700 @@
+=== Abfrage: nur sichtbare Beiträge des Mandanten
+Banane,Apfel,Kirsche,Dattel,
+
+=== Abfrage: mehrere Container
+Banane,Apfel,Kirsche,Dattel,Anna,Bert,
+
+=== Abfrage: ohne Container
+
+
+=== Abfrage: Container fehlt
+
+
+=== Abfrage: Container ungültig
+
+
+=== Abfrage: Container teilweise ungültig
+Banane,Apfel,Kirsche,Dattel,
+
+=== Abfrage: Container eines anderen Mandanten
+
+
+=== Abfrage: im Papierkorb
+
+Rückgabe: false
+
+=== Abfrage: unbekannt
+
+Rückgabe: false
+
+=== Abfrage: leer angegeben
+<!-- CUBECMS: loop start -->Seite,<!-- CUBECMS: loop end -->
+
+=== Abfrage: Code-Template statt Abfrage
+
+Rückgabe: false
+
+=== Template: ohne Abfrage
+Detail: Seite
+
+=== Template: fehlt
+
+Rückgabe: false
+
+=== Template: leer
+
+Rückgabe: false
+
+=== Template: unbekannt
+
+Rückgabe: false
+
+=== Template: im Papierkorb
+
+Rückgabe: false
+
+=== Template: Datei fehlt
+
+Rückgabe: false
+
+=== Template: Abfrage statt Code
+
+Rückgabe: false
+
+=== Template: Liste ohne Abfrage
+<!-- CUBECMS: loop start -->Seite,<!-- CUBECMS: loop end -->
+
+=== Sortierung: aus der Abfrage
+Kirsche,Dattel,Banane,Apfel,
+
+=== Sortierung: Aufruf vor Abfrage
+Apfel,Banane,Dattel,Kirsche,
+
+=== Sortierung: Aufruf leer
+Kirsche,Dattel,Banane,Apfel,
+
+=== Sortierung: Titel
+Apfel,Banane,Dattel,Kirsche,
+
+=== Sortierung: Adresse absteigend
+Dattel,Kirsche,Apfel,Banane,
+
+=== Sortierung: Feld
+Apfel,Banane,Kirsche,Dattel,
+
+=== Sortierung: Feld absteigend, Großschreibung
+Kirsche,Dattel,Banane,Apfel,
+
+=== Sortierung: Feld, das nicht jeder Beitrag hat
+Dattel,Banane,Apfel,Kirsche,
+
+=== Sortierung: Abfrage nach Erstellt absteigend
+Kirsche,Banane,Dattel,Apfel,
+
+=== Sortierung: Abfrage nach ID absteigend
+Dattel,Kirsche,Apfel,Banane,
+
+=== Sortierung: Erstellt
+Apfel,Dattel,Banane,Kirsche,
+
+=== Sortierung: Geändert, sonst Erstellt
+Dattel,Banane,Kirsche,Apfel,
+
+=== Sortierung: Geändert absteigend
+Apfel,Kirsche,Banane,Dattel,
+
+=== Sortierung: unbekanntes Feld
+Banane,Apfel,Kirsche,Dattel,
+
+=== Sortierung: Feldname mit Sonderzeichen
+Banane,Apfel,Kirsche,Dattel,
+
+=== Sortierung: Richtung ungültig
+Apfel,Banane,Dattel,Kirsche,
+
+=== Sortierung: ohne Feld absteigend
+Dattel,Kirsche,Apfel,Banane,
+
+=== Ausschnitt: max
+/ 1.1:Banane 2.2:Apfel | erster 11, letzter 12, alle 11 12
+
+=== Ausschnitt: skip
+/ 1.2:Apfel 2.3:Kirsche 3.4:Dattel | erster 12, letzter 14, alle 12 13 14
+
+=== Ausschnitt: skip und max
+/ 1.2:Apfel 2.3:Kirsche | erster 12, letzter 13, alle 12 13
+
+=== Ausschnitt: skip hinter dem Ende
+/ | erster , letzter , alle 
+Rückgabe: "TypeError: implode(): Argument #1 ($array) must be of type array, string given"
+
+=== Ausschnitt: negativ
+Banane,Apfel,Kirsche,Dattel,
+
+=== Ausschnitt: max 0
+Banane,Apfel,Kirsche,Dattel,
+
+=== Ausschnitt: Text
+Apfel,Kirsche,
+
+=== Suche: UND
+Kirsche,
+
+=== Suche: ODER
+Banane,Dattel,
+
+=== Suche: UND und ODER
+Banane,Apfel,
+
+=== Suche: leere Liste
+Banane,Apfel,Kirsche,Dattel,
+
+=== Suche: leere Gruppe
+Banane,
+
+=== Suche: keine Liste
+Banane,Apfel,Kirsche,Dattel,
+
+=== Suche: Gruppe keine Liste
+Banane,
+
+=== Suche: Bedingung keine Liste
+
+
+=== Suche: Bedingung ohne Feld
+
+
+=== Suche: Feldname mit Sonderzeichen
+
+
+=== Suche: Feldname mit Zeilenumbruch
+
+
+=== Suche: unbekanntes Feld
+
+
+=== Suche: unbekanntes Feld ausgeschlossen
+Banane,Apfel,Kirsche,Dattel,
+
+=== Suche: unbekannter Vergleich
+
+
+=== Suche: ohne Vergleich
+
+
+=== Suche: ohne Wert
+Banane,
+
+=== Suche: Liste als Wert
+
+
+=== Suche: Wert mit Anführungszeichen
+
+
+=== Suche: % ist kein Platzhalter
+Banane,
+
+=== Suche: _ ist kein Platzhalter
+Kirsche,
+
+=== Suche: \ ist kein Platzhalter
+Dattel,
+
+=== Suche: in mit leerer Liste
+
+
+=== Suche: in mit leerer Liste ausgeschlossen
+Banane,Apfel,Kirsche,Dattel,
+
+=== Suche: in mit Liste in der Liste
+Banane,
+
+=== Suche: in mit Text
+Apfel,Kirsche,
+
+=== Suche: ID als Liste
+Banane,Dattel,
+
+=== Suche: mit Sortierung und Ausschnitt
+Banane,Dattel,
+
+=== Suche: Erstellt ab
+Banane,Kirsche,
+
+=== Suche: Geändert, nie geänderte fehlen
+Banane,Apfel,Dattel,
+
+=== Suche: nie geändert
+Kirsche,
+
+=== Suche: gleiches Feld zweimal
+Banane,
+
+=== Verknüpfung: Feld
+Banane,Apfel,
+
+=== Verknüpfung: Titel
+Banane,
+
+=== Verknüpfung: ID
+Banane,Apfel,
+
+=== Verknüpfung: Entwurf zählt nicht
+
+
+=== Verknüpfung: zwei Stufen
+Banane,
+
+=== Verknüpfung: ausgeschlossen
+Apfel,Kirsche,Dattel,
+
+=== Verknüpfung: leer
+Kirsche,Dattel,
+
+=== Verknüpfung: nicht leer
+Banane,Apfel,
+
+=== Verknüpfung: in mit Liste
+Banane,
+
+=== Verknüpfung: in mit leerer Liste
+
+
+=== Verknüpfung: unbekannt
+
+
+=== Verknüpfung: zusammen mit Feld
+Apfel,
+
+=== Verknüpfung: Punkt am Ende
+
+
+=== Schleife: davor und danach
+[vor|Banane,Apfel,Kirsche,Dattel,|nach]
+
+=== Schleife: keine Treffer
+
+
+=== Schleife: jeder zweite anders
+[Banane,<b>Apfel</b>,Kirsche,<b>Dattel</b>,|dazwischen||nach]
+
+=== Schleife: jeder anders
+[<b>Banane</b>,<b>Apfel</b>,<b>Kirsche</b>,<b>Dattel</b>,|dazwischen||nach]
+
+=== Schleife: alternate 0
+[Banane,Apfel,Kirsche,Dattel,|dazwischen||nach]
+
+=== Schleife: alternate ohne eigenen Teil
+Banane,Kirsche,
+
+=== Schleife: repeat
+[Banane,Apfel,<b>Kirsche</b>,|dazwischen||nach]
+
+=== Schleife: repeat größer als die Liste
+Banane,Apfel,Kirsche,Dattel,
+
+=== Schleife: nur anderer Teil
+
+
+=== Schleife: Ende fehlt
+
+
+=== Schleife: Ende des anderen Teils fehlt
+Banane,Apfel,Kirsche,Dattel,|<!-- CUBECMS: loop_alt start -->Seite
+
+=== Schleife: ohne Markierung
+
+
+=== Schleife: Variablen
+29 4 4 4 ja variablen
+
+=== Schleife: Fehler im Template
+BananeApfel
+Rückgabe: "RuntimeException: Absicht"
+
+=== Schleife: Syntaxfehler im Template
+
+Rückgabe: "ParseError: syntax error, unexpected token \";\""
+
+=== Schleife: verschachtelte Abfragen
+Banane(Anna1/2;Bert2/2;)1/4 Apfel(Anna1/2;Bert2/2;)2/4 Kirsche(Anna1/2;Bert2/2;)3/4 Dattel(Anna1/2;Bert2/2;)4/4 
+
+=== Schleife: verschachtelt über Verknüpfungen
+Banane(Anna1/2;Bert2/2;)1 Apfel(Bert1/1;)2 Kirsche()3 Dattel()4 
+
+=== cbList: Zähler
+/ 1.1:Banane 2.2:Apfel 3.3:Kirsche 4.4:Dattel | erster 11, letzter 14, alle 11 12 13 14
+
+=== cbList: prefix, suffix, tempvar
+(1)11(2)22(3)33(4)44
+
+=== cbList: $listval
+[1,4,2,[13],"listval",13]
+
+=== Vergleich: farbe equal include
+Apfel,Kirsche,
+
+=== Vergleich: farbe equal exclude
+Banane,Dattel,
+
+=== Vergleich: farbe like include
+Apfel,Kirsche,
+
+=== Vergleich: farbe like exclude
+Banane,Dattel,
+
+=== Vergleich: farbe start include
+Apfel,Kirsche,
+
+=== Vergleich: farbe start exclude
+Banane,Dattel,
+
+=== Vergleich: farbe end include
+Apfel,Kirsche,
+
+=== Vergleich: farbe end exclude
+Banane,Dattel,
+
+=== Vergleich: farbe regex include
+Apfel,Kirsche,
+
+=== Vergleich: farbe regex exclude
+Banane,Dattel,
+
+=== Vergleich: farbe in include
+Apfel,Kirsche,
+
+=== Vergleich: farbe in exclude
+Banane,Dattel,
+
+=== Vergleich: farbe greater include
+
+
+=== Vergleich: farbe greater exclude
+Banane,Apfel,Kirsche,Dattel,
+
+=== Vergleich: farbe greaterEqual include
+Apfel,Kirsche,
+
+=== Vergleich: farbe greaterEqual exclude
+Banane,Dattel,
+
+=== Vergleich: farbe empty include
+Dattel,
+
+=== Vergleich: farbe empty exclude
+Banane,Apfel,Kirsche,
+
+=== Vergleich: title equal include
+Banane,
+
+=== Vergleich: title equal exclude
+Apfel,Kirsche,Dattel,
+
+=== Vergleich: title like include
+Banane,
+
+=== Vergleich: title like exclude
+Apfel,Kirsche,Dattel,
+
+=== Vergleich: title start include
+Banane,
+
+=== Vergleich: title start exclude
+Apfel,Kirsche,Dattel,
+
+=== Vergleich: title end include
+Banane,
+
+=== Vergleich: title end exclude
+Apfel,Kirsche,Dattel,
+
+=== Vergleich: title regex include
+Banane,
+
+=== Vergleich: title regex exclude
+Apfel,Kirsche,Dattel,
+
+=== Vergleich: title in include
+Banane,
+
+=== Vergleich: title in exclude
+Apfel,Kirsche,Dattel,
+
+=== Vergleich: title greater include
+Kirsche,Dattel,
+
+=== Vergleich: title greater exclude
+Banane,Apfel,
+
+=== Vergleich: title greaterEqual include
+Banane,Kirsche,Dattel,
+
+=== Vergleich: title greaterEqual exclude
+Apfel,
+
+=== Vergleich: title empty include
+
+
+=== Vergleich: title empty exclude
+Banane,Apfel,Kirsche,Dattel,
+
+=== Vergleich: autor.title equal include
+Banane,Apfel,
+
+=== Vergleich: autor.title equal exclude
+Kirsche,Dattel,
+
+=== Vergleich: autor.title like include
+Banane,Apfel,
+
+=== Vergleich: autor.title like exclude
+Kirsche,Dattel,
+
+=== Vergleich: autor.title start include
+Banane,Apfel,
+
+=== Vergleich: autor.title start exclude
+Kirsche,Dattel,
+
+=== Vergleich: autor.title end include
+Banane,Apfel,
+
+=== Vergleich: autor.title end exclude
+Kirsche,Dattel,
+
+=== Vergleich: autor.title regex include
+Banane,Apfel,
+
+=== Vergleich: autor.title regex exclude
+Kirsche,Dattel,
+
+=== Vergleich: autor.title in include
+Banane,Apfel,
+
+=== Vergleich: autor.title in exclude
+Kirsche,Dattel,
+
+=== Vergleich: autor.title greater include
+
+
+=== Vergleich: autor.title greater exclude
+Banane,Apfel,Kirsche,Dattel,
+
+=== Vergleich: autor.title greaterEqual include
+Banane,Apfel,
+
+=== Vergleich: autor.title greaterEqual exclude
+Kirsche,Dattel,
+
+=== Vergleich: autor.title empty include
+Kirsche,Dattel,
+
+=== Vergleich: autor.title empty exclude
+Banane,Apfel,
+
+=== Vergleich: preis equal include
+Kirsche,Dattel,
+
+=== Vergleich: preis equal exclude
+Banane,Apfel,
+
+=== Vergleich: preis like include
+Kirsche,Dattel,
+
+=== Vergleich: preis like exclude
+Banane,Apfel,
+
+=== Vergleich: preis start include
+Kirsche,Dattel,
+
+=== Vergleich: preis start exclude
+Banane,Apfel,
+
+=== Vergleich: preis end include
+Kirsche,Dattel,
+
+=== Vergleich: preis end exclude
+Banane,Apfel,
+
+=== Vergleich: preis regex include
+Kirsche,Dattel,
+
+=== Vergleich: preis regex exclude
+Banane,Apfel,
+
+=== Vergleich: preis in include
+Kirsche,Dattel,
+
+=== Vergleich: preis in exclude
+Banane,Apfel,
+
+=== Vergleich: preis greater include
+
+
+=== Vergleich: preis greater exclude
+Banane,Apfel,Kirsche,Dattel,
+
+=== Vergleich: preis greaterEqual include
+Kirsche,Dattel,
+
+=== Vergleich: preis greaterEqual exclude
+Banane,Apfel,
+
+=== Vergleich: preis empty include
+
+
+=== Vergleich: preis empty exclude
+Banane,Apfel,Kirsche,Dattel,
+
+=== Vergleich: leer equal include
+Apfel,
+
+=== Vergleich: leer equal exclude
+Banane,Kirsche,Dattel,
+
+=== Vergleich: leer like include
+Apfel,
+
+=== Vergleich: leer like exclude
+Banane,Kirsche,Dattel,
+
+=== Vergleich: leer start include
+Apfel,
+
+=== Vergleich: leer start exclude
+Banane,Kirsche,Dattel,
+
+=== Vergleich: leer end include
+Apfel,
+
+=== Vergleich: leer end exclude
+Banane,Kirsche,Dattel,
+
+=== Vergleich: leer regex include
+Apfel,
+
+=== Vergleich: leer regex exclude
+Banane,Kirsche,Dattel,
+
+=== Vergleich: leer in include
+Apfel,
+
+=== Vergleich: leer in exclude
+Banane,Kirsche,Dattel,
+
+=== Vergleich: leer greater include
+
+
+=== Vergleich: leer greater exclude
+Banane,Apfel,Kirsche,Dattel,
+
+=== Vergleich: leer greaterEqual include
+Apfel,
+
+=== Vergleich: leer greaterEqual exclude
+Banane,Kirsche,Dattel,
+
+=== Vergleich: leer empty include
+Banane,Kirsche,Dattel,
+
+=== Vergleich: leer empty exclude
+Apfel,
+
+=== Vergleich: id equal include
+Apfel,
+
+=== Vergleich: id equal exclude
+Banane,Kirsche,Dattel,
+
+=== Vergleich: id like include
+Apfel,
+
+=== Vergleich: id like exclude
+Banane,Kirsche,Dattel,
+
+=== Vergleich: id start include
+Apfel,
+
+=== Vergleich: id start exclude
+Banane,Kirsche,Dattel,
+
+=== Vergleich: id end include
+Apfel,
+
+=== Vergleich: id end exclude
+Banane,Kirsche,Dattel,
+
+=== Vergleich: id regex include
+Banane,Apfel,Kirsche,Dattel,
+
+=== Vergleich: id regex exclude
+
+
+=== Vergleich: id in include
+Apfel,
+
+=== Vergleich: id in exclude
+Banane,Kirsche,Dattel,
+
+=== Vergleich: id greater include
+Kirsche,Dattel,
+
+=== Vergleich: id greater exclude
+Banane,Apfel,
+
+=== Vergleich: id greaterEqual include
+Apfel,Kirsche,Dattel,
+
+=== Vergleich: id greaterEqual exclude
+Banane,
+
+=== Vergleich: id empty include
+
+
+=== Vergleich: id empty exclude
+Banane,Apfel,Kirsche,Dattel,
+
+=== cbList: außerhalb einer Liste
+first=NULL
+last=NULL
+hits=NULL
+total=NULL
+counter=NULL
+counterAll=NULL
+ids=NULL
+gibtsnicht=NULL
+
+
+=== cbPagination und cbSubstrFullwords
+client=1&skip=10&text=a+b%26c
+null
+[][Der][Der][Der schnelle][Der schnelle Fuchs][Donau][Größe][eins]
+
+=== Sortierung: zufällig
+11 12 13 14 in wechselnder Reihenfolge
+
+=== Cache: ohne Cachezeit
+{1}Banane{2}
+{3}Banane{4}
+
+=== Cache: Cachezeit im Aufruf
+{1}Banane{2}
+{3}Banane{2}
+
+=== Cache: Cachezeit ungültig
+{1}Banane{2}
+{3}Banane{4}
+
+=== Cache: Cachezeit des Templates
+{1}Banane{2}
+{3}Banane{2}
+
+=== Cache: Aufruf vor Template: 0
+{1}Banane{2}
+{3}Banane{4}
+
+=== Cache: Aufruf vor Template: never
+{1}Banane{2}
+{3}Banane{4}
+

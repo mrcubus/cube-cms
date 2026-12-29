@@ -1,0 +1,1779 @@
+=== Checkbox
+null => {"content":null}
+"" => {"content":null}
+0 => {"content":null}
+1 => {"content":1}
+"1" => {"content":1}
+"on" => {"content":null}
+[] => {"content":null}
+
+=== Koordinaten
+null => {"content":{"lat":null,"lng":null,"zoom":null}}
+[] => {"content":{"lat":null,"lng":null,"zoom":null}}
+{"lat":null,"lng":null,"zoom":null} => {"content":{"lat":null,"lng":null,"zoom":null}}
+{"lat":"48.5","lng":"9.25","zoom":"12"} => {"content":{"lat":48.5,"lng":9.25,"zoom":null}}
+{"lat":"48,5","lng":"9,25","zoom":null} => {"content":{"lat":48.5,"lng":9.25,"zoom":null}}
+{"lat":"-,5","lng":"-1,5","zoom":null} => {"content":{"lat":-0.5,"lng":-1.5,"zoom":null}}
+{"lat":"5","lng":null,"zoom":null} => {"content":{"lat":"5","lng":null,"zoom":null},"error":true,"errorCode":2,"errorMsg":"Text 29: Label"}
+{"lat":null,"lng":"5","zoom":null} => {"content":{"lat":null,"lng":"5","zoom":null},"error":true,"errorCode":2,"errorMsg":"Text 29: Label"}
+{"lat":"abc","lng":"5","zoom":null} => {"content":{"lat":"abc","lng":"5","zoom":null},"error":true,"errorCode":3,"errorMsg":"Text 30: Label"}
+{"lat":"a.b","lng":"5","zoom":null} => {"content":{"lat":"a.b","lng":"5","zoom":null},"error":true,"errorCode":3,"errorMsg":"Text 30: Label"}
+{"lat":"1.2.3","lng":"5","zoom":null} => {"content":{"lat":false,"lng":"5","zoom":null}}
+{"lat":"5","lng":"x1x","zoom":null} => {"content":{"lat":"5","lng":false,"zoom":null}}
+{"lat":"91","lng":"5","zoom":null} => {"content":{"lat":"91","lng":"5","zoom":null},"error":true,"errorCode":4,"errorMsg":"Text 31: Label"}
+{"lat":"-91","lng":"5","zoom":null} => {"content":{"lat":-91.0,"lng":"5","zoom":null},"error":true,"errorCode":4,"errorMsg":"Text 31: Label"}
+{"lat":"5","lng":"181","zoom":null} => {"content":{"lat":"5","lng":"181","zoom":null},"error":true,"errorCode":5,"errorMsg":"Text 32: Label"}
+{"lat":"5","lng":"-181","zoom":null} => {"content":{"lat":"5","lng":-181.0,"zoom":null},"error":true,"errorCode":5,"errorMsg":"Text 32: Label"}
+{"lat":"0","lng":"0","zoom":null} => {"content":{"lat":"0","lng":"0","zoom":null}}
+{"lat":"","lng":"","zoom":null} => {"content":{"lat":"","lng":"","zoom":null}}
+{"lat":"90","lng":"180","zoom":"1"} => {"content":{"lat":"90","lng":"180","zoom":null}}
+
+=== Koordinaten, Pflicht und einzigartig
+null => {"content":{"lat":null,"lng":null,"zoom":null},"error":true,"errorCode":1,"errorMsg":"Text 7: Label"}
+[] => {"content":{"lat":null,"lng":null,"zoom":null},"error":true,"errorCode":1,"errorMsg":"Text 7: Label"}
+{"lat":null,"lng":null,"zoom":null} => {"content":{"lat":null,"lng":null,"zoom":null},"error":true,"errorCode":1,"errorMsg":"Text 7: Label"}
+{"lat":"48.5","lng":"9.25","zoom":"12"} => {"content":{"lat":48.5,"lng":9.25,"zoom":null},"error":true,"errorCode":6,"errorMsg":"Text 6: Label"}
+{"lat":"48,5","lng":"9,25","zoom":null} => {"content":{"lat":48.5,"lng":9.25,"zoom":null},"error":true,"errorCode":6,"errorMsg":"Text 6: Label"}
+{"lat":"-,5","lng":"-1,5","zoom":null} => {"content":{"lat":-0.5,"lng":-1.5,"zoom":null}}
+{"lat":"5","lng":null,"zoom":null} => {"content":{"lat":"5","lng":null,"zoom":null},"error":true,"errorCode":1,"errorMsg":"Text 7: Label"}
+{"lat":null,"lng":"5","zoom":null} => {"content":{"lat":null,"lng":"5","zoom":null},"error":true,"errorCode":1,"errorMsg":"Text 7: Label"}
+{"lat":"abc","lng":"5","zoom":null} => {"content":{"lat":"abc","lng":"5","zoom":null},"error":true,"errorCode":3,"errorMsg":"Text 30: Label"}
+{"lat":"a.b","lng":"5","zoom":null} => {"content":{"lat":"a.b","lng":"5","zoom":null},"error":true,"errorCode":3,"errorMsg":"Text 30: Label"}
+{"lat":"1.2.3","lng":"5","zoom":null} => {"content":{"lat":false,"lng":"5","zoom":null}}
+{"lat":"5","lng":"x1x","zoom":null} => {"content":{"lat":"5","lng":false,"zoom":null}}
+{"lat":"91","lng":"5","zoom":null} => {"content":{"lat":"91","lng":"5","zoom":null},"error":true,"errorCode":4,"errorMsg":"Text 31: Label"}
+{"lat":"-91","lng":"5","zoom":null} => {"content":{"lat":-91.0,"lng":"5","zoom":null},"error":true,"errorCode":4,"errorMsg":"Text 31: Label"}
+{"lat":"5","lng":"181","zoom":null} => {"content":{"lat":"5","lng":"181","zoom":null},"error":true,"errorCode":5,"errorMsg":"Text 32: Label"}
+{"lat":"5","lng":"-181","zoom":null} => {"content":{"lat":"5","lng":-181.0,"zoom":null},"error":true,"errorCode":5,"errorMsg":"Text 32: Label"}
+{"lat":"0","lng":"0","zoom":null} => {"content":{"lat":"0","lng":"0","zoom":null}}
+{"lat":"","lng":"","zoom":null} => {"content":{"lat":"","lng":"","zoom":null}}
+{"lat":"90","lng":"180","zoom":"1"} => {"content":{"lat":"90","lng":"180","zoom":null}}
+
+=== Koordinaten, im selben Formular
+{"lat":"1.5","lng":"2.5","zoom":null} => {"content":{"lat":1.5,"lng":2.5,"zoom":null},"error":true,"errorCode":6,"errorMsg":"Text 6: Label"}
+
+=== Koordinaten, Karte
+null => {"content":{"lat":null,"lng":null,"zoom":7}}
+{"lat":"1","lng":"2","zoom":"0"} => {"content":{"lat":"1","lng":"2","zoom":7}}
+{"lat":"1","lng":"2","zoom":"1"} => {"content":{"lat":"1","lng":"2","zoom":"1"}}
+{"lat":"1","lng":"2","zoom":"22"} => {"content":{"lat":"1","lng":"2","zoom":"22"}}
+{"lat":"1","lng":"2","zoom":"23"} => {"content":{"lat":"1","lng":"2","zoom":7}}
+{"lat":"1","lng":"2","zoom":"x"} => {"content":{"lat":"1","lng":"2","zoom":7}}
+
+=== Datum
+null => {"content":{"date":null,"time":null}}
+[] => {"content":{"date":null,"time":null}}
+{"date":"","time":null} => {"content":{"date":"","time":null}}
+{"date":"2026-05-01","time":null} => {"content":{"date":"2026-05-01","time":null}}
+{"date":"01.05.2026","time":null} => {"content":{"date":"01.05.2026","time":null}}
+{"date":"2026-13-01","time":null} => {"content":{"date":"2026-13-01","time":null},"error":true,"errorCode":8,"errorMsg":"Text 8: Label"}
+{"date":"morgen","time":null} => {"content":{"date":"morgen","time":null},"error":true,"errorCode":8,"errorMsg":"Text 8: Label"}
+{"date":"2026-05-01","time":"10:30"} => {"content":{"date":"2026-05-01","time":"10:30"}}
+{"date":"2026-05-01","time":"25:00"} => {"content":{"date":"2026-05-01","time":"25:00"}}
+{"date":"","time":"10:30"} => {"content":{"date":"","time":"10:30"}}
+{"date":"2026-06-01","time":""} => {"content":{"date":"2026-06-01","time":""}}
+
+=== Datum, Pflicht und einzigartig
+null => {"content":{"date":null,"time":null},"error":true,"errorCode":7,"errorMsg":"Text 7: Label"}
+[] => {"content":{"date":null,"time":null},"error":true,"errorCode":7,"errorMsg":"Text 7: Label"}
+{"date":"","time":null} => {"content":{"date":"","time":null},"error":true,"errorCode":7,"errorMsg":"Text 7: Label"}
+{"date":"2026-05-01","time":null} => {"content":{"date":"2026-05-01","time":null},"error":true,"errorCode":10,"errorMsg":"Text 6: Label"}
+{"date":"01.05.2026","time":null} => {"content":{"date":"01.05.2026","time":null},"error":true,"errorCode":10,"errorMsg":"Text 6: Label"}
+{"date":"2026-13-01","time":null} => {"content":{"date":"2026-13-01","time":null},"error":true,"errorCode":8,"errorMsg":"Text 8: Label"}
+{"date":"morgen","time":null} => {"content":{"date":"morgen","time":null},"error":true,"errorCode":8,"errorMsg":"Text 8: Label"}
+{"date":"2026-05-01","time":"10:30"} => {"content":{"date":"2026-05-01","time":"10:30"},"error":true,"errorCode":10,"errorMsg":"Text 6: Label"}
+{"date":"2026-05-01","time":"25:00"} => {"content":{"date":"2026-05-01","time":"25:00"},"error":true,"errorCode":10,"errorMsg":"Text 6: Label"}
+{"date":"","time":"10:30"} => {"content":{"date":"","time":"10:30"},"error":true,"errorCode":7,"errorMsg":"Text 7: Label"}
+{"date":"2026-06-01","time":""} => {"content":{"date":"2026-06-01","time":""}}
+
+=== Datum mit Uhrzeit
+null => {"content":{"date":null,"time":null}}
+[] => {"content":{"date":null,"time":null}}
+{"date":"","time":null} => {"content":{"date":"","time":null}}
+{"date":"2026-05-01","time":null} => {"content":{"date":"2026-05-01","time":null}}
+{"date":"01.05.2026","time":null} => {"content":{"date":"01.05.2026","time":null}}
+{"date":"2026-13-01","time":null} => {"content":{"date":"2026-13-01","time":null},"error":true,"errorCode":8,"errorMsg":"Text 8: Label"}
+{"date":"morgen","time":null} => {"content":{"date":"morgen","time":null},"error":true,"errorCode":8,"errorMsg":"Text 8: Label"}
+{"date":"2026-05-01","time":"10:30"} => {"content":{"date":"2026-05-01","time":"10:30"}}
+{"date":"2026-05-01","time":"25:00"} => {"content":{"date":"2026-05-01","time":"25:00"},"error":true,"errorCode":8,"errorMsg":"Text 8: Label"}
+{"date":"","time":"10:30"} => {"content":{"date":"","time":"10:30"},"error":true,"errorCode":8,"errorMsg":"Text 8: Label"}
+{"date":"2026-06-01","time":""} => {"content":{"date":"2026-06-01","time":""}}
+
+=== Datum mit Uhrzeit, Pflicht und einzigartig
+null => {"content":{"date":null,"time":null},"error":true,"errorCode":7,"errorMsg":"Text 7: Label"}
+[] => {"content":{"date":null,"time":null},"error":true,"errorCode":7,"errorMsg":"Text 7: Label"}
+{"date":"","time":null} => {"content":{"date":"","time":null},"error":true,"errorCode":7,"errorMsg":"Text 7: Label"}
+{"date":"2026-05-01","time":null} => {"content":{"date":"2026-05-01","time":null}}
+{"date":"01.05.2026","time":null} => {"content":{"date":"01.05.2026","time":null}}
+{"date":"2026-13-01","time":null} => {"content":{"date":"2026-13-01","time":null},"error":true,"errorCode":8,"errorMsg":"Text 8: Label"}
+{"date":"morgen","time":null} => {"content":{"date":"morgen","time":null},"error":true,"errorCode":8,"errorMsg":"Text 8: Label"}
+{"date":"2026-05-01","time":"10:30"} => {"content":{"date":"2026-05-01","time":"10:30"},"error":true,"errorCode":10,"errorMsg":"Text 6: Label"}
+{"date":"2026-05-01","time":"25:00"} => {"content":{"date":"2026-05-01","time":"25:00"},"error":true,"errorCode":8,"errorMsg":"Text 8: Label"}
+{"date":"","time":"10:30"} => {"content":{"date":"","time":"10:30"},"error":true,"errorCode":8,"errorMsg":"Text 8: Label"}
+{"date":"2026-06-01","time":""} => {"content":{"date":"2026-06-01","time":""}}
+
+=== Datum, im selben Formular
+{"date":"02.05.2026","time":null} => {"content":{"date":"02.05.2026","time":null},"error":true,"errorCode":10,"errorMsg":"Text 6: Label"}
+
+=== Kommazahl
+null => {"content":null}
+"" => {"content":null}
+" " => {"content":null}
+"0" => {"content":"0"}
+0 => {"content":0}
+"7" => {"content":"7"}
+"7.5" => {"content":7.5}
+"7,5" => {"content":7.5}
+"-7" => {"content":-7.0}
+"-,5" => {"content":-0.5}
+",5" => {"content":0.5}
+"-7,25" => {"content":-7.25}
+"1.234,5" => {"content":"1.234,5","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"1e3" => {"content":1000.0}
+"abc" => {"content":"abc","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"12a" => {"content":"12a","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"100" => {"content":"100"}
+7.5 => {"content":7.5}
+
+=== Kommazahl, Pflicht
+null => {"content":null,"error":true,"errorCode":11,"errorMsg":"Text 7: Label"}
+"" => {"content":null,"error":true,"errorCode":11,"errorMsg":"Text 7: Label"}
+" " => {"content":null,"error":true,"errorCode":11,"errorMsg":"Text 7: Label"}
+"0" => {"content":"0"}
+0 => {"content":0}
+"7" => {"content":"7"}
+"7.5" => {"content":7.5}
+"7,5" => {"content":7.5}
+"-7" => {"content":-7.0}
+"-,5" => {"content":-0.5}
+",5" => {"content":0.5}
+"-7,25" => {"content":-7.25}
+"1.234,5" => {"content":"1.234,5","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"1e3" => {"content":1000.0}
+"abc" => {"content":"abc","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"12a" => {"content":"12a","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"100" => {"content":"100"}
+7.5 => {"content":7.5}
+
+=== Kommazahl, von 1 bis 50
+null => {"content":null,"error":true,"errorCode":13,"errorMsg":"Text 3: Label | 1"}
+"" => {"content":null,"error":true,"errorCode":13,"errorMsg":"Text 3: Label | 1"}
+" " => {"content":null,"error":true,"errorCode":13,"errorMsg":"Text 3: Label | 1"}
+"0" => {"content":"0","error":true,"errorCode":13,"errorMsg":"Text 3: Label | 1"}
+0 => {"content":0,"error":true,"errorCode":13,"errorMsg":"Text 3: Label | 1"}
+"7" => {"content":"7"}
+"7.5" => {"content":7.5}
+"7,5" => {"content":7.5}
+"-7" => {"content":-7.0,"error":true,"errorCode":13,"errorMsg":"Text 3: Label | 1"}
+"-,5" => {"content":-0.5,"error":true,"errorCode":13,"errorMsg":"Text 3: Label | 1"}
+",5" => {"content":0.5,"error":true,"errorCode":13,"errorMsg":"Text 3: Label | 1"}
+"-7,25" => {"content":-7.25,"error":true,"errorCode":13,"errorMsg":"Text 3: Label | 1"}
+"1.234,5" => {"content":"1.234,5","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"1e3" => {"content":1000.0,"error":true,"errorCode":14,"errorMsg":"Text 4: Label | 50"}
+"abc" => {"content":"abc","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"12a" => {"content":"12a","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"100" => {"content":"100","error":true,"errorCode":14,"errorMsg":"Text 4: Label | 50"}
+7.5 => {"content":7.5}
+
+=== Kommazahl, Muster
+null => {"content":null,"error":true,"errorCode":15,"errorMsg":"Text 5: Label"}
+    PHP: preg_match(): Passing null to parameter #2 ($subject) of type string is deprecated
+"" => {"content":null,"error":true,"errorCode":15,"errorMsg":"Text 5: Label"}
+    PHP: preg_match(): Passing null to parameter #2 ($subject) of type string is deprecated
+" " => {"content":null,"error":true,"errorCode":15,"errorMsg":"Text 5: Label"}
+    PHP: preg_match(): Passing null to parameter #2 ($subject) of type string is deprecated
+"0" => {"content":"0","error":true,"errorCode":15,"errorMsg":"Text 5: Label"}
+0 => {"content":0,"error":true,"errorCode":15,"errorMsg":"Text 5: Label"}
+"7" => {"content":"7"}
+"7.5" => {"content":7.5}
+"7,5" => {"content":7.5}
+"-7" => {"content":-7.0,"error":true,"errorCode":15,"errorMsg":"Text 5: Label"}
+"-,5" => {"content":-0.5,"error":true,"errorCode":15,"errorMsg":"Text 5: Label"}
+",5" => {"content":0.5,"error":true,"errorCode":15,"errorMsg":"Text 5: Label"}
+"-7,25" => {"content":-7.25,"error":true,"errorCode":15,"errorMsg":"Text 5: Label"}
+"1.234,5" => {"content":"1.234,5","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"1e3" => {"content":1000.0,"error":true,"errorCode":15,"errorMsg":"Text 5: Label"}
+"abc" => {"content":"abc","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"12a" => {"content":"12a","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"100" => {"content":"100","error":true,"errorCode":15,"errorMsg":"Text 5: Label"}
+7.5 => {"content":7.5}
+
+=== Kommazahl, einzigartig
+null => {"content":null}
+"" => {"content":null}
+" " => {"content":null}
+"0" => {"content":"0"}
+0 => {"content":0}
+"7" => {"content":"7","error":true,"errorCode":16,"errorMsg":"Text 6: Label"}
+"7.5" => {"content":7.5,"error":true,"errorCode":16,"errorMsg":"Text 6: Label"}
+"7,5" => {"content":7.5,"error":true,"errorCode":16,"errorMsg":"Text 6: Label"}
+"-7" => {"content":-7.0}
+"-,5" => {"content":-0.5}
+",5" => {"content":0.5}
+"-7,25" => {"content":-7.25}
+"1.234,5" => {"content":"1.234,5","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"1e3" => {"content":1000.0}
+"abc" => {"content":"abc","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"12a" => {"content":"12a","error":true,"errorCode":12,"errorMsg":"Text 14: Label"}
+"100" => {"content":"100"}
+7.5 => {"content":7.5,"error":true,"errorCode":16,"errorMsg":"Text 6: Label"}
+
+=== Kommazahl, im selben Formular
+"8" => {"content":"8","error":true,"errorCode":16,"errorMsg":"Text 6: Label"}
+"9" => {"content":"9"}
+
+=== Ganzzahl
+null => {"content":null}
+"" => {"content":null}
+" " => {"content":null}
+"0" => {"content":"0"}
+0 => {"content":0}
+"7" => {"content":"7"}
+"7.5" => {"content":"7.5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"7,5" => {"content":"7,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"-7" => {"content":"-7"}
+"-,5" => {"content":"-,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+",5" => {"content":",5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"-7,25" => {"content":"-7,25","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"1.234,5" => {"content":"1.234,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"1e3" => {"content":"1e3"}
+"abc" => {"content":"abc","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"12a" => {"content":"12a","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"100" => {"content":"100"}
+7.5 => {"content":7.5,"error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+
+=== Ganzzahl, Pflicht
+null => {"content":null,"error":true,"errorCode":17,"errorMsg":"Text 7: Label"}
+"" => {"content":null,"error":true,"errorCode":17,"errorMsg":"Text 7: Label"}
+" " => {"content":null,"error":true,"errorCode":17,"errorMsg":"Text 7: Label"}
+"0" => {"content":"0"}
+0 => {"content":0}
+"7" => {"content":"7"}
+"7.5" => {"content":"7.5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"7,5" => {"content":"7,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"-7" => {"content":"-7"}
+"-,5" => {"content":"-,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+",5" => {"content":",5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"-7,25" => {"content":"-7,25","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"1.234,5" => {"content":"1.234,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"1e3" => {"content":"1e3"}
+"abc" => {"content":"abc","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"12a" => {"content":"12a","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"100" => {"content":"100"}
+7.5 => {"content":7.5,"error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+
+=== Ganzzahl, von 1 bis 50
+null => {"content":null,"error":true,"errorCode":19,"errorMsg":"Text 3: Label | 1"}
+"" => {"content":null,"error":true,"errorCode":19,"errorMsg":"Text 3: Label | 1"}
+" " => {"content":null,"error":true,"errorCode":19,"errorMsg":"Text 3: Label | 1"}
+"0" => {"content":"0","error":true,"errorCode":19,"errorMsg":"Text 3: Label | 1"}
+0 => {"content":0,"error":true,"errorCode":19,"errorMsg":"Text 3: Label | 1"}
+"7" => {"content":"7"}
+"7.5" => {"content":"7.5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"7,5" => {"content":"7,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"-7" => {"content":"-7","error":true,"errorCode":19,"errorMsg":"Text 3: Label | 1"}
+"-,5" => {"content":"-,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+",5" => {"content":",5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"-7,25" => {"content":"-7,25","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"1.234,5" => {"content":"1.234,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"1e3" => {"content":"1e3","error":true,"errorCode":20,"errorMsg":"Text 4: Label | 50"}
+"abc" => {"content":"abc","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"12a" => {"content":"12a","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"100" => {"content":"100","error":true,"errorCode":20,"errorMsg":"Text 4: Label | 50"}
+7.5 => {"content":7.5,"error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+
+=== Ganzzahl, Muster
+null => {"content":null,"error":true,"errorCode":21,"errorMsg":"Text 5: Label"}
+    PHP: preg_match(): Passing null to parameter #2 ($subject) of type string is deprecated
+"" => {"content":null,"error":true,"errorCode":21,"errorMsg":"Text 5: Label"}
+    PHP: preg_match(): Passing null to parameter #2 ($subject) of type string is deprecated
+" " => {"content":null,"error":true,"errorCode":21,"errorMsg":"Text 5: Label"}
+    PHP: preg_match(): Passing null to parameter #2 ($subject) of type string is deprecated
+"0" => {"content":"0","error":true,"errorCode":21,"errorMsg":"Text 5: Label"}
+0 => {"content":0,"error":true,"errorCode":21,"errorMsg":"Text 5: Label"}
+"7" => {"content":"7"}
+"7.5" => {"content":"7.5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"7,5" => {"content":"7,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"-7" => {"content":"-7","error":true,"errorCode":21,"errorMsg":"Text 5: Label"}
+"-,5" => {"content":"-,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+",5" => {"content":",5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"-7,25" => {"content":"-7,25","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"1.234,5" => {"content":"1.234,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"1e3" => {"content":"1e3","error":true,"errorCode":21,"errorMsg":"Text 5: Label"}
+"abc" => {"content":"abc","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"12a" => {"content":"12a","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"100" => {"content":"100","error":true,"errorCode":21,"errorMsg":"Text 5: Label"}
+7.5 => {"content":7.5,"error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+
+=== Ganzzahl, einzigartig
+null => {"content":null}
+"" => {"content":null}
+" " => {"content":null}
+"0" => {"content":"0"}
+0 => {"content":0}
+"7" => {"content":"7","error":true,"errorCode":22,"errorMsg":"Text 6: Label"}
+"7.5" => {"content":"7.5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"7,5" => {"content":"7,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"-7" => {"content":"-7"}
+"-,5" => {"content":"-,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+",5" => {"content":",5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"-7,25" => {"content":"-7,25","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"1.234,5" => {"content":"1.234,5","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"1e3" => {"content":"1e3"}
+"abc" => {"content":"abc","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"12a" => {"content":"12a","error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+"100" => {"content":"100"}
+7.5 => {"content":7.5,"error":true,"errorCode":18,"errorMsg":"Text 2: Label"}
+
+=== Ganzzahl, im selben Formular
+"8" => {"content":"8","error":true,"errorCode":22,"errorMsg":"Text 6: Label"}
+"9" => {"content":"9"}
+
+=== link select
+null => {"content":null}
+"" => {"content":null}
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"30,33" => {"content":{"30":{"containerId":3,"title":"Berta"},"33":{"containerId":3,"title":"Anton"}},"error":true,"errorCode":24,"errorMsg":"Text 37: Label"}
+"33,30" => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"}},"error":true,"errorCode":24,"errorMsg":"Text 37: Label"}
+["30"] => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+["33","30","31"] => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"},"31":{"containerId":3,"title":"Kind"}},"error":true,"errorCode":24,"errorMsg":"Text 37: Label"}
+[] => {"content":null}
+"99" => {"content":[]}
+"38" => {"content":[]}
+"30,99" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"50" => {"content":[]}
+
+=== link radio
+null => {"content":null}
+"" => {"content":null}
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"30,33" => {"content":{"30":{"containerId":3,"title":"Berta"},"33":{"containerId":3,"title":"Anton"}},"error":true,"errorCode":24,"errorMsg":"Text 37: Label"}
+"33,30" => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"}},"error":true,"errorCode":24,"errorMsg":"Text 37: Label"}
+["30"] => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+["33","30","31"] => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"},"31":{"containerId":3,"title":"Kind"}},"error":true,"errorCode":24,"errorMsg":"Text 37: Label"}
+[] => {"content":null}
+"99" => {"content":[]}
+"38" => {"content":[]}
+"30,99" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"50" => {"content":[]}
+
+=== link checkbox
+null => {"content":null}
+"" => {"content":null}
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"30,33" => {"content":{"30":{"containerId":3,"title":"Berta"},"33":{"containerId":3,"title":"Anton"}}}
+"33,30" => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"}}}
+["30"] => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+["33","30","31"] => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"},"31":{"containerId":3,"title":"Kind"}}}
+[] => {"content":null}
+"99" => {"content":[]}
+"38" => {"content":[]}
+"30,99" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"50" => {"content":[]}
+
+=== link lookup
+null => {"content":null}
+"" => {"content":null}
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"30,33" => {"content":{"30":{"containerId":3,"title":"Berta"},"33":{"containerId":3,"title":"Anton"}}}
+"33,30" => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"}}}
+["30"] => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+["33","30","31"] => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"},"31":{"containerId":3,"title":"Kind"}}}
+[] => {"content":null}
+"99" => {"content":[]}
+"38" => {"content":[]}
+"30,99" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"50" => {"content":[]}
+
+=== relation select
+null => {"content":null}
+"" => {"content":null}
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"30,33" => {"content":{"30":{"containerId":3,"title":"Berta"},"33":{"containerId":3,"title":"Anton"}},"error":true,"errorCode":24,"errorMsg":"Text 37: Label"}
+"33,30" => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"}},"error":true,"errorCode":24,"errorMsg":"Text 37: Label"}
+["30"] => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+["33","30","31"] => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"},"31":{"containerId":3,"title":"Kind"}},"error":true,"errorCode":24,"errorMsg":"Text 37: Label"}
+[] => {"content":null}
+"99" => {"content":[]}
+"38" => {"content":[]}
+"30,99" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"50" => {"content":[]}
+
+=== relation radio
+null => {"content":null}
+"" => {"content":null}
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"30,33" => {"content":{"30":{"containerId":3,"title":"Berta"},"33":{"containerId":3,"title":"Anton"}},"error":true,"errorCode":24,"errorMsg":"Text 37: Label"}
+"33,30" => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"}},"error":true,"errorCode":24,"errorMsg":"Text 37: Label"}
+["30"] => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+["33","30","31"] => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"},"31":{"containerId":3,"title":"Kind"}},"error":true,"errorCode":24,"errorMsg":"Text 37: Label"}
+[] => {"content":null}
+"99" => {"content":[]}
+"38" => {"content":[]}
+"30,99" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"50" => {"content":[]}
+
+=== relation checkbox
+null => {"content":null}
+"" => {"content":null}
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"30,33" => {"content":{"30":{"containerId":3,"title":"Berta"},"33":{"containerId":3,"title":"Anton"}}}
+"33,30" => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"}}}
+["30"] => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+["33","30","31"] => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"},"31":{"containerId":3,"title":"Kind"}}}
+[] => {"content":null}
+"99" => {"content":[]}
+"38" => {"content":[]}
+"30,99" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"50" => {"content":[]}
+
+=== relation lookup
+null => {"content":null}
+"" => {"content":null}
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"30,33" => {"content":{"30":{"containerId":3,"title":"Berta"},"33":{"containerId":3,"title":"Anton"}}}
+"33,30" => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"}}}
+["30"] => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+["33","30","31"] => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"},"31":{"containerId":3,"title":"Kind"}}}
+[] => {"content":null}
+"99" => {"content":[]}
+"38" => {"content":[]}
+"30,99" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"50" => {"content":[]}
+
+=== Link, Pflicht
+null => {"content":null,"error":true,"errorCode":23,"errorMsg":"Text 7: Label"}
+"" => {"content":null,"error":true,"errorCode":23,"errorMsg":"Text 7: Label"}
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"30,33" => {"content":{"30":{"containerId":3,"title":"Berta"},"33":{"containerId":3,"title":"Anton"}}}
+"33,30" => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"}}}
+["30"] => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+["33","30","31"] => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"},"31":{"containerId":3,"title":"Kind"}}}
+[] => {"content":null,"error":true,"errorCode":23,"errorMsg":"Text 7: Label"}
+"99" => {"content":[],"error":true,"errorCode":23,"errorMsg":"Text 7: Label"}
+"38" => {"content":[],"error":true,"errorCode":23,"errorMsg":"Text 7: Label"}
+"30,99" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"50" => {"content":[],"error":true,"errorCode":23,"errorMsg":"Text 7: Label"}
+
+=== Relation, Pflicht
+null => {"content":null,"error":true,"errorCode":23,"errorMsg":"Text 7: Label"}
+"" => {"content":null,"error":true,"errorCode":23,"errorMsg":"Text 7: Label"}
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"30,33" => {"content":{"30":{"containerId":3,"title":"Berta"},"33":{"containerId":3,"title":"Anton"}}}
+"33,30" => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"}}}
+["30"] => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+["33","30","31"] => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"},"31":{"containerId":3,"title":"Kind"}}}
+[] => {"content":null,"error":true,"errorCode":23,"errorMsg":"Text 7: Label"}
+"99" => {"content":[],"error":true,"errorCode":23,"errorMsg":"Text 7: Label"}
+"38" => {"content":[],"error":true,"errorCode":23,"errorMsg":"Text 7: Label"}
+"30,99" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"50" => {"content":[],"error":true,"errorCode":23,"errorMsg":"Text 7: Label"}
+
+=== Link, zwei Container
+"30,50" => {"content":{"30":{"containerId":3,"title":"Berta"},"50":{"containerId":1,"title":"Beitrag"}}}
+
+=== Link, ein bis ein
+null => {"content":null,"error":true,"errorCode":25,"errorMsg":"Text 35: Label | 1"}
+"" => {"content":null,"error":true,"errorCode":25,"errorMsg":"Text 35: Label | 1"}
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"30,33" => {"content":{"30":{"containerId":3,"title":"Berta"},"33":{"containerId":3,"title":"Anton"}},"error":true,"errorCode":26,"errorMsg":"Text 37: Label"}
+"33,30" => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"}},"error":true,"errorCode":26,"errorMsg":"Text 37: Label"}
+["30"] => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+["33","30","31"] => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"},"31":{"containerId":3,"title":"Kind"}},"error":true,"errorCode":26,"errorMsg":"Text 37: Label"}
+[] => {"content":null,"error":true,"errorCode":25,"errorMsg":"Text 35: Label | 1"}
+"99" => {"content":[],"error":true,"errorCode":25,"errorMsg":"Text 35: Label | 1"}
+"38" => {"content":[],"error":true,"errorCode":25,"errorMsg":"Text 35: Label | 1"}
+"30,99" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"50" => {"content":[],"error":true,"errorCode":25,"errorMsg":"Text 35: Label | 1"}
+
+=== Link, zwei bis zwei
+null => {"content":null,"error":true,"errorCode":25,"errorMsg":"Text 36: Label | 2"}
+"" => {"content":null,"error":true,"errorCode":25,"errorMsg":"Text 36: Label | 2"}
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}},"error":true,"errorCode":25,"errorMsg":"Text 36: Label | 2"}
+"30,33" => {"content":{"30":{"containerId":3,"title":"Berta"},"33":{"containerId":3,"title":"Anton"}}}
+"33,30" => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"}}}
+["30"] => {"content":{"30":{"containerId":3,"title":"Berta"}},"error":true,"errorCode":25,"errorMsg":"Text 36: Label | 2"}
+["33","30","31"] => {"content":{"33":{"containerId":3,"title":"Anton"},"30":{"containerId":3,"title":"Berta"},"31":{"containerId":3,"title":"Kind"}},"error":true,"errorCode":26,"errorMsg":"Text 38: Label | 2"}
+[] => {"content":null,"error":true,"errorCode":25,"errorMsg":"Text 36: Label | 2"}
+"99" => {"content":[],"error":true,"errorCode":25,"errorMsg":"Text 36: Label | 2"}
+"38" => {"content":[],"error":true,"errorCode":25,"errorMsg":"Text 36: Label | 2"}
+"30,99" => {"content":{"30":{"containerId":3,"title":"Berta"}},"error":true,"errorCode":25,"errorMsg":"Text 36: Label | 2"}
+"50" => {"content":[],"error":true,"errorCode":25,"errorMsg":"Text 36: Label | 2"}
+
+=== Übergeordneter Beitrag
+null => {"content":null}
+"" => {"content":null}
+"50" => {"content":{"50":{"containerId":1,"title":"Beitrag"}},"error":true,"errorCode":60,"errorMsg":"Text 44"}
+"51" => {"content":{"51":{"containerId":1,"title":"Unterbeitrag"}},"error":true,"errorCode":60,"errorMsg":"Text 44"}
+"52" => {"content":{"52":{"containerId":1,"title":"Anderer"}}}
+"53" => {"content":{"53":{"containerId":1,"title":"Privat eigen"}}}
+"54" => {"content":[],"error":true,"errorCode":60,"errorMsg":"Text 44"}
+"99" => {"content":[],"error":true,"errorCode":60,"errorMsg":"Text 44"}
+["52"] => TypeError: Illegal offset type
+
+=== Übergeordneter Beitrag, neu
+"50" => {"content":{"50":{"containerId":1,"title":"Beitrag"}}}
+"51" => {"content":{"51":{"containerId":1,"title":"Unterbeitrag"}}}
+"54" => {"content":[],"error":true,"errorCode":60,"errorMsg":"Text 44"}
+
+=== Übergeordneter Beitrag, Container leer
+null => {"content":null}
+"50" => {"content":[]}
+
+=== link Rechte, Admin
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"60" => {"content":{"60":{"containerId":6,"title":"Ziel 60"}}}
+"61" => {"content":[]}
+"62" => {"content":{"62":{"containerId":3,"title":"Ziel 62"}}}
+"63" => {"content":[]}
+"64" => {"content":[]}
+"60,30,61" => {"content":{"60":{"containerId":6,"title":"Ziel 60"},"30":{"containerId":3,"title":"Berta"}}}
+
+=== link Rechte, Benutzer
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"60" => {"content":[]}
+"61" => {"content":[]}
+"62" => {"content":{"62":{"containerId":3,"title":"Ziel 62"}}}
+"63" => {"content":[]}
+"64" => {"content":[]}
+"60,30,61" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+
+=== link Rechte, Benutzer mit Medien
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"60" => {"content":{"60":{"containerId":6,"title":"Ziel 60"}}}
+"61" => {"content":[]}
+"62" => {"content":{"62":{"containerId":3,"title":"Ziel 62"}}}
+"63" => {"content":[]}
+"64" => {"content":[]}
+"60,30,61" => {"content":{"60":{"containerId":6,"title":"Ziel 60"},"30":{"containerId":3,"title":"Berta"}}}
+
+=== link Rechte, neuer Beitrag
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"60" => {"content":[]}
+"61" => {"content":[]}
+"62" => {"content":{"62":{"containerId":3,"title":"Ziel 62"}}}
+"63" => {"content":[]}
+"64" => {"content":[]}
+"60,30,61" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+
+=== link Rechte, schon verknüpft
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"60" => {"content":{"60":{"containerId":6,"title":"Ziel 60"}}}
+"61" => {"content":{"61":{"containerId":3,"title":"Ziel 61"}}}
+"62" => {"content":{"62":{"containerId":3,"title":"Ziel 62"}}}
+"63" => {"content":[]}
+"64" => {"content":[]}
+"60,30,61" => {"content":{"60":{"containerId":6,"title":"Ziel 60"},"30":{"containerId":3,"title":"Berta"},"61":{"containerId":3,"title":"Ziel 61"}}}
+
+=== link Rechte, von einer Regel gesetzt
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"60" => {"content":{"60":{"containerId":6,"title":"Ziel 60"}}}
+"61" => {"content":[]}
+"62" => {"content":{"62":{"containerId":3,"title":"Ziel 62"}}}
+"63" => {"content":[]}
+"64" => {"content":[]}
+"60,30,61" => {"content":{"60":{"containerId":6,"title":"Ziel 60"},"30":{"containerId":3,"title":"Berta"}}}
+
+=== link Rechte, Arbeitskopie einer anderen Person
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"60" => {"content":[]}
+"61" => {"content":{"61":{"containerId":3,"title":"Ziel 61"}}}
+"62" => {"content":[]}
+"63" => {"content":[]}
+"64" => {"content":[]}
+"60,30,61" => {"content":{"30":{"containerId":3,"title":"Berta"},"61":{"containerId":3,"title":"Ziel 61"}}}
+
+=== relation Rechte, Admin
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"60" => {"content":{"60":{"containerId":6,"title":"Ziel 60"}}}
+"61" => {"content":[]}
+"62" => {"content":{"62":{"containerId":3,"title":"Ziel 62"}}}
+"63" => {"content":[]}
+"64" => {"content":[]}
+"60,30,61" => {"content":{"60":{"containerId":6,"title":"Ziel 60"},"30":{"containerId":3,"title":"Berta"}}}
+
+=== relation Rechte, Benutzer
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"60" => {"content":[]}
+"61" => {"content":[]}
+"62" => {"content":{"62":{"containerId":3,"title":"Ziel 62"}}}
+"63" => {"content":[]}
+"64" => {"content":[]}
+"60,30,61" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+
+=== relation Rechte, Benutzer mit Medien
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"60" => {"content":{"60":{"containerId":6,"title":"Ziel 60"}}}
+"61" => {"content":[]}
+"62" => {"content":{"62":{"containerId":3,"title":"Ziel 62"}}}
+"63" => {"content":[]}
+"64" => {"content":[]}
+"60,30,61" => {"content":{"60":{"containerId":6,"title":"Ziel 60"},"30":{"containerId":3,"title":"Berta"}}}
+
+=== relation Rechte, neuer Beitrag
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"60" => {"content":[]}
+"61" => {"content":[]}
+"62" => {"content":{"62":{"containerId":3,"title":"Ziel 62"}}}
+"63" => {"content":[]}
+"64" => {"content":[]}
+"60,30,61" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+
+=== relation Rechte, schon verknüpft
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"60" => {"content":{"60":{"containerId":6,"title":"Ziel 60"}}}
+"61" => {"content":{"61":{"containerId":3,"title":"Ziel 61"}}}
+"62" => {"content":{"62":{"containerId":3,"title":"Ziel 62"}}}
+"63" => {"content":[]}
+"64" => {"content":[]}
+"60,30,61" => {"content":{"60":{"containerId":6,"title":"Ziel 60"},"30":{"containerId":3,"title":"Berta"},"61":{"containerId":3,"title":"Ziel 61"}}}
+
+=== relation Rechte, von einer Regel gesetzt
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"60" => {"content":{"60":{"containerId":6,"title":"Ziel 60"}}}
+"61" => {"content":[]}
+"62" => {"content":{"62":{"containerId":3,"title":"Ziel 62"}}}
+"63" => {"content":[]}
+"64" => {"content":[]}
+"60,30,61" => {"content":{"60":{"containerId":6,"title":"Ziel 60"},"30":{"containerId":3,"title":"Berta"}}}
+
+=== relation Rechte, Arbeitskopie einer anderen Person
+"30" => {"content":{"30":{"containerId":3,"title":"Berta"}}}
+"60" => {"content":[]}
+"61" => {"content":{"61":{"containerId":3,"title":"Ziel 61"}}}
+"62" => {"content":[]}
+"63" => {"content":[]}
+"64" => {"content":[]}
+"60,30,61" => {"content":{"30":{"containerId":3,"title":"Berta"},"61":{"containerId":3,"title":"Ziel 61"}}}
+
+=== Übergeordneter Beitrag, ohne Recht
+"52" => {"content":[],"error":true,"errorCode":60,"errorMsg":"Text 44"}
+"53" => {"content":[],"error":true,"errorCode":60,"errorMsg":"Text 44"}
+"54" => {"content":[],"error":true,"errorCode":60,"errorMsg":"Text 44"}
+
+=== Übergeordneter Beitrag, schon verknüpft
+"52" => {"content":[],"error":true,"errorCode":60,"errorMsg":"Text 44"}
+"54" => {"content":{"54":{"containerId":1,"title":"Privat fremd"}}}
+
+=== Link als Absatz
+null => []
+{"new-1":[]} => []
+
+=== Passwort
+null => {"content":null}
+"" => {"content":""}
+" " => {"content":" "}
+"abc" => {"content":"abc"}
+"abcdef" => {"content":"abcdef"}
+"äöü" => {"content":"äöü"}
+"belegt" => {"content":"belegt"}
+"privat" => {"content":"privat"}
+"1/text.txt" => {"content":"1/text.txt"}
+"0" => {"content":"0"}
+
+=== Passwort, Pflicht
+null => {"content":null,"error":true,"errorCode":27,"errorMsg":"Text 7: Label"}
+"" => {"content":""}
+" " => {"content":" "}
+"abc" => {"content":"abc"}
+"abcdef" => {"content":"abcdef"}
+"äöü" => {"content":"äöü"}
+"belegt" => {"content":"belegt"}
+"privat" => {"content":"privat"}
+"1/text.txt" => {"content":"1/text.txt"}
+"0" => {"content":"0"}
+
+=== Passwort, 4 bis 5 Zeichen
+null => {"content":null,"error":true,"errorCode":28,"errorMsg":"Text 15: Label | 4"}
+"" => {"content":"","error":true,"errorCode":28,"errorMsg":"Text 15: Label | 4"}
+" " => {"content":" ","error":true,"errorCode":28,"errorMsg":"Text 15: Label | 4"}
+"abc" => {"content":"abc","error":true,"errorCode":28,"errorMsg":"Text 15: Label | 4"}
+"abcdef" => {"content":"abcdef","error":true,"errorCode":29,"errorMsg":"Text 16: Label | 5"}
+"äöü" => {"content":"äöü","error":true,"errorCode":29,"errorMsg":"Text 16: Label | 5"}
+"belegt" => {"content":"belegt","error":true,"errorCode":29,"errorMsg":"Text 16: Label | 5"}
+"privat" => {"content":"privat","error":true,"errorCode":29,"errorMsg":"Text 16: Label | 5"}
+"1/text.txt" => {"content":"1/text.txt","error":true,"errorCode":29,"errorMsg":"Text 16: Label | 5"}
+"0" => {"content":"0","error":true,"errorCode":28,"errorMsg":"Text 15: Label | 4"}
+"abcd" => {"content":"abcd"}
+
+=== Passwort, Muster
+null => {"content":null,"error":true,"errorCode":30,"errorMsg":"Text 5: Label"}
+"" => {"content":"","error":true,"errorCode":30,"errorMsg":"Text 5: Label"}
+" " => {"content":" ","error":true,"errorCode":30,"errorMsg":"Text 5: Label"}
+"abc" => {"content":"abc"}
+"abcdef" => {"content":"abcdef"}
+"äöü" => {"content":"äöü","error":true,"errorCode":30,"errorMsg":"Text 5: Label"}
+"belegt" => {"content":"belegt","error":true,"errorCode":30,"errorMsg":"Text 5: Label"}
+"privat" => {"content":"privat","error":true,"errorCode":30,"errorMsg":"Text 5: Label"}
+"1/text.txt" => {"content":"1/text.txt","error":true,"errorCode":30,"errorMsg":"Text 5: Label"}
+"0" => {"content":"0","error":true,"errorCode":30,"errorMsg":"Text 5: Label"}
+
+=== Passwort, einzigartig
+null => {"content":null}
+"" => {"content":""}
+" " => {"content":" "}
+"abc" => {"content":"abc"}
+"abcdef" => {"content":"abcdef"}
+"äöü" => {"content":"äöü"}
+"belegt" => {"content":"belegt"}
+"privat" => {"content":"privat"}
+"1/text.txt" => {"content":"1/text.txt"}
+"0" => {"content":"0"}
+
+=== Text
+null => {"content":null}
+"" => {"content":""}
+" " => {"content":" "}
+"abc" => {"content":"abc"}
+"abcdef" => {"content":"abcdef"}
+"äöü" => {"content":"äöü"}
+"belegt" => {"content":"belegt"}
+"privat" => {"content":"privat"}
+"1/text.txt" => {"content":"1/text.txt"}
+"0" => {"content":"0"}
+
+=== Text, Pflicht
+null => {"content":null,"error":true,"errorCode":37,"errorMsg":"Text 7: Label"}
+"" => {"content":"","error":true,"errorCode":37,"errorMsg":"Text 7: Label"}
+" " => {"content":" ","error":true,"errorCode":37,"errorMsg":"Text 7: Label"}
+"abc" => {"content":"abc"}
+"abcdef" => {"content":"abcdef"}
+"äöü" => {"content":"äöü"}
+"belegt" => {"content":"belegt"}
+"privat" => {"content":"privat"}
+"1/text.txt" => {"content":"1/text.txt"}
+"0" => {"content":"0"}
+
+=== Text, 4 bis 5 Zeichen
+null => {"content":null,"error":true,"errorCode":38,"errorMsg":"Text 15: Label | 4"}
+"" => {"content":"","error":true,"errorCode":38,"errorMsg":"Text 15: Label | 4"}
+" " => {"content":" ","error":true,"errorCode":38,"errorMsg":"Text 15: Label | 4"}
+"abc" => {"content":"abc","error":true,"errorCode":38,"errorMsg":"Text 15: Label | 4"}
+"abcdef" => {"content":"abcdef","error":true,"errorCode":39,"errorMsg":"Text 16: Label | 5"}
+"äöü" => {"content":"äöü","error":true,"errorCode":39,"errorMsg":"Text 16: Label | 5"}
+"belegt" => {"content":"belegt","error":true,"errorCode":39,"errorMsg":"Text 16: Label | 5"}
+"privat" => {"content":"privat","error":true,"errorCode":39,"errorMsg":"Text 16: Label | 5"}
+"1/text.txt" => {"content":"1/text.txt","error":true,"errorCode":39,"errorMsg":"Text 16: Label | 5"}
+"0" => {"content":"0","error":true,"errorCode":38,"errorMsg":"Text 15: Label | 4"}
+"abcd" => {"content":"abcd"}
+
+=== Text, Muster
+null => {"content":null,"error":true,"errorCode":40,"errorMsg":"Text 5: Label"}
+    PHP: preg_match(): Passing null to parameter #2 ($subject) of type string is deprecated
+"" => {"content":"","error":true,"errorCode":40,"errorMsg":"Text 5: Label"}
+" " => {"content":" ","error":true,"errorCode":40,"errorMsg":"Text 5: Label"}
+"abc" => {"content":"abc"}
+"abcdef" => {"content":"abcdef"}
+"äöü" => {"content":"äöü","error":true,"errorCode":40,"errorMsg":"Text 5: Label"}
+"belegt" => {"content":"belegt","error":true,"errorCode":40,"errorMsg":"Text 5: Label"}
+"privat" => {"content":"privat","error":true,"errorCode":40,"errorMsg":"Text 5: Label"}
+"1/text.txt" => {"content":"1/text.txt","error":true,"errorCode":40,"errorMsg":"Text 5: Label"}
+"0" => {"content":"0","error":true,"errorCode":40,"errorMsg":"Text 5: Label"}
+
+=== Text, einzigartig
+null => {"content":null,"error":true,"errorCode":43,"errorMsg":"Text 6: Label"}
+"" => {"content":""}
+" " => {"content":" "}
+"abc" => {"content":"abc"}
+"abcdef" => {"content":"abcdef"}
+"äöü" => {"content":"äöü"}
+"belegt" => {"content":"belegt","error":true,"errorCode":43,"errorMsg":"Text 6: Label"}
+"privat" => {"content":"privat"}
+"1/text.txt" => {"content":"1/text.txt"}
+"0" => {"content":"0"}
+
+=== Text, einzigartig, neu
+null => {"content":null,"error":true,"errorCode":43,"errorMsg":"Text 6: Label"}
+"" => {"content":""}
+" " => {"content":" "}
+"abc" => {"content":"abc"}
+"abcdef" => {"content":"abcdef"}
+"äöü" => {"content":"äöü"}
+"belegt" => {"content":"belegt","error":true,"errorCode":43,"errorMsg":"Text 6: Label"}
+"privat" => {"content":"privat"}
+"1/text.txt" => {"content":"1/text.txt","error":true,"errorCode":43,"errorMsg":"Text 6: Label"}
+"0" => {"content":"0"}
+
+=== Text, im selben Formular
+"abc" => {"content":"abc","error":true,"errorCode":42,"errorMsg":"Text 6: Label"}
+"def" => {"content":"def"}
+
+=== URL
+null => {"content":"","url":null}
+"" => {"content":"","url":""}
+"url-52" => {"content":"url-52","url":"url-52","error":true,"errorCode":43,"errorMsg":"Text 6: Label"}
+"URL 52" => {"content":"url-52","url":"URL 52","error":true,"errorCode":43,"errorMsg":"Text 6: Label"}
+"url-50" => {"content":"url-50","url":"url-50"}
+"Über uns/Team" => {"content":"ueber-uns/team","url":"Über uns/Team"}
+"/a//b/" => {"content":"a/b","url":"/a//b/"}
+"???" => {"content":"","url":"???"}
+
+=== URL, neu
+null => {"content":"","url":null}
+"" => {"content":"","url":""}
+"url-52" => {"content":"url-52","url":"url-52","error":true,"errorCode":43,"errorMsg":"Text 6: Label"}
+"URL 52" => {"content":"url-52","url":"URL 52","error":true,"errorCode":43,"errorMsg":"Text 6: Label"}
+"url-50" => {"content":"url-50","url":"url-50","error":true,"errorCode":43,"errorMsg":"Text 6: Label"}
+"Über uns/Team" => {"content":"ueber-uns/team","url":"Über uns/Team"}
+"/a//b/" => {"content":"a/b","url":"/a//b/"}
+"???" => {"content":"","url":"???"}
+
+=== URL, Pflicht und einzigartig
+null => {"content":"","url":null,"error":true,"errorCode":37,"errorMsg":"Text 7: Label"}
+"" => {"content":"","url":"","error":true,"errorCode":37,"errorMsg":"Text 7: Label"}
+"url-52" => {"content":"url-52","url":"url-52","error":true,"errorCode":43,"errorMsg":"Text 6: Label"}
+"URL 52" => {"content":"url-52","url":"URL 52","error":true,"errorCode":43,"errorMsg":"Text 6: Label"}
+"url-50" => {"content":"url-50","url":"url-50"}
+"Über uns/Team" => {"content":"ueber-uns/team","url":"Über uns/Team"}
+"/a//b/" => {"content":"a/b","url":"/a//b/"}
+"???" => {"content":"","url":"???","error":true,"errorCode":37,"errorMsg":"Text 7: Label"}
+
+=== URL, im selben Formular
+"doppelt" => {"content":"doppelt","url":"doppelt","error":true,"errorCode":41,"errorMsg":"Text 6: Label"}
+"Doppelt" => {"content":"doppelt","url":"Doppelt","error":true,"errorCode":41,"errorMsg":"Text 6: Label"}
+"anders" => {"content":"anders","url":"anders"}
+
+=== Auswahl select
+null => {"content":null}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"a" => {"content":"[\"a\"]"}
+" b " => {"content":"[\"b\"]"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["a"] => {"content":"[\"a\"]"}
+["a","b"] => {"content":"[\"a\",\"b\"]","error":true,"errorCode":34,"errorMsg":"Text 20: Label | "}
+["a","b","c"] => {"content":"[\"a\",\"b\",\"c\"]","error":true,"errorCode":34,"errorMsg":"Text 20: Label | "}
+["a","x"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["x","a"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+[] => {"content":"[null]"}
+[""] => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Auswahl select, Pflicht
+null => {"content":null,"error":true,"errorCode":33,"errorMsg":"Text 7: Label"}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"a" => {"content":"[\"a\"]"}
+" b " => {"content":"[\"b\"]"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["a"] => {"content":"[\"a\"]"}
+["a","b"] => {"content":"[\"a\",\"b\"]","error":true,"errorCode":34,"errorMsg":"Text 20: Label | "}
+["a","b","c"] => {"content":"[\"a\",\"b\",\"c\"]","error":true,"errorCode":34,"errorMsg":"Text 20: Label | "}
+["a","x"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["x","a"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+[] => {"content":"[null]"}
+[""] => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Auswahl select, leere Option
+null => {"content":null,"error":true,"errorCode":33,"errorMsg":"Text 7: Label"}
+"" => {"content":null,"error":true,"errorCode":33,"errorMsg":"Text 7: Label"}
+"a" => {"content":"[\"a\"]"}
+" b " => {"content":"[\"b\"]"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["a"] => {"content":"[\"a\"]"}
+["a","b"] => {"content":"[\"a\",\"b\"]","error":true,"errorCode":34,"errorMsg":"Text 20: Label | "}
+["a","b","c"] => {"content":"[\"a\",\"b\",\"c\"]","error":true,"errorCode":34,"errorMsg":"Text 20: Label | "}
+["a","x"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["x","a"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+[] => {"content":null,"error":true,"errorCode":33,"errorMsg":"Text 7: Label"}
+[""] => {"content":null,"error":true,"errorCode":33,"errorMsg":"Text 7: Label"}
+
+=== Auswahl radio
+null => {"content":null}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"a" => {"content":"[\"a\"]"}
+" b " => {"content":"[\"b\"]"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["a"] => {"content":"[\"a\"]"}
+["a","b"] => {"content":"[\"a\",\"b\"]","error":true,"errorCode":34,"errorMsg":"Text 20: Label | "}
+["a","b","c"] => {"content":"[\"a\",\"b\",\"c\"]","error":true,"errorCode":34,"errorMsg":"Text 20: Label | "}
+["a","x"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["x","a"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+[] => {"content":"[null]"}
+[""] => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Auswahl radio, Pflicht
+null => {"content":null,"error":true,"errorCode":33,"errorMsg":"Text 7: Label"}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"a" => {"content":"[\"a\"]"}
+" b " => {"content":"[\"b\"]"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["a"] => {"content":"[\"a\"]"}
+["a","b"] => {"content":"[\"a\",\"b\"]","error":true,"errorCode":34,"errorMsg":"Text 20: Label | "}
+["a","b","c"] => {"content":"[\"a\",\"b\",\"c\"]","error":true,"errorCode":34,"errorMsg":"Text 20: Label | "}
+["a","x"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["x","a"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+[] => {"content":"[null]"}
+[""] => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Auswahl radio, leere Option
+null => {"content":null,"error":true,"errorCode":33,"errorMsg":"Text 7: Label"}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"a" => {"content":"[\"a\"]"}
+" b " => {"content":"[\"b\"]"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["a"] => {"content":"[\"a\"]"}
+["a","b"] => {"content":"[\"a\",\"b\"]","error":true,"errorCode":34,"errorMsg":"Text 20: Label | "}
+["a","b","c"] => {"content":"[\"a\",\"b\",\"c\"]","error":true,"errorCode":34,"errorMsg":"Text 20: Label | "}
+["a","x"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["x","a"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+[] => {"content":"[null]"}
+[""] => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Auswahl checkbox
+null => {"content":null}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"a" => {"content":"[\"a\"]"}
+" b " => {"content":"[\"b\"]"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["a"] => {"content":"[\"a\"]"}
+["a","b"] => {"content":"[\"a\",\"b\"]"}
+["a","b","c"] => {"content":"[\"a\",\"b\",\"c\"]"}
+["a","x"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["x","a"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+[] => {"content":"[null]"}
+[""] => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Auswahl checkbox, Pflicht
+null => {"content":null,"error":true,"errorCode":33,"errorMsg":"Text 7: Label"}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"a" => {"content":"[\"a\"]"}
+" b " => {"content":"[\"b\"]"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["a"] => {"content":"[\"a\"]"}
+["a","b"] => {"content":"[\"a\",\"b\"]"}
+["a","b","c"] => {"content":"[\"a\",\"b\",\"c\"]"}
+["a","x"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["x","a"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+[] => {"content":"[null]"}
+[""] => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Auswahl checkbox, leere Option
+null => {"content":null,"error":true,"errorCode":33,"errorMsg":"Text 7: Label"}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"a" => {"content":"[\"a\"]"}
+" b " => {"content":"[\"b\"]"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["a"] => {"content":"[\"a\"]"}
+["a","b"] => {"content":"[\"a\",\"b\"]"}
+["a","b","c"] => {"content":"[\"a\",\"b\",\"c\"]"}
+["a","x"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["x","a"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+[] => {"content":"[null]"}
+[""] => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Auswahl, ein bis ein
+null => {"content":null,"error":true,"errorCode":35,"errorMsg":"Text 17: Label"}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"a" => {"content":"[\"a\"]"}
+" b " => {"content":"[\"b\"]"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["a"] => {"content":"[\"a\"]"}
+["a","b"] => {"content":"[\"a\",\"b\"]","error":true,"errorCode":36,"errorMsg":"Text 19: Label"}
+["a","b","c"] => {"content":"[\"a\",\"b\",\"c\"]","error":true,"errorCode":36,"errorMsg":"Text 19: Label"}
+["a","x"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+["x","a"] => {"content":"[\"a\"]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+[] => {"content":"[null]"}
+[""] => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Auswahl, zwei bis zwei
+null => {"content":null,"error":true,"errorCode":35,"errorMsg":"Text 18: Label | 2"}
+"" => {"content":"[null]","error":true,"errorCode":35,"errorMsg":"Text 18: Label | 2"}
+"a" => {"content":"[\"a\"]","error":true,"errorCode":35,"errorMsg":"Text 18: Label | 2"}
+" b " => {"content":"[\"b\"]","error":true,"errorCode":35,"errorMsg":"Text 18: Label | 2"}
+"x" => {"content":"[null]","error":true,"errorCode":35,"errorMsg":"Text 18: Label | 2"}
+["a"] => {"content":"[\"a\"]","error":true,"errorCode":35,"errorMsg":"Text 18: Label | 2"}
+["a","b"] => {"content":"[\"a\",\"b\"]"}
+["a","b","c"] => {"content":"[\"a\",\"b\",\"c\"]","error":true,"errorCode":36,"errorMsg":"Text 20: Label | 2"}
+["a","x"] => {"content":"[\"a\"]","error":true,"errorCode":35,"errorMsg":"Text 18: Label | 2"}
+["x","a"] => {"content":"[\"a\"]","error":true,"errorCode":35,"errorMsg":"Text 18: Label | 2"}
+[] => {"content":"[null]","error":true,"errorCode":35,"errorMsg":"Text 18: Label | 2"}
+[""] => {"content":"[null]","error":true,"errorCode":35,"errorMsg":"Text 18: Label | 2"}
+
+=== Auswahl, Option ohne Wert
+"a" => {"content":"[\"a\"]"}
+    PHP: Undefined array key 1
+    PHP: trim(): Passing null to parameter #1 ($string) of type string is deprecated
+"b" => {"content":"[\"b\"]"}
+    PHP: Undefined array key 1
+    PHP: trim(): Passing null to parameter #1 ($string) of type string is deprecated
+
+=== Vorlage
+null => {"content":null}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"1" => {"content":"[\"1\"]"}
+"2" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"3" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Status
+null => {"content":null}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"private" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"draft" => {"content":"[\"draft\"]"}
+"active" => {"content":"[\"active\"]"}
+"inactive" => {"content":"[\"inactive\"]"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Status, neu
+null => {"content":null}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"private" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"draft" => {"content":"[\"draft\"]"}
+"active" => {"content":"[\"active\"]"}
+"inactive" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Status, Workflow der Rolle
+null => {"content":null}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"private" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"draft" => {"content":"[\"draft\"]"}
+"active" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"inactive" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Status, neu, Workflow der Rolle
+null => {"content":null}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"private" => {"content":"[\"private\"]"}
+"draft" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"active" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"inactive" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Status, freigegeben
+null => {"content":null}
+"" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"private" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"draft" => {"content":"[\"draft\"]"}
+"active" => {"content":"[\"active\"]"}
+"inactive" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Status, freigegeben unbekannt
+"active" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+"x" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+
+=== Upload
+null => {"content":null,"focus":null}
+[] => {"content":null,"focus":null}
+{"delete":1} => {"content":null,"delete":1,"focus":null}
+{"delete":"0","rebuild":"on","newPath":1} => {"content":null,"rebuild":1,"newPath":1,"focus":null}
+{"delete":"on","rebuild":1,"newPath":"on"} => {"content":null,"rebuild":1,"newPath":1,"delete":1,"focus":null}
+{"rename":""} => {"content":null,"error":true,"errorCode":55,"errorMsg":"Text 42: Label","focus":null}
+{"rename":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} => {"content":null,"error":true,"errorCode":56,"errorMsg":"Text 40: Label | 200","focus":null}
+{"rename":"neu"} => {"content":null,"rename":"neu","focus":null}
+{"rename":"vorhanden"} => {"content":null,"error":true,"errorCode":57,"errorMsg":"Text 41: Label","focus":null}
+{"rename":"Vorhanden"} => {"content":null,"error":true,"errorCode":57,"errorMsg":"Text 41: Label","focus":null}
+{"rename":"text"} => {"content":null,"rename":"text","focus":null}
+{"rename":"TEXT"} => {"content":null,"rename":"TEXT","focus":null}
+{"rename":"???"} => {"content":null,"error":true,"errorCode":55,"errorMsg":"Text 42: Label","focus":null}
+{"rename":" "} => {"content":null,"error":true,"errorCode":55,"errorMsg":"Text 42: Label","focus":null}
+{"rename":"-_/"} => {"content":null,"error":true,"errorCode":55,"errorMsg":"Text 42: Label","focus":null}
+{"rename":"0"} => {"content":null,"rename":"0","focus":null}
+{"rename":"?neu?"} => {"content":null,"rename":"?neu?","focus":null}
+{"focus":"0/100"} => {"content":null,"focus":"0/100"}
+{"focus":"101/5"} => {"content":null,"focus":null}
+{"focus":"x"} => {"content":null,"focus":null}
+
+=== Upload, neu
+null => {"content":null,"focus":null}
+[] => {"content":null,"focus":null}
+{"delete":1} => {"content":null,"delete":1,"focus":null}
+{"delete":"0","rebuild":"on","newPath":1} => {"content":null,"rebuild":1,"newPath":1,"focus":null}
+{"delete":"on","rebuild":1,"newPath":"on"} => {"content":null,"rebuild":1,"newPath":1,"delete":1,"focus":null}
+{"rename":""} => {"content":null,"error":true,"errorCode":55,"errorMsg":"Text 42: Label","focus":null}
+{"rename":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} => {"content":null,"error":true,"errorCode":56,"errorMsg":"Text 40: Label | 200","focus":null}
+{"rename":"neu"} => {"content":null,"focus":null}
+{"rename":"vorhanden"} => {"content":null,"focus":null}
+{"rename":"Vorhanden"} => {"content":null,"focus":null}
+{"rename":"text"} => {"content":null,"focus":null}
+{"rename":"TEXT"} => {"content":null,"focus":null}
+{"rename":"???"} => {"content":null,"focus":null}
+{"rename":" "} => {"content":null,"focus":null}
+{"rename":"-_/"} => {"content":null,"focus":null}
+{"rename":"0"} => {"content":null,"focus":null}
+{"rename":"?neu?"} => {"content":null,"focus":null}
+{"focus":"0/100"} => {"content":null,"focus":"0/100"}
+{"focus":"101/5"} => {"content":null,"focus":null}
+{"focus":"x"} => {"content":null,"focus":null}
+
+=== Upload, ohne bisherige Datei
+null => {"content":null,"focus":null}
+[] => {"content":null,"focus":null}
+{"delete":1} => {"content":null,"delete":1,"focus":null}
+{"delete":"0","rebuild":"on","newPath":1} => {"content":null,"rebuild":1,"newPath":1,"focus":null}
+{"delete":"on","rebuild":1,"newPath":"on"} => {"content":null,"rebuild":1,"newPath":1,"delete":1,"focus":null}
+{"rename":""} => {"content":null,"error":true,"errorCode":55,"errorMsg":"Text 42: Label","focus":null}
+{"rename":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} => {"content":null,"error":true,"errorCode":56,"errorMsg":"Text 40: Label | 200","focus":null}
+{"rename":"neu"} => {"content":null,"focus":null}
+{"rename":"vorhanden"} => {"content":null,"focus":null}
+{"rename":"Vorhanden"} => {"content":null,"focus":null}
+{"rename":"text"} => {"content":null,"focus":null}
+{"rename":"TEXT"} => {"content":null,"focus":null}
+{"rename":"???"} => {"content":null,"focus":null}
+{"rename":" "} => {"content":null,"focus":null}
+{"rename":"-_/"} => {"content":null,"focus":null}
+{"rename":"0"} => {"content":null,"focus":null}
+{"rename":"?neu?"} => {"content":null,"focus":null}
+{"focus":"0/100"} => {"content":null,"focus":"0/100"}
+{"focus":"101/5"} => {"content":null,"focus":null}
+{"focus":"x"} => {"content":null,"focus":null}
+
+=== Upload, mit Datei
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+[] => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"delete":1} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"delete":"0","rebuild":"on","newPath":1} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"delete":"on","rebuild":1,"newPath":"on"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":""} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"neu"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"vorhanden"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"Vorhanden"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"text"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"TEXT"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"???"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":" "} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"-_/"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"0"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"?neu?"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"focus":"0/100"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"focus":"101/5"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"focus":"x"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, Pflicht
+null => {"content":null,"focus":null}
+[] => {"content":null,"focus":null}
+{"delete":1} => {"content":"1/text.txt","error":true,"errorCode":44,"errorMsg":"Text 7: Label","delete":1}
+{"delete":"0","rebuild":"on","newPath":1} => {"content":null,"rebuild":1,"newPath":1,"focus":null}
+{"delete":"on","rebuild":1,"newPath":"on"} => {"content":"1/text.txt","error":true,"errorCode":44,"errorMsg":"Text 7: Label","rebuild":1,"newPath":1,"delete":1}
+{"rename":""} => {"content":null,"error":true,"errorCode":55,"errorMsg":"Text 42: Label","focus":null}
+{"rename":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} => {"content":null,"error":true,"errorCode":56,"errorMsg":"Text 40: Label | 200","focus":null}
+{"rename":"neu"} => {"content":null,"rename":"neu","focus":null}
+{"rename":"vorhanden"} => {"content":null,"error":true,"errorCode":57,"errorMsg":"Text 41: Label","focus":null}
+{"rename":"Vorhanden"} => {"content":null,"error":true,"errorCode":57,"errorMsg":"Text 41: Label","focus":null}
+{"rename":"text"} => {"content":null,"rename":"text","focus":null}
+{"rename":"TEXT"} => {"content":null,"rename":"TEXT","focus":null}
+{"rename":"???"} => {"content":null,"error":true,"errorCode":55,"errorMsg":"Text 42: Label","focus":null}
+{"rename":" "} => {"content":null,"error":true,"errorCode":55,"errorMsg":"Text 42: Label","focus":null}
+{"rename":"-_/"} => {"content":null,"error":true,"errorCode":55,"errorMsg":"Text 42: Label","focus":null}
+{"rename":"0"} => {"content":null,"rename":"0","focus":null}
+{"rename":"?neu?"} => {"content":null,"rename":"?neu?","focus":null}
+{"focus":"0/100"} => {"content":null,"focus":"0/100"}
+{"focus":"101/5"} => {"content":null,"focus":null}
+{"focus":"x"} => {"content":null,"focus":null}
+
+=== Upload, Pflicht, neu
+null => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+[] => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"delete":1} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"delete":"0","rebuild":"on","newPath":1} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"delete":"on","rebuild":1,"newPath":"on"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":""} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"neu"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"vorhanden"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"Vorhanden"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"text"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"TEXT"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"???"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":" "} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"-_/"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"0"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"?neu?"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"focus":"0/100"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"focus":"101/5"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"focus":"x"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+
+=== Upload, Pflicht, ohne bisherige Datei
+null => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+[] => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"delete":1} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"delete":"0","rebuild":"on","newPath":1} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"delete":"on","rebuild":1,"newPath":"on"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":""} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"neu"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"vorhanden"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"Vorhanden"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"text"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"TEXT"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"???"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":" "} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"-_/"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"0"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"rename":"?neu?"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"focus":"0/100"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"focus":"101/5"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+{"focus":"x"} => {"content":null,"error":true,"errorCode":44,"errorMsg":"Text 7: Label"}
+
+=== Upload, Pflicht, mit Datei
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+[] => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"delete":1} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"delete":"0","rebuild":"on","newPath":1} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"delete":"on","rebuild":1,"newPath":"on"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":""} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"neu"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"vorhanden"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"Vorhanden"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"text"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"TEXT"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"???"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":" "} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"-_/"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"0"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"rename":"?neu?"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"focus":"0/100"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"focus":"101/5"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+{"focus":"x"} => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, mit Vorschaubild
+null => {"content":{"pdfPreview":{"tmp_name":"x"},"name":"a.pdf","full_path":"a.pdf","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, leer abgeschickt
+null => {"content":null,"focus":null}
+
+=== Upload, nicht hochgeladen
+null => {"content":null,"focus":null}
+
+=== Upload, einzigartig: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, einzigartig: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90}}
+
+=== Upload, einzigartig: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8},"error":true,"errorCode":45,"errorMsg":"Text 6: Label"}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, einzigartig: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, einzigartig: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, einzigartig: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":48,"errorMsg":"Text 39: Label | 200"}
+
+=== Upload, mind. 5 KB: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 5 KB"}
+
+=== Upload, mind. 5 KB: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 5 KB"}
+
+=== Upload, mind. 5 KB: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 5 KB"}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, mind. 5 KB: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, mind. 5 KB: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 5 KB"}
+
+=== Upload, mind. 5 KB: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 5 KB"}
+
+=== Upload, mind. 1 MB: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 1 MB"}
+
+=== Upload, mind. 1 MB: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 1 MB"}
+
+=== Upload, mind. 1 MB: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 1 MB"}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, mind. 1 MB: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, mind. 1 MB: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 1 MB"}
+
+=== Upload, mind. 1 MB: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 1 MB"}
+
+=== Upload, mind. 5000 Byte: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 5.000 Byte"}
+
+=== Upload, mind. 5000 Byte: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 5.000 Byte"}
+
+=== Upload, mind. 5000 Byte: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 5.000 Byte"}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, mind. 5000 Byte: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, mind. 5000 Byte: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 5.000 Byte"}
+
+=== Upload, mind. 5000 Byte: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":46,"errorMsg":"Text 21: Label | 5.000 Byte"}
+
+=== Upload, max. 2 KB: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":47,"errorMsg":"Text 22: Label | 2 KB"}
+
+=== Upload, max. 2 KB: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90}}
+
+=== Upload, max. 2 KB: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8}}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, max. 2 KB: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, max. 2 KB: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":47,"errorMsg":"Text 22: Label | 2 KB"}
+
+=== Upload, max. 2 KB: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":47,"errorMsg":"Text 22: Label | 2 KB"}
+
+=== Upload, max. 1 MB: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, max. 1 MB: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90}}
+
+=== Upload, max. 1 MB: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8}}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, max. 1 MB: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, max. 1 MB: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, max. 1 MB: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":48,"errorMsg":"Text 39: Label | 200"}
+
+=== Upload, max. 2000 Byte: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":47,"errorMsg":"Text 22: Label | 2.000 Byte"}
+
+=== Upload, max. 2000 Byte: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90}}
+
+=== Upload, max. 2000 Byte: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8}}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, max. 2000 Byte: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, max. 2000 Byte: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":47,"errorMsg":"Text 22: Label | 2.000 Byte"}
+
+=== Upload, max. 2000 Byte: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":47,"errorMsg":"Text 22: Label | 2.000 Byte"}
+
+=== Upload, mind. 5 breit: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, mind. 5 breit: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90},"error":true,"errorCode":49,"errorMsg":"Text 23: Label | 5 Pixel"}
+
+=== Upload, mind. 5 breit: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8}}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, mind. 5 breit: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, mind. 5 breit: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, mind. 5 breit: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":48,"errorMsg":"Text 39: Label | 200"}
+
+=== Upload, max. 3 breit: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, max. 3 breit: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90},"error":true,"errorCode":50,"errorMsg":"Text 24: Label | 3 Pixel"}
+
+=== Upload, max. 3 breit: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8}}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, max. 3 breit: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, max. 3 breit: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, max. 3 breit: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":48,"errorMsg":"Text 39: Label | 200"}
+
+=== Upload, mind. 4 hoch: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, mind. 4 hoch: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90},"error":true,"errorCode":51,"errorMsg":"Text 25: Label | 4 Pixel"}
+
+=== Upload, mind. 4 hoch: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8}}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, mind. 4 hoch: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, mind. 4 hoch: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, mind. 4 hoch: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":48,"errorMsg":"Text 39: Label | 200"}
+
+=== Upload, max. 2 hoch: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, max. 2 hoch: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90},"error":true,"errorCode":52,"errorMsg":"Text 26: Label | 2 Pixel"}
+
+=== Upload, max. 2 hoch: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8}}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, max. 2 hoch: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, max. 2 hoch: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, max. 2 hoch: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":48,"errorMsg":"Text 39: Label | 200"}
+
+=== Upload, nur TXT und PNG: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, nur TXT und PNG: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90}}
+
+=== Upload, nur TXT und PNG: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8}}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, nur TXT und PNG: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, nur TXT und PNG: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":53,"errorMsg":"Text 27: Label | "}
+
+=== Upload, nur TXT und PNG: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":48,"errorMsg":"Text 39: Label | 200"}
+
+=== Upload, nur PDF: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":53,"errorMsg":"Text 27: Label | TXT"}
+
+=== Upload, nur PDF: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90},"error":true,"errorCode":53,"errorMsg":"Text 27: Label | PNG"}
+
+=== Upload, nur PDF: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8},"error":true,"errorCode":53,"errorMsg":"Text 27: Label | TXT"}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, nur PDF: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, nur PDF: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":53,"errorMsg":"Text 27: Label | "}
+
+=== Upload, nur PDF: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":48,"errorMsg":"Text 39: Label | 200"}
+
+=== Upload, kein TXT: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":54,"errorMsg":"Text 28: Label | TXT"}
+
+=== Upload, kein TXT: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90}}
+
+=== Upload, kein TXT: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8},"error":true,"errorCode":54,"errorMsg":"Text 28: Label | TXT"}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, kein TXT: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, kein TXT: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, kein TXT: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":48,"errorMsg":"Text 39: Label | 200"}
+
+=== Upload, mehrere Fehler: text.txt
+null => {"content":{"name":"text.txt","full_path":"text.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":47,"errorMsg":"Text 22: Label | 1 Byte"}
+
+=== Upload, mehrere Fehler: bild.png
+null => {"content":{"name":"bild.png","full_path":"bild.png","type":"x/y","tmp_name":"upload/bild","error":0,"size":90},"error":true,"errorCode":49,"errorMsg":"Text 23: Label | 5 Pixel"}
+
+=== Upload, mehrere Fehler: doppelt.txt
+null => {"content":{"name":"doppelt.txt","full_path":"doppelt.txt","type":"x/y","tmp_name":"upload/doppelt","error":0,"size":8},"error":true,"errorCode":47,"errorMsg":"Text 22: Label | 1 Byte"}
+    PHP: getimagesize(): Error reading from upload/doppelt!
+
+=== Upload, mehrere Fehler: böse.php
+null => {"content":{"name":"böse.php","full_path":"böse.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Label | PHP"}
+
+=== Upload, mehrere Fehler: ohne
+null => {"content":{"name":"ohne","full_path":"ohne","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":47,"errorMsg":"Text 22: Label | 1 Byte"}
+
+=== Upload, mehrere Fehler: langer Name
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":47,"errorMsg":"Text 22: Label | 1 Byte"}
+
+=== Upload fehlgeschlagen, zu groß für den Server
+null => {"content":"1/text.txt","error":true,"errorCode":61,"errorMsg":"Text 22: Label | Grenze"}
+{"rename":"neu"} => {"content":"1/text.txt","error":true,"errorCode":61,"errorMsg":"Text 22: Label | Grenze"}
+
+=== Upload fehlgeschlagen, zu groß für den Server, neu
+null => {"content":null,"error":true,"errorCode":61,"errorMsg":"Text 22: Label | Grenze"}
+
+=== Upload fehlgeschlagen, zu groß für den Server, Pflicht
+null => {"content":"1/text.txt","error":true,"errorCode":61,"errorMsg":"Text 22: Label | Grenze"}
+{"rename":"neu"} => {"content":"1/text.txt","error":true,"errorCode":61,"errorMsg":"Text 22: Label | Grenze"}
+
+=== Upload fehlgeschlagen, zu groß für den Server, Pflicht, neu
+null => {"content":null,"error":true,"errorCode":61,"errorMsg":"Text 22: Label | Grenze"}
+
+=== Upload fehlgeschlagen, zu groß für das Formular
+null => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 2 (Feld 10)
+{"rename":"neu"} => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 2 (Feld 10)
+
+=== Upload fehlgeschlagen, zu groß für das Formular, neu
+null => {"content":null,"error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 2 (Feld 10)
+
+=== Upload fehlgeschlagen, zu groß für das Formular, Pflicht
+null => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 2 (Feld 10)
+{"rename":"neu"} => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 2 (Feld 10)
+
+=== Upload fehlgeschlagen, zu groß für das Formular, Pflicht, neu
+null => {"content":null,"error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 2 (Feld 10)
+
+=== Upload fehlgeschlagen, unvollständig
+null => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 3 (Feld 10)
+{"rename":"neu"} => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 3 (Feld 10)
+
+=== Upload fehlgeschlagen, unvollständig, neu
+null => {"content":null,"error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 3 (Feld 10)
+
+=== Upload fehlgeschlagen, unvollständig, Pflicht
+null => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 3 (Feld 10)
+{"rename":"neu"} => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 3 (Feld 10)
+
+=== Upload fehlgeschlagen, unvollständig, Pflicht, neu
+null => {"content":null,"error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 3 (Feld 10)
+
+=== Upload fehlgeschlagen, kein Ordner
+null => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 6 (Feld 10)
+{"rename":"neu"} => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 6 (Feld 10)
+
+=== Upload fehlgeschlagen, kein Ordner, neu
+null => {"content":null,"error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 6 (Feld 10)
+
+=== Upload fehlgeschlagen, kein Ordner, Pflicht
+null => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 6 (Feld 10)
+{"rename":"neu"} => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 6 (Feld 10)
+
+=== Upload fehlgeschlagen, kein Ordner, Pflicht, neu
+null => {"content":null,"error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 6 (Feld 10)
+
+=== Upload fehlgeschlagen, nicht schreibbar
+null => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 7 (Feld 10)
+{"rename":"neu"} => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 7 (Feld 10)
+
+=== Upload fehlgeschlagen, nicht schreibbar, neu
+null => {"content":null,"error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 7 (Feld 10)
+
+=== Upload fehlgeschlagen, nicht schreibbar, Pflicht
+null => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 7 (Feld 10)
+{"rename":"neu"} => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 7 (Feld 10)
+
+=== Upload fehlgeschlagen, nicht schreibbar, Pflicht, neu
+null => {"content":null,"error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 7 (Feld 10)
+
+=== Upload fehlgeschlagen, abgebrochen
+null => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 8 (Feld 10)
+{"rename":"neu"} => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 8 (Feld 10)
+
+=== Upload fehlgeschlagen, abgebrochen, neu
+null => {"content":null,"error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 8 (Feld 10)
+
+=== Upload fehlgeschlagen, abgebrochen, Pflicht
+null => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 8 (Feld 10)
+{"rename":"neu"} => {"content":"1/text.txt","error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 8 (Feld 10)
+
+=== Upload fehlgeschlagen, abgebrochen, Pflicht, neu
+null => {"content":null,"error":true,"errorCode":62,"errorMsg":"Text 51: Label"}
+    UploadValidator: Upload fehlgeschlagen, Fehlercode 8 (Feld 10)
+
+=== Upload, Liste von Dateien
+null => {"content":null,"focus":null}
+
+=== Upload, Angaben mit falschem Typ
+"x" => {"content":null,"focus":null}
+{"rename":["a"]} => {"content":null,"focus":null}
+{"rename":5} => {"content":null,"rename":"5","focus":null}
+{"focus":["1/1"]} => {"content":null,"focus":null}
+{"focus":5} => {"content":null,"focus":null}
+{"focus":"1/1\n"} => {"content":null,"focus":null}
+{"delete":["1"]} => {"content":null,"focus":null}
+{"delete":"1"} => {"content":null,"delete":1,"focus":null}
+{"delete":"ja"} => {"content":null,"focus":null}
+{"rebuild":true} => {"content":null,"rebuild":1,"focus":null}
+
+=== Upload, Name wie eine andere Zahl
+{"rename":"10"} => {"content":null,"rename":"10","focus":null}
+{"rename":"1e1"} => {"content":null,"error":true,"errorCode":57,"errorMsg":"Text 41: Label","focus":null}
+{"rename":"010"} => {"content":null,"rename":"010","focus":null}
+
+=== Upload, Endung in Großbuchstaben
+null => {"content":{"name":"A.TXT","full_path":"A.TXT","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, Endung verboten und erlaubt
+null => {"content":{"name":"a.txt","full_path":"a.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":54,"errorMsg":"Text 28: Label | TXT"}
+
+=== Upload, langer Name mit Umlauten
+null => {"content":{"name":"üüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüü.txt","full_path":"üüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüü.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":48,"errorMsg":"Text 39: Label | 200"}
+
+=== Upload, Name mit 200 Zeichen
+null => {"content":{"name":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","full_path":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}
+
+=== Upload, umbenennen ohne Datei auf dem Server
+{"rename":"vorhanden"} => {"content":null,"rename":"vorhanden","focus":null}
+{"rename":"neu"} => {"content":null,"rename":"neu","focus":null}
+
+=== Upload, alter Name nur aus Sonderzeichen
+{"rename":"日本"} => {"content":null,"rename":"日本","focus":null}
+{"rename":"日"} => {"content":null,"error":true,"errorCode":55,"errorMsg":"Text 42: Label","focus":null}
+
+=== Upload, im selben Formular
+null => {"content":{"name":"a.txt","full_path":"a.txt","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":45,"errorMsg":"Text 6: Label"}
+
+=== Absätze
+null => {"content":null}
+[] => {"content":[]}
+{"new-1":{"20":"A","21":"a","23":"1"}} => {"content":{"new-1":{"20":{"type":"text","fieldname":"titel","content":"A"},"21":{"type":"text","fieldname":"url","content":"a","url":"a"},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"23":{"type":"integer","fieldname":"nummer","content":"1"},"24":{"type":"upload","fieldname":"datei","content":null,"focus":null}}}}
+    danach: [{"new-1":"a"},{"20":{"new-1":"A"},"21":{"new-1":"a"},"23":{"new-1":"1"},"24":{"new-1":null}}]
+{"new-1":{"20":"","21":"","23":""}} => {"content":{"new-1":{"20":{"type":"text","fieldname":"titel","content":"","error":true,"errorCode":37,"errorMsg":"Text 7: Titel"},"21":{"type":"text","fieldname":"url","content":"","url":""},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"23":{"type":"integer","fieldname":"nummer","content":null},"24":{"type":"upload","fieldname":"datei","content":null,"focus":null}}},"error":true,"errorCode":32,"errorMsg":{"869bd8263c7ac1e0158d3a33d9fe7f4942d6c95a":"Text 7: Titel"}}
+    danach: [{"new-1":""},{"20":{"new-1":""},"21":{"new-1":""},"23":{"new-1":null},"24":{"new-1":null}}]
+{"new-1":{"20":"A","21":"a","23":"1"},"new-2":{"20":"B","21":"b","23":"2"}} => {"content":{"new-1":{"20":{"type":"text","fieldname":"titel","content":"A"},"21":{"type":"text","fieldname":"url","content":"a","url":"a"},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"23":{"type":"integer","fieldname":"nummer","content":"1"},"24":{"type":"upload","fieldname":"datei","content":null,"focus":null}},"new-2":{"20":{"type":"text","fieldname":"titel","content":"B"},"21":{"type":"text","fieldname":"url","content":"b","url":"b"},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"23":{"type":"integer","fieldname":"nummer","content":"2"},"24":{"type":"upload","fieldname":"datei","content":null,"focus":null}}}}
+    danach: [{"new-1":"a","new-2":"b"},{"20":{"new-1":"A","new-2":"B"},"21":{"new-1":"a","new-2":"b"},"23":{"new-1":"1","new-2":"2"},"24":{"new-1":null,"new-2":null}}]
+{"new-1":{"20":"A","21":"a","23":"1"},"new-2":{"20":"A","21":"a","23":"1"}} => {"content":{"new-1":{"20":{"type":"text","fieldname":"titel","content":"A"},"21":{"type":"text","fieldname":"url","content":"a","url":"a"},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"23":{"type":"integer","fieldname":"nummer","content":"1"},"24":{"type":"upload","fieldname":"datei","content":null,"focus":null}},"new-2":{"20":{"type":"text","fieldname":"titel","content":"A","error":true,"errorCode":42,"errorMsg":"Text 6: Titel"},"21":{"type":"text","fieldname":"url","content":"a","url":"a","error":true,"errorCode":41,"errorMsg":"Text 6: Url"},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"23":{"type":"integer","fieldname":"nummer","content":"1","error":true,"errorCode":22,"errorMsg":"Text 6: Nummer"},"24":{"type":"upload","fieldname":"datei","content":null,"focus":null}}},"error":true,"errorCode":32,"errorMsg":{"874e51c68a005c884ed90177601bd4b49f24f5d5":"Text 6: Titel","c07650c5d39df9360cd00afbf1de364d3e8152f2":"Text 6: Url","61624c880749217bd400bd719738394e5e58e028":"Text 6: Nummer"}}
+    danach: [{"new-1":"a","new-2":"a"},{"20":{"new-1":"A","new-2":"A"},"21":{"new-1":"a","new-2":"a"},"23":{"new-1":"1","new-2":"1"},"24":{"new-1":null,"new-2":null}}]
+{"60":{"20":"A","21":"","23":""},"new-2":{"20":"A","21":"","23":""}} => {"content":{"60":{"20":{"type":"text","fieldname":"titel","content":"A"},"21":{"type":"text","fieldname":"url","content":"","url":""},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"23":{"type":"integer","fieldname":"nummer","content":null},"24":{"type":"upload","fieldname":"datei","content":null,"focus":null}},"new-2":{"20":{"type":"text","fieldname":"titel","content":"A","error":true,"errorCode":42,"errorMsg":"Text 6: Titel"},"21":{"type":"text","fieldname":"url","content":"","url":"","error":true,"errorCode":41,"errorMsg":"Text 6: Url"},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"23":{"type":"integer","fieldname":"nummer","content":null},"24":{"type":"upload","fieldname":"datei","content":null,"focus":null}}},"error":true,"errorCode":32,"errorMsg":{"874e51c68a005c884ed90177601bd4b49f24f5d5":"Text 6: Titel","c07650c5d39df9360cd00afbf1de364d3e8152f2":"Text 6: Url"}}
+    danach: [{"60":"","new-2":""},{"20":{"60":"A","new-2":"A"},"21":{"60":"","new-2":""},"23":{"60":null,"new-2":null},"24":{"60":null,"new-2":null}}]
+
+=== Absätze, Pflicht
+null => {"content":null,"error":true,"errorCode":31,"errorMsg":"Text 7: Label"}
+[] => {"content":[]}
+{"new-1":{"20":"A","21":"","23":""}} => {"content":{"new-1":{"20":{"type":"text","fieldname":"titel","content":"A"},"21":{"type":"text","fieldname":"url","content":"","url":""},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"23":{"type":"integer","fieldname":"nummer","content":null},"24":{"type":"upload","fieldname":"datei","content":null,"focus":null}}}}
+    danach: [{"new-1":""},{"20":{"new-1":"A"},"21":{"new-1":""},"23":{"new-1":null},"24":{"new-1":null}}]
+
+=== Absätze, vorherige Werte
+{"new-1":{"20":"A","21":"a","23":"1"}} => {"content":{"new-1":{"20":{"type":"text","fieldname":"titel","content":"A","error":true,"errorCode":42,"errorMsg":"Text 6: Titel"},"21":{"type":"text","fieldname":"url","content":"a","url":"a","error":true,"errorCode":41,"errorMsg":"Text 6: Url"},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"23":{"type":"integer","fieldname":"nummer","content":"1","error":true,"errorCode":22,"errorMsg":"Text 6: Nummer"},"24":{"type":"upload","fieldname":"datei","content":null,"focus":null}}},"error":true,"errorCode":32,"errorMsg":{"869bd8263c7ac1e0158d3a33d9fe7f4942d6c95a":"Text 6: Titel","1b9de28a131a22150763f2bf30d15d45e577b976":"Text 6: Url","58b8720ded1e89debedde8c9a1cf568162da2d88":"Text 6: Nummer"}}
+    danach: [{"x":"a","new-1":"a"},{"20":{"x":"A","new-1":"A"},"23":{"x":"1","new-1":"1"},"21":{"new-1":"a"},"24":{"new-1":null}}]
+
+=== Absätze im Absatz
+{"new-1":{"22":{"new-5":{"25":"3"}},"20":"A","21":"","23":""}} => {"content":{"new-1":{"20":{"type":"text","fieldname":"titel","content":"A"},"21":{"type":"text","fieldname":"url","content":"","url":""},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":{"new-5":{"25":{"type":"integer","fieldname":"zahl","content":"3"}}}},"23":{"type":"integer","fieldname":"nummer","content":null},"24":{"type":"upload","fieldname":"datei","content":null,"focus":null}}}}
+    danach: [{"new-1":""},{"20":{"new-1":"A"},"21":{"new-1":""},"25":{"new-5":"3"},"23":{"new-1":null},"24":{"new-1":null}}]
+{"new-1":{"22":{"new-5":{"25":"9"},"new-6":{"25":"1"}},"20":"A","21":"","23":""}} => {"content":{"new-1":{"20":{"type":"text","fieldname":"titel","content":"A"},"21":{"type":"text","fieldname":"url","content":"","url":""},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":{"new-5":{"25":{"type":"integer","fieldname":"zahl","content":"9","error":true,"errorCode":20,"errorMsg":"Text 4: Zahl | 5"}},"new-6":{"25":{"type":"integer","fieldname":"zahl","content":"1"}}},"error":true,"errorCode":32,"errorMsg":{"23546689fcede8902e7f4082f806749d29b1d16f":"Text 4: Zahl | 5"}},"23":{"type":"integer","fieldname":"nummer","content":null},"24":{"type":"upload","fieldname":"datei","content":null,"focus":null}}},"error":true,"errorCode":32,"errorMsg":{"23546689fcede8902e7f4082f806749d29b1d16f":"Text 4: Zahl | 5"}}
+    danach: [{"new-1":""},{"20":{"new-1":"A"},"21":{"new-1":""},"25":{"new-5":"9","new-6":"1"},"23":{"new-1":null},"24":{"new-1":null}}]
+
+=== Absätze, mit Datei
+{"new-1":{"20":"A","21":"","23":""}} => {"content":{"new-1":{"20":{"type":"text","fieldname":"titel","content":"A"},"21":{"type":"text","fieldname":"url","content":"","url":""},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"23":{"type":"integer","fieldname":"nummer","content":null},"24":{"type":"upload","fieldname":"datei","content":{"name":"a.php","full_path":"a.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000},"error":true,"errorCode":59,"errorMsg":"Text 48: Datei | PHP"}}},"error":true,"errorCode":32,"errorMsg":{"07611f7bed4d59376afeaa4ae20de1b790bcddb8":"Text 48: Datei | PHP"}}
+    danach: [{"new-1":""},{"20":{"new-1":"A"},"21":{"new-1":""},"23":{"new-1":null},"24":{"new-1":{"name":"a.php","full_path":"a.php","type":"x/y","tmp_name":"upload/text","error":0,"size":3000}}}]
+{"new-2":{"20":"B","21":"","23":""}} => {"content":{"new-2":{"20":{"type":"text","fieldname":"titel","content":"B"},"21":{"type":"text","fieldname":"url","content":"","url":""},"22":{"type":"relation","fieldname":"unter","inherit":null,"mode":"embed","content":null},"23":{"type":"integer","fieldname":"nummer","content":null},"24":{"type":"upload","fieldname":"datei","content":null,"focus":null}}}}
+    danach: [{"new-2":""},{"20":{"new-2":"B"},"21":{"new-2":""},"23":{"new-2":null},"24":{"new-2":null}}]
+
+=== Ohne Prüfung: action
+null => []
+"x" => []
+
+=== Ohne Prüfung: headline
+null => []
+"x" => []
+
+=== Ohne Prüfung: index
+null => []
+"x" => []
+
+=== Ohne Prüfung: note
+null => []
+"x" => []
+
+=== Ohne Prüfung: search
+null => []
+"x" => []
+
+=== Ohne Prüfung: unbekannt
+null => []
+"x" => []
+
+=== Datenbankfehler Beiträge: Link
+"30" => {"content":[]}
+    PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_posts' doesn't exist
+
+=== Datenbankfehler Beiträge: übergeordnet
+"52" => {"content":[]}
+    PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_posts' doesn't exist
+    PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_posts' doesn't exist
+
+=== Datenbankfehler Beiträge: Status
+"draft" => {"content":"[\"draft\"]"}
+    PDO error cbValidateField workflow: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_posts' doesn't exist
+
+=== Datenbankfehler Beiträge: URL
+"url-52" => {"content":"url-52","url":"url-52"}
+    PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_posts' doesn't exist
+
+=== Datenbankfehler Beiträge: Text
+"belegt" => {"content":"belegt"}
+    PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_posts' doesn't exist
+
+=== Datenbankfehler Vorlagen
+"1" => {"content":"[null]","error":true,"errorCode":58,"errorMsg":"Text 5: Label"}
+    PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_template' doesn't exist
+
+=== Datenbankfehler Inhalte: Upload
+{"rename":"neu"} => {"content":null,"focus":null}
+    PDO error cbValidateFieldUploadCurrent: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_content' doesn't exist
+
+=== Datenbankfehler Inhalte: Zahl
+"7" => {"content":"7"}
+    PDO error cbValueExists: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_content' doesn't exist
+
+=== Datenbankfehler Container: Absätze
+{"new-1":{"20":"A","21":"","23":""}} => cbSaveException: cbContentContainerEmbed: Container 2 nicht lesbar
+    PDO error cbContentContainerRead #01: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_content_container' doesn't exist
+    PDO error cbContentContainerFields #01: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_content_container' doesn't exist
+    PDO error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_content_container' doesn't exist
+
