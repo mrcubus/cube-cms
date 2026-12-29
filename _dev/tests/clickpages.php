@@ -47,7 +47,7 @@ $own = ['clientId' => $clientId] + $time;
 $pdo->exec("UPDATE `cube_content_container` SET `visibility` = 'visible'");
 $pdo->exec('UPDATE `cube_content_container` SET `checkout` = NULL WHERE `id` = 1');
 $media = tInsert($pdo, 'content_container', $own + ['type' => 'media', 'name' => 'Bilder', 'depth' => 1, 'itemsPerPage' => 25, 'sort' => 'title', 'visibility' => 'visible']);
-$all = tInsert($pdo, 'content_container', $own + ['type' => 'content', 'name' => 'Alles', 'depth' => 1, 'itemsPerPage' => 25, 'sort' => 'title', 'visibility' => 'visible', 'overviewColumns' => '["id","title"]', 'trash' => 'enabled', 'versionControl' => 'forced', 'maxVersions' => 5, 'defaultWorkflow' => $workflow]);
+$all = tInsert($pdo, 'content_container', $own + ['type' => 'content', 'name' => 'Alles', 'depth' => 1, 'itemsPerPage' => 25, 'sort' => 'title', 'visibility' => 'visible', 'overviewColumns' => '["id","title"]', 'trash' => 'enabled', 'versionControl' => 'forced', 'maxVersions' => 10, 'defaultWorkflow' => $workflow]);
 $pdo->exec("UPDATE `cube_fields` SET `sortable` = 1 WHERE `id` = {$field[1]['verweis']}");
 
 $add = fn(string $type, string $name, array $settings = [], int $container = 0) => tInsert($pdo, 'fields', $settings + ['clientId' => $clientId, 'containerId' => $container ?: $all, 'type' => $type, 'fieldname' => $name, 'label' => ucfirst($name), 'view' => 1, 'edit' => 1, 'width' => 100, 'widthUnit' => 'percent']);

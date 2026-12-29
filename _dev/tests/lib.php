@@ -20,6 +20,10 @@ define('T_DBHOST', getenv('CUBE_TEST_DB_HOST') ?: '127.0.0.1');
 define('T_DBUSER', getenv('CUBE_TEST_DB_USER') ?: 'root');
 define('T_DBPASSWORD', getenv('CUBE_TEST_DB_PASSWORD') ?: '');
 
+// Strenger SQL-Modus, wie er bei MySQL und MariaDB üblich ist. XAMPP schaltet ihn aus, Fehler fielen sonst erst auf dem Server auf.
+// Er gilt für alle Verbindungen der Tests: hier in tConnect(), in den Kopien des CMS über tCopy()
+const T_SQLMODE = "SET SESSION sql_mode = 'STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION'";
+
 $tErrors = 0;
 $tServer = [];
 $tCleanup = [];   # Aufrufe vor dem Aufräumen, z.B. den Browser beenden
@@ -76,11 +80,13 @@ function tSkip(string $reason): never
 
 function tConnect(?string $db = null): PDO
 {
-    return new PDO('mysql:host='. T_DBHOST .';charset=utf8mb4'. ( $db ? ';dbname='. $db : '' ), T_DBUSER, T_DBPASSWORD, [
+    $pdo = new PDO('mysql:host='. T_DBHOST .';charset=utf8mb4'. ( $db ? ';dbname='. $db : '' ), T_DBUSER, T_DBPASSWORD, [
         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
         PDO::ATTR_EMULATE_PREPARES => false,
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
     ]);
+    $pdo->exec(T_SQLMODE);
+    return $pdo;
 }
 
 // Leere Testdatenbank anlegen, auf Wunsch mit allen Tabellen aus install/sql/schema.sql
@@ -117,6 +123,9 @@ function tCopy(string $from, string $to, array $skip = [], string $path = ''): v
     }
     if( !is_dir($from) ) {
         copy($from, $to);
+        if( str_ends_with($from, '.php') && str_contains($code = file_get_contents($from), 'new PDO(') ) {
+            tStrict($to, $code);
+        }
         return;
     }
     if( !is_dir($to) ) {
@@ -125,6 +134,16 @@ function tCopy(string $from, string $to, array $skip = [], string $path = ''): v
     foreach( array_diff(scandir($from), ['.', '..']) as $name ) {
         tCopy("$from/$name", "$to/$name", $skip, ltrim("$path/$name", '/'));
     }
+}
+
+// Verbindungen einer kopierten Datei ebenfalls in den strengen Modus schalten. 1002 = MYSQL_ATTR_INIT_COMMAND, der Name ist ab PHP 8.5 veraltet
+function tStrict(string $file, string $code): void
+{
+    $code = preg_replace('/^(\s*)PDO::ATTR_ERRMODE\s*=>/m', '$1 1002 => '. addcslashes(var_export(T_SQLMODE, true), '\\$') .',$0', $code, -1, $count);
+    if( $count !== 1 ) {
+        throw new RuntimeException('Datenbankverbindung nicht gefunden: '. $file);
+    }
+    file_put_contents($file, $code);
 }
 
 // Ordner löschen – nur innerhalb des eigenen temporären Ordners
@@ -167,7 +186,20 @@ function tFrontend(): string
     return $site;
 }
 
+// Adresse abrufen. Rückgabe: Inhalt und Kopfzeilen, auch bei Fehlern wie 404
+function tGet(string $url, array $options = []): array
+{
+    $stream = @fopen($url, 'r', false, stream_context_create(['http' => $options + ['ignore_errors' => true, 'timeout' => 30]]));
+    if( !$stream ) {
+        return ['', []];
+    }
+    $result = [(string)stream_get_contents($stream), stream_get_meta_data($stream)['wrapper_data'] ?? []];
+    fclose($stream);
+    return $result;
+}
+
 // PHP-Webserver starten; $arguments = Startdatei und weitere PHP-Optionen. Rückgabe: Adresse mit / am Ende
+// Ohne OPcache: Die Tests ändern Dateien im laufenden Betrieb und rufen sie sofort wieder auf
 function tServer(string $root, array $options = [], ?string $router = null): string
 {
     // Freien Port vom Betriebssystem geben lassen
@@ -175,7 +207,7 @@ function tServer(string $root, array $options = [], ?string $router = null): str
     $address = stream_socket_get_name($socket, false);
     fclose($socket);
 
-    $command = [PHP_BINARY, ...( php_ini_loaded_file() ? ['-c', php_ini_loaded_file()] : [] ), '-d', 'log_errors=1', '-d', 'error_log='. T_WORK .'php.log', '-d', 'session.save_path='. T_WORK .'tmp', ...$options, '-S', $address, '-t', $root];
+    $command = [PHP_BINARY, ...( php_ini_loaded_file() ? ['-c', php_ini_loaded_file()] : [] ), '-d', 'opcache.enable=0', '-d', 'log_errors=1', '-d', 'error_log='. T_WORK .'php.log', '-d', 'session.save_path='. T_WORK .'tmp', ...$options, '-S', $address, '-t', $root];
     if( $router ) {
         $command[] = $router;
     }

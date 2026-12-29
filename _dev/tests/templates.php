@@ -500,6 +500,23 @@ foreach( $responses as $label => $response ) {
     tCheck("Meldung: $label", $shows($response, $message), $brief($response));
 }
 
+/* OPcache: Nach dem Speichern gilt sofort der neue Code, auch wenn OPcache die Datei lange nicht prüft */
+
+file_put_contents(T_WORK .'opcache.php', '<?php
+    require '. var_export(T_ROOT .'admin/src/Template/TemplateFiles.php', true) .';
+    $files = new Cube\Template\TemplateFiles(__DIR__ ."/opcache", 1);
+    foreach( ["alt", "neu"] as $code ) {
+        $files->write(1, "r", $code);
+        touch(__DIR__ ."/opcache/1/1_r.cube", time() - 100);
+        include __DIR__ ."/opcache/1/1_r.cube";
+        echo function_exists("opcache_is_script_cached") && opcache_is_script_cached(__DIR__ ."/opcache/1/1_r.cube") ? " " : " ohne OPcache ";
+    }');
+mkdir(T_WORK .'opcache');
+$process = proc_open([PHP_BINARY, ...( extension_loaded('Zend OPcache') ? [] : ['-d', 'zend_extension=opcache'] ), '-d', 'opcache.enable=1', '-d', 'opcache.enable_cli=1', '-d', 'opcache.revalidate_freq=60', T_WORK .'opcache.php'], [1 => ['pipe', 'w'], 2 => ['pipe', 'w']], $pipes);
+$output = stream_get_contents($pipes[1]);
+proc_close($process);
+tCheck('OPcache: nach dem Speichern gilt der neue Code', $output === 'alt neu ', $output);
+
 $log = tLog('/TESTFEHLER/');
 tCheck('Keine PHP-Meldungen', !$log, implode(' | ', array_slice($log, 0, 5)));
 

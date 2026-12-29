@@ -57,7 +57,7 @@ $pdo->setAttribute(PDO::ATTR_STATEMENT_CLASS, ['TestStatement']);
 
 foreach( [1, 2] as $id ) {
     tInsert($pdo, 'client', ['id' => $id, 'name' => "Mandant $id"]);
-    tInsert($pdo, 'user', ['id' => $id, 'email' => "$id@example.org"]);
+    tInsert($pdo, 'user', ['id' => $id, 'email' => "$id@example.org", 'password' => '']);
     tInsert($pdo, 'user_group_client', ['id' => $id, 'clientId' => 1, 'userId' => $id]);
 }
 

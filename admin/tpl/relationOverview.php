@@ -43,7 +43,7 @@ if( !empty($buttons) || !empty($pagination) )
 $filterQuery = array_intersect_key($param, array_flip(['action', 'container', 'field', 'hash', 'lightbox', 'view']));
 $filterActive = in_array($param['filter'], ['active', 'inactive'], true) ? $param['filter'] : null;
 
-foreach( [null => ['all', 'menu-2'], 'active' => ['active', 'check'], 'inactive' => ['inactive', 'x']] as $filter => [$filterText, $filterIcon] ) {
+foreach( ['' => ['all', 'menu-2'], 'active' => ['active', 'check'], 'inactive' => ['inactive', 'x']] as $filter => [$filterText, $filterIcon] ) {
     $filter = $filter === '' ? null : $filter;
     echo '                                            <a href="'. $baseUrl .'?'. cbBuildQuery(array_filter($filterQuery + ['filter' => $filter])) .'"'. ( $filter === $filterActive ? ' class="a"' : '' ) .'>'. cbRenderSvg(C_BACKEND_PATH ."img/icon/$filterIcon.svg") . cbHtml($lang['filter'][$filterText]) ."</a>\n";
 }

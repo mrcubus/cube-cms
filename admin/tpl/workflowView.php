@@ -110,7 +110,7 @@ foreach( $form->transitions as $transition => $value )
     if( $value === Workflow::APPROVAL )
     {
         $processId = $form->approvals[$transition] ?? null;
-        $process = $form->processes[$processId] ?? null;
+        $process = $form->processes[$processId ?? ''] ?? null;
         $text = cbHtml($lang['workflow']['mode']['approval']) .': ';
 
         if( is_null($process) ) {

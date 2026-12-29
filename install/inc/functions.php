@@ -188,7 +188,6 @@ function ciHttpGet(string $url): ?array
         ]);
         $body = curl_exec($ch);
         $status = (int)curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
-        curl_close($ch);
 
         return ( $body === false || $status === 0 ) ? null : ['status' => $status, 'body' => (string)$body];
     }
@@ -201,10 +200,16 @@ function ciHttpGet(string $url): ?array
         'http' => ['method' => 'GET', 'follow_location' => 0, 'ignore_errors' => true, 'timeout' => 8, 'user_agent' => 'CUBE-CMS-Installer'],
         'ssl'  => ['verify_peer' => false, 'verify_peer_name' => false],
     ]);
-    $body = @file_get_contents($url, false, $context);
+    // Kopfzeilen aus dem Stream lesen: Die Variable, die PHP dafür anlegt, ist ab PHP 8.5 veraltet
+    $stream = @fopen($url, 'r', false, $context);
+    if( !$stream ) {
+        return null;
+    }
+    $body = stream_get_contents($stream);
+    $headers = stream_get_meta_data($stream)['wrapper_data'] ?? [];
+    fclose($stream);
 
-    // $http_response_header wird von file_get_contents im lokalen Gültigkeitsbereich gesetzt
-    if( empty($http_response_header) || !preg_match('#^HTTP/\S+\s+(\d{3})#', $http_response_header[0], $m) ) {
+    if( !preg_match('#^HTTP/\S+\s+(\d{3})#', $headers[0] ?? '', $m) ) {
         return null;
     }
 

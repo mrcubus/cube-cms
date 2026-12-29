@@ -100,8 +100,7 @@ $call = function(array $data = [], ?string $kid = null) use ( &$row, $access, $e
     $api = $row($access);
     $token = $encode(json_encode(['typ' => 'JWT', 'alg' => 'RS256', 'kid' => $kid ?? $api['kid']])) .'.'. $encode(json_encode(['iss' => $api['issuer'], 'aud' => $audience, 'iat' => time() - 5, 'exp' => time() + 60, 'data' => $data + ['userId' => (int)$userId]]));
     openssl_sign($token, $signature, $privateKey, 'sha256');
-    @file_get_contents("{$url}admin/api/v2/post.php?id=$article", false, stream_context_create(['http' => ['ignore_errors' => true, 'header' => "Authorization: Bearer $token.". $encode($signature)]]));
-    $headers = function_exists('http_get_last_response_headers') ? http_get_last_response_headers() : $http_response_header;
+    [, $headers] = tGet("{$url}admin/api/v2/post.php?id=$article", ['header' => "Authorization: Bearer $token.". $encode($signature)]);
     return (int)substr($headers[0], 9, 3);
 };
 tCheck('Anmeldung mit dem Private Key gelingt', ( $code = $call() ) === 200, $code);

@@ -234,13 +234,14 @@ foreach( ['farbe' => 'rot', 'title' => 'Banane', 'autor.title' => 'Bert', 'preis
     }
 }
 
+// Bei implode() beschreibt jede PHP-Version den Fehler anders, dort zählt nur seine Art
 /* Ein Template führt alle Aufrufe aus und gibt Ausgabe, Rückgabe, Beitrag und Liste danach als JSON zurück */
 
 file_put_contents($site .'calls.php', '<?php return '. var_export($calls, true) .';');
 $template(1, 'alle', '<?php $results = [];
     foreach( include "'. $site .'calls.php" as $name => $options ) {
         ob_start();
-        try { $value = cbTemplate($options); } catch( Throwable $e ) { $value = get_class($e) .": ". $e->getMessage(); }
+        try { $value = cbTemplate($options); } catch( Throwable $e ) { $value = get_class($e) .": ". preg_replace("/^(implode\(\)): .*/", "$1", $e->getMessage()); }
         $results[$name] = [ob_get_clean(), $value, $postId_TEMP, $listval ?? null];
     }
     echo json_encode($results); ?>');

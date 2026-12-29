@@ -119,7 +119,7 @@ tCheck('Relationen: Beitrag ohne Relationen', $request("content/?action=relation
 /* 6. Löschen, Papierkorb, Wiederherstellen */
 
 $view = fn(int $id) => $request("content/?id=$id");
-$confirm = fn(int $id, callable $person = null) => $formWith(( $person ?? $request )("content/?id=$id")['html'], 'id="formSubmit"');
+$confirm = fn(int $id, ?callable $person = null) => $formWith(( $person ?? $request )("content/?id=$id")['html'], 'id="formSubmit"');
 $remove = fn(int $id, string $action, array $extra = []) => $request("content/?action=$action&id=$id", $extra + $confirm($id));
 
 tCheck('Papierkorb leer', $goes($request($at('trash')), '?container=1'));

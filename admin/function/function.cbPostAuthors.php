@@ -32,9 +32,9 @@ function cbPostAuthors(
     {
         $authors[$post['id']] = [
             'created' => $post['created'],
-            'createdBy' => $persons[$post['createdBy']] ?? null,
+            'createdBy' => $persons[$post['createdBy'] ?? ''] ?? null,
             'changed' => $post['changed'],
-            'changedBy' => $persons[$post['changedBy']] ?? null
+            'changedBy' => $persons[$post['changedBy'] ?? ''] ?? null
         ];
     }
 

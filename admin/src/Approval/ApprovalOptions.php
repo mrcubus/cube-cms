@@ -90,7 +90,7 @@ final class ApprovalOptions
 
         // Liegt die Elterngruppe im Papierkorb, steht die Gruppe ganz oben
         foreach( $rows as $id => $row ) {
-            $children[isset($rows[$row['parentId']]) ? $row['parentId'] : 0][$id] = $row['name'];
+            $children[isset($rows[$row['parentId'] ?? '']) ? $row['parentId'] : 0][$id] = $row['name'];
         }
 
         $groups = [];

@@ -106,7 +106,7 @@ final class SessionGuard
                 'ugcId' => $account['ugcId'],
                 'userId' => $account['userId'],
                 // Den zuletzt geöffneten Mandanten gibt es vielleicht nicht mehr
-                'clientId' => isset($clients[$account['lastClient']]) ? $account['lastClient'] : null,
+                'clientId' => isset($clients[$account['lastClient'] ?? '']) ? $account['lastClient'] : null,
                 'type' => 'superadmin',
                 'previewKey' => $account['previewKey']
             ];

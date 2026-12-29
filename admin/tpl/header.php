@@ -15,7 +15,7 @@
 <?php if( !empty($permission['clients']) && empty($permission['twoFactorSetup']) ) { ?>
             <div class="clients">
 <?php if( count($permission['clients']) > 1 || empty($permission['clientId']) ) { ?>
-                <a href="javascript:;" class="btn btn-white btn-icon-right"><?php echo cbHtml($permission['clients'][$permission['clientId']] ?? $lang['mdash']); ?><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/selector.svg'); ?></a>
+                <a href="javascript:;" class="btn btn-white btn-icon-right"><?php echo cbHtml($permission['clients'][$permission['clientId'] ?? ''] ?? $lang['mdash']); ?><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/selector.svg'); ?></a>
                 <ul class="dropdown x">
 <?php
 

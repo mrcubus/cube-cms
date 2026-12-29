@@ -103,7 +103,7 @@ function cbContentOverviewTreeOrder(
     $children = [];
 
     foreach( $items as $id => $item ) {
-        $children[isset($items[$item['parentId']]) ? $item['parentId'] : 0][] = $id;
+        $children[isset($items[$item['parentId'] ?? '']) ? $item['parentId'] : 0][] = $id;
     }
 
     $ordered = [];

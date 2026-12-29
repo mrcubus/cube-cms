@@ -33,7 +33,7 @@ $open = $add('Offen', ['createdBy' => $full], ['verified' => null]);
 $past = $add('Frist', ['valid' => 'limited', 'validFrom' => '2020-01-01 08:30:00', 'validTill' => '2021-01-01 00:00:00', 'createdBy' => null]);
 $soon = $add('Bald', ['status' => 'inactive', 'valid' => 'limited', 'validFrom' => '2099-01-01 00:00:00', 'createdBy' => $ugcId], ['city' => 'Ulm']);
 $secret = $add('Zweifaktor');
-tInsert($pdo, 'user_totp', ['userId' => $one("SELECT `userId` FROM `cube_user_group_client` WHERE `id` = $secret"), 'secret' => 'x']);
+tInsert($pdo, 'user_totp', ['userId' => $one("SELECT `userId` FROM `cube_user_group_client` WHERE `id` = $secret"), 'secret' => 'x', 'lastStep' => 0, 'created' => '2026-01-01 00:00:00']);
 
 // Überall andere Werte: Bei gleichen wäre die Reihenfolge in der Übersicht Zufall. [erstellt von, geändert von]
 $history = [$superUgc => [$secret, 'NULL'], $full => [$superUgc, $gone], $open => [$full, $superUgc], $past => ['NULL', $full], $soon => [$ugcId, $open], $secret => [$past, $soon]];

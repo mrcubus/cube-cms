@@ -123,7 +123,7 @@ unset($error);
                                     <div class="card-label"><span class="label"><?php echo cbHtml($lang['label']['sortBy']); ?></span></div>
                                     <div class="card-content">
                                         <div class="card-plaintext">
-                                            <p><?php echo cbHtml($lang['sortBy'][$folder->sort] ?? $lang['mdash']); ?></p>
+                                            <p><?php echo cbHtml($lang['sortBy'][$folder->sort ?? ''] ?? $lang['mdash']); ?></p>
                                         </div>
                                     </div>
                                 </div>
@@ -254,7 +254,7 @@ if( $folder->cachetime )
                                     <div class="card-label"><span class="label"><?php echo cbHtml($lang['label']['recoverable']); ?></span></div>
                                     <div class="card-content">
                                         <div class="card-plaintext">
-                                            <p><?php echo cbHtml($lang['trash']['days'][$folder->recoverable] ?? $lang['mdash']); ?></p>
+                                            <p><?php echo cbHtml($lang['trash']['days'][$folder->recoverable ?? ''] ?? $lang['mdash']); ?></p>
                                         </div>
                                     </div>
                                 </div>

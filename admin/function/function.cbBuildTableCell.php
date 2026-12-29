@@ -127,7 +127,7 @@ function cbBuildTableCellBadge(
 
     // Ohne Status ist ein Beitrag privat
     if( $name == 'workflow' && in_array($zone, ['content', 'media']) ) {
-        $workflow = isset(CB_TABLE_BADGES['workflow'][$value]) ? $value : 'private';
+        $workflow = isset(CB_TABLE_BADGES['workflow'][$value ?? '']) ? $value : 'private';
         return '<td class="type">'. cbBuildTableBadge(CB_TABLE_BADGES['workflow'][$workflow], $lang['status'][$workflow]) .'</td>';
     }
 

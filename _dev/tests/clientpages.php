@@ -20,7 +20,7 @@ $super = $browser($url);
 tCheck('Anmeldung als Superadmin', $signIn($super, 'super@example.test')['code'] === 302);
 
 $person = function(string $name, array $data = []) use ( $pdo ): int {
-    $id = tInsert($pdo, 'user', ['email' => "$name@example.test", 'firstname' => $name, 'lastname' => 'Test']);
+    $id = tInsert($pdo, 'user', ['email' => "$name@example.test", 'password' => '', 'firstname' => $name, 'lastname' => 'Test']);
     return tInsert($pdo, 'user_group_client', $data + ['userId' => $id, 'type' => 'superadmin', 'status' => 'active', 'valid' => 'permanent']);
 };
 $anna = $person('Anna');

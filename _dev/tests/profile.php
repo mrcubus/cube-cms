@@ -55,9 +55,9 @@ $canSignIn = function(string $with, string $address) use ( $browser, $url, $form
     return $person('dashboard/')['code'] === 200;
 };
 
-$other = tInsert($pdo, 'user', ['email' => 'anna@example.test', 'verified' => 1, 'emailPending' => 'bald@example.test', 'firstname' => 'Anna', 'lastname' => 'Test', 'language' => 1]);
+$other = tInsert($pdo, 'user', ['email' => 'anna@example.test', 'password' => '', 'verified' => 1, 'emailPending' => 'bald@example.test', 'firstname' => 'Anna', 'lastname' => 'Test', 'language' => 1]);
 $otherUgc = tInsert($pdo, 'user_group_client', ['userId' => $other, 'clientId' => $clientId, 'type' => 'admin', 'status' => 'active', 'valid' => 'permanent']);
-tInsert($pdo, 'user', ['email' => 'entsorgt@example.test', 'firstname' => 'Weg', 'lastname' => 'Test', 'language' => 1]);
+tInsert($pdo, 'user', ['email' => 'entsorgt@example.test', 'password' => '', 'firstname' => 'Weg', 'lastname' => 'Test', 'language' => 1]);
 
 /* 1. Angaben speichern */
 
@@ -167,7 +167,7 @@ $signIn($request, $email);
 
 $second = tInsert($pdo, 'client', ['name' => 'Zweiter', 'status' => 'active', 'valid' => 'permanent']);
 $secondUgc = tInsert($pdo, 'user_group_client', ['userId' => $userId, 'clientId' => $second, 'type' => 'admin', 'status' => 'active', 'valid' => 'permanent', 'session' => 'alt']);
-$token = fn(string $type, ?int $createdBy) => tInsert($pdo, 'user_token', ['userId' => $userId, 'type' => $type, 'tokenHash' => hash('sha256', random_bytes(8)), 'expires' => '2099-01-01 00:00:00', 'createdBy' => $createdBy]);
+$token = fn(string $type, ?int $createdBy) => tInsert($pdo, 'user_token', ['userId' => $userId, 'type' => $type, 'tokenHash' => hash('sha256', random_bytes(8)), 'expires' => '2099-01-01 00:00:00', 'created' => date('Y-m-d H:i:s'), 'createdBy' => $createdBy]);
 $token('passwordReset', null);
 $token('invite', $otherUgc);
 $token('emailConfirm', $otherUgc);

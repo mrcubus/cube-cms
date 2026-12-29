@@ -78,7 +78,7 @@ function cbContentViewLinkListTree(
     // Oberste Ebene, auch wenn der übergeordnete Beitrag nicht in der Liste steht
     $children = [];
     foreach( $posts as $postId => $post ) {
-        $children[isset($posts[$post['parentId']]) ? $post['parentId'] : 0][] = $postId;
+        $children[isset($posts[$post['parentId'] ?? '']) ? $post['parentId'] : 0][] = $postId;
     }
 
     $sorted = [];

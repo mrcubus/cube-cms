@@ -16,7 +16,7 @@ mkdir(T_WORK .'cache/1', 0777, true);
 
 $pdo = tDatabase();
 tInsert($pdo, 'client', ['id' => 1, 'name' => 'Test']);
-tInsert($pdo, 'user', ['id' => 1]);
+tInsert($pdo, 'user', ['id' => 1, 'email' => 'test@example.test', 'password' => '']);
 tInsert($pdo, 'user_group_client', ['id' => 1, 'clientId' => 1, 'userId' => 1]);
 tInsert($pdo, 'content_container', ['id' => 1, 'clientId' => 1, 'type' => 'media', 'name' => 'Medien', 'cachedrop' => 'disabled',
     'structure' => json_encode(['tabs' => ['a' => 'A'], 'fieldsets' => ['a' => ['rows' => [['blocks' => [[1, 2, 8, 17]]]]]]])]);
@@ -209,7 +209,6 @@ foreach( ['neue Datei' => ['upload' => ['hoch', 'x.png']], 'bearbeiten' => ['ren
     }
     $cases["Fehler: $label"] = implode("\n", $lines);
 }
-curl_close($curl);
 
 /* Vergleich */
 

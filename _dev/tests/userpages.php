@@ -60,7 +60,7 @@ $shared = $add('Doppelt', $team, [], ['firstname' => 'Zwei', 'lastname' => 'Mand
 tInsert($pdo, 'user_group_client', ['userId' => $userOf($shared), 'groupId' => $secondGroup, 'clientId' => $second, 'type' => 'admin', 'status' => 'active', 'valid' => 'permanent']);
 tInsert($pdo, 'user_group_client', ['userId' => $userId, 'groupId' => $secondGroup, 'clientId' => $second, 'type' => 'admin', 'status' => 'active', 'valid' => 'permanent']);
 $secret = $add('Zweifaktor', $child);
-tInsert($pdo, 'user_totp', ['userId' => $userOf($secret), 'secret' => 'x']);
+tInsert($pdo, 'user_totp', ['userId' => $userOf($secret), 'secret' => 'x', 'lastStep' => 0, 'created' => '2026-01-01 00:00:00']);
 $goneUgc = $add('Weg', $weg);
 $pdo->exec("UPDATE `cube_user_group_client` SET `changed` = '2026-02-05 01:02:03', `changedBy` = $goneUgc WHERE `id` = $off");
 $hiddenUser = $add('Verborgen', $hidden);

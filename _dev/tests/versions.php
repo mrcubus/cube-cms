@@ -144,7 +144,7 @@ $addField('notiz', 'text');
 $addField('farbe', 'select', ['mode' => 'select', 'selectItems' => "r = Rot\nb = Blau", 'emptyOption' => 1]);
 $addField('menge', 'text');
 $addField('ort', 'coordinates', ['showMap' => null]);
-$addField('fein', 'text', ['rte' => 'default']);
+$addField('fein', 'text', ['rte' => 1]);
 $addField('intern', 'text', ['view' => null]);
 $addField('zusatz', 'text', [], 2);
 [$first, $second] = $paragraphs();

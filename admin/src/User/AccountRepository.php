@@ -43,14 +43,15 @@ final class AccountRepository extends Repository
         return ( $account && $account['id'] !== $exceptId ) || $this->emailPending($email, $exceptId);
     }
 
-    // Neues Konto ohne Passwort. Rückgabe: seine ID
+    // Neues Konto ohne Passwort. Rückgabe: seine ID. Das leere Passwort muss dabeistehen: Die Spalte hat keinen Vorgabewert,
+    // im strengen SQL-Modus schlägt das Anlegen sonst fehl. Anmelden kann sich damit niemand.
     public function insert(
         string $email,
         array $profile
     ): int
     {
         [$set, $params] = $this->set($profile + ['email' => $email, 'previewKey' => bin2hex(random_bytes(50))]);
-        $this->run("INSERT INTO `{$this->prefix}user` SET {$set}, `verified` = NULL, `version` = 1", $params);
+        $this->run("INSERT INTO `{$this->prefix}user` SET {$set}, `password` = '', `verified` = NULL, `version` = 1", $params);
 
         return (int)$this->pdo->lastInsertId();
     }

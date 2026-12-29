@@ -20,7 +20,7 @@ include $site .'admin/function/function.cbFormHash.php';
 /* Beispieldaten */
 
 $person = function(string $name, array $data = []) use ( $pdo, $clientId, $admin ): int {
-    $id = tInsert($pdo, 'user', ['email' => "$name@example.test", 'firstname' => $name, 'lastname' => 'Test']);
+    $id = tInsert($pdo, 'user', ['email' => "$name@example.test", 'password' => '', 'firstname' => $name, 'lastname' => 'Test']);
     return tInsert($pdo, 'user_group_client', $data + ['userId' => $id, 'clientId' => $clientId, 'groupId' => $admin['groupId'], 'type' => 'user', 'status' => 'active', 'valid' => 'permanent']);
 };
 $anna = $person('Anna');

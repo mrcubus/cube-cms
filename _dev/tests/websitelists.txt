@@ -126,7 +126,7 @@ Dattel,Kirsche,Apfel,Banane,
 
 === Ausschnitt: skip hinter dem Ende
 / | erster , letzter , alle 
-Rückgabe: "TypeError: implode(): Argument #1 ($array) must be of type array, string given"
+Rückgabe: "TypeError: implode()"
 
 === Ausschnitt: negativ
 Banane,Apfel,Kirsche,Dattel,

@@ -55,6 +55,12 @@ final class TemplateFiles
             @unlink($new);
             throw new RuntimeException("Template-Datei konnte nicht geschrieben werden: {$path}");
         }
+
+        // OPcache prüft Dateien nur alle paar Sekunden oder gar nicht. Die Website führte sonst noch den alten Code aus und legte
+        // ihn womöglich in den Cache.
+        if( function_exists('opcache_invalidate') ) {
+            @opcache_invalidate($path, true);
+        }
     }
 
     // Dateien gelöschter Templates entfernen, danach auch das leere Verzeichnis

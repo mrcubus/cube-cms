@@ -102,7 +102,7 @@ function cbTokenizerColor( array|string $token ): string
     // Ungültige Zeichen ersetzen, sonst liefert htmlspecialchars() für den ganzen Bestandteil einen leeren Text
     $text = htmlspecialchars($text, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 
-    return isset($colors[$type]) ? '<span class="'. $colors[$type] .'">'. $text .'</span>' : $text;
+    return isset($colors[$type ?? '']) ? '<span class="'. $colors[$type] .'">'. $text .'</span>' : $text;
 }
 
 ?>

@@ -40,7 +40,7 @@ checkout: null
 defaultTemplate: null
 defaultWorkflow: null
 deleted: 0
-export: []
+export: ["csv"]
 id: 12
 itemsPerPage: null
 maxVersions: "10"

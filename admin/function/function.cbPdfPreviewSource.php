@@ -41,20 +41,19 @@ function cbPdfPreviewSource(
     $image = imagecreatetruecolor($info[0], $info[1]);
     imagefill($image, 0, 0, imagecolorallocate($image, 255, 255, 255));
     imagecopy($image, $source, 0, 0, 0, 0, $info[0], $info[1]);
-    imagedestroy($source);
+    unset($source);
 
     // Temporäres Verzeichnis, damit der Dateiname dem Namen der PDF entspricht
     $tmpDir = rtrim(sys_get_temp_dir(), '/\\') .'/cbpdf_'. bin2hex(random_bytes(8));
 
     if( !mkdir($tmpDir, 0700) ) {
-        imagedestroy($image);
         return null;
     }
 
     $path = $tmpDir .'/'. ( $filename !== '' ? $filename : 'datei' ) .'.jpg';
 
     $saved = imagejpeg($image, $path, 90);
-    imagedestroy($image);
+    unset($image);
 
     if( !$saved ) {
         @rmdir($tmpDir);

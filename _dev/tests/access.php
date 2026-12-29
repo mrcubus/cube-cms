@@ -91,7 +91,7 @@ tCheck('Container: anderes Recht, anderer Bereich, ungültige Einträge', $acces
 tInsert($pdo, 'client', ['id' => 1, 'name' => 'Mandant', 'status' => 'active', 'valid' => 'permanent']);
 tInsert($pdo, 'role', ['id' => 1, 'clientId' => 1, 'name' => 'Rolle']);
 tInsert($pdo, 'group', ['id' => 1, 'clientId' => 1, 'name' => 'Gruppe', 'roleId' => 1]);
-tInsert($pdo, 'user', ['id' => 1, 'email' => 'user@example.test', 'verified' => 1]);
+tInsert($pdo, 'user', ['id' => 1, 'email' => 'user@example.test', 'password' => '', 'verified' => 1]);
 tInsert($pdo, 'user_group_client', ['id' => 1, 'userId' => 1, 'groupId' => 1, 'clientId' => 1, 'type' => 'user', 'status' => 'active', 'valid' => 'permanent']);
 
 // Zufällige, aber bei jedem Lauf gleiche Rechte. $share: Anteil der gesetzten Rechte in Prozent

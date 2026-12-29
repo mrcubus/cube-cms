@@ -18,7 +18,7 @@ mkdir(T_WORK .'cache/1', 0777, true);
 
 $pdo = tDatabase();
 tInsert($pdo, 'client', ['id' => 1, 'name' => 'Test']);
-tInsert($pdo, 'user', ['id' => 1]);
+tInsert($pdo, 'user', ['id' => 1, 'email' => 'test@example.test', 'password' => '']);
 tInsert($pdo, 'user_group_client', ['id' => 1, 'clientId' => 1, 'userId' => 1]);
 
 // Container 1 = Beitrag, 2 = Absatz (eingebettet), 3 = Ziele der Verknüpfungen

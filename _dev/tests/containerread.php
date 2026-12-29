@@ -9,8 +9,8 @@ include __DIR__ .'/contentsetup.php';
 
 /* Daten */
 
-tInsert($pdo, 'user', ['id' => 1, 'email' => '1@example.org', 'firstname' => 'Erika', 'lastname' => 'Muster']);
-tInsert($pdo, 'user', ['id' => 2, 'email' => '2@example.org', 'firstname' => 'Max', 'lastname' => 'Beispiel']);
+tInsert($pdo, 'user', ['id' => 1, 'email' => '1@example.org', 'password' => '', 'firstname' => 'Erika', 'lastname' => 'Muster']);
+tInsert($pdo, 'user', ['id' => 2, 'email' => '2@example.org', 'password' => '', 'firstname' => 'Max', 'lastname' => 'Beispiel']);
 tInsert($pdo, 'user_group_client', ['id' => 1, 'clientId' => 1, 'userId' => 1, 'status' => 'active', 'valid' => 'permanent']);
 tInsert($pdo, 'user_group_client', ['id' => 2, 'clientId' => 1, 'userId' => 2, 'status' => 'inactive', 'valid' => 'limited', 'validFrom' => '2026-01-01 00:00:00', 'validTill' => '2026-01-02 00:00:00', 'deleted' => 1]);
 tInsert($pdo, 'workflow', $ids + ['id' => 3, 'name' => 'Gelöscht', 'deleted' => 1]);
@@ -23,7 +23,7 @@ $add(10, ['type' => 'content', 'name' => 'Alles <b> & "mehr"', 'parentId' => 3, 
     'cachedrop' => 'forced', 'checkout' => 1, 'defaultTemplate' => 1, 'defaultWorkflow' => 1, 'export' => 'json,csv', 'trash' => 'enabled', 'recoverable' => 30,
     'version' => 7, 'versionControl' => 'optional', 'versionControlDefault' => 'new', 'maxVersions' => 50, 'created' => '2026-01-02 03:04:05', 'createdBy' => 1, 'changed' => '2026-02-03 04:05:06', 'changedBy' => 2]);
 $add(11, []);
-$add(12, ['type' => 'media', 'name' => 'Ordner', 'checkout' => 0, 'trash' => 'disabled', 'export' => 'xml']);
+$add(12, ['type' => 'media', 'name' => 'Ordner', 'checkout' => 0, 'trash' => 'disabled', 'export' => 'csv']);
 $add(13, ['name' => 'Gelöschte Vorgaben', 'defaultTemplate' => 5, 'defaultWorkflow' => 3]);
 $add(14, ['name' => 'Fremdes Template', 'defaultTemplate' => 9]);
 $add(15, ['name' => 'Im Papierkorb', 'deleted' => 1]);

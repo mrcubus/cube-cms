@@ -20,7 +20,7 @@ foreach( [$name, 'Anderer'] as $i => $value ) {
     tInsert($pdo, 'api', ['clientId' => $clientId, 'name' => $value, 'status' => 'active', 'valid' => 'permanent']);
     tInsert($pdo, 'client', ['name' => $value, 'status' => 'active', 'valid' => 'permanent']);
     foreach( ['user' => $admin['groupId'], 'superadmin' => null] as $type => $groupId ) {
-        $id = tInsert($pdo, 'user', ['email' => "$type$i@example.test", 'verified' => 1, 'firstname' => 'Test', 'lastname' => $value, 'language' => 1]);
+        $id = tInsert($pdo, 'user', ['email' => "$type$i@example.test", 'password' => '', 'verified' => 1, 'firstname' => 'Test', 'lastname' => $value, 'language' => 1]);
         tInsert($pdo, 'user_group_client', ['userId' => $id, 'groupId' => $groupId, 'clientId' => $groupId ? $clientId : null, 'type' => $type, 'status' => 'active', 'valid' => 'permanent']);
     }
 }

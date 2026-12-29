@@ -156,7 +156,7 @@ $prepare = function(int $id) use ( $pdo, $site, $clientId, $admin ): array {
     tInsert($pdo, 'workflow_approval', ['workflowId' => $workflow, 'transition' => 'checkin', 'processId' => tInsert($pdo, 'approval_process', ['clientId' => $id, 'name' => 'Freigabe'])]);
     tInsert($pdo, 'fields', ['clientId' => $id, 'type' => 'text', 'fieldname' => 'feld']);
     foreach( ['nur', 'auch'] as $name ) {
-        $users[$name] = tInsert($pdo, 'user', ['email' => "$name$id@example.test", 'firstname' => $name, 'lastClient' => $id]);
+        $users[$name] = tInsert($pdo, 'user', ['email' => "$name$id@example.test", 'password' => '', 'firstname' => $name, 'lastClient' => $id]);
         tInsert($pdo, 'user_group_client', ['userId' => $users[$name], 'groupId' => $group, 'clientId' => $id, 'type' => 'user']);
     }
     tInsert($pdo, 'user_group_client', ['userId' => $users['auch'], 'groupId' => $admin['groupId'], 'clientId' => $clientId, 'type' => 'user']);

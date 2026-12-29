@@ -14,7 +14,7 @@ include __DIR__ .'/pages.php';
 
 $time = ['created' => '2026-01-02 03:04:05', 'createdBy' => $ugcId];
 $pdo->exec("UPDATE `cube_content_container` SET `visibility` = 'visible'");
-$pdo->exec("UPDATE `cube_content_container` SET `trash` = 'enabled', `export` = 'json', `itemsPerPage` = 10, `sort` = 'title', `order` = 'asc', `icon` = 'photo.svg', `versionControl` = 'optional', `versionControlDefault` = 'new', `maxVersions` = 5 WHERE `id` = 1");
+$pdo->exec("UPDATE `cube_content_container` SET `trash` = 'enabled', `export` = 'json', `itemsPerPage` = 10, `sort` = 'title', `order` = 'asc', `icon` = 'photo.svg', `versionControl` = 'optional', `versionControlDefault` = 'new', `maxVersions` = '10' WHERE `id` = 1");
 $pdo->exec("UPDATE `cube_content_container` SET `parentId` = 1, `depth` = 2 WHERE `id` = 2");
 $pdo->exec("UPDATE `cube_fields` SET `selectItems` = NULL, `notEmpty` = 1 WHERE `fieldname` = 'title' AND `containerId` = 1");
 

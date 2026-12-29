@@ -56,12 +56,12 @@ foreach( [1, 2, 3, 5] as $id ) {
     tInsert($pdo, 'content_container', $ids + ['id' => $id, 'type' => 'content', 'name' => "Container $id", 'cachedrop' => 'optional', 'defaultWorkflow' => $id === 1 ? 1 : null]);
 }
 foreach( [
-    [30, 3, 'Berta', null, 'active', 1, null], [31, 3, 'Kind', 30, 'draft', 1, null], [33, 3, 'Anton', null, 'active', 1, null], [38, 3, 'Gelöscht', null, 'active', 1, '2026-01-01 10:00:00'],
+    [30, 3, 'Berta', null, 'active', 1, null], [31, 3, 'Kind', 30, 'draft', 1, null], [33, 3, 'Anton', null, 'active', 1, null], [38, 3, 'Gelöscht', null, 'active', 1, 1],
     [50, 1, 'Beitrag', null, 'draft', 1, null], [51, 1, 'Unterbeitrag', 50, 'active', 1, null], [52, 1, 'Anderer', null, 'active', 1, null], [53, 1, 'Privat eigen', null, 'private', 1, null], [54, 1, 'Privat fremd', null, 'private', 2, null],
 ] as [$id, $containerId, $title, $parentId, $workflow, $createdBy, $deleted] ) {
     tInsert($pdo, 'posts', $ids + ['id' => $id, 'containerId' => $containerId, 'title' => $title, 'parentId' => $parentId, 'workflow' => $workflow, 'createdBy' => $createdBy, 'deleted' => $deleted, 'url' => "url-$id"]);
 }
-foreach( [['Vorlage', 'code', '[1]', null], ['Nur für 3', 'code', '[3]', null], ['Gelöscht', 'code', '[1]', '2026-01-01 10:00:00']] as $i => [$label, $type, $selectable, $deleted] ) {
+foreach( [['Vorlage', 'code', '[1]', null], ['Nur für 3', 'code', '[3]', null], ['Gelöscht', 'code', '[1]', 1]] as $i => [$label, $type, $selectable, $deleted] ) {
     tInsert($pdo, 'template', $ids + ['id' => $i + 1, 'type' => $type, 'label' => $label, 'filename' => "v$i", 'random' => 'r', 'selectable' => $selectable, 'deleted' => $deleted]);
 }
 foreach( [

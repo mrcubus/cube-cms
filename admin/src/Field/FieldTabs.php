@@ -63,7 +63,7 @@ final class FieldTabs
         }
 
         $this->tabs = $tabs + ( $isView ? self::INFO : [] );
-        $this->active = isset($this->all()[$remembered]) ? (int)$remembered : 1;
+        $this->active = isset($this->all()[$remembered ?? '']) ? (int)$remembered : 1;
     }
 
     // [Nummer => Name aus $lang['tab']]

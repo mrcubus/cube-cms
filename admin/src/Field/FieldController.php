@@ -286,7 +286,7 @@ final class FieldController extends ContainerPageController
             'choices' => $choices,
 
             // Beiträge des Containers am anderen Ende einer Relation
-            'targetContainerZone' => ( $choices->all[$target]['type'] ?? null ) === 'content' ? 'content' : 'media'
+            'targetContainerZone' => ( $choices->all[$target ?? '']['type'] ?? null ) === 'content' ? 'content' : 'media'
         ];
     }
 

@@ -129,7 +129,7 @@ $renderField($lang['label']['comment'], cbHtml($container->comment));
 $renderField($lang['label']['itemsPerPage'], cbHtml($container->itemsPerPage));
 
 // Sortieren nach
-$renderField($lang['label']['sortBy'], cbHtml($lang['sortBy'][$container->sort] ?? $container->sort));
+$renderField($lang['label']['sortBy'], cbHtml($lang['sortBy'][$container->sort ?? ''] ?? $container->sort));
 
 // Reihenfolge
 $renderField($lang['label']['order'], cbHtml($lang[$container->order] ?? $container->order));
@@ -232,7 +232,7 @@ $renderField($lang['label']['trash'], cbHtml($lang[$container->trash] ?? $contai
 
 // Wiederherstellbar
 if( $container->trash != 'disabled' ) {
-    $renderField($lang['label']['recoverable'], cbHtml($lang['trash']['days'][$container->recoverable] ?? $lang['mdash']));
+    $renderField($lang['label']['recoverable'], cbHtml($lang['trash']['days'][$container->recoverable ?? ''] ?? $lang['mdash']));
 }
 
 ?>

@@ -242,7 +242,7 @@ $browse = $enter('eva');
 $browse('probe.php?id=3');
 $response = $browse('probe.php?id=4', ['a' => 'b']);
 $note('Pflicht: Formular abschicken', $result($response));
-tInsert($pdo, 'user_totp', ['userId' => $evaUser, 'secret' => 'x', 'created' => '2026-01-01 00:00:00']);
+tInsert($pdo, 'user_totp', ['userId' => $evaUser, 'secret' => 'x', 'lastStep' => 0, 'created' => '2026-01-01 00:00:00']);
 $note('Pflicht: eingerichtet, gemerkt ist der letzte normale Aufruf', $result($browse('probe.php'), 'Session'));
 
 /* 7. Fehler der Datenbank */

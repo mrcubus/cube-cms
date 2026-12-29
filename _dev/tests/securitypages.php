@@ -15,7 +15,7 @@ include __DIR__ .'/pages.php';
 
 $pdo->exec("UPDATE `cube_user_group_client` SET `lastLogin` = NULL");
 $person = function(string $name, array $data = [], array $user = []) use ( $pdo, $clientId ): int {
-    $id = tInsert($pdo, 'user', $user + ['email' => strtolower($name) .'@example.test', 'verified' => 1, 'firstname' => $name, 'lastname' => 'Test <b>']);
+    $id = tInsert($pdo, 'user', $user + ['email' => strtolower($name) .'@example.test', 'password' => '', 'verified' => 1, 'firstname' => $name, 'lastname' => 'Test <b>']);
     tInsert($pdo, 'user_group_client', $data + ['userId' => $id, 'clientId' => $clientId, 'type' => 'user', 'status' => 'active', 'valid' => 'permanent']);
     return $id;
 };

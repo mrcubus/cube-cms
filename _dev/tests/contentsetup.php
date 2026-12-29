@@ -80,10 +80,10 @@ foreach( [
 ] as [$id, $containerId, $title, $parentId, $workflow, $createdBy] ) {
     tInsert($pdo, 'posts', $ids + ['id' => $id, 'containerId' => $containerId, 'title' => $title, 'parentId' => $parentId, 'workflow' => $workflow, 'createdBy' => $createdBy]);
 }
-tInsert($pdo, 'posts', $ids + ['id' => 38, 'containerId' => 3, 'title' => 'Gelöscht', 'workflow' => 'active', 'createdBy' => 1, 'deleted' => '2026-01-01 10:00:00']);
+tInsert($pdo, 'posts', $ids + ['id' => 38, 'containerId' => 3, 'title' => 'Gelöscht', 'workflow' => 'active', 'createdBy' => 1, 'deleted' => 1]);
 tInsert($pdo, 'posts', ['clientId' => 2, 'id' => 39, 'containerId' => 3, 'title' => 'Anderer Mandant', 'workflow' => 'active', 'createdBy' => 1]);
 
-foreach( [['Vorlage & A', 'code', '[1]', null], ['Vorlage B', 'code', '[1,3]', null], ['Nur für 3', 'code', '[3]', null], ['Gelöscht', 'code', '[1]', '2026-01-01 10:00:00']] as $i => [$label, $type, $selectable, $deleted] ) {
+foreach( [['Vorlage & A', 'code', '[1]', null], ['Vorlage B', 'code', '[1,3]', null], ['Nur für 3', 'code', '[3]', null], ['Gelöscht', 'code', '[1]', 1]] as $i => [$label, $type, $selectable, $deleted] ) {
     tInsert($pdo, 'template', $ids + ['id' => $i + 1, 'type' => $type, 'label' => $label, 'filename' => "v$i", 'random' => 'r', 'selectable' => $selectable, 'deleted' => $deleted]);
 }
 

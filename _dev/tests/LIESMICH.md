@@ -101,6 +101,10 @@ Prüfen die Stellen des CMS, an denen ein Fehler Daten kostet und nicht sofort a
 | `twofactor` | `twofactor.php` | Zwei-Faktor-Anmeldung: Codes, Notfall-Codes, Sperre, Profil, Zurücksetzen, Pflicht, Anmeldung vor dem Datenbank-Update |
 | `repair` | `repair.php` | Verknüpfungen ohne doppelte Zeilen, Reparatur der Altdaten (Migrationen 014 und 015) |
 
+## Strenger SQL-Modus
+
+Alle Verbindungen der Tests laufen im strengen SQL-Modus (`T_SQLMODE` in `lib.php`), wie er bei MySQL und MariaDB üblich ist. XAMPP schaltet ihn aus: Ohne diese Einstellung fielen fehlende Pflichtangaben und unpassende Werte erst auf dem Server auf. Beispieldaten müssen deshalb zu den Spalten passen.
+
 ## Unter Linux
 
 Der Workflow `.github/workflows/linux.yml` führt alles auf GitHub aus, gestartet wird er dort von Hand (Actions > Linux > Run workflow):

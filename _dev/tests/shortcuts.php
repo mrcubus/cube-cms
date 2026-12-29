@@ -10,7 +10,7 @@ include __DIR__ .'/site_setup.php';
 // Superadmins und Mandanten verwaltet nur ein Superadmin
 $super = $browser($url);
 tCheck('Anmeldung als Superadmin', $signIn($super, 'super@example.test')['code'] === 302);
-$other = tInsert($pdo, 'user', ['verified' => 1, 'email' => 'zweiter@example.test', 'firstname' => 'Zweiter', 'lastname' => 'Super', 'language' => 1, 'dateFormat' => 'd.m.Y', 'timeFormat' => '24h', 'version' => 1]);
+$other = tInsert($pdo, 'user', ['verified' => 1, 'email' => 'zweiter@example.test', 'password' => '', 'firstname' => 'Zweiter', 'lastname' => 'Super', 'language' => 1, 'dateFormat' => 'd.m.Y', 'timeFormat' => '24h', 'version' => 1]);
 
 $areas = [
     'superadmin' => [$super, tInsert($pdo, 'user_group_client', ['userId' => $other, 'type' => 'superadmin', 'status' => 'active', 'valid' => 'permanent', 'created' => '2026-01-01 10:00:00', 'createdBy' => $ugcId])],

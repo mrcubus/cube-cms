@@ -67,8 +67,7 @@ $url = tServer($site, ['-d', 'display_errors=1', '-d', 'short_open_tag=0']);
 $headers = [];
 $get = function(string $template, string $query = '') use ( $url, &$headers ): string
 {
-    $body = (string)file_get_contents("{$url}index.php?client=1&id=1&template=$template$query", false, stream_context_create(['http' => ['ignore_errors' => true, 'timeout' => 30]]));
-    $headers = $http_response_header ?? [];
+    [$body, $headers] = tGet("{$url}index.php?client=1&id=1&template=$template$query");
     return $body;
 };
 $twice = fn(string $template, string $query = '') => [$get($template, $query), $get($template, $query)];
