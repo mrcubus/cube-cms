@@ -90,8 +90,10 @@ final class UploadValidator
         string $path
     ): ?array
     {
+        include_once C_BACKEND_PATH .'function/function.cbImageSize.php';
+
         // Bei sehr kleinen Dateien meldet PHP zusätzlich einen Lesefehler
-        $dimensions = @getimagesize($path);
+        $dimensions = @cbImageSize($path);
 
         if( $dimensions === false ) {
             return null;

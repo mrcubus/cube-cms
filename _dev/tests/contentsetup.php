@@ -136,7 +136,7 @@ function tFieldHtml(string $html): string
     global $messages, $icons;
 
     foreach( file(T_WORK .'php.log', FILE_IGNORE_NEW_LINES) as $line ) {
-        $messages[] = str_replace(T_DB, 'DB', preg_replace('/^\[.*?\] /', '', $line));
+        $messages[] = str_replace([T_WORK, T_DB], ['', 'DB'], preg_replace('/^\[.*?\] /', '', $line));
     }
     $html = strtr(str_replace("\r\n", "\n", $html), $icons);
     $messages = str_replace(T_WORK, '', $messages);

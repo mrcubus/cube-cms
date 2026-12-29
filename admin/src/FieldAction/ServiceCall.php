@@ -26,7 +26,7 @@ final class ServiceCall
             CURLOPT_FOLLOWLOCATION => false,
             CURLOPT_TIMEOUT        => (int)$config['timeout'],
             CURLOPT_CONNECTTIMEOUT => min((int)$config['timeout'], 10),
-            CURLOPT_HTTPHEADER     => ['Accept: application/json', ...( $isPost ? ['Content-Type: application/json'] : [] ), ...$config['headers']],
+            CURLOPT_HTTPHEADER     => self::headers($config['headers'], $isPost),
             CURLOPT_USERAGENT      => 'Cube CMS',
             CURLOPT_WRITEFUNCTION  => function(CurlHandle $curl, string $chunk) use ( &$body ): int {
                 $body .= $chunk;
@@ -54,6 +54,21 @@ final class ServiceCall
         }
 
         throw new ServiceException('errorRequest', $success ? "HTTP $status" : $error);
+    }
+
+    // Eigene Header ersetzen die Vorgaben gleichen Namens, sonst kämen beide beim Dienst an
+    private static function headers(
+        array $headers,  # Einstellung des Felds: ["Name: Wert", ...]
+        bool $isPost
+    ): array
+    {
+        $default = ['accept' => 'Accept: application/json'] + ( $isPost ? ['content-type' => 'Content-Type: application/json'] : [] );
+
+        foreach( $headers as $header ) {
+            unset($default[strtolower(trim(explode(':', $header, 2)[0]))]);
+        }
+
+        return [...array_values($default), ...$headers];
     }
 
     // Werte an die Adresse hängen, vor einen Anker. Leere fallen weg.

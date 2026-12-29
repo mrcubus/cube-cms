@@ -236,7 +236,8 @@ function tLog(?string $ignore = null): array
 }
 
 // Alle Fälle mit <Name des Tests>.txt vergleichen oder die Datei neu schreiben (Aufruf mit "neu")
-function tCompareCases(array $cases): never
+// $adjust(Text, erwarteter Text) gleicht vorher an, was sich je nach Server unterscheiden darf
+function tCompareCases(array $cases, ?callable $adjust = null): never
 {
     global $argv;
 
@@ -261,6 +262,9 @@ function tCompareCases(array $cases): never
     }
     foreach( $cases as $name => $html )
     {
+        if( $adjust && isset($expected[$name]) ) {
+            $html = $adjust(rtrim($html), $expected[$name]);
+        }
         $info = "fehlt in $file";
         if( isset($expected[$name]) ) {
             // Erste abweichende Zeile zeigen

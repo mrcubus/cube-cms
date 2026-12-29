@@ -1,5 +1,7 @@
 <?php
 
+include_once C_BACKEND_PATH .'function/function.cbImageSize.php';
+
 /* Lesen-Ansicht: Upload und Thumbnail */
 
 // Gibt das HTML des Feldes ohne Label zurück. Aufruf und Aufbau von $context: siehe cbContentView()
@@ -21,7 +23,7 @@ function cbContentViewUpload(
         return '<div class="card-plaintext"><p>'. $lang['content']['fileNotFound'] .'</p></div>';
     }
 
-    $size = getimagesize(C_MEDIA_PATH . $file);
+    $size = cbImageSize(C_MEDIA_PATH . $file);
 
     // Kein Bild
     if( $size === false )

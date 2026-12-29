@@ -261,4 +261,26 @@ foreach( ['gleicher Pfad' => null, 'neuer Pfad' => 1] as $name => $newPath )
     $cases["Ablage: Abbruch beim Speichern, $name"] = 'Dateien: '. $files() .' | '. ( is_file(C_MEDIA_PATH . $current) && md5_file(C_MEDIA_PATH . $current) === $hash ? 'bisheriges Bild unverändert' : 'BISHERIGES BILD VERLOREN' );
 }
 
-tCompareCases($cases);
+// Die Leerzeichen dieser Meldung hängen von der PHP-Version ab
+$cases = preg_replace('/gd-png:\s+/', 'gd-png: ', $cases);
+
+// Farben an Kanten rechnet jede GD-Version etwas anders: "?" (keine der Farben) und eine Farbe gelten dort als gleich
+tCompareCases($cases, function(string $is, string $should): string {
+    $lines = explode("\n", $is);
+    $expected = explode("\n", $should);
+    foreach( $lines as $y => $line )
+    {
+        if( !str_starts_with($line, '    ') || strlen($line) !== strlen($expected[$y] ?? '') ) {
+            continue;
+        }
+        for( $x = 4; $x < strlen($line); $x++ )
+        {
+            $letter = $expected[$y][$x];
+            $around = [$expected[$y - 1][$x] ?? $letter, $expected[$y + 1][$x] ?? $letter, $expected[$y][$x - 1], $expected[$y][$x + 1] ?? $letter];
+            if( $letter === '?' || ( $line[$x] === '?' && array_diff($around, [$letter, ' ']) ) ) {
+                $lines[$y][$x] = $letter;
+            }
+        }
+    }
+    return implode("\n", $lines);
+});

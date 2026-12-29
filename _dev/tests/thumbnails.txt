@@ -1546,7 +1546,7 @@ cbPostSaveThumbnail: Post 7, Feld 200: Bildformat wird nicht unterstützt: image
 === Beschädigtes Bild
 kein Bild
 Dateien: -
-PHP: imagecreatefrompng(): gd-png:  fatal libpng error: Read Error: truncated data
+PHP: imagecreatefrompng(): gd-png: fatal libpng error: Read Error: truncated data
 PHP: imagecreatefrompng(): gd-png error: setjmp returns error condition
 PHP: imagecreatefrompng(): "media/1/kaputt.png" is not a valid PNG file
 cbPostSaveThumbnail: Post 7, Feld 200: Bild ist beschädigt: kaputt.png
@@ -2210,7 +2210,7 @@ Dateien: 1/7/200/alt/groesse-aehnliches-1.png
 === Ablage: beschädigtes Bild lässt das vorhandene stehen
 kein Bild
 Dateien: 1/7/200/alt/frueher.png
-PHP: imagecreatefrompng(): gd-png:  fatal libpng error: Read Error: truncated data
+PHP: imagecreatefrompng(): gd-png: fatal libpng error: Read Error: truncated data
 PHP: imagecreatefrompng(): gd-png error: setjmp returns error condition
 PHP: imagecreatefrompng(): "media/1/kaputt.png" is not a valid PNG file
 cbPostSaveThumbnail: Post 7, Feld 200: Bild ist beschädigt: kaputt.png

@@ -1,5 +1,7 @@
 <?php
 
+include_once C_BACKEND_PATH .'function/function.cbImageSize.php';
+
 /* Bearbeiten-Maske: Upload */
 
 // Gibt das HTML des Feldes ohne Label zurück. Aufruf und Aufbau von $context: siehe cbContentEdit()
@@ -58,7 +60,7 @@ function cbContentEditUploadRead(
     }
 
     // Kein Bild
-    elseif( getimagesize($filePath) === false ) {
+    elseif( cbImageSize($filePath) === false ) {
         $name = pathinfo($filePath, PATHINFO_BASENAME);
         $html = '<p><a href="'. C_MEDIA_URL . $value['content'] .'" download="'. $name .'" target="_blank">'. $name .'</a></p>';
     }
@@ -103,7 +105,7 @@ function cbContentEditUploadInput(
         $file = pathinfo($filePath);
 
         // Handelt es sich um ein Bild?
-        if( getimagesize($filePath) !== false )
+        if( cbImageSize($filePath) !== false )
         {
             $data .= cbContentEditUploadImage($context, $fieldId, $value);
         }
@@ -204,7 +206,7 @@ function cbContentEditUploadOptions(
                                                 <div class="card-content-checkbox">'."\n";
 
     // Option zum neu erzeugen von Thumbnails nur für Bilder
-    if( getimagesize($filePath) !== false )
+    if( cbImageSize($filePath) !== false )
     {
         $data .= '                                                    <label for="_'. substr(md5(serialize($path . $fieldId .'rebuild')), 0, 8) .'">
                                                         <input class="form-checkbox" id="_'. substr(md5(serialize($path . $fieldId .'rebuild')), 0, 8) .'" name="'. $inputName .'[rebuild]" type="checkbox" value="1"';

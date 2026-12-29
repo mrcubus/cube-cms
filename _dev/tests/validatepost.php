@@ -104,7 +104,7 @@ $case = function(string $name, array $visible, array $post, array $options = [])
         foreach( is_array($result[$part]) ? $result[$part] : [] as $key => $value )
         {
             // Je Feld eine Zeile
-            foreach( $part === 'data' && is_array($value) ? $value : [null => $value] as $field => $item ) {
+            foreach( $part === 'data' && is_array($value) ? $value : ['' => $value] as $field => $item ) {
                 $lines[] = '    '. $key . ( $field === '' ? '' : "/$field" ) .' '. json_encode($item, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
             }
         }

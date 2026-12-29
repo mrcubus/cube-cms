@@ -48,8 +48,13 @@ POST /daten {"Accept":"application/json","Content-Length":"31","Content-Type":"a
 {"text":"ä&b=\"<c>\"\n\/%20+"}
 {"ok":true,"message":"[fieldAction.resultNone&]","fields":[],"changed":0,"skipped":[]}
 
+=== Aufruf: POST, eigener Content-Type
+POST /daten {"Accept":"application/json","Content-Length":"2","User-Agent":"Cube CMS","content-type":"text/plain"}
+{}
+{"ok":true,"message":"[fieldAction.resultNone&]","fields":[],"changed":0,"skipped":[]}
+
 === Aufruf: POST, eigene Header
-POST /daten {"Accept":"application/json","Authorization":"Bearer abc","Content-Length":"2","Content-Type":"application/json","User-Agent":"Cube CMS","X-Test":"ja"}
+POST /daten {"Accept":"text/plain","Authorization":"Bearer abc","Content-Length":"2","Content-Type":"application/json","User-Agent":"Cube CMS","X-Test":"ja"}
 {}
 {"ok":true,"message":"[fieldAction.resultNone&]","fields":[],"changed":0,"skipped":[]}
 
@@ -104,8 +109,13 @@ GET /daten?text=ä&b="<c>"
 
 {"ok":true,"message":"[fieldAction.resultNone&]","fields":[],"changed":0,"skipped":[]}
 
+=== Aufruf: GET, eigener Content-Type
+GET /daten {"Accept":"application/json","User-Agent":"Cube CMS","content-type":"text/plain"}
+
+{"ok":true,"message":"[fieldAction.resultNone&]","fields":[],"changed":0,"skipped":[]}
+
 === Aufruf: GET, eigene Header
-GET /daten {"Accept":"application/json","Authorization":"Bearer abc","User-Agent":"Cube CMS","X-Test":"ja"}
+GET /daten {"Accept":"text/plain","Authorization":"Bearer abc","User-Agent":"Cube CMS","X-Test":"ja"}
 
 {"ok":true,"message":"[fieldAction.resultNone&]","fields":[],"changed":0,"skipped":[]}
 

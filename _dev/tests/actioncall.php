@@ -98,6 +98,7 @@ foreach( ['POST', 'GET'] as $method )
     $request("$method, ohne Quellfelder", ['method' => $method], $filled);
     $request("$method, unbekannte Felder", ['method' => $method, 'sourceFields' => [99, 1]], [99 => 'geheim'] + $filled);
     $request("$method, Sonderzeichen", ['method' => $method, 'sourceFields' => [1]], [1 => "ä&b=\"<c>\"\n/%20+"]);
+    $request("$method, eigener Content-Type", ['method' => $method, 'headers' => ['content-type: text/plain']], []);
     $request("$method, eigene Header", ['method' => $method, 'headers' => ['X-Test: ja', 'Accept: text/plain', 'Authorization: Bearer abc']], []);
 }
 $request('GET, Adresse mit Parametern', ['method' => 'GET', 'url' => $service .'daten?a=1', 'sourceFields' => [1]], $filled);

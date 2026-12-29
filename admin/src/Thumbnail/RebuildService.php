@@ -63,8 +63,10 @@ final class RebuildService
         array $post
     ): ?array
     {
+        include_once C_BACKEND_PATH .'function/function.cbImageSize.php';
+
         $source = C_MEDIA_PATH . $post['source'];
-        $dimensions = is_file($source) ? @getimagesize($source) : false;
+        $dimensions = is_file($source) ? @cbImageSize($source) : false;
 
         if( !$dimensions ) {
             return null;

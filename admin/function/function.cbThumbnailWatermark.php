@@ -1,5 +1,7 @@
 <?php
 
+include_once C_BACKEND_PATH .'function/function.cbImageSize.php';
+
 /* Wasserzeichen eines Thumbnail-Felds */
 
 // Rückgabe: ['file', 'width', 'height', 'x', 'y', 'padding', 'max', 'maxUnit'], null = kein Wasserzeichen
@@ -25,7 +27,7 @@ function cbThumbnailWatermark(
         return null;
     }
 
-    $dimensions = @getimagesize(C_MEDIA_PATH . $watermark['file']);
+    $dimensions = @cbImageSize(C_MEDIA_PATH . $watermark['file']);
 
     if( !$dimensions ) {
         error_log('cbThumbnailWatermark: Feld '. $fieldId .': Das Wasserzeichen ist kein Bild');

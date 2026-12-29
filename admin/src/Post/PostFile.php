@@ -76,8 +76,10 @@ final class PostFile
         $name = cbUploadFilename($upload['name']);
         $path = $this->directory() . $name['basename'];
 
+        include_once C_BACKEND_PATH .'function/function.cbImageSize.php';
+
         // false = keine Grafikdatei. Bei sehr kleinen Dateien meldet PHP zusätzlich einen Lesefehler.
-        $dimensions = @getimagesize($upload['tmp_name']);
+        $dimensions = @cbImageSize($upload['tmp_name']);
 
         $size = [
             'filesize' => filesize($upload['tmp_name']),
@@ -153,11 +155,13 @@ final class PostFile
         array $input
     ): void
     {
+        include_once C_BACKEND_PATH .'function/function.cbImageSize.php';
+
         $path = $this->rename($input['rename'] ?? null);
         $focus = ( $input['focus'] ?? null ) ?: null;
         $newPath = !empty($input['newPath']);
 
-        if( !empty($input['rebuild']) && @getimagesize(C_MEDIA_PATH . $path) !== false ) {
+        if( !empty($input['rebuild']) && @cbImageSize(C_MEDIA_PATH . $path) !== false ) {
             $this->rebuildThumbnails(C_MEDIA_PATH . $path, $focus, $newPath);
         }
 

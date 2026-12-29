@@ -47,7 +47,8 @@ WHERE f.`clientId` = :clientId AND f.`containerId` = :containerId AND f.`targetF
         }
 
         $file = pathinfo($source);
-        $dimensions = getimagesize($source);
+        include_once C_BACKEND_PATH .'function/function.cbImageSize.php';
+        $dimensions = cbImageSize($source);
         $created = [];
 
         foreach( $fields as $id => $field )

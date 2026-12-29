@@ -135,6 +135,9 @@ $case = function(string $name, array $settings, array $values, array $options = 
             $result = get_class($e) .': '. preg_replace('/, called in .*/', '', $e->getMessage());
         }
 
+        // Je nach PHP-Version anders formuliert
+        $result = str_replace('Cannot access offset of type array on array', 'Illegal offset type', $result);
+
         // Die Grenze des Servers steht in der php.ini
         $result = preg_replace('/("errorCode":61,[^|]*\| )[^"]+/', '$1Grenze', $result);
 
