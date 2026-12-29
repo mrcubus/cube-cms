@@ -261,8 +261,8 @@ foreach( ['gleicher Pfad' => null, 'neuer Pfad' => 1] as $name => $newPath )
     $cases["Ablage: Abbruch beim Speichern, $name"] = 'Dateien: '. $files() .' | '. ( is_file(C_MEDIA_PATH . $current) && md5_file(C_MEDIA_PATH . $current) === $hash ? 'bisheriges Bild unverändert' : 'BISHERIGES BILD VERLOREN' );
 }
 
-// Die Leerzeichen dieser Meldung hängen von der PHP-Version ab
-$cases = preg_replace('/gd-png:\s+/', 'gd-png: ', $cases);
+// Wortlaut, Anzahl und Zeilenumbrüche der Meldungen von libpng hängen vom Server ab
+$cases = preg_replace('/(?:PHP: [^\n]*gd-png[^\n]*\n+)+/', "PHP: Meldung von libpng\n", $cases);
 
 // Farben an Kanten rechnet jede GD-Version etwas anders: "?" (keine der Farben) und eine Farbe gelten dort als gleich
 tCompareCases($cases, function(string $is, string $should): string {

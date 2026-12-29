@@ -8,6 +8,7 @@
 // Dass Fehler nichts halb Gespeichertes hinterlassen, prüft save.php, die Maße der Vorschaubilder thumbnails.php.
 
 include __DIR__ .'/lib.php';
+include_once __DIR__ .'/../../admin/function/function.cbImageSize.php';
 
 mkdir(T_WORK .'media');
 mkdir(T_WORK .'cache/1', 0777, true);
@@ -87,7 +88,7 @@ $state = function(?int $id) use ( $pdo, $short ): array
         // Größe und Maße müssen zur Datei passen
         if( $row['content'] !== null ) {
             $path = T_WORK .'media/'. $row['content'];
-            $row['Datei'] = !is_file($path) ? 'fehlt' : ( filesize($path) == $row['filesize'] && ( @getimagesize($path)[0] ?? null ) == $row['width'] ? 'passt' : 'passt nicht' );
+            $row['Datei'] = !is_file($path) ? 'fehlt' : ( filesize($path) == $row['filesize'] && ( @cbImageSize($path)[0] ?? null ) == $row['width'] ? 'passt' : 'passt nicht' );
             $row['content'] = $short($row['content']);
         }
         // Hängt von der Version der Grafik-Bibliothek ab
