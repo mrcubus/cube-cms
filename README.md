@@ -46,7 +46,7 @@ There are no themes, and you need neither Composer nor Node.js to run it.
 |---|---|
 | PHP | 8.1 or newer with `pdo_mysql`, `mbstring`, `openssl`, `fileinfo`, `json` and `session` |
 | Recommended | `gd` or `imagick` for thumbnails, `curl` for the action field, `zlib` |
-| Database | MariaDB 10.3 or newer, or MySQL 5.7.7 or newer |
+| Database | MariaDB 10.3 or newer, or MySQL 8.0 or newer |
 | Web server | Apache 2.4 with `mod_rewrite` and `AllowOverride All` |
 
 IIS and nginx need extra setup. On IIS, the included `web.config` files protect the folders, but you have to add the URL rewriting for `/admin/` yourself. On nginx, you add both; the `LIESMICH.txt` in the package lists the rules to start from. Test the protection on your own server.

@@ -9,7 +9,7 @@
 // Mindestanforderungen
 const CI_PHP_MIN     = '8.1.0';
 const CI_MARIADB_MIN = '10.3.0';
-const CI_MYSQL_MIN   = '5.7.7';
+const CI_MYSQL_MIN   = '8.0.0';
 
 // Text für HTML maskieren
 function ciHtml(mixed $value): string

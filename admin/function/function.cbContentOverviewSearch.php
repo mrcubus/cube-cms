@@ -17,23 +17,10 @@ function cbContentOverviewSearch(
     bool $trash = false
 ): array
 {
-    $match = cbContentOverviewMatch($pdo, $containerIds, $criteria, $status, $ugcId, $trash);
-    $total = cbContentOverviewMatchCount($pdo, $match);
+    [$where, $params] = cbContentOverviewMatch($pdo, $containerIds, $criteria, $status, $ugcId, $trash);
+    ['ids' => $ids, 'total' => $total] = cbPostListFind($pdo, $where, $params, $sort, $limit, $offset, (bool)$criteria);
 
-    if( $total === 0 ) {
-        return ['items' => [], 'total' => 0];
-    }
-
-    [$where, $params] = $match;
-
-    $stmt = $pdo->prepare('SELECT '. cbPostListColumns() .' FROM `'. C_TABLEPREFIX ."posts` AS p
-        {$sort['join']}
-        WHERE $where
-        ORDER BY {$sort['order']}
-        LIMIT $limit OFFSET $offset");
-    $stmt->execute($params + $sort['params']);
-
-    $items = array_column($stmt->fetchAll(PDO::FETCH_ASSOC), null, 'id');
+    $items = cbPostListRows($pdo, $ids, cbPostListColumns());
     $paths = cbFetchBreadcrumbs($pdo, array_keys($items));
 
     foreach( $items as $id => $item ) {
@@ -110,22 +97,6 @@ function cbFetchBreadcrumbs(
     $stmt->execute($params);
 
     return array_map(fn(array $titles) => implode(' > ', $titles), $stmt->fetchAll(PDO::FETCH_GROUP | PDO::FETCH_COLUMN));
-}
-
-// Angaben einzelner Beiträge wie in der Übersicht. Rückgabe: [ID => Zeile]
-function cbFetchPostsByIds(
-    PDO $pdo,
-    array $containerIds,
-    array $ids
-): array
-{
-    [$containerIn, $containerParams] = cbPostListIn($containerIds, 'container');
-    [$in, $params] = cbPostListIn($ids, 'id');
-
-    $stmt = $pdo->prepare('SELECT '. cbPostListColumns() .' FROM `'. C_TABLEPREFIX ."posts` AS p WHERE p.`containerId` $containerIn AND p.`id` $in");
-    $stmt->execute($containerParams + $params);
-
-    return array_column($stmt->fetchAll(PDO::FETCH_ASSOC), null, 'id');
 }
 
 ?>

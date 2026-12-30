@@ -15,7 +15,8 @@ final class SearchCriteria
         private readonly array $datetimes = [],  # Felder mit Datum und Uhrzeit
         private readonly array $lists = [],      # Felder mit einer JSON-Liste von IDs, z.B. [1,4]
         private readonly array $choices = [],    # Felder mit einer JSON-Liste von Texten, z.B. ["rot","blau"]
-        private readonly array $relations = []   # Mehrere Werte aus einer anderen Tabelle: [Feld => Abfrage, in der die Spalte vorkommt]
+        private readonly array $relations = [],  # Mehrere Werte aus einer anderen Tabelle: [Feld => Abfrage, in der die Spalte vorkommt]
+        private readonly array $lookups = []     # Wert aus einer anderen Tabelle: [Feld => ['column' => Spalte dort, 'match' => 'p.id IN(SELECT ... WHERE ...']]
     ) {}
 
     // Felder, die in einer gleichnamigen Spalte stehen, dazu andere wie im Konstruktor. Immer dabei: ID, Kommentar, wer und wann.
@@ -86,6 +87,11 @@ final class SearchCriteria
         $operator = (string)$line['operator'];
         $value = $line['value'] ?? '';
 
+        // Gesucht ist ein Wert: zuerst die passenden Zeilen der anderen Tabelle finden, statt für jeden Eintrag dort nachzusehen.
+        // Ob nichts eingetragen ist, zeigt nur der Blick vom Eintrag aus, denn dann kann die Zeile dort fehlen.
+        $lookup = in_array($operator, ['empty', 'booleanFalse'], true) ? null : $this->lookups[$field] ?? null;
+        $column = $lookup['column'] ?? $column;
+
         if( isset($this->relations[$field]) ) {
             $sql = $operator === 'empty' ? "NOT EXISTS({$this->relations[$field]})" : "EXISTS({$this->relations[$field]} AND ". $this->value($column, $operator, is_array($value) ? '' : (string)$value) .')';
         } elseif( $operator === 'empty' ) {
@@ -99,6 +105,11 @@ final class SearchCriteria
             $sql = $this->datetime($column, $operator, is_array($value) ? $value : []);
         } else {
             $sql = $this->value($column, $operator, is_array($value) ? '' : (string)$value);
+        }
+
+        if( $lookup ) {
+            // COALESCE: Sonst sieht die Datenbank manchmal doch wieder für jeden Eintrag einzeln nach
+            $sql = "COALESCE({$lookup['match']} AND ($sql)), 0)";
         }
 
         // Ausschließen: COALESCE, damit Einträge ohne Angabe im Feld erhalten bleiben

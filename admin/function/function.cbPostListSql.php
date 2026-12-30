@@ -27,6 +27,63 @@ function cbPostListIn(
     return ['IN('. ( $params ? implode(', ', array_keys($params)) : 'NULL' ) .')', $params];
 }
 
+// IDs einer Seite in der Reihenfolge der Liste und die Anzahl aller Treffer. Die Angaben dazu liest danach cbPostListRows():
+// Bei vielen Beiträgen ist das um ein Vielfaches schneller, weil die Datenbank nur IDs sortiert und nicht ganze Zeilen.
+//
+// Rückgabe: ['ids' => [ID, ...], 'total' => Anzahl ohne Rücksicht auf die Seite]
+function cbPostListFind(
+    PDO $pdo,
+    string $where,
+    array $params,
+    array $sort,            # Ergebnis von cbBuildSortClause()
+    int $limit,
+    int $offset,
+    bool $isSearch = false  # Teure Bedingung (Suche in Feldern): nur einmal prüfen und die Treffer dabei zählen
+): array
+{
+    $from = 'FROM `'. C_TABLEPREFIX .'posts` AS p';
+    $count = function() use ( $pdo, $from, $where, $params ): int {
+        $stmt = $pdo->prepare("SELECT COUNT(*) $from WHERE $where");
+        $stmt->execute($params);
+        return (int)$stmt->fetchColumn();
+    };
+
+    $total = $isSearch ? null : $count();
+
+    if( $total === 0 ) {
+        return ['ids' => [], 'total' => 0];
+    }
+
+    $stmt = $pdo->prepare('SELECT p.`id`'. ( $isSearch ? ', COUNT(*) OVER() AS `total`' : '' ) ." $from {$sort['join']} WHERE $where ORDER BY {$sort['order']} LIMIT $limit OFFSET $offset");
+    $stmt->execute($params + $sort['params']);
+    $rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+    // Hinter der letzten Seite steht keine Zeile und damit auch keine Anzahl
+    return [
+        'ids' => array_map('intval', array_column($rows, 'id')),
+        'total' => $total ?? ( $rows ? (int)$rows[0]['total'] : ( $offset > 0 ? $count() : 0 ) )
+    ];
+}
+
+// Angaben zu Beiträgen in der Reihenfolge der IDs. Rückgabe: [ID => Zeile]
+function cbPostListRows(
+    PDO $pdo,
+    array $ids,
+    string $columns  # Ausdrücke für SELECT, "id" muss dabei sein
+): array
+{
+    $rows = [];
+
+    foreach( array_chunk(array_map('intval', $ids), 1000) as $chunk ) {
+        $stmt = $pdo->prepare("SELECT $columns FROM `". C_TABLEPREFIX .'posts` AS p WHERE p.`id` IN('. implode(', ', $chunk) .')');
+        $stmt->execute();
+        $rows += array_column($stmt->fetchAll(PDO::FETCH_ASSOC), null, 'id');
+    }
+
+    // Inzwischen gelöschte Beiträge fehlen
+    return array_replace(array_intersect_key(array_flip($ids), $rows), $rows);
+}
+
 // Private Beiträge sieht nur ihr Ersteller
 function cbBuildVisibilitySql(
     string $alias = 'p',

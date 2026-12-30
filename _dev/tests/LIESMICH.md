@@ -118,6 +118,13 @@ Der Workflow `.github/workflows/linux.yml` führt alles auf GitHub aus, gestarte
 
 Wie viele Tests gleichzeitig laufen, legt die Umgebungsvariable `CUBE_TEST_PARALLEL` fest (Standard 20).
 
+## Lasttest
+
+    C:\xampp\php\php.exe _dev\tests\load.php [Anzahl]    ohne Angabe 100000 Beiträge, etwa eine Minute
+
+Misst Übersicht, Sortieren, Suche, API und Listen der Website mit vielen Beiträgen in einer eigenen Testdatenbank. Über 3 Sekunden gilt als Fehler.
+Er läuft nicht mit `run.php`, weil die Zeiten nur stimmen, wenn sonst nichts läuft. Braucht MariaDB (Tabelle `seq_1_to_…`).
+
 ## Gut zu wissen
 
 - `site`, `versions`, `fields`, `unique`, `search`, `fieldsave`, `fieldpages`, `containersetup`, `users`, `userpages`, `superadmins`, `superadminpages`, `clients`, `clientpages`, `apis`, `apipages`, `profile`, `profilepages`, `securitypages`, `roles`, `rolepages`, `groups`, `grouppages`, `rulefolders`, `rulefolderpages`, `rules`, `rulepages`, `containers`, `containers-media`, `containerpages`, `templatefolders`, `templatefolderpages`, `templates`, `templatepages`, `workflows`, `workflowpages`, `approvals`, `approvalpages`, `toggle`, `shortcuts`, `content`, `postpages`, `relationpages`, `searchparts`, `searchpages`, `dashboard`, `dashboardpages`, `ajaxpages`, `loginpages`, `signedin`, `systempages`, `uploadlimit` und `twofactor` laufen in einer Kopie des CMS mit denselben Beispieldaten (`site_setup.php`).

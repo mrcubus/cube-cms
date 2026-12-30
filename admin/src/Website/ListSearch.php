@@ -110,6 +110,13 @@ final class ListSearch
         else {
             $alias = $content = 'sv'. $this->joins++;
             $column = "{$alias}.`content`";
+
+            // Gesucht ist ein Wert: zuerst die passenden Inhalte finden, statt für jeden Beitrag dort nachzusehen
+            if( !$exclude && $operator !== 'empty' ) {
+                return "COALESCE( p.`id` IN ( SELECT {$alias}.`postId` FROM `{$this->prefix}content` AS {$alias} WHERE {$alias}.`fieldname` = ". $this->bind($field) .' AND ( '
+                    . $this->compare($column, $operator, $value, false, $content) .' ) ), 0 )';
+            }
+
             $this->join .= " LEFT JOIN `{$this->prefix}content` AS {$alias} ON {$alias}.`postId` = p.`id` AND {$alias}.`fieldname` = ". $this->bind($field);
         }
 

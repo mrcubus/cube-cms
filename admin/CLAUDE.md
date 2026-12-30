@@ -138,6 +138,11 @@ keine Konventionen anderer CMS annehmen.
   - `LIMIT`/`OFFSET` als `PDO::PARAM_INT` binden oder als `(int)` einsetzen.
 - Fehler: `try/catch (PDOException $e)` mit `error_log('PDO error <datei> #NN: ' . $e->getMessage());`.
 - Jede Abfrage auf Mandantendaten mit `clientId` einschränken.
+- **Viele Beiträge (100.000 und mehr):** Listen immer in zwei Schritten lesen: `cbPostListFind()` sucht die IDs einer Seite und zählt, `cbPostListRows()` holt die Angaben dazu.
+  Unterabfragen je Zeile (`EXISTS`, Zähler) nie in eine Abfrage schreiben, die danach sortiert, sie laufen sonst für jeden Beitrag. Inhalte von Feldern umgekehrt suchen:
+  `p.id IN(SELECT postId FROM content ...)`, in `COALESCE(..., 0)`, damit die Datenbank nicht doch je Beitrag nachsieht. Nach Änderungen an solchen Abfragen
+  `C:\xampp\php\php.exe _dev\tests\load.php` ausführen (etwa eine Minute, misst mit 100.000 Beiträgen, läuft nicht mit `run.php`).
+  Eine eigene Zahlenspalte in `content` brachte beim Sortieren fast nichts (1,4 auf 1,2 s) und fehlt deshalb.
 - Tabs, Reihen und Blöcke von Bearbeiten-Maske und Lesen-Ansicht: `function.cbContentLayout.php`.
 - Bearbeiten-Maske: `cbContentEdit()` ruft je Feld `cbContentEditField()` auf (Rahmen, Label in `cbContentEditLabel()`), je Feldtyp liefert
   `function.cbContentEdit<Typ>.php` das Eingabefeld (Zuordnung in `cbContentEditFunction()`), Gemeinsames von Link und Relation in `function.cbContentEditLinks.php`.

@@ -14,13 +14,10 @@ function cbContentOverviewTree(
     int $ugcId
 ): array
 {
-    $total = cbContentOverviewTreeCount($pdo, $containerIds, $parentId, $ugcId);
+    [$where, $params] = cbContentOverviewTreeWhere($containerIds, $parentId === null ? null : [$parentId], $ugcId);
+    ['ids' => $ids, 'total' => $total] = cbPostListFind($pdo, $where, $params, $sort, $limit, $offset);
 
-    if( $total === 0 ) {
-        return ['items' => [], 'total' => 0];
-    }
-
-    $level = cbContentOverviewTreeLevel($pdo, $containerIds, $parentId === null ? null : [$parentId], $sort, $ugcId, [$limit, $offset]);
+    $level = cbContentOverviewTreeRows($pdo, $ids, $ugcId);
     $items = $level;
 
     // Ebene für Ebene: nur, was unter einem sichtbaren und aufgeklappten Beitrag steht
@@ -34,49 +31,42 @@ function cbContentOverviewTree(
     return ['items' => cbContentOverviewTreeOrder($items), 'total' => $total];
 }
 
-function cbContentOverviewTreeCount(
-    PDO $pdo,
-    array $containerIds,
-    ?int $parentId,
-    int $ugcId
-): int
-{
-    [$where, $params] = cbContentOverviewTreeWhere($containerIds, $parentId === null ? null : [$parentId], $ugcId);
-
-    $stmt = $pdo->prepare('SELECT COUNT(*) FROM `'. C_TABLEPREFIX ."posts` AS p WHERE $where");
-    $stmt->execute($params);
-
-    return (int)$stmt->fetchColumn();
-}
-
-// Rückgabe: [ID => Zeile]
+// Alle Unterbeiträge dieser Beiträge. Rückgabe: [ID => Zeile]
 function cbContentOverviewTreeLevel(
     PDO $pdo,
     array $containerIds,
-    ?array $parentIds,   # null = oberste Ebene
+    array $parentIds,
     array $sort,
-    int $ugcId,
-    ?array $limit = null  # [Anzahl, ab der wievielten Zeile], null = alle
+    int $ugcId
 ): array
 {
     [$where, $params] = cbContentOverviewTreeWhere($containerIds, $parentIds, $ugcId);
 
-    $stmt = $pdo->prepare('SELECT '. cbPostListColumns() .', p.`depth`, EXISTS(
-            SELECT 1 FROM `'. C_TABLEPREFIX .'posts` AS c
-            WHERE c.`parentId` = p.`id` AND c.`deleted` IS NULL AND '. cbBuildVisibilitySql('c', ':childUgcId') .'
-        ) AS `hasChildren`
-        FROM `'. C_TABLEPREFIX ."posts` AS p
-        {$sort['join']}
-        WHERE $where
-        ORDER BY {$sort['order']}". ( $limit ? " LIMIT {$limit[0]} OFFSET {$limit[1]}" : '' ));
-    $stmt->execute($params + $sort['params'] + [':childUgcId' => $ugcId]);
-    $rows = [];
+    $stmt = $pdo->prepare('SELECT p.`id` FROM `'. C_TABLEPREFIX ."posts` AS p {$sort['join']} WHERE $where ORDER BY {$sort['order']}");
+    $stmt->execute($params + $sort['params']);
 
-    foreach( $stmt->fetchAll(PDO::FETCH_ASSOC) as $row ) {
-        $rows[(int)$row['id']] = ['depth' => (int)$row['depth'], 'hasChildren' => (bool)$row['hasChildren']] + $row;
+    return cbContentOverviewTreeRows($pdo, $stmt->fetchAll(PDO::FETCH_COLUMN), $ugcId);
+}
+
+// Rückgabe: [ID => Zeile]
+function cbContentOverviewTreeRows(
+    PDO $pdo,
+    array $ids,
+    int $ugcId
+): array
+{
+    $parents = [];
+
+    foreach( array_chunk(array_map('intval', $ids), 1000) as $chunk ) {
+        $stmt = $pdo->prepare('SELECT DISTINCT p.`parentId` FROM `'. C_TABLEPREFIX .'posts` AS p WHERE p.`parentId` IN('. implode(', ', $chunk) .') AND p.`deleted` IS NULL AND '. cbBuildVisibilitySql('p'));
+        $stmt->execute([':currentUgcId' => $ugcId]);
+        $parents += array_flip($stmt->fetchAll(PDO::FETCH_COLUMN));
     }
 
-    return $rows;
+    return array_map(
+        fn(array $row) => ['depth' => (int)$row['depth'], 'hasChildren' => isset($parents[$row['id']])] + $row,
+        cbPostListRows($pdo, $ids, cbPostListColumns() .', p.`depth`')
+    );
 }
 
 // Rückgabe: [Bedingung, Parameter]

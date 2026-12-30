@@ -1,5 +1,5 @@
 -- CUBE CMS – Datenbankschema für Neuinstallationen
--- Erzeugt mit _dev/build-schema.php am 2026-12-29 11:42 – nicht von Hand bearbeiten.
+-- Erzeugt mit _dev/build-schema.php am 2026-12-30 15:35 – nicht von Hand bearbeiten.
 -- {PREFIX} wird vom Installer durch das gewählte Tabellenpräfix ersetzt.
 -- Jede Anweisung endet mit ';' am Zeilenende (der Installer trennt danach).
 
@@ -522,6 +522,7 @@ CREATE TABLE `{PREFIX}posts` (
   KEY `idx_posts_hierarchy` (`containerId`,`parentId`,`id`),
   KEY `idx_posts_container_parent` (`containerId`,`parentId`),
   KEY `idx_posts_parentId` (`parentId`),
+  KEY `idx_posts_client_url` (`clientId`,`url`),
   CONSTRAINT `{PREFIX}posts_ibfk_1` FOREIGN KEY (`createdBy`) REFERENCES `{PREFIX}user_group_client` (`id`) ON DELETE SET NULL ON UPDATE CASCADE,
   CONSTRAINT `{PREFIX}posts_ibfk_2` FOREIGN KEY (`changedBy`) REFERENCES `{PREFIX}user_group_client` (`id`) ON DELETE SET NULL ON UPDATE CASCADE,
   CONSTRAINT `{PREFIX}posts_ibfk_3` FOREIGN KEY (`clientId`) REFERENCES `{PREFIX}client` (`id`) ON DELETE CASCADE ON UPDATE CASCADE,

@@ -32,7 +32,7 @@ final class PostCriteria
             $columns[$column] = "p.`{$column}`";
         }
 
-        $datetimes = $choices = $relations = [];
+        $datetimes = $choices = $relations = $lookups = [];
 
         foreach( $criteria as $blockId => $block )
         {
@@ -70,6 +70,7 @@ final class PostCriteria
                     default => 'c.`content`'
                 };
                 $columns[$field] = "(SELECT $value FROM `{$prefix}content` AS c WHERE c.`postId` = p.`id` AND c.`fieldname` = $name LIMIT 1)";
+                $lookups[$field] = ['column' => $value, 'match' => "p.`id` IN(SELECT c.`postId` FROM `{$prefix}content` AS c WHERE c.`fieldname` = $name"];
 
                 if( $type === 'select' ) {
                     $choices[] = $field;
@@ -77,6 +78,6 @@ final class PostCriteria
             }
         }
 
-        return ( new SearchCriteria($columns, $datetimes, choices: $choices, relations: $relations) )->append($where, $params, $criteria);
+        return ( new SearchCriteria($columns, $datetimes, choices: $choices, relations: $relations, lookups: $lookups) )->append($where, $params, $criteria);
     }
 }

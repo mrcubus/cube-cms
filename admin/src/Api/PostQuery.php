@@ -94,25 +94,16 @@ final class PostQuery
             ':ugcId' => (int)$this->permission['ugcId']
         ], $this->criteria);
 
-        $stmt = $this->pdo->prepare("SELECT COUNT(*) FROM `{$this->prefix}posts` AS p WHERE $where");
-        $stmt->execute($params);
-        $total = (int)$stmt->fetchColumn();
-
         // In der Übersicht heißt der Status, der gerade gilt, "workflow"
         $sort = $this->sort === 'workflow'
             ? ['join' => '', 'order' => "p.`workflow` {$this->order}, p.`id` {$this->order}", 'params' => []]
             : cbBuildSortClause($this->sort === 'status' ? 'workflow' : $this->sort, 'p', $this->order);
-        $offset = ( $this->page - 1 ) * $this->limit;
 
-        $stmt = $this->pdo->prepare('SELECT p.`id`, p.`title`, p.`url`, p.`workflow`, '. cbWorkflowCaseSql('p') ." AS `status`, p.`online`, p.`offline`, p.`created`, p.`changed`
-            FROM `{$this->prefix}posts` AS p {$sort['join']}
-            WHERE $where
-            ORDER BY {$sort['order']}
-            LIMIT {$this->limit} OFFSET $offset");
-        $stmt->execute($params + $sort['params']);
+        ['ids' => $ids, 'total' => $total] = cbPostListFind($this->pdo, $where, $params, $sort, $this->limit, ( $this->page - 1 ) * $this->limit, (bool)$this->criteria);
+        $columns = 'p.`id`, p.`title`, p.`url`, p.`workflow`, '. cbWorkflowCaseSql('p') ." AS `status`, p.`online`, p.`offline`, p.`created`, p.`changed`";
 
         return [
-            'posts' => $stmt->fetchAll(PDO::FETCH_ASSOC),
+            'posts' => array_values(cbPostListRows($this->pdo, $ids, $columns)),
             'pagination' => ['page' => $this->page, 'limit' => $this->limit, 'total' => $total, 'pages' => (int)ceil($total / $this->limit)]
         ];
     }

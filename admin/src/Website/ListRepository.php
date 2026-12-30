@@ -31,13 +31,17 @@ final class ListRepository extends Repository
             return ['ids' => [], 'total' => 0];
         }
 
-        [$join, $where, $params] = ( new ListSearch($this->prefix) )->build($options['sv'] ?? null);
+        [$join, $search, $params] = ( new ListSearch($this->prefix) )->build($options['sv'] ?? null);
 
-        $where = 'p.`containerId` IN ('. implode(', ', $containers) .") AND p.`clientId` = :clientId{$where} AND ". PostVisibility::sql('p');
+        $where = 'p.`containerId` IN ('. implode(', ', $containers) .") AND p.`clientId` = :clientId{$search} AND ". PostVisibility::sql('p');
         $params[':clientId'] = $this->clientId;
 
         // Durch die JOINs kann ein Beitrag mehrmals vorkommen
-        $total = (int)$this->run("SELECT COUNT(*) FROM ( SELECT DISTINCT p.`id` FROM `{$this->prefix}posts` AS p{$join} WHERE {$where} ) AS `total`", $params)->fetchColumn();
+        $count = fn() => (int)$this->run("SELECT COUNT(*) FROM ( SELECT DISTINCT p.`id` FROM `{$this->prefix}posts` AS p{$join} WHERE {$where} ) AS `total`", $params)->fetchColumn();
+
+        // Eine Suche ist teuer: nur einmal ausführen und die Treffer dabei zählen
+        $isSearch = $search !== '';
+        $total = $isSearch ? null : $count();
         if( $total === 0 ) {
             return ['ids' => [], 'total' => 0];
         }
@@ -48,9 +52,12 @@ final class ListRepository extends Repository
         $max = (int)( $options['max'] ?? self::MAX );
         $max = $max > 0 ? $max : self::MAX;
 
+        $rows = $this->run('SELECT p.`id`'. ( $isSearch ? ', COUNT(*) OVER() AS `total`' : '' ) ." FROM `{$this->prefix}posts` AS p{$sortJoin}{$join} WHERE {$where} GROUP BY p.`id` ORDER BY {$order} LIMIT {$skip}, {$max}", $params + $sortParams)->fetchAll(PDO::FETCH_ASSOC);
+
+        // Hinter dem letzten Treffer steht keine Zeile und damit auch keine Anzahl
         return [
-            'ids' => $this->run("SELECT p.`id` FROM `{$this->prefix}posts` AS p{$sortJoin}{$join} WHERE {$where} GROUP BY p.`id` ORDER BY {$order} LIMIT {$skip}, {$max}", $params + $sortParams)->fetchAll(PDO::FETCH_COLUMN),
-            'total' => $total
+            'ids' => array_column($rows, 'id'),
+            'total' => $total ?? ( $rows ? (int)$rows[0]['total'] : ( $skip > 0 ? $count() : 0 ) )
         ];
     }
 

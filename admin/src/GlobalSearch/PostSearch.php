@@ -90,24 +90,15 @@ LIMIT {$limit}", $params + [':first' => $like])->fetchAll(PDO::FETCH_ASSOC);
     {
         [$where, $params] = $this->where($like, $filter, $containerIds);
 
-        $hits = (int)$this->run("SELECT COUNT(*) FROM `{$this->prefix}posts` AS p WHERE {$where}", $params)->fetchColumn();
-        $sort = cbBuildSortClause($list->sort, 'p', $list->order);
-
-        $containerOf = $this->run("SELECT p.`id`, p.`containerId`
-FROM `{$this->prefix}posts` AS p
-{$sort['join']}
-WHERE {$where}
-ORDER BY {$sort['order']}
-LIMIT {$list->offset()}, {$list->itemsPerPage}", $params + $sort['params'])->fetchAll(PDO::FETCH_KEY_PAIR);
+        ['ids' => $ids, 'total' => $hits] = cbPostListFind($this->pdo, $where, $params, cbBuildSortClause($list->sort, 'p', $list->order), $list->itemsPerPage, $list->offset(), true);
 
         // Angaben der Beiträge wie in der Übersicht
-        $ids = array_keys($containerOf);
-        $posts = $ids ? cbFetchPostsByIds($this->pdo, $containerIds, $ids) : [];
+        $posts = cbPostListRows($this->pdo, $ids, cbPostListColumns() .', p.`containerId`');
         $paths = $ids ? cbFetchBreadcrumbs($this->pdo, $ids) : [];
         $items = [];
 
-        foreach( array_intersect($ids, array_keys($posts)) as $id ) {
-            $items[$id] = ['path' => $paths[$id] ?? '', 'containerId' => (int)$containerOf[$id]] + $posts[$id];
+        foreach( $posts as $id => $post ) {
+            $items[$id] = ['path' => $paths[$id] ?? '', 'containerId' => (int)$post['containerId']] + $post;
         }
 
         return [
@@ -125,7 +116,10 @@ LIMIT {$list->offset()}, {$list->itemsPerPage}", $params + $sort['params'])->fet
         include_once C_BACKEND_PATH .'function/function.cbContentOverview.php';
 
         [$in, $params] = self::in($containerIds);
+        [$fieldIn, $fieldParams] = cbPostListIn($containerIds, 'fieldContainer');
         $status = cbBuildStatusFilterSql($filter, 'p');
+
+        // Die Texte zuerst durchsuchen und sich die Beiträge merken: Für jeden Beitrag einzeln nachzusehen dauert viel länger
 
         return ["p.`clientId` = :clientId
     AND p.`containerId` {$in}
@@ -134,13 +128,14 @@ LIMIT {$list->offset()}, {$list->itemsPerPage}", $params + $sort['params'])->fet
     AND (
         p.`title` LIKE :title
         OR p.`url` LIKE :url
-        OR EXISTS (
-            SELECT 1 FROM `{$this->prefix}content` AS c
+        OR p.`id` IN ( SELECT `postId` FROM (
+            SELECT DISTINCT c.`postId` FROM `{$this->prefix}content` AS c
             INNER JOIN `{$this->prefix}fields` AS f ON f.`id` = c.`fieldId` AND f.`clientId` = c.`clientId`
-            WHERE c.`postId` = p.`id` AND c.`clientId` = p.`clientId` AND f.`type` = 'text' AND f.`view` IS NOT NULL AND c.`content` LIKE :text
-        )
-    )". ( $status === null ? '' : " AND {$status}" ), $params + [
+            WHERE c.`clientId` = :textClientId AND f.`containerId` {$fieldIn} AND f.`type` = 'text' AND f.`view` IS NOT NULL AND c.`content` LIKE :text
+        ) AS found )
+    )". ( $status === null ? '' : " AND {$status}" ), $params + $fieldParams + [
             ':clientId' => $this->clientId,
+            ':textClientId' => $this->clientId,
             ':ugcId' => $this->access->ugcId(),
             ':title' => $like,
             ':url' => $like,
