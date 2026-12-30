@@ -1,12 +1,7 @@
 <div class="body">
 <?php
 
-// Hauptnavigation
-cbNavMain(
-    $lang,        # Sprachdatei
-    $permission,  # Zugriffsrechte
-    $navMain      # Navigationspunkte
-);
+cbNavMain($lang, $permission, $navMain);
 
 ?>
     <div class="page">

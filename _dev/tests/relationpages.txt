@@ -2506,11 +2506,11 @@
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
                 <div class="page-body">
                     <form accept-charset="utf-8" action="http://test/admin/relation/?action=search&field=22&hash=_abc&lightbox=1" class="row" enctype="multipart/form-data" id="formSubmit" method="post" data-cb="search" data-cb-options="{&quot;area&quot;:&quot;content&quot;,&quot;container&quot;:1}">
@@ -2610,11 +2610,11 @@
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
                 <div class="page-body">
                     <form accept-charset="utf-8" action="http://test/admin/relation/?action=search&field=24&hash=_abc&lightbox=1" class="row" enctype="multipart/form-data" id="formSubmit" method="post" data-cb="search" data-cb-options="{&quot;area&quot;:&quot;content&quot;,&quot;lookup&quot;:24}">
@@ -2714,11 +2714,11 @@
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
                 <div class="page-body">
                     <form accept-charset="utf-8" action="http://test/admin/relation/?action=search&field=26&hash=_abc&lightbox=1" class="row" enctype="multipart/form-data" id="formSubmit" method="post" data-cb="search" data-cb-options="{&quot;area&quot;:&quot;media&quot;,&quot;container&quot;:5}">
@@ -2816,15 +2816,15 @@
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
                 </div>
-                <ul class="page-error">
-                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Der Suchbegriff für „Title“ darf nicht leer sein.</span></li>
-                </ul>
+            </div>
+                </div>
+        <ul class="page-error">
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Der Suchbegriff für „Title“ darf nicht leer sein.</span></li>
+        </ul>
                 <div class="page-body">
                     <form accept-charset="utf-8" action="http://test/admin/relation/?action=search&field=22&hash=_abc&lightbox=1" class="row" enctype="multipart/form-data" id="formSubmit" method="post" data-cb="search" data-cb-options="{&quot;area&quot;:&quot;content&quot;,&quot;container&quot;:1}">
                         <div class="col">
@@ -3071,12 +3071,12 @@
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/relation/?action=resetSearch&field=22&hash=_abc&lightbox=1" class="btn btn-white btn-ghost btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>arrow-back-up</title></svg>Zurücksetzen</a>
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
                 <div class="page-body">
                     <form accept-charset="utf-8" action="http://test/admin/relation/?action=search&field=22&hash=_abc&lightbox=1" class="row" enctype="multipart/form-data" id="formSubmit" method="post" data-cb="search" data-cb-options="{&quot;area&quot;:&quot;content&quot;,&quot;container&quot;:1}">
@@ -3663,11 +3663,11 @@
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
                 <div class="page-body">
                     <form accept-charset="utf-8" action="http://test/admin/relation/?action=search&field=22&hash=_abc&lightbox=1" class="row" enctype="multipart/form-data" id="formSubmit" method="post" data-cb="search" data-cb-options="{&quot;area&quot;:&quot;content&quot;,&quot;container&quot;:1}">
@@ -4001,11 +4001,11 @@
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
                 <div class="page-body">
                     <form accept-charset="utf-8" action="http://test/admin/relation/?action=search&field=24&hash=_abc&lightbox=1" class="row" enctype="multipart/form-data" id="formSubmit" method="post" data-cb="search" data-cb-options="{&quot;area&quot;:&quot;content&quot;,&quot;lookup&quot;:24}">
@@ -4685,11 +4685,11 @@
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
                 <div class="page-body">
                     <form accept-charset="utf-8" action="http://test/admin/relation/?action=search&field=22&hash=_abc&lightbox=1" class="row" enctype="multipart/form-data" id="formSubmit" method="post" data-cb="search" data-cb-options="{&quot;area&quot;:&quot;content&quot;,&quot;container&quot;:1}">

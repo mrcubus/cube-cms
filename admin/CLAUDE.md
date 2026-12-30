@@ -8,7 +8,9 @@ keine Konventionen anderer CMS annehmen.
 
 - `admin/<bereich>.php` – Startdatei je Bereich (z. B. `template.php`, `fields.php`), sie startet nur den Controller aus `admin/src/`.
   Die URL `admin/<bereich>/` wird per `.htaccess` auf `<bereich>.php` umgeschrieben (deshalb keine Ordner mit gleichem Namen wie eine Datei).
-- `admin/tpl/` – Ausgabe-Vorlagen, gerendert von `View\View`. Sie sehen nur, was der Controller übergibt, und geben `$script` aus, wenn gesetzt.
+- `admin/tpl/` – Ausgabe-Vorlagen, gerendert von `View\View`. Sie sehen nur, was der Controller übergibt.
+  Was auf vielen Seiten gleich ist, liegt in `tpl/part/` und wird dort eingebunden, nie kopiert: `buttons` (samt `$script`), `errors`, `notices`, `history` (wer hat wann geändert).
+  Welcher Reiter offen ist, sagt `View\OpenTab`: am Anfang der Vorlage anlegen, mit den Nummern der Reiter, die es dort wirklich gibt.
 - `admin/function/function.<name>.php` – eine Funktion pro Datei, Name mit Präfix `cb`,
   eingebunden mit `include_once C_BACKEND_PATH .'function/function.<name>.php';` direkt vor der Nutzung.
 - `admin/src/` – Klassen im Namespace `Cube\`, eine pro Datei, ohne `include` nutzbar: `Cube\Role\RoleRepository` liegt in

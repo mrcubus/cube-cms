@@ -1,12 +1,7 @@
 <div class="body">
 <?php
 
-// Hauptnavigation
-cbNavMain(
-    $lang,        # Sprachdatei
-    $permission,  # Zugriffsrechte
-    $navMain      # Navigationspunkte
-);
+cbNavMain($lang, $permission, $navMain);
 
 ?>
     <div class="page">
@@ -23,20 +18,7 @@ if( $globalSearchTerm !== '' ) {
 
 ?></h1>
                 </div>
-<?php
-
-if( !empty($buttons) )
-{
-    echo '            <div class="col">
-                <div class="buttons">'."\n";
-
-    echo cbButtons($buttons);
-
-    echo "                </div>
-            </div>\n";
-}
-
-?>
+<?php include C_BACKEND_PATH .'tpl/part/buttons.php'; ?>
             </div>
         </div>
         <div class="page-body">

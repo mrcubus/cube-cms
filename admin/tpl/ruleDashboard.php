@@ -1,15 +1,8 @@
 <div class="body">
 <?php
 
-// Hauptnavigation
-cbNavMain(
-    $lang,        # Sprachdatei
-    $permission,  # Zugriffsrechte
-    $navMain      # Navigationspunkte
-);
-
-// Subnavigation
-cbNavSub( $zone, $navSub['headline'], $navSub['items'], null, null);
+cbNavMain($lang, $permission, $navMain);
+cbNavSub($zone, $navSub['headline'], $navSub['items']);
 
 ?>
     <div class="page">

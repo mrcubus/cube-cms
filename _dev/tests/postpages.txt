@@ -3713,11 +3713,11 @@
                 <div class="col">
                     <h1>Suchen</h1>
                 </div>
-                <div class="col">
-                    <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                    </div>
                 </div>
+            </div>
             </div>
         </div>
                 <div class="page-body">
@@ -3824,16 +3824,16 @@
                 <div class="col">
                     <h1>Suchen</h1>
                 </div>
-                <div class="col">
-                    <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                    </div>
                 </div>
             </div>
+            </div>
         </div>
-                <ul class="page-error">
-                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Der Suchbegriff für „Title“ darf nicht leer sein.</span></li>
-                </ul>
+        <ul class="page-error">
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Der Suchbegriff für „Title“ darf nicht leer sein.</span></li>
+        </ul>
                 <div class="page-body">
                     <form accept-charset="utf-8" action="http://test/admin/content/?action=search&container=1" class="row" enctype="multipart/form-data" id="formSubmit" method="post" data-cb="search" data-cb-options="{&quot;area&quot;:&quot;content&quot;,&quot;container&quot;:1}">
                         <div class="col">
@@ -3935,16 +3935,16 @@
                 <div class="col">
                     <h1>Suchen</h1>
                 </div>
-                <div class="col">
-                    <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                    </div>
                 </div>
             </div>
+            </div>
         </div>
-                <ul class="page-error">
-                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Bitte wählen Sie mindestens ein Suchfeld aus.</span></li>
-                </ul>
+        <ul class="page-error">
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Bitte wählen Sie mindestens ein Suchfeld aus.</span></li>
+        </ul>
                 <div class="page-body">
                     <form accept-charset="utf-8" action="http://test/admin/content/?action=search&container=1" class="row" enctype="multipart/form-data" id="formSubmit" method="post" data-cb="search" data-cb-options="{&quot;area&quot;:&quot;content&quot;,&quot;container&quot;:1}">
                         <div class="col">
@@ -4556,12 +4556,12 @@
                 <div class="col">
                     <h1>Suchen</h1>
                 </div>
-                <div class="col">
-                    <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/content/?action=resetSearch&container=1" class="btn btn-white btn-ghost btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>arrow-back-up</title></svg>Zurücksetzen</a>
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                    </div>
                 </div>
+            </div>
             </div>
         </div>
                 <div class="page-body">
@@ -4879,14 +4879,14 @@
                 <h1>Beitrag 01</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=5&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/content/?action=edit&id=5" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=5&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -5703,14 +5703,14 @@
                 <h1>Beitrag 01</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=5&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/content/?action=edit&id=5" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=5&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -5871,14 +5871,14 @@
                 <h1>Beitrag 02</h1>
                 <span class="badge badge-lightbrown badge-draft">Entwurf</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=6&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/content/?action=edit&id=6" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=6&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -6046,14 +6046,14 @@
                 <h1>[ Unbenannt ]</h1>
                 <span class="badge badge-lightgrey badge-inactive">Inaktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=7&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/content/?action=edit&id=7" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=7&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -6221,14 +6221,14 @@
                 <h1>Beitrag 04</h1>
                 <span class="badge badge-black badge-private">Privat</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=8&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/content/?action=edit&id=8" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=8&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -6396,14 +6396,14 @@
                 <h1>Beitrag 05</h1>
                 <span class="badge badge-azure badge-planned">Geplant</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=9&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/content/?action=edit&id=9" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=9&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -6571,14 +6571,14 @@
                 <h1>Beitrag 06</h1>
                 <span class="badge badge-fuchsia badge-offline">Ungeplant</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=10&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/content/?action=edit&id=10" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=10&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -6746,14 +6746,14 @@
                 <h1>Beitrag 07</h1>
                 <span class="badge badge-grey badge-expired">Abgelaufen</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=11&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/content/?action=edit&id=11" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=11&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -6920,12 +6920,12 @@
                 <h1>Beitrag 09</h1>
                 <span class="badge badge-grey">Gelöscht</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-white btn-ghost" data-submit="formRecover">Wiederherstellen</button>
                     <button type="button" class="btn btn-red" data-modal="lightboxDeleteFinal">Endgültig löschen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -7061,11 +7061,11 @@
                 <h1>Beitrag 10</h1>
                 <span class="badge badge-grey">Gelöscht</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red" data-modal="lightboxDeleteFinal">Endgültig löschen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -7204,15 +7204,15 @@
                 <h1>Artikel</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=2&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/?client=1&hash=[hash]&id=2" class="btn btn-white" target="_blank">Vorschau</a>
                     <a href="http://test/admin/content/?action=edit&id=2" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=2&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -7490,14 +7490,14 @@
                 <h1>Beitrag 01</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=5&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/content/?action=edit&id=5" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=5&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -7868,11 +7868,11 @@
                 <h1>Ohne Workflow</h1>
                 <span class="badge badge-fuchsia badge-offline">Ungeplant</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -11138,14 +11138,14 @@
                 <h1>Beitrag 01 neu</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=5&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/content/?action=edit&id=5" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=5&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -11782,13 +11782,13 @@
                 <h1>Seite</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDeleteFinal">Löschen</button>
                     <button type="button" class="btn btn-blue btn-icon" data-submit="formApprovalCheckout"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Auschecken</button>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;form&quot;:&quot;formApprovalCheckout&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -11938,14 +11938,14 @@
                 <span class="badge badge-green badge-online">Aktiv</span>
                 <span class="badge badge-grey badge-checkout">Ausgecheckt</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDeleteFinal">Löschen</button>
                     <button type="button" class="btn btn-red btn-ghost" data-submit="formApprovalDiscard">Arbeitskopie verwerfen</button>
                     <a href="http://test/admin/content/?action=edit&id=1" class="btn btn-white btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Arbeitskopie bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=1&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -12243,11 +12243,11 @@
                 <span class="badge badge-green badge-online">Aktiv</span>
                 <span class="badge badge-grey badge-checkout">Ausgecheckt</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDeleteFinal">Löschen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -12873,15 +12873,15 @@
                 <span class="badge badge-green badge-online">Aktiv</span>
                 <span class="badge badge-grey badge-checkout">Ausgecheckt</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDeleteFinal">Löschen</button>
                     <button type="button" class="btn btn-red btn-ghost" data-submit="formApprovalDiscard">Arbeitskopie verwerfen</button>
                     <a href="http://test/admin/content/?action=edit&id=1" class="btn btn-white btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Arbeitskopie bearbeiten</a>
                     <button type="button" class="btn btn-green btn-icon" data-submit="formApprovalCheckin"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Einchecken</button>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=1&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -13180,15 +13180,15 @@
                 <span class="badge badge-green badge-online">Aktiv</span>
                 <span class="badge badge-grey badge-checkout">Ausgecheckt</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDeleteFinal">Löschen</button>
                     <button type="button" class="btn btn-red btn-ghost" data-submit="formApprovalDiscard">Arbeitskopie verwerfen</button>
                     <a href="http://test/admin/content/?action=edit&id=1" class="btn btn-white btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Arbeitskopie bearbeiten</a>
                     <button type="button" class="btn btn-green btn-icon" data-submit="formApprovalCheckin"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Einchecken</button>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=1&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -13364,21 +13364,21 @@
                 <span class="badge badge-green badge-online">Aktiv</span>
                 <span class="badge badge-grey badge-checkout">Ausgecheckt</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDeleteFinal">Löschen</button>
                     <button type="button" class="btn btn-red btn-ghost" data-submit="formApprovalDiscard">Arbeitskopie verwerfen</button>
                     <a href="http://test/admin/content/?action=edit&id=1" class="btn btn-white btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Arbeitskopie bearbeiten</a>
                     <button type="button" class="btn btn-green btn-icon" data-submit="formApprovalCheckin"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Einchecken</button>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=1&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
-                <ul class="page-error">
-                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Es wurde nichts eingecheckt, weil dabei fremde Änderungen am Beitrag verloren gehen könnten. Bitte die Unterschiede prüfen und dann entscheiden.</span></li>
-                </ul>
+        <ul class="page-error">
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Es wurde nichts eingecheckt, weil dabei fremde Änderungen am Beitrag verloren gehen könnten. Bitte die Unterschiede prüfen und dann entscheiden.</span></li>
+        </ul>
                 <form action="http://test/admin/content/?id=1" method="post" accept-charset="utf-8" class="x" id="formApprovalCheckout">
                     <input type="hidden" name="id" value="1">
                     <input type="hidden" name="hash" value="[hash]">
@@ -13551,21 +13551,21 @@
                 <span class="badge badge-green badge-online">Aktiv</span>
                 <span class="badge badge-grey badge-checkout">Ausgecheckt</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDeleteFinal">Löschen</button>
                     <button type="button" class="btn btn-red btn-ghost" data-submit="formApprovalDiscard">Arbeitskopie verwerfen</button>
                     <a href="http://test/admin/content/?action=edit&id=1" class="btn btn-white btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Arbeitskopie bearbeiten</a>
                     <button type="button" class="btn btn-green btn-icon" data-submit="formApprovalCheckin"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Einchecken</button>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=1&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
-                <ul class="page-error">
-                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Diese Aktion ist nicht (mehr) möglich.</span></li>
-                </ul>
+        <ul class="page-error">
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Diese Aktion ist nicht (mehr) möglich.</span></li>
+        </ul>
                 <form action="http://test/admin/content/?id=1" method="post" accept-charset="utf-8" class="x" id="formApprovalCheckout">
                     <input type="hidden" name="id" value="1">
                     <input type="hidden" name="hash" value="[hash]">
@@ -13739,11 +13739,11 @@
                 <span class="badge badge-green badge-online">Aktiv</span>
                 <span class="badge badge-azure badge-approval">In Prüfung</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDeleteFinal">Löschen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -13925,11 +13925,11 @@
                 <span class="badge badge-green badge-online">Aktiv</span>
                 <span class="badge badge-azure badge-approval">In Prüfung</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDeleteFinal">Löschen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -14086,17 +14086,17 @@
                 <span class="badge badge-green badge-online">Aktiv</span>
                 <span class="badge badge-azure badge-approval">In Prüfung</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDeleteFinal">Löschen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
-                <ul class="page-error">
-                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Bitte im Kommentar kurz begründen, warum die Änderung zurückgegeben oder abgelehnt wird.</span></li>
-                </ul>
+        <ul class="page-error">
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Bitte im Kommentar kurz begründen, warum die Änderung zurückgegeben oder abgelehnt wird.</span></li>
+        </ul>
                 <form action="http://test/admin/content/?id=1" method="post" accept-charset="utf-8" class="x" id="formApprovalCheckout">
                     <input type="hidden" name="id" value="1">
                     <input type="hidden" name="hash" value="[hash]">
@@ -14281,15 +14281,15 @@
                 <span class="badge badge-green badge-online">Aktiv</span>
                 <span class="badge badge-grey badge-checkout">Ausgecheckt</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDeleteFinal">Löschen</button>
                     <button type="button" class="btn btn-red btn-ghost" data-submit="formApprovalDiscard">Arbeitskopie verwerfen</button>
                     <a href="http://test/admin/content/?action=edit&id=1" class="btn btn-white btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Arbeitskopie bearbeiten</a>
                     <button type="button" class="btn btn-green btn-icon" data-submit="formApprovalCheckin"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>check</title></svg>Einchecken</button>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=1&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -14467,13 +14467,13 @@
                 <h1>Seite neu</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDeleteFinal">Löschen</button>
                     <button type="button" class="btn btn-blue btn-icon" data-submit="formApprovalCheckout"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Auschecken</button>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;form&quot;:&quot;formApprovalCheckout&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -15809,14 +15809,14 @@
                 <h1>Bild &lt;zwei&gt;</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/media/?action=export&id=21&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/media/?action=edit&id=21" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/media/?action=edit&amp;id=21&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -16126,11 +16126,11 @@
                 <div class="col">
                     <h1>Suchen</h1>
                 </div>
-                <div class="col">
-                    <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                    </div>
                 </div>
+            </div>
             </div>
         </div>
                 <div class="page-body">
@@ -16519,13 +16519,13 @@
                 <h1>Bild eins</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/media/?action=export&id=20&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/media/?action=edit&id=20" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/media/?action=edit&amp;id=20&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -17295,11 +17295,11 @@
                 <div class="col">
                     <h1>Suchen</h1>
                 </div>
-                <div class="col">
-                    <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                    </div>
                 </div>
+            </div>
             </div>
         </div>
                 <div class="page-body">
@@ -17846,14 +17846,14 @@
                 <h1>Beitrag 02</h1>
                 <span class="badge badge-lightbrown badge-draft">Entwurf</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=6&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/content/?action=edit&id=6" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=6&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -18018,14 +18018,14 @@
                 <h1>Beitrag 11</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=15&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/content/?action=edit&id=15" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=15&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -18192,12 +18192,12 @@
                 <h1>Beitrag 09</h1>
                 <span class="badge badge-grey">Gelöscht</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-white btn-ghost" data-submit="formRecover">Wiederherstellen</button>
                     <button type="button" class="btn btn-red" data-modal="lightboxDeleteFinal">Endgültig löschen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -18556,13 +18556,13 @@
                 <h1>Seite neu</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDeleteFinal">Löschen</button>
                     <button type="button" class="btn btn-blue btn-icon" data-submit="formApprovalCheckout"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Auschecken</button>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;form&quot;:&quot;formApprovalCheckout&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -19506,11 +19506,11 @@
                 <h1>Beitrag 02</h1>
                 <span class="badge badge-lightbrown badge-draft">Entwurf</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/content/?action=export&id=6&type=json" class="btn btn-white btn-ghost">Export</a>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -19647,12 +19647,12 @@
                 <h1>Beitrag 11</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=15&type=json" class="btn btn-white btn-ghost">Export</a>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -21319,11 +21319,11 @@
                 <h1>Beitrag 02</h1>
                 <span class="badge badge-lightbrown badge-draft">Entwurf</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/content/?action=export&id=6&type=json" class="btn btn-white btn-ghost">Export</a>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -21463,11 +21463,11 @@
                 <h1>Beitrag 11</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/content/?action=export&id=15&type=json" class="btn btn-white btn-ghost">Export</a>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -21897,12 +21897,12 @@
                 <h1>Beitrag 09</h1>
                 <span class="badge badge-grey">Gelöscht</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-white btn-ghost" data-submit="formRecover">Wiederherstellen</button>
                     <button type="button" class="btn btn-red" data-modal="lightboxDeleteFinal">Endgültig löschen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -22042,14 +22042,14 @@
                 <h1>Beitrag 09</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=13&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/content/?action=edit&id=13" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=13&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 
@@ -22486,14 +22486,14 @@
                 <h1>Beitrag 01 neu</h1>
                 <span class="badge badge-green badge-online">Aktiv</span>
                 </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red btn-ghost" data-modal="lightboxDelete">Löschen</button>
                     <a href="http://test/admin/content/?action=export&id=5&type=json" class="btn btn-white btn-ghost">Export</a>
                     <a href="http://test/admin/content/?action=edit&id=5" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>pencil</title></svg>Bearbeiten</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;e&quot;,&quot;url&quot;:&quot;http://test/admin/content/?action=edit&amp;id=5&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
     </div>
 

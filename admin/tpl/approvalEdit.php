@@ -6,15 +6,8 @@ use Cube\Approval\ApprovalForm;
 <div class="body">
 <?php
 
-// Hauptnavigation
-cbNavMain(
-    $lang,        # Sprachdatei
-    $permission,  # Zugriffsrechte
-    $navMain      # Navigationspunkte
-);
-
-// Subnavigation
-cbNavSub('settings', $navSub['headline'], $navSub['items'], null, null);
+cbNavMain($lang, $permission, $navMain);
+cbNavSub('settings', $navSub['headline'], $navSub['items']);
 
 // Aktiver Reiter
 $activeTab = ( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) ? 2 : 1;
@@ -161,13 +154,7 @@ $renderStep = function( string $key, array $step, int $number ) use ( $lang, $fo
                 </div>
             </div>
         </div>
-<?php if( !empty($errors) ) { ?>
-        <ul class="page-error">
-<?php foreach( $errors as $error ) { ?>
-            <li><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/alert-triangle.svg'); ?><span><?php echo cbHtml($error); ?></span></li>
-<?php } unset($error); ?>
-        </ul>
-<?php } ?>
+<?php include C_BACKEND_PATH .'tpl/part/errors.php'; ?>
         <div class="page-body">
             <form action="<?php echo $formUrl; ?>" class="row" method="post" accept-charset="utf-8" enctype="multipart/form-data" id="formSubmit">
                 <div class="col">

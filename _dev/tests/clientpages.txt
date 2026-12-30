@@ -2224,7 +2224,6 @@
                             <ul>
                                 <li><button type="button" data-area="settingsClient" data-tab="1" class="a"><span>Allgemein</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="2"><span>Einstellungen</span></button></li>
-                                <li><button type="button" data-area="settingsClient" data-tab="3"><span>Benutzer</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="4"><span>Info</span></button></li>
                             </ul>
                         </div>
@@ -2291,10 +2290,6 @@ Zeile &amp; 2</p>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-
-                            <div class="card-fieldset _tab-3 x">
-                                LEER: TODO
                             </div>
 
                             <div class="card-fieldset _tab-4 x">
@@ -2491,7 +2486,6 @@ Zeile &amp; 2</p>
                             <ul>
                                 <li><button type="button" data-area="settingsClient" data-tab="1" class="a"><span>Allgemein</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="2"><span>Einstellungen</span></button></li>
-                                <li><button type="button" data-area="settingsClient" data-tab="3"><span>Benutzer</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="4"><span>Info</span></button></li>
                             </ul>
                         </div>
@@ -2573,10 +2567,6 @@ Zeile &amp; 2</p>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-
-                            <div class="card-fieldset _tab-3 x">
-                                LEER: TODO
                             </div>
 
                             <div class="card-fieldset _tab-4 x">
@@ -2773,7 +2763,6 @@ Zeile &amp; 2</p>
                             <ul>
                                 <li><button type="button" data-area="settingsClient" data-tab="1" class="a"><span>Allgemein</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="2"><span>Einstellungen</span></button></li>
-                                <li><button type="button" data-area="settingsClient" data-tab="3"><span>Benutzer</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="4"><span>Info</span></button></li>
                             </ul>
                         </div>
@@ -2847,10 +2836,6 @@ Zeile &amp; 2</p>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-
-                            <div class="card-fieldset _tab-3 x">
-                                LEER: TODO
                             </div>
 
                             <div class="card-fieldset _tab-4 x">
@@ -3047,7 +3032,6 @@ Zeile &amp; 2</p>
                             <ul>
                                 <li><button type="button" data-area="settingsClient" data-tab="1" class="a"><span>Allgemein</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="2"><span>Einstellungen</span></button></li>
-                                <li><button type="button" data-area="settingsClient" data-tab="3"><span>Benutzer</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="4"><span>Info</span></button></li>
                             </ul>
                         </div>
@@ -3113,10 +3097,6 @@ Zeile &amp; 2</p>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-
-                            <div class="card-fieldset _tab-3 x">
-                                LEER: TODO
                             </div>
 
                             <div class="card-fieldset _tab-4 x">
@@ -5400,7 +5380,6 @@ Zeile &amp; 2</textarea>
                             <ul>
                                 <li><button type="button" data-area="settingsClient" data-tab="1" class="a"><span>Allgemein</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="2"><span>Einstellungen</span></button></li>
-                                <li><button type="button" data-area="settingsClient" data-tab="3"><span>Benutzer</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="4"><span>Info</span></button></li>
                             </ul>
                         </div>
@@ -5467,10 +5446,6 @@ Zeile &amp; 2</p>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-
-                            <div class="card-fieldset _tab-3 x">
-                                LEER: TODO
                             </div>
 
                             <div class="card-fieldset _tab-4 x">
@@ -7017,7 +6992,6 @@ Zeile &amp; 2</textarea>
                             <ul>
                                 <li><button type="button" data-area="settingsClient" data-tab="1" class="a"><span>Allgemein</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="2"><span>Einstellungen</span></button></li>
-                                <li><button type="button" data-area="settingsClient" data-tab="3"><span>Benutzer</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="4"><span>Info</span></button></li>
                             </ul>
                         </div>
@@ -7083,10 +7057,6 @@ Zeile &amp; 2</textarea>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-
-                            <div class="card-fieldset _tab-3 x">
-                                LEER: TODO
                             </div>
 
                             <div class="card-fieldset _tab-4 x">
@@ -7294,7 +7264,6 @@ Zeile &amp; 2</textarea>
                             <ul>
                                 <li><button type="button" data-area="settingsClient" data-tab="1" class="a"><span>Allgemein</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="2"><span>Einstellungen</span></button></li>
-                                <li><button type="button" data-area="settingsClient" data-tab="3"><span>Benutzer</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="4"><span>Info</span></button></li>
                             </ul>
                         </div>
@@ -7360,10 +7329,6 @@ Zeile &amp; 2</textarea>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-
-                            <div class="card-fieldset _tab-3 x">
-                                LEER: TODO
                             </div>
 
                             <div class="card-fieldset _tab-4 x">
@@ -7565,7 +7530,6 @@ Zeile &amp; 2</textarea>
                             <ul>
                                 <li><button type="button" data-area="settingsClient" data-tab="1" class="a"><span>Allgemein</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="2"><span>Einstellungen</span></button></li>
-                                <li><button type="button" data-area="settingsClient" data-tab="3"><span>Benutzer</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="4"><span>Info</span></button></li>
                             </ul>
                         </div>
@@ -7631,10 +7595,6 @@ Zeile &amp; 2</textarea>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-
-                            <div class="card-fieldset _tab-3 x">
-                                LEER: TODO
                             </div>
 
                             <div class="card-fieldset _tab-4 x">
@@ -8178,7 +8138,6 @@ Zeile &amp; 2</textarea>
                             <ul>
                                 <li><button type="button" data-area="settingsClient" data-tab="1" class="a"><span>Allgemein</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="2"><span>Einstellungen</span></button></li>
-                                <li><button type="button" data-area="settingsClient" data-tab="3"><span>Benutzer</span></button></li>
                                 <li><button type="button" data-area="settingsClient" data-tab="4"><span>Info</span></button></li>
                             </ul>
                         </div>
@@ -8252,10 +8211,6 @@ Zeile &amp; 2</textarea>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-
-                            <div class="card-fieldset _tab-3 x">
-                                LEER: TODO
                             </div>
 
                             <div class="card-fieldset _tab-4 x">

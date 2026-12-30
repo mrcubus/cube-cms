@@ -1,15 +1,8 @@
 <div class="body">
 <?php
 
-// Hauptnavigation
-cbNavMain(
-    $lang,        # Sprachdatei
-    $permission,  # Zugriffsrechte
-    $navMain      # Navigationspunkte
-);
-
-// Subnavigation
-cbNavSub('settings', $navSub['headline'], $navSub['items'], null, null);
+cbNavMain($lang, $permission, $navMain);
+cbNavSub('settings', $navSub['headline'], $navSub['items']);
 
 // Aktiver Reiter
 $activeTab = ( isset($_SESSION[$zone]['tab']) && in_array( $_SESSION[$zone]['tab'], [2, 3] ) ) ? (int)$_SESSION[$zone]['tab'] : 1;
@@ -71,13 +64,7 @@ $renderPerson = function( array $entry ) use ( $lang, $access ): string
 <?php } ?>
         </div>
         </div>
-<?php if( !empty($errors) ) { ?>
-        <ul class="page-error">
-<?php foreach( $errors as $error ) { ?>
-            <li><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/alert-triangle.svg'); ?><span><?php echo cbHtml($error); ?></span></li>
-<?php } unset($error); ?>
-        </ul>
-<?php } ?>
+<?php include C_BACKEND_PATH .'tpl/part/errors.php'; ?>
 <?php if( $process->deleted ) { ?>
         <form action="<?php echo $baseUrl .'?'. cbBuildQuery(['id' => $process->id]); ?>" method="post" accept-charset="utf-8" enctype="multipart/form-data" class="x" id="formRecover">
             <input type="hidden" name="id" value="<?php echo $process->id; ?>">

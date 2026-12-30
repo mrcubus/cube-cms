@@ -3,15 +3,8 @@
 
 /* Eine frühere Version: aktueller Beitrag mit den Unterschieden */
 
-// Hauptnavigation
-cbNavMain(
-    $lang,        # Sprachdatei
-    $permission,  # Zugriffsrechte
-    $navMain      # Navigationspunkte
-);
-
-// Subnavigation
-cbNavSub( $zone, $navSub['headline'], $navSub['items'], null, null);
+cbNavMain($lang, $permission, $navMain);
+cbNavSub($zone, $navSub['headline'], $navSub['items']);
 
 $versionDate = fn( ?string $value ): string => is_null($value) ? $lang['mdash'] : date( 'd.m.Y, '. $timeFormat, strtotime($value) );
 

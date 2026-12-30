@@ -235,12 +235,12 @@
                     <div class="col">
                         <h1>Freigabe-Prozesse</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/approval/?action=new" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>plus</title></svg>Neuer Freigabe-Prozess</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;n&quot;,&quot;url&quot;:&quot;http://test/admin/approval/?action=new&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
         <div class="page-body">
@@ -4051,13 +4051,13 @@ Zeile 2</textarea>
             </div>
         </div>
         <ul class="page-error">
-            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Der Name darf nicht leer sein.</span></li>
-            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Interner Kommentar darf max. 1000 Zeichen haben.</span></li>
-            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Stufe 1: Es gibt derzeit nur 1 mögliche Prüfer – die Mindestanzahl ist nicht erreichbar.</span></li>
-            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Stufe 2: Bitte eine Mindestanzahl von mindestens 1 angeben.</span></li>
-            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Stufe 2: Bitte mindestens eine Gruppe oder einen Benutzer als Prüfer wählen.</span></li>
-            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Stufe 3: Bei „Alle Prüfer“ muss jeder gewählte Eintrag mindestens eine Person mit gültiger Mitgliedschaft haben.</span></li>
-            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Stufe 4: Keiner der gewählten Prüfer hat derzeit eine gültige Mitgliedschaft – die Stufe könnte nie freigegeben werden.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Der Name darf nicht leer sein.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Interner Kommentar darf max. 1000 Zeichen haben.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Stufe 1: Es gibt derzeit nur 1 mögliche Prüfer – die Mindestanzahl ist nicht erreichbar.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Stufe 2: Bitte eine Mindestanzahl von mindestens 1 angeben.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Stufe 2: Bitte mindestens eine Gruppe oder einen Benutzer als Prüfer wählen.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Stufe 3: Bei „Alle Prüfer“ muss jeder gewählte Eintrag mindestens eine Person mit gültiger Mitgliedschaft haben.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Stufe 4: Keiner der gewählten Prüfer hat derzeit eine gültige Mitgliedschaft – die Stufe könnte nie freigegeben werden.</span></li>
         </ul>
         <div class="page-body">
             <form action="http://test/admin/approval/?action=new" class="row" method="post" accept-charset="utf-8" enctype="multipart/form-data" id="formSubmit">
@@ -4971,8 +4971,8 @@ Zeile 2</textarea>
             </div>
         </div>
         <ul class="page-error">
-            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Es existiert bereits ein Freigabe-Prozess mit diesem Name.</span></li>
-            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Stufe 3: Keiner der gewählten Prüfer hat derzeit eine gültige Mitgliedschaft – die Stufe könnte nie freigegeben werden.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Es existiert bereits ein Freigabe-Prozess mit diesem Name.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Stufe 3: Keiner der gewählten Prüfer hat derzeit eine gültige Mitgliedschaft – die Stufe könnte nie freigegeben werden.</span></li>
         </ul>
         <div class="page-body">
             <form action="http://test/admin/approval/?action=edit&id=2" class="row" method="post" accept-charset="utf-8" enctype="multipart/form-data" id="formSubmit">
@@ -5762,7 +5762,7 @@ Zeile 2</textarea>
             </div>
         </div>
         <ul class="page-error">
-            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Bitte mindestens eine Stufe anlegen.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Bitte mindestens eine Stufe anlegen.</span></li>
         </ul>
         <div class="page-body">
             <form action="http://test/admin/approval/?action=edit&id=5" class="row" method="post" accept-charset="utf-8" enctype="multipart/form-data" id="formSubmit">
@@ -6054,12 +6054,12 @@ Zeile 2</textarea>
                     <div class="col">
                         <h1>Freigabe-Prozesse</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/approval/?action=new" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>plus</title></svg>Neuer Freigabe-Prozess</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;n&quot;,&quot;url&quot;:&quot;http://test/admin/approval/?action=new&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
         <div class="page-body">
@@ -7946,12 +7946,12 @@ Zeile 2</textarea>
                     <div class="col">
                         <h1>Freigabe-Prozesse</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/approval/?action=new" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>plus</title></svg>Neuer Freigabe-Prozess</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;n&quot;,&quot;url&quot;:&quot;http://test/admin/approval/?action=new&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
         <div class="page-body">
@@ -8725,11 +8725,11 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Papierkorb</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red" data-modal="lightboxDelete">Papierkorb leeren</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
         <div class="page-body">
@@ -9612,12 +9612,12 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Freigabe-Prozesse</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/approval/?action=new" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>plus</title></svg>Neuer Freigabe-Prozess</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;n&quot;,&quot;url&quot;:&quot;http://test/admin/approval/?action=new&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
         <div class="page-body">
@@ -10292,11 +10292,11 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Papierkorb</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-red" data-modal="lightboxDelete">Papierkorb leeren</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
         <div class="page-body">
@@ -11116,7 +11116,7 @@ Zeile 2</p>
         </div>
         </div>
         <ul class="page-error">
-            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Es existiert bereits ein Freigabe-Prozess mit diesem Name.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Es existiert bereits ein Freigabe-Prozess mit diesem Name.</span></li>
         </ul>
         <form action="http://test/admin/approval/?id=3" method="post" accept-charset="utf-8" enctype="multipart/form-data" class="x" id="formRecover">
             <input type="hidden" name="id" value="3">
@@ -11412,7 +11412,7 @@ Zeile 2</p>
         </div>
         </div>
         <ul class="page-error">
-            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Der Freigabe-Prozess wird noch in Workflows oder von offenen Anfragen verwendet und kann nicht gelöscht werden.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Der Freigabe-Prozess wird noch in Workflows oder von offenen Anfragen verwendet und kann nicht gelöscht werden.</span></li>
         </ul>
         <form action="http://test/admin/approval/?id=5" method="post" accept-charset="utf-8" enctype="multipart/form-data" class="x" id="formRecover">
             <input type="hidden" name="id" value="5">
@@ -12058,7 +12058,7 @@ Zeile 2</p>
         </div>
         </div>
         <ul class="page-error">
-            <li><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>alert-triangle</title></svg><span>Der Freigabe-Prozess wird noch in Workflows oder von offenen Anfragen verwendet und kann nicht gelöscht werden.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Der Freigabe-Prozess wird noch in Workflows oder von offenen Anfragen verwendet und kann nicht gelöscht werden.</span></li>
         </ul>
                 <div class="page-body">
                     <div class="row">
@@ -12352,12 +12352,12 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Papierkorb</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/approval/?action=resetTrash" class="btn btn-white btn-ghost btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>arrow-back-up</title></svg>Zurücksetzen</a>
                     <button type="button" class="btn btn-red" data-modal="lightboxDelete">Papierkorb leeren</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
         <div class="page-body">
@@ -12630,12 +12630,12 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Freigabe-Prozesse</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/approval/?action=new" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>plus</title></svg>Neuer Freigabe-Prozess</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;n&quot;,&quot;url&quot;:&quot;http://test/admin/approval/?action=new&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
         <div class="page-body">
@@ -13013,13 +13013,13 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Freigabe-Prozesse</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/approval/?action=resetOverview" class="btn btn-white btn-ghost btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>arrow-back-up</title></svg>Zurücksetzen</a>
                     <a href="http://test/admin/approval/?action=new" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>plus</title></svg>Neuer Freigabe-Prozess</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;n&quot;,&quot;url&quot;:&quot;http://test/admin/approval/?action=new&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
         <div class="page-body">
@@ -13326,13 +13326,13 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Freigabe-Prozesse</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/approval/?action=resetOverview" class="btn btn-white btn-ghost btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>arrow-back-up</title></svg>Zurücksetzen</a>
                     <a href="http://test/admin/approval/?action=new" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>plus</title></svg>Neuer Freigabe-Prozess</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;n&quot;,&quot;url&quot;:&quot;http://test/admin/approval/?action=new&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
         <div class="page-body">
@@ -13648,13 +13648,13 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Freigabe-Prozesse</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/approval/?action=resetOverview" class="btn btn-white btn-ghost btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>arrow-back-up</title></svg>Zurücksetzen</a>
                     <a href="http://test/admin/approval/?action=new" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>plus</title></svg>Neuer Freigabe-Prozess</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;n&quot;,&quot;url&quot;:&quot;http://test/admin/approval/?action=new&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
         <div class="page-body">
@@ -14404,12 +14404,12 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Freigabe-Prozesse</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/approval/?action=new" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>plus</title></svg>Neuer Freigabe-Prozess</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;n&quot;,&quot;url&quot;:&quot;http://test/admin/approval/?action=new&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
         <div class="page-body">
@@ -14790,12 +14790,12 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Freigabe-Prozesse</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/approval/?action=new" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>plus</title></svg>Neuer Freigabe-Prozess</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;n&quot;,&quot;url&quot;:&quot;http://test/admin/approval/?action=new&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
         <div class="page-body">
@@ -15182,12 +15182,12 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Freigabe-Prozesse</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/approval/?action=new" class="btn btn-blue btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>plus</title></svg>Neuer Freigabe-Prozess</a>
                     <span data-cb="shortcut" data-cb-options="{&quot;key&quot;:&quot;n&quot;,&quot;url&quot;:&quot;http://test/admin/approval/?action=new&quot;}" hidden></span>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
         <div class="page-body">

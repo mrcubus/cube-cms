@@ -14120,11 +14120,11 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
         </div>
                 <div class="page-body">
@@ -14458,11 +14458,11 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
         </div>
                 <div class="page-body">
@@ -14692,16 +14692,16 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
         </div>
-                <ul class="page-error">
-                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Bitte wählen Sie mindestens ein Suchfeld aus.</span></li>
-                </ul>
+        <ul class="page-error">
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Bitte wählen Sie mindestens ein Suchfeld aus.</span></li>
+        </ul>
                 <div class="page-body">
                     <form accept-charset="utf-8" class="row" enctype="multipart/form-data" id="formSubmit" method="post" data-cb="search" data-cb-options="{&quot;area&quot;:&quot;template&quot;,&quot;container&quot;:&quot;2&quot;}">
                         <div class="col">
@@ -15159,12 +15159,12 @@ Zeile 2</p>
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/template/?action=resetSearch&container=2" class="btn btn-white btn-ghost btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>arrow-back-up</title></svg>Zurücksetzen</a>
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
                 </div>
         </div>
                 <div class="page-body">

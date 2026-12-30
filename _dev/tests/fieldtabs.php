@@ -66,4 +66,11 @@ foreach( ['fieldEdit' => false, 'fieldView' => true] as $folder => $isView )
 
 $is('Schriftfarbe', array_map('cbContrastColor', ['#000000', '#FFFFFF', '#fff', '000', '#AABBCC', '#FF0000', '#0000FF', '#CC0000', null]), ['#FFF', '#333', '#333', '#FFF', '#333', '#333', '#FFF', '#FFF', '#FFF']);
 
+/* 5. Offener Reiter der übrigen Seiten */
+
+$open = fn(mixed $remembered, array $tabs) => ( new Cube\View\OpenTab($remembered, $tabs) )->number;
+$is('Reiter: gemerkt, unbekannt, ungültig, erster ist nicht 1', [$open('2', [1, 2]), $open(null, [1, 2]), $open(3, [1, 2]), $open([2], [1, 2]), $open('x', [5, 2])], [2, 1, 1, 1, 5]);
+$tab = new Cube\View\OpenTab(2, [1, 2]);
+$is('Reiter: Kennzeichnung', [$tab->button(1), $tab->button(2), $tab->panel(1), $tab->panel(2)], ['', ' class="a"', ' x', '']);
+
 tDone();

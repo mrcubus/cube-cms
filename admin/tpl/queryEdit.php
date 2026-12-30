@@ -1,15 +1,15 @@
+<?php
+
+use Cube\View\OpenTab;
+
+$tab = new OpenTab($_SESSION[$zone]['tab'] ?? null, [1, 2, ...( count($form->folders) > 1 ? [3] : [] )]);
+
+?>
 <div class="body">
 <?php
 
-// Hauptnavigation
-cbNavMain(
-    $lang,        # Sprachdatei
-    $permission,  # Zugriffsrechte
-    $navMain      # Navigationspunkte
-);
-
-// Subnavigation
-cbNavSub( $zone, $navSub['headline'], $navSub['items'], null, null);
+cbNavMain($lang, $permission, $navMain);
+cbNavSub($zone, $navSub['headline'], $navSub['items']);
 
 ?>
     <div class="page">
@@ -20,34 +20,10 @@ cbNavSub( $zone, $navSub['headline'], $navSub['items'], null, null);
                     <h1><?php echo cbHtml($h1); ?></h1>
                     <span class="badge badge-pink badge-query"><?php echo cbHtml($lang['template']['type']['query']); ?></span>
                 </div>
-<?php
-
-if( !empty($buttons) )
-{
-    echo '            <div class="col">
-                <div class="buttons">'."\n";
-
-    echo cbButtons($buttons) . $script;
-
-    echo "                </div>
-            </div>\n";
-
-}
-
-?>
+<?php include C_BACKEND_PATH .'tpl/part/buttons.php'; ?>
         </div>
         </div>
-<?php if( !empty($errors) ) { ?>
-        <ul class="page-error">
-<?php
-
-foreach( $errors as $error ) {
-    echo '            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>'. ( is_array($error) ? $error['html'] : cbHtml($error) ) ."</span></li>\n";
-}
-
-?>
-        </ul>
-<?php } ?>
+<?php include C_BACKEND_PATH .'tpl/part/errors.php'; ?>
         <div class="page-body">
 <?php if( $usable ) { ?>
             <form accept-charset="utf-8" action="<?php echo $formUrl; ?>" class="row" enctype="multipart/form-data" id="formSubmit" method="post">
@@ -58,15 +34,15 @@ foreach( $errors as $error ) {
                     <div class="card">
                         <div class="card-tabs">
                             <ul>
-                                <li><button type="button" data-area="template" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['general'] ); ?></span></button></li>
-                                <li><button type="button" data-area="template" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['query']); ?></span></button></li>
+                                <li><button type="button" data-area="template" data-tab="1"<?php echo $tab->button(1); ?>><span><?php echo cbHtml($lang['tab']['general'] ); ?></span></button></li>
+                                <li><button type="button" data-area="template" data-tab="2"<?php echo $tab->button(2); ?>><span><?php echo cbHtml($lang['tab']['query']); ?></span></button></li>
 <?php if( count($form->folders) > 1 ) { ?>
-                                <li><button type="button" data-area="template" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['templateContainer']); ?></span></button></li>
+                                <li><button type="button" data-area="template" data-tab="3"<?php echo $tab->button(3); ?>><span><?php echo cbHtml($lang['tab']['templateContainer']); ?></span></button></li>
 <?php } ?>
                             </ul>
                         </div>
                         <div class="card-body">
-                            <div class="card-fieldset _tab-1<?php if( isset($_SESSION[$zone]['tab']) && in_array( $_SESSION[$zone]['tab'], [2, 3] ) ) { echo ' x'; } ?>">
+                            <div class="card-fieldset _tab-1<?php echo $tab->panel(1); ?>">
                                 <div class="card-field card-field-inline">
                                     <div class="card-label required"><label for="_filename"><?php echo cbHtml($lang['label']['filename'] ); ?></label></div>
                                     <div class="card-content">
@@ -98,7 +74,7 @@ foreach( $errors as $error ) {
                                 </div>
 <?php } ?>
                             </div>
-                            <div class="card-fieldset _tab-2<?php if( !isset($_SESSION[$zone]['tab']) || $_SESSION[$zone]['tab'] != 2 ) { echo ' x'; } ?>">
+                            <div class="card-fieldset _tab-2<?php echo $tab->panel(2); ?>">
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label"><?php echo cbHtml($lang['label']['queryContent'] ); ?></span></div>
                                     <div class="card-content">
@@ -222,7 +198,7 @@ foreach( $order as $key => $value )
                                         </div>
                                     </div>
 <?php if( $template && count($form->folders) > 1 ) { ?>
-                                    <div class="card-fieldset _tab-3<?php if( !isset($_SESSION[$zone]['tab']) || $_SESSION[$zone]['tab'] != 3 ) { echo ' x'; } ?>">
+                                    <div class="card-fieldset _tab-3<?php echo $tab->panel(3); ?>">
                                         <div class="card-field card-field-inline">
                                             <div class="card-label"><label for="_container"><?php echo $lang['label']['templateContainer']; ?></label></div>
                                             <div class="card-content">

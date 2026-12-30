@@ -1,15 +1,15 @@
+<?php
+
+use Cube\View\OpenTab;
+
+$tab = new OpenTab($_SESSION[$zone]['tab'] ?? null, [1, 2, 3, ...( $form->options->withType ? [4] : [] ), ...( count($form->options->groups) > 1 ? [5] : [] )]);
+
+?>
 <div class="body">
 <?php
 
-// Hauptnavigation
-cbNavMain(
-    $lang,        # Sprachdatei
-    $permission,  # Zugriffsrechte
-    $navMain      # Navigationspunkte
-);
-
-// Subnavigation
-cbNavSub( $zone, $navSub['headline'], $navSub['items'], null, null);
+cbNavMain($lang, $permission, $navMain);
+cbNavSub($zone, $navSub['headline'], $navSub['items']);
 
 // Konto gehört auch zu einem anderen Mandanten: Profildaten sind nicht änderbar
 $disabled = $form->options->locked ? ' disabled' : '';
@@ -36,60 +36,29 @@ else {
 
 ?>
             </div>
-<?php
-
-if( !empty($buttons) )
-{
-    echo '            <div class="col">
-                <div class="buttons">'."\n";
-
-    if( !empty($buttons) )
-    {
-        echo cbButtons($buttons);
-
-        if( isset($script) ) {
-            echo $script;
-        }
-    }
-
-    echo "                </div>
-            </div>\n";
-}
-
-?>
+<?php include C_BACKEND_PATH .'tpl/part/buttons.php'; ?>
         </div>
         </div>
-<?php if( isset($errors) && !empty($errors) ) { ?>
-        <ul class="page-error">
-<?php
-
-foreach( $errors as $error ) {
-    echo '            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>'. cbHtml($error) ."</span></li>\n";
-}
-unset($error);
-
-?>
-        </ul>
-<?php } ?>
+<?php include C_BACKEND_PATH .'tpl/part/errors.php'; ?>
         <div class="page-body">
             <form accept-charset="utf-8" action="<?php echo $formUrl; ?>" class="row" enctype="multipart/form-data" id="formSubmit" method="post">
                 <div class="col">
                     <div class="card">
                         <div class="card-tabs">
                             <ul>
-                                <li><button type="button" data-area="user" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || in_array( $_SESSION[$zone]['tab'], [1, 6, 7, 8] ) || ( $_SESSION[$zone]['tab'] == 4 && !$form->options->withType ) || ( $_SESSION[$zone]['tab'] == 5 && count($form->options->groups) <= 1 ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['personalData'] ); ?></span></button></li>
-                                <li><button type="button" data-area="user" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></button></li>
-                                <li><button type="button" data-area="user" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['email']); ?></span></button></li>
+                                <li><button type="button" data-area="user" data-tab="1"<?php echo $tab->button(1); ?>><span><?php echo cbHtml($lang['tab']['personalData'] ); ?></span></button></li>
+                                <li><button type="button" data-area="user" data-tab="2"<?php echo $tab->button(2); ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></button></li>
+                                <li><button type="button" data-area="user" data-tab="3"<?php echo $tab->button(3); ?>><span><?php echo cbHtml($lang['tab']['email']); ?></span></button></li>
 <?php if( $form->options->withType ) { ?>
-                                <li><button type="button" data-area="user" data-tab="4"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 4 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['type']); ?></span></button></li>
+                                <li><button type="button" data-area="user" data-tab="4"<?php echo $tab->button(4); ?>><span><?php echo cbHtml($lang['tab']['type']); ?></span></button></li>
 <?php } ?>
 <?php if( count($form->options->groups) > 1 ) { ?>
-                                <li><button type="button" data-area="user" data-tab="5"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 5 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['group']); ?></span></button></li>
+                                <li><button type="button" data-area="user" data-tab="5"<?php echo $tab->button(5); ?>><span><?php echo cbHtml($lang['tab']['group']); ?></span></button></li>
 <?php } ?>
                             </ul>
                         </div>
                         <div class="card-body" style="width: 50%">
-                            <div class="card-fieldset _tab-1<?php if( isset($_SESSION[$zone]['tab']) && !in_array( $_SESSION[$zone]['tab'], [1, 6, 7, 8] ) && ( $_SESSION[$zone]['tab'] != 4 || $form->options->withType ) && ( $_SESSION[$zone]['tab'] != 5 || count($form->options->groups) > 1 ) ) { echo ' x'; } ?>">
+                            <div class="card-fieldset _tab-1<?php echo $tab->panel(1); ?>">
 <?php if( $form->options->locked ) { ?>
                                 <div class="card-field">
                                     <div class="card-content">
@@ -153,7 +122,7 @@ unset($error);
                                 </div>
                             </div>
 
-                            <div class="card-fieldset _tab-2<?php if( !isset($_SESSION[$zone]['tab']) || $_SESSION[$zone]['tab'] != 2 ) { echo ' x'; } ?>">
+                            <div class="card-fieldset _tab-2<?php echo $tab->panel(2); ?>">
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><label for="_language"><?php echo cbHtml($lang['label']['language']); ?></label></div>
                                     <div class="card-content">
@@ -323,7 +292,7 @@ unset($value);
                                 </div>
 <?php } ?>
                             </div>
-                            <div class="card-fieldset _tab-3<?php if( !isset($_SESSION[$zone]['tab']) || $_SESSION[$zone]['tab'] != 3 ) { echo ' x'; } ?>">
+                            <div class="card-fieldset _tab-3<?php echo $tab->panel(3); ?>">
 <?php if( $form->isNew ) { ?>
                                 <div class="card-field card-field-inline">
                                     <div class="card-label required"><label for="_email"><?php echo cbHtml($lang['label']['email']); ?></label></div>
@@ -412,7 +381,7 @@ unset($value);
 <?php } ?>
                             </div>
 <?php if( $form->options->withType ) { ?>
-                            <div class="card-fieldset _tab-4<?php if( !isset($_SESSION[$zone]['tab']) || $_SESSION[$zone]['tab'] != 4 ) { echo ' x'; } ?>">
+                            <div class="card-fieldset _tab-4<?php echo $tab->panel(4); ?>">
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><label for="_type"><?php echo cbHtml($lang['label']['role']); ?></label></div>
                                     <div class="card-content">
@@ -445,7 +414,7 @@ unset($value);
                             </div>
 <?php } ?>
 <?php if( count($form->options->groups) > 1 ) { ?>
-                            <div class="card-fieldset _tab-5<?php if( !isset($_SESSION[$zone]['tab']) || $_SESSION[$zone]['tab'] != 5 ) { echo ' x'; } ?>">
+                            <div class="card-fieldset _tab-5<?php echo $tab->panel(5); ?>">
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><label for="_group"><?php echo cbHtml($lang['label']['group']); ?></label></div>
                                     <div class="card-content">

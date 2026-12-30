@@ -1,12 +1,14 @@
+<?php
+
+use Cube\View\OpenTab;
+
+$tab = new OpenTab($_SESSION[$zone]['tab'] ?? null, [1, 2, 3, 4, 5]);
+
+?>
 <div class="body">
 <?php
 
-// Hauptnavigation
-cbNavMain(
-    $lang,        # Sprachdatei
-    $permission,  # Zugriffsrechte
-    $navMain      # Navigationspunkte
-);
+cbNavMain($lang, $permission, $navMain);
 
 ?>
     <div class="page">
@@ -15,56 +17,25 @@ cbNavMain(
                 <div class="col">
                     <h1><?php echo cbHtml($h1); ?></h1>
                 </div>
-<?php
-
-if( !empty($buttons) )
-{
-    echo '            <div class="col">
-                <div class="buttons">'."\n";
-
-    if( !empty($buttons) )
-    {
-        echo cbButtons($buttons);
-
-        if( isset($script) ) {
-            echo $script;
-        }
-    }
-
-    echo "                </div>
-            </div>\n";
-}
-
-?>
+<?php include C_BACKEND_PATH .'tpl/part/buttons.php'; ?>
             </div>
         </div>
-<?php if( isset($errors) && !empty($errors) ) { ?>
-        <ul class="page-error">
-<?php
-
-foreach( $errors as $error ) {
-    echo '            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>'. cbHtml($error) ."</span></li>\n";
-}
-unset($error);
-
-?>
-        </ul>
-<?php } ?>
+<?php include C_BACKEND_PATH .'tpl/part/errors.php'; ?>
         <div class="page-body">
             <form action="<?php echo $formUrl; ?>" class="row" method="post" accept-charset="utf-8" enctype="multipart/form-data" id="formSubmit">
                 <div class="col">
                     <div class="card">
                         <div class="card-tabs">
                             <ul>
-                                <li><button type="button" data-area="profile" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3, 4, 5] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['personalData']); ?></span></button></li>
-                                <li><button type="button" data-area="profile" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></button></li>
-                                <li><button type="button" data-area="profile" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['email']); ?></span></button></li>
-                                <li><button type="button" data-area="profile" data-tab="4"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 4 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['password']); ?></span></button></li>
-                                <li><button type="button" data-area="profile" data-tab="5"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 5 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['twoFactor']['title']); ?></span></button></li>
+                                <li><button type="button" data-area="profile" data-tab="1"<?php echo $tab->button(1); ?>><span><?php echo cbHtml($lang['tab']['personalData']); ?></span></button></li>
+                                <li><button type="button" data-area="profile" data-tab="2"<?php echo $tab->button(2); ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></button></li>
+                                <li><button type="button" data-area="profile" data-tab="3"<?php echo $tab->button(3); ?>><span><?php echo cbHtml($lang['tab']['email']); ?></span></button></li>
+                                <li><button type="button" data-area="profile" data-tab="4"<?php echo $tab->button(4); ?>><span><?php echo cbHtml($lang['tab']['password']); ?></span></button></li>
+                                <li><button type="button" data-area="profile" data-tab="5"<?php echo $tab->button(5); ?>><span><?php echo cbHtml($lang['twoFactor']['title']); ?></span></button></li>
                             </ul>
                         </div>
                         <div class="card-body" style="width: 50%">
-                            <div class="card-fieldset _tab-1<?php if( isset($_SESSION[$zone]['tab']) && in_array( $_SESSION[$zone]['tab'], [2, 3, 4, 5] ) ) { echo ' x'; } ?>">
+                            <div class="card-fieldset _tab-1<?php echo $tab->panel(1); ?>">
                                 <div class="card-field card-field-inline">
                                     <div class="card-label required"><label for="_firstname"><?php echo cbHtml($lang['label']['firstname']); ?></label></div>
                                     <div class="card-content">
@@ -121,7 +92,7 @@ unset($error);
                                 </div>
                             </div>
 
-                            <div class="card-fieldset _tab-2<?php if( !isset($_SESSION[$zone]['tab']) || $_SESSION[$zone]['tab'] != 2 ) { echo ' x'; } ?>">
+                            <div class="card-fieldset _tab-2<?php echo $tab->panel(2); ?>">
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><label for="_language"><?php echo cbHtml($lang['label']['language']); ?></label></div>
                                     <div class="card-content">
@@ -181,7 +152,7 @@ unset($value);
                                 </div>
                             </div>
 
-                            <div class="card-fieldset _tab-3<?php if( !isset($_SESSION[$zone]['tab']) || $_SESSION[$zone]['tab'] != 3 ) { echo ' x'; } ?>">
+                            <div class="card-fieldset _tab-3<?php echo $tab->panel(3); ?>">
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label"><?php echo cbHtml($lang['label']['currentEmail']); ?></span></div>
                                     <div class="card-content">
@@ -228,7 +199,7 @@ unset($value);
                                 </div>
                             </div>
 
-                            <div class="card-fieldset _tab-4<?php if( !isset($_SESSION[$zone]['tab']) || $_SESSION[$zone]['tab'] != 4 ) { echo ' x'; } ?>">
+                            <div class="card-fieldset _tab-4<?php echo $tab->panel(4); ?>">
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><label for="_passwordCurrent"><?php echo cbHtml($lang['label']['passwordCurrent']); ?></label></div>
                                     <div class="card-content">
@@ -251,7 +222,7 @@ unset($value);
                             </div>
 
 <?php /* Nur Status und Link: Einrichten hat mehrere Schritte, die sofort gelten, und gehört nicht zu diesem Formular */ ?>
-                            <div class="card-fieldset _tab-5<?php if( !isset($_SESSION[$zone]['tab']) || $_SESSION[$zone]['tab'] != 5 ) { echo ' x'; } ?>">
+                            <div class="card-fieldset _tab-5<?php echo $tab->panel(5); ?>">
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label"><?php echo cbHtml($lang['twoFactor']['status']); ?></span></div>
                                     <div class="card-content">

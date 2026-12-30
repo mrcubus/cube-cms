@@ -17,15 +17,8 @@ $activeTab = isset($tabs[$activeTab]) ? $activeTab : 1;
 <div class="body">
 <?php
 
-// Hauptnavigation
-cbNavMain(
-    $lang,        # Sprachdatei
-    $permission,  # Zugriffsrechte
-    $navMain      # Navigationspunkte
-);
-
-// Subnavigation
-cbNavSub('settings', $navSub['headline'], $navSub['items'], null, null);
+cbNavMain($lang, $permission, $navMain);
+cbNavSub('settings', $navSub['headline'], $navSub['items']);
 
 ?>
     <div class="page">
@@ -36,41 +29,10 @@ cbNavSub('settings', $navSub['headline'], $navSub['items'], null, null);
                 <h1><?php echo cbHtml($h1); ?></h1>
 <?php echo ( $role->deleted ) ? '                <span class="badge badge-grey">'. cbHtml($lang['deleted']) ."</span>\n" : '' ; ?>
             </div>
-<?php
-
-if( !empty($buttons) )
-{
-    echo '            <div class="col">
-                <div class="buttons">'."\n";
-
-    if( !empty($buttons) )
-    {
-        echo cbButtons($buttons);
-
-        if( isset($script) ) {
-            echo $script;
-        }
-    }
-
-    echo "                </div>
-            </div>\n";
-}
-
-?>
+<?php include C_BACKEND_PATH .'tpl/part/buttons.php'; ?>
         </div>
         </div>
-<?php if( isset($errors) && !empty($errors) ) { ?>
-        <ul class="page-error">
-<?php
-
-foreach( $errors as $error ) {
-    echo '            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>'. cbHtml($error) ."</span></li>\n";
-}
-unset($error);
-
-?>
-        </ul>
-<?php } ?>
+<?php include C_BACKEND_PATH .'tpl/part/errors.php'; ?>
 <?php if( $role->deleted ) { ?>
         <form action="<?php echo $baseUrl .'?'. cbBuildQuery(['id' => $role->id]); ?>" method="post" accept-charset="utf-8" enctype="multipart/form-data" class="x" id="formRecover">
             <input type="hidden" name="id" value="<?php echo $role->id; ?>">
@@ -211,38 +173,9 @@ else
                             <div class="card-fieldset _tab-9<?php echo $activeTab === 9 ? '' : ' x'; ?>">
 <?php
 
-foreach( ['changed', 'created'] as $event )
-{
-    $entry = $history[$event];
-
-    if( is_null($entry['date']) ) {
-        continue;
-    }
-
-    // Wer war es? Mit Link, wenn der Benutzer dessen Gruppe sehen darf
-    $by = '';
-
-    if( !is_null($entry['ugcId']) )
-    {
-        $by = cbHtml(implode($lang['nameFormat']['divider'], array_filter(array_map(fn($part) => $entry[$part] ?? null, $lang['nameFormat']['structure']), fn($part) => !is_null($part))));
-
-        if( $entry['deleted'] == 1 ) {
-            $by = '<strike>'. $by .'</strike>';
-        } elseif( $access->container('group', 'view', (string)$entry['groupId']) ) {
-            $by = '<a href="'. C_BACKEND_URL .'user/?'. cbBuildQuery(['id' => $entry['ugcId']]) .'">'. $by .'</a>';
-        }
-
-        $by = ' '. $lang['by'] .' '. $by;
-    }
+include C_BACKEND_PATH .'tpl/part/history.php';
 
 ?>
-                                <div class="card-field card-field-inline">
-                                    <div class="card-label"><span class="label"><?php echo cbHtml($lang['label'][$event]); ?></span></div>
-                                    <div class="card-content">
-                                        <div class="card-plaintext"><p><?php echo date($_SESSION['dateFormat'] .', '. $timeFormat, strtotime($entry['date'])) . $by; ?></p></div>
-                                    </div>
-                                </div>
-<?php } ?>
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label"><?php echo cbHtml($lang['label']['version']); ?></span></div>
                                     <div class="card-content">

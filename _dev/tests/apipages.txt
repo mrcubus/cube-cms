@@ -2796,13 +2796,17 @@ Voll &lt;b&gt;
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Geändert</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>03.02.2026, 14:05 von <strike>Weg Test</strike></p></div>
+                                        <div class="card-plaintext">
+                                            <p>03.02.2026, 14:05 von <strike>Weg Test</strike></p>
+                                        </div>
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Erstellt</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=2">Admin Test</a></p></div>
+                                        <div class="card-plaintext">
+                                            <p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=2">Admin Test</a></p>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -3158,13 +3162,17 @@ Frist
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Geändert</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>03.02.2026, 14:05 von <a href="http://test/admin/user/?id=2">Admin Test</a></p></div>
+                                        <div class="card-plaintext">
+                                            <p>03.02.2026, 14:05 von <a href="http://test/admin/user/?id=2">Admin Test</a></p>
+                                        </div>
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Erstellt</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=3">Anna Test</a></p></div>
+                                        <div class="card-plaintext">
+                                            <p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=3">Anna Test</a></p>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -3520,7 +3528,9 @@ Bald
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Erstellt</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>02.01.2026, 03:04</p></div>
+                                        <div class="card-plaintext">
+                                            <p>02.01.2026, 03:04</p>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -3860,7 +3870,9 @@ Aus
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Erstellt</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=2">Admin Test</a></p></div>
+                                        <div class="card-plaintext">
+                                            <p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=2">Admin Test</a></p>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -5842,7 +5854,9 @@ Zeile &amp; 2</textarea>
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Erstellt</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=2">Admin Test</a></p></div>
+                                        <div class="card-plaintext">
+                                            <p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=2">Admin Test</a></p>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -6074,11 +6088,11 @@ Zeile &amp; 2</textarea>
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
 
@@ -6342,16 +6356,16 @@ Zeile &amp; 2</textarea>
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
-                <ul class="page-error">
-                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Bitte wählen Sie mindestens ein Suchfeld aus.</span></li>
-                </ul>
+        <ul class="page-error">
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Bitte wählen Sie mindestens ein Suchfeld aus.</span></li>
+        </ul>
 
                 <div class="page-body">
                     <form accept-charset="utf-8" action="http://test/admin/apis/?action=search" class="row" enctype="multipart/form-data" id="formSubmit" method="post" data-cb="search" data-cb-options="{&quot;area&quot;:&quot;settingsApi&quot;}">
@@ -6877,12 +6891,12 @@ Zeile &amp; 2</textarea>
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <a href="http://test/admin/apis/?action=resetSearch" class="btn btn-white btn-ghost btn-icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>arrow-back-up</title></svg>Zurücksetzen</a>
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
 
@@ -7543,13 +7557,17 @@ Voll &lt;b&gt;
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Geändert</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>03.02.2026, 14:05 von <strike>Weg Test</strike></p></div>
+                                        <div class="card-plaintext">
+                                            <p>03.02.2026, 14:05 von <strike>Weg Test</strike></p>
+                                        </div>
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Erstellt</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=2">Admin Test</a></p></div>
+                                        <div class="card-plaintext">
+                                            <p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=2">Admin Test</a></p>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -10130,13 +10148,17 @@ Entsorgt
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Geändert</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>01.02.2026, 01:02 von <a href="http://test/admin/user/?id=2">Admin Test</a></p></div>
+                                        <div class="card-plaintext">
+                                            <p>01.02.2026, 01:02 von <a href="http://test/admin/user/?id=2">Admin Test</a></p>
+                                        </div>
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Erstellt</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=2">Admin Test</a></p></div>
+                                        <div class="card-plaintext">
+                                            <p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=2">Admin Test</a></p>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -10487,13 +10509,17 @@ Entsorgt
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Geändert</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>01.02.2026, 01:02 von <a href="http://test/admin/user/?id=2">Admin Test</a></p></div>
+                                        <div class="card-plaintext">
+                                            <p>01.02.2026, 01:02 von <a href="http://test/admin/user/?id=2">Admin Test</a></p>
+                                        </div>
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Erstellt</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=2">Admin Test</a></p></div>
+                                        <div class="card-plaintext">
+                                            <p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=2">Admin Test</a></p>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -10837,13 +10863,17 @@ Entsorgt
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Geändert</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>01.02.2026, 01:02 von <a href="http://test/admin/user/?id=2">Admin Test</a></p></div>
+                                        <div class="card-plaintext">
+                                            <p>01.02.2026, 01:02 von <a href="http://test/admin/user/?id=2">Admin Test</a></p>
+                                        </div>
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Erstellt</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=2">Admin Test</a></p></div>
+                                        <div class="card-plaintext">
+                                            <p>02.01.2026, 03:04 von <a href="http://test/admin/user/?id=2">Admin Test</a></p>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -11481,7 +11511,9 @@ Bald
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label">Erstellt</span></div>
                                     <div class="card-content">
-                                        <div class="card-plaintext"><p>02.01.2026, 03:04</p></div>
+                                        <div class="card-plaintext">
+                                            <p>02.01.2026, 03:04</p>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -11706,11 +11738,11 @@ Bald
                     <div class="col">
                         <h1>Suchen</h1>
                     </div>
-                    <div class="col">
-                        <div class="buttons">
+            <div class="col">
+                <div class="buttons">
                     <button type="button" class="btn btn-blue" data-submit="formSubmit">Suchen</button>
-                        </div>
-                    </div>
+                </div>
+            </div>
             </div>
         </div>
 

@@ -1,6 +1,6 @@
 <?php /* Reiter "Zwei-Faktor-Anmeldung", eingebunden von profileView.php ($twoFactor ist ein Cube\Profile\TwoFactor) */ ?>
 <?php if( !is_null($recoveryCodes) ) { ?>
-                            <div class="card-fieldset _tab-5<?php if( !isset($_SESSION[$zone]['tab']) || $_SESSION[$zone]['tab'] != 5 ) { echo ' x'; } ?>">
+                            <div class="card-fieldset _tab-5<?php echo $tab->panel(5); ?>">
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label"><?php echo cbHtml($lang['twoFactor']['codes']); ?></span></div>
                                     <div class="card-content">
@@ -14,7 +14,7 @@
                                 </div>
                             </div>
 <?php } elseif( $twoFactor->status === null ) { ?>
-                            <div class="card-fieldset _tab-5<?php if( !isset($_SESSION[$zone]['tab']) || $_SESSION[$zone]['tab'] != 5 ) { echo ' x'; } ?>">
+                            <div class="card-fieldset _tab-5<?php echo $tab->panel(5); ?>">
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label"><?php echo cbHtml($lang['twoFactor']['status']); ?></span></div>
                                     <div class="card-content">
@@ -25,7 +25,7 @@
                                 </div>
                             </div>
 <?php } else { ?>
-                            <form action="<?php echo $baseUrl .'?'. cbBuildQuery(['action' => 'twoFactor']); ?>" method="post" accept-charset="utf-8" class="card-fieldset _tab-5<?php if( !isset($_SESSION[$zone]['tab']) || $_SESSION[$zone]['tab'] != 5 ) { echo ' x'; } ?>" id="formTwoFactor" style="max-width: 800px">
+                            <form action="<?php echo $baseUrl .'?'. cbBuildQuery(['action' => 'twoFactor']); ?>" method="post" accept-charset="utf-8" class="card-fieldset _tab-5<?php echo $tab->panel(5); ?>" id="formTwoFactor" style="max-width: 800px">
                                 <input type="hidden" name="hash" value="<?php echo $csrf->token('twoFactor'); ?>">
                                 <div class="card-field card-field-inline">
                                     <div class="card-label"><span class="label"><?php echo cbHtml($lang['twoFactor']['status']); ?></span></div>

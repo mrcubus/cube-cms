@@ -1,15 +1,8 @@
 <div class="body">
 <?php
 
-// Hauptnavigation
-cbNavMain(
-    $lang,        # Sprachdatei
-    $permission,  # Zugriffsrechte
-    $navMain      # Navigationspunkte
-);
-
-// Subnavigation
-cbNavSub('settings', $navSub['headline'], $navSub['items'], null, null);
+cbNavMain($lang, $permission, $navMain);
+cbNavSub('settings', $navSub['headline'], $navSub['items']);
 
 ?>
     <div class="page">
@@ -19,27 +12,7 @@ cbNavSub('settings', $navSub['headline'], $navSub['items'], null, null);
                 <div class="col">
                     <h1><?php echo cbHtml($h1); ?></h1>
                 </div>
-<?php
-
-if( !empty($buttons) )
-{
-    echo '                    <div class="col">
-                        <div class="buttons">'."\n";
-
-    if( !empty($buttons) )
-    {
-        echo cbButtons($buttons);
-
-        if( isset($script) ) {
-            echo $script;
-        }
-    }
-
-    echo "                        </div>
-                    </div>\n";
-}
-
-?>
+<?php include C_BACKEND_PATH .'tpl/part/buttons.php'; ?>
             </div>
         </div>
         <div class="page-body">
