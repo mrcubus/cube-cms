@@ -54,7 +54,7 @@ unset($error);
         </ul>
 <?php } ?>
 
-        <div class="page-body" id="structure"<?php echo cbPart('structure', ['newTab' => $lang['content']['structure']['newTabName'], 'tabName' => $lang['content']['structure']['tabName'], 'headline' => $lang['content']['structure']['blockHeadline']]); ?>>
+        <div class="page-body" id="structure"<?php echo cbPart('structure', ['newTab' => $lang['content']['structure']['newTabName'], 'tabName' => $lang['content']['structure']['tabName'], 'headline' => $lang['content']['structure']['blockHeadline'], 'aria' => $lang['aria']]); ?>>
             <form accept-charset="utf-8" action="<?php echo $formUrl; ?>" class="row" enctype="multipart/form-data" id="formSubmit" method="post">
 
                 <!-- In der Textarea wird die Struktur gespeichert und dann verarbeitet -->
@@ -69,21 +69,21 @@ unset($error);
 
 foreach( $structure->tabs as $tabId => $tabName )
 {
-    echo '                                <li><a href="javascript:;" class="';
+    echo '                                <li><button type="button" class="';
 
     if( count($structure->tabs) > 1 ) { echo 'more'; }
 
     if( (string)$tabId === $activeTab ) { echo ' a'; }
 
-    echo '" data-area="structure" data-tab="'. cbHtml($tabId) .'"><span>'. cbHtml($tabName) .'</span></a><a href="javascript:;" class="deleteTab';
+    echo '" data-area="structure" data-tab="'. cbHtml($tabId) .'"><span>'. cbHtml($tabName) .'</span></button><button type="button" class="deleteTab';
 
     if( count($structure->tabs) < 2 ) { echo ' x'; }
 
-    echo '"></a></li>'."\n";
+    echo '" aria-label="'. cbHtml($lang['aria']['tabDelete'] .': '. $tabName) .'"></button></li>'."\n";
 }
 
 ?>
-                                <li class="last"><a href="javascript:;" class="btn btn-blue btn-icon addTab"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/plus.svg'); ?><?php echo cbHtml($lang['content']['structure']['addTab']); ?></a></li>
+                                <li class="last"><button type="button" class="btn btn-blue btn-icon addTab"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/plus.svg'); ?><?php echo cbHtml($lang['content']['structure']['addTab']); ?></button></li>
                             </ul>
                         </div>
 
@@ -132,11 +132,11 @@ foreach( $structure->tabs as $tabId => $tabName )
 
                     echo cbFieldBadgeColor($fields[$fieldId]['type']);
 
-                    echo ' badge-field-'. $fields[$fieldId]['type'] .'" data-id="'. $fieldId .'"><span>'. cbHtml($fields[$fieldId]['label']) . ( $fields[$fieldId]['isTrashed'] ? ' ('. cbHtml($lang['content']['structure']['targetTrashed']) .')' : '' ) .'</span><a href="javascript:;" class="removeField"></a></div>'."\n";
+                    echo ' badge-field-'. $fields[$fieldId]['type'] .'" data-id="'. $fieldId .'"><span>'. cbHtml($fields[$fieldId]['label']) . ( $fields[$fieldId]['isTrashed'] ? ' ('. cbHtml($lang['content']['structure']['targetTrashed']) .')' : '' ) .'</span><button type="button" class="removeField" aria-label="'. cbHtml($lang['aria']['fieldRemove']) .'"></button></div>'."\n";
                 }
             }
 
-            echo '                                                <a href="javascript:;" class="deleteBlock"></a>
+            echo '                                                <button type="button" class="deleteBlock" aria-label="'. cbHtml($lang['aria']['blockDelete']) .'"></button>
                                             </div>'."\n";
         }
 
@@ -144,8 +144,8 @@ foreach( $structure->tabs as $tabId => $tabName )
 
 
         echo '                                    </div><!--card-inside-body-->
-                                    <a href="javascript:;" class="addBlock"></a>
-                                    <a href="javascript:;" class="deleteRow"></a>
+                                    <button type="button" class="addBlock" aria-label="'. cbHtml($lang['aria']['blockAdd']) .'"></button>
+                                    <button type="button" class="deleteRow" aria-label="'. cbHtml($lang['aria']['rowDelete']) .'"></button>
                                 </div><!--card-inside-->'."\n\n";
     }
 
@@ -158,7 +158,7 @@ foreach( $structure->tabs as $tabId => $tabName )
                         <div class="card-footer card-footer-white">
                             <div class="col">
                                 <div class="buttons">
-                                    <a href="javascript:;" class="btn btn-blue btn-icon addRow"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/plus.svg'); ?><?php echo cbHtml($lang['content']['structure']['addRow']); ?></a>
+                                    <button type="button" class="btn btn-blue btn-icon addRow"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/plus.svg'); ?><?php echo cbHtml($lang['content']['structure']['addRow']); ?></button>
                                 </div>
                             </div>
                         </div>
@@ -177,7 +177,7 @@ foreach( $structure->tabs as $tabId => $tabName )
 
 echo cbFieldBadgeColor($field['type']);
 
-?> badge-field-<?php echo cbHtml($field['type']); ?>" data-id="<?php echo $fieldId; ?>"><span><?php echo cbHtml($field['label']); ?></span><a href="javascript:;" class="removeField"></a></div>
+?> badge-field-<?php echo cbHtml($field['type']); ?>" data-id="<?php echo $fieldId; ?>"><span><?php echo cbHtml($field['label']); ?></span><button type="button" class="removeField" aria-label="<?php echo cbHtml($lang['aria']['fieldRemove']); ?>"></button></div>
 <?php } ?>
                                 </div>
                             </div>

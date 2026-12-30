@@ -78,7 +78,7 @@ unset($error);
                                 <div class="card-tabs">
                                     <ul>
 <?php foreach( $tabs as $i => $tab ) { ?>
-                                        <li><a href="javascript:;" data-area="settingsRole" data-tab="<?php echo $i + 1; ?>"<?php echo $activeTab === $i + 1 ? ' class="a"' : ''; ?>><span><?php echo cbHtml($lang['tab'][$tab]); ?></span></a></li>
+                                        <li><button type="button" data-area="settingsRole" data-tab="<?php echo $i + 1; ?>"<?php echo $activeTab === $i + 1 ? ' class="a"' : ''; ?>><span><?php echo cbHtml($lang['tab'][$tab]); ?></span></button></li>
 <?php } ?>
                                     </ul>
                                 </div>
@@ -126,11 +126,11 @@ unset($error);
                                                     <tr class="_<?php echo $area . $containerId; ?>">
                                                         <td<?php if( $container['depth'] > 0 ) { ?> class="parent" style="padding-left: <?php echo $container['depth'] * 30 + 10; ?>px"><span class="root2" style="left: <?php echo $container['depth'] * 30 - 15; ?>px"></span<?php } ?>><label for="_<?php echo $area . $containerId; ?>"><?php echo cbHtml($container['title']); ?></label><input type="checkbox" class="_row" id="_<?php echo $area . $containerId; ?>" hidden></td>
 <?php foreach( $columns as $right => $column ) { ?>
-                                                        <td><input class="form-checkbox" data-column="<?php echo $area . $column; ?>" type="checkbox" name="role[<?php echo $area; ?>][<?php echo $right; ?>][]" id="_<?php echo Rights::column($area, $right) .'-'. $containerId; ?>" value="<?php echo $containerId; ?>"<?php echo $form->rights->container($area, $right, $containerId) ? ' checked' : ''; ?>></td>
+                                                        <td><input class="form-checkbox" aria-label="<?php echo cbHtml($container['title'] .': '. $lang['label']['rights'. $column]); ?>" data-column="<?php echo $area . $column; ?>" type="checkbox" name="role[<?php echo $area; ?>][<?php echo $right; ?>][]" id="_<?php echo Rights::column($area, $right) .'-'. $containerId; ?>" value="<?php echo $containerId; ?>"<?php echo $form->rights->container($area, $right, $containerId) ? ' checked' : ''; ?>></td>
 <?php } ?>
 <?php if( in_array($area, RoleForm::WORKFLOW_AREAS) ) { ?>
                                                         <td>
-                                                            <select class="form-select" name="role[<?php echo $area; ?>][workflow][<?php echo $containerId; ?>]"<?php echo $workflowDisabled; ?>>
+                                                            <select class="form-select" aria-label="<?php echo cbHtml($container['title'] .': '. $lang['label']['rightsWorkflow']); ?>" name="role[<?php echo $area; ?>][workflow][<?php echo $containerId; ?>]"<?php echo $workflowDisabled; ?>>
 <?php foreach( [0 => $lang['role']['workflowDefault']] + $form->options->workflows as $workflowId => $name ) { ?>
                                                                 <option value="<?php echo $workflowId; ?>"<?php echo ( $form->assignments[$containerId] ?? null ) == $workflowId && isset($form->assignments[$containerId]) ? ' selected' : ''; ?>><?php echo cbHtml($name); ?></option>
 <?php } ?>

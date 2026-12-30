@@ -70,11 +70,11 @@ unset($error);
                     <div class="card">
                         <div class="card-tabs">
                             <ul>
-                                <li><a href="javascript:;" data-area="settingsTemplate" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3, 4, 5] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['general'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsTemplate" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsTemplate" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['versionControl'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsTemplate" data-tab="4"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 4 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['caching'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsTemplate" data-tab="5"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 5 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['trash'] ); ?></span></a></li>
+                                <li><button type="button" data-area="settingsTemplate" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3, 4, 5] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['general'] ); ?></span></button></li>
+                                <li><button type="button" data-area="settingsTemplate" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></button></li>
+                                <li><button type="button" data-area="settingsTemplate" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['versionControl'] ); ?></span></button></li>
+                                <li><button type="button" data-area="settingsTemplate" data-tab="4"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 4 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['caching'] ); ?></span></button></li>
+                                <li><button type="button" data-area="settingsTemplate" data-tab="5"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 5 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['trash'] ); ?></span></button></li>
                             </ul>
                         </div>
                         <div class="card-body">

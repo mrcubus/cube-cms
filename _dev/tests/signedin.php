@@ -180,7 +180,7 @@ foreach( ['ohne Mandant' => [null, null], 'gelöschter Mandant' => [$own, 1]] as
     $change('user', $rootUser, ['lastClient' => $id]);
     $change('client', $own, ['deleted' => $deleted]);
     $response = $browse('dashboard/');
-    preg_match('~<div class="clients">\s*<(?:a|span)[^>]*>(.*?)</(?:a|span)>~s', $response['html'], $m);
+    preg_match('~<div class="clients">\s*<(?:button|span)[^>]*>(.*?)</(?:button|span)>~s', $response['html'], $m);
     $note("Dashboard als Superadmin, $label", [$response['code'], trim(preg_replace('~\s+~', ' ', strip_tags($m[1] ?? ''))), $messages()]);
 }
 $change('user', $rootUser, ['lastClient' => $own]);

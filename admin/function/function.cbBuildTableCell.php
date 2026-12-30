@@ -162,7 +162,7 @@ function cbBuildTableCellLink(
     // Pfeil zum Aufklappen, der Zustand steht in der Session
     if( $isMain && ( $item['hasChildren'] ?? null ) == 1 ) {
         $isOpen = ( $_SESSION[$table['zone']]['overviewTree'][$item['id']] ?? null ) == 1;
-        $content .= '<a href="javascript:;" data-level="'. cbHtml($depth) .'" data-current-state="'. ( $isOpen ? 'open' : 'closed' ) .'" class="toggle '. ( $isOpen ? 'close' : 'open' ) .'"></a>';
+        $content .= '<button type="button" data-level="'. cbHtml($depth) .'" data-current-state="'. ( $isOpen ? 'open' : 'closed' ) .'" class="toggle '. ( $isOpen ? 'close' : 'open' ) .'" aria-expanded="'. ( $isOpen ? 'true' : 'false' ) .'" aria-label="'. cbHtml($value ?? $table['lang']['untitled']) .'"></button>';
     }
 
     // Einträge ohne Namen müssen anklickbar bleiben

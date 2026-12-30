@@ -154,12 +154,12 @@ final class TBrowser
         $this->send('Input.insertText', ['text' => $text]);
     }
 
-    // Taste drücken, z.B. 'Escape', 'e' oder mit Strg: key('s', true)
-    public function key(string $key, bool $control = false): void
+    // Taste drücken, z.B. 'Escape', 'Tab', 'e' oder mit Strg: key('s', true)
+    public function key(string $key, bool $control = false, bool $shift = false): void
     {
         $printable = strlen($key) === 1 && !$control;
-        $code = ['Escape' => 27, 'Enter' => 13, 'Shift' => 16][$key] ?? ord(strtoupper($key));
-        $data = ['key' => $key, 'windowsVirtualKeyCode' => $code, 'modifiers' => $control ? 2 : 0] + ( $printable ? ['text' => $key] : ( $key === 'Enter' ? ['text' => "\r"] : [] ) );
+        $code = ['Escape' => 27, 'Enter' => 13, 'Shift' => 16, 'Tab' => 9, 'End' => 35, 'Home' => 36, 'ArrowLeft' => 37, 'ArrowUp' => 38, 'ArrowRight' => 39, 'ArrowDown' => 40][$key] ?? ord(strtoupper($key));
+        $data = ['key' => $key, 'windowsVirtualKeyCode' => $code, 'modifiers' => ( $control ? 2 : 0 ) + ( $shift ? 8 : 0 )] + ( $printable ? ['text' => $key] : ( $key === 'Enter' ? ['text' => "\r"] : [] ) );
         $this->send('Input.dispatchKeyEvent', ['type' => 'keyDown'] + $data);
         unset($data['text']);
         $this->send('Input.dispatchKeyEvent', ['type' => 'keyUp'] + $data);
@@ -201,6 +201,14 @@ final class TBrowser
         }
         $mouse('mouseReleased', $x2 + $x, $y2 + $y);
         $this->js('new Promise(done => setTimeout(done, 350))');
+    }
+
+    // Größe des Fensters ändern, $mobile: wie ein Handy (beachtet die Viewport-Angabe der Seite). Ohne Angaben wieder wie zu Beginn.
+    public function size(int $width = 0, int $height = 0, bool $mobile = false): void
+    {
+        $width
+            ? $this->send('Emulation.setDeviceMetricsOverride', ['width' => $width, 'height' => $height, 'deviceScaleFactor' => 1, 'mobile' => $mobile])
+            : $this->send('Emulation.clearDeviceMetricsOverride');
     }
 
     // Abmelden und alles vergessen, was die Seiten gespeichert haben

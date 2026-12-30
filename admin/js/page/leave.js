@@ -1,5 +1,7 @@
 // Ungespeicherte Änderungen: Escape, "Abbrechen" und andere Links verlassen eine Maske erst nach Rückfrage
 
+import { enterDialog, leaveDialog } from 'page/dialog';
+
 const form = document.getElementById('formSubmit');
 let initialState = null;
 let closeDialog = null;
@@ -35,20 +37,18 @@ if( form ) {
 function openDialog(url)
 {
     const text = JSON.parse(document.body.dataset.formUnsaved);
-    const lastFocus = document.activeElement;
     const dialog = document.createElement('div');
 
     dialog.className = 'modal';
     dialog.id = 'lightboxUnsaved';
     dialog.setAttribute('role', 'alertdialog');
-    dialog.setAttribute('aria-modal', 'true');
     dialog.setAttribute('aria-labelledby', 'lightboxUnsavedHeadline');
     dialog.setAttribute('aria-describedby', 'lightboxUnsavedText');
     dialog.innerHTML = `
         <div class="modal-content">
-            <div class="modal-header"><div class="row"><div class="col"><h5 id="lightboxUnsavedHeadline"></h5></div><div class="col"><a href="javascript:;" class="close"></a></div></div></div>
+            <div class="modal-header"><div class="row"><div class="col"><h5 id="lightboxUnsavedHeadline"></h5></div><div class="col"><button type="button" class="close"></button></div></div></div>
             <div class="modal-body"><p id="lightboxUnsavedText"></p></div>
-            <div class="modal-footer"><div class="row"><div class="col"><a href="javascript:;" class="btn btn-ghost btn-white stay"></a></div><div class="col"><a href="javascript:;" class="btn btn-red discard"></a></div></div></div>
+            <div class="modal-footer"><div class="row"><div class="col"><button type="button" class="btn btn-ghost btn-white stay"></button></div><div class="col"><button type="button" class="btn btn-red discard"></button></div></div></div>
         </div>
         <div class="modal-blur"></div>`;
 
@@ -76,10 +76,9 @@ function openDialog(url)
     closeDialog = () =>
     {
         window.removeEventListener('keydown', onKeydown, true);
+        leaveDialog();
         dialog.remove();
-        document.documentElement.style.overflow = 'auto';
         closeDialog = null;
-        lastFocus?.focus?.();
     };
 
     window.addEventListener('keydown', onKeydown, true);
@@ -93,10 +92,9 @@ function openDialog(url)
     });
 
     document.body.append(dialog);
-    document.documentElement.style.overflow = 'hidden';
 
     // Fokus auf der sicheren Auswahl, damit Enter nichts verwirft
-    dialog.querySelector('.stay').focus();
+    enterDialog(dialog, dialog.querySelector('.stay'));
 }
 
 // Maske verlassen, bei ungespeicherten Änderungen erst nach Rückfrage. unsaved: gilt immer als geändert

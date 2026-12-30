@@ -70,11 +70,11 @@ unset($notice);
                         <div class="card-tabs">
                             <ul>
 <?php if( !$mustSetUp ) { ?>
-                                <li><a href="javascript:;" data-area="profile" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3, 5] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['personalData'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="profile" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="profile" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['email']); ?></span></a></li>
+                                <li><button type="button" data-area="profile" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3, 5] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['personalData'] ); ?></span></button></li>
+                                <li><button type="button" data-area="profile" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></button></li>
+                                <li><button type="button" data-area="profile" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['email']); ?></span></button></li>
 <?php } ?>
-                                <li><a href="javascript:;" data-area="profile" data-tab="5"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 5 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['twoFactor']['title']); ?></span></a></li>
+                                <li><button type="button" data-area="profile" data-tab="5"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 5 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['twoFactor']['title']); ?></span></button></li>
                             </ul>
                         </div>
                         <div class="card-body">

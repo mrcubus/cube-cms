@@ -76,8 +76,8 @@
 === Rahmen: zwei Tabs
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="e02e07122f642b448cd1947b5e58f7a7" class="a"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="bae32832b1689fb75026e8e2348ea2a9"><span>Zweiter</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="e02e07122f642b448cd1947b5e58f7a7" class="a"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="bae32832b1689fb75026e8e2348ea2a9"><span>Zweiter</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -124,8 +124,8 @@
 === Rahmen: zwei Tabs, zweiter offen
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="e02e07122f642b448cd1947b5e58f7a7"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="bae32832b1689fb75026e8e2348ea2a9" class="a"><span>Zweiter</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="e02e07122f642b448cd1947b5e58f7a7"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="bae32832b1689fb75026e8e2348ea2a9" class="a"><span>Zweiter</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -172,8 +172,8 @@
 === Rahmen: zwei Tabs, erster offen
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="e02e07122f642b448cd1947b5e58f7a7" class="a"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="bae32832b1689fb75026e8e2348ea2a9"><span>Zweiter</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="e02e07122f642b448cd1947b5e58f7a7" class="a"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="bae32832b1689fb75026e8e2348ea2a9"><span>Zweiter</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -220,8 +220,8 @@
 === Rahmen: zwei Tabs, offener Tab gelöscht
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="e02e07122f642b448cd1947b5e58f7a7" class="a"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="bae32832b1689fb75026e8e2348ea2a9"><span>Zweiter</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="e02e07122f642b448cd1947b5e58f7a7" class="a"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="bae32832b1689fb75026e8e2348ea2a9"><span>Zweiter</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -268,8 +268,8 @@
 === Rahmen: zwei Tabs im Absatz, Medien
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="media" data-container="1" data-post="50" data-tab="fcc5c6fb1ecbe1d11d6992ea7a5a66fb"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="media" data-container="1" data-post="50" data-tab="b591babd78693c531a71b100de71d2c6" class="a"><span>Zweiter</span></a></li>
+                                        <li><button type="button" data-area="media" data-container="1" data-post="50" data-tab="fcc5c6fb1ecbe1d11d6992ea7a5a66fb"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="media" data-container="1" data-post="50" data-tab="b591babd78693c531a71b100de71d2c6" class="a"><span>Zweiter</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -316,8 +316,8 @@
 === Rahmen: zwei Tabs mit Änderungen
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="e02e07122f642b448cd1947b5e58f7a7" class="a"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="bae32832b1689fb75026e8e2348ea2a9"><span>Zweiter <em class="card-tab-changes" title="[checkout.change.badge&amp;]">2</em></span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="e02e07122f642b448cd1947b5e58f7a7" class="a"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="bae32832b1689fb75026e8e2348ea2a9"><span>Zweiter <em class="card-tab-changes" title="[checkout.change.badge&amp;]">2</em></span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -4135,8 +4135,8 @@
                                                     <div class="card-embed">
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="f48a9223a0c4c1286c8e746ba25ada8e" class="a"><span>Text</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="2afbeacdf60b3e3ed18076140ebe85fd"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="f48a9223a0c4c1286c8e746ba25ada8e" class="a"><span>Text</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="2afbeacdf60b3e3ed18076140ebe85fd"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -4197,8 +4197,8 @@
                                                     <div class="card-embed">
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="61" data-tab="355a46bf9ee94b03e5b02b533e1bda74" class="a"><span>Text</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="61" data-tab="a01455f6ceb4b7b858e6ed316448d4b2"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="61" data-tab="355a46bf9ee94b03e5b02b533e1bda74" class="a"><span>Text</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="61" data-tab="a01455f6ceb4b7b858e6ed316448d4b2"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -4240,12 +4240,12 @@
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="88e5cec8d5252cfd85577ab677044a70" class="a"><span>Text</span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="b7e9988dce2681f7514f91fbd787c703"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="88e5cec8d5252cfd85577ab677044a70" class="a"><span>Text</span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="b7e9988dce2681f7514f91fbd787c703"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-88e5cec8d5252cfd85577ab677044a70"><!-- Tab ID: 88e5cec8d5252cfd85577ab677044a70 -->
 <div class="card-fieldset _tab-b7e9988dce2681f7514f91fbd787c703 x"><!-- Tab ID: b7e9988dce2681f7514f91fbd787c703 -->
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="61" data-tab="121f0a39964bd0a3ff0fd5003b3e239e" class="a"><span>Text</span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="61" data-tab="a0733226d282863cb7a9a1a52f505608"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="61" data-tab="121f0a39964bd0a3ff0fd5003b3e239e" class="a"><span>Text</span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="61" data-tab="a0733226d282863cb7a9a1a52f505608"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-121f0a39964bd0a3ff0fd5003b3e239e"><!-- Tab ID: 121f0a39964bd0a3ff0fd5003b3e239e -->
 <div class="card-fieldset _tab-a0733226d282863cb7a9a1a52f505608 x"><!-- Tab ID: a0733226d282863cb7a9a1a52f505608 -->
 
@@ -4275,8 +4275,8 @@
                                                     <div class="card-embed">
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="media" data-container="4" data-post="40" data-tab="3470c82c233d80c67a31151d3bab5e42" class="a"><span>Bild</span></a></li>
-                                        <li><a href="javascript:;" data-area="media" data-container="4" data-post="40" data-tab="d56b750101b65992069179331e38b2dd"><span>Autor</span></a></li>
+                                        <li><button type="button" data-area="media" data-container="4" data-post="40" data-tab="3470c82c233d80c67a31151d3bab5e42" class="a"><span>Bild</span></button></li>
+                                        <li><button type="button" data-area="media" data-container="4" data-post="40" data-tab="d56b750101b65992069179331e38b2dd"><span>Autor</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -4303,8 +4303,8 @@
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
-<li><a href="javascript:;" data-area="media" data-container="4" data-post="40" data-tab="e3879dadd49fa268f69ea186f57faba9" class="a"><span>Bild</span></a></li>
-<li><a href="javascript:;" data-area="media" data-container="4" data-post="40" data-tab="5ceaa80be28e735d4d29e9fbf6f9e78b"><span>Autor</span></a></li>
+<li><button type="button" data-area="media" data-container="4" data-post="40" data-tab="e3879dadd49fa268f69ea186f57faba9" class="a"><span>Bild</span></button></li>
+<li><button type="button" data-area="media" data-container="4" data-post="40" data-tab="5ceaa80be28e735d4d29e9fbf6f9e78b"><span>Autor</span></button></li>
 <div class="card-fieldset _tab-e3879dadd49fa268f69ea186f57faba9"><!-- Tab ID: e3879dadd49fa268f69ea186f57faba9 -->
 <div class="card-fieldset _tab-5ceaa80be28e735d4d29e9fbf6f9e78b x"><!-- Tab ID: 5ceaa80be28e735d4d29e9fbf6f9e78b -->
 
@@ -4318,8 +4318,8 @@
                                                         <div class="card-embed-state">[checkout.change.paragraph.changed&amp;]</div>
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="f48a9223a0c4c1286c8e746ba25ada8e" class="a"><span>Text <em class="card-tab-changes" title="[checkout.change.badge&amp;]">2</em></span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="2afbeacdf60b3e3ed18076140ebe85fd"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="f48a9223a0c4c1286c8e746ba25ada8e" class="a"><span>Text <em class="card-tab-changes" title="[checkout.change.badge&amp;]">2</em></span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="2afbeacdf60b3e3ed18076140ebe85fd"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -4396,8 +4396,8 @@
                                                     <div class="card-embed">
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="61" data-tab="355a46bf9ee94b03e5b02b533e1bda74" class="a"><span>Text</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="61" data-tab="a01455f6ceb4b7b858e6ed316448d4b2"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="61" data-tab="355a46bf9ee94b03e5b02b533e1bda74" class="a"><span>Text</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="61" data-tab="a01455f6ceb4b7b858e6ed316448d4b2"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -4439,8 +4439,8 @@
                                                         <div class="card-embed-state">[checkout.change.paragraph.new&amp;]</div>
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="-1" data-tab="a2876f118d49810fdfc45fea4b5139c7" class="a"><span>Text</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="-1" data-tab="f3764e2986c10972803b5d32118c7a55"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="-1" data-tab="a2876f118d49810fdfc45fea4b5139c7" class="a"><span>Text</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="-1" data-tab="f3764e2986c10972803b5d32118c7a55"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -4482,8 +4482,8 @@
                                                         <div class="card-embed-state">[checkout.change.paragraph.removed&amp;]</div>
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="62" data-tab="461d4c43af14d53be31ccd99ff8c9d85" class="a"><span>Text</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="62" data-tab="a9f985abd87b764b62bd53ff06875115"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="62" data-tab="461d4c43af14d53be31ccd99ff8c9d85" class="a"><span>Text</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="62" data-tab="a9f985abd87b764b62bd53ff06875115"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -4526,20 +4526,20 @@
                                         </div>
 --- im Absatz: abweichende Zeilen
 <div class="card-field card-field-inline card-field-changed">
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="88e5cec8d5252cfd85577ab677044a70" class="a"><span>Text <em class="card-tab-changes" title="[checkout.change.badge&amp;]">2</em></span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="b7e9988dce2681f7514f91fbd787c703"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="88e5cec8d5252cfd85577ab677044a70" class="a"><span>Text <em class="card-tab-changes" title="[checkout.change.badge&amp;]">2</em></span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="b7e9988dce2681f7514f91fbd787c703"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-88e5cec8d5252cfd85577ab677044a70"><!-- Tab ID: 88e5cec8d5252cfd85577ab677044a70 -->
 <div class="card-fieldset _tab-b7e9988dce2681f7514f91fbd787c703 x"><!-- Tab ID: b7e9988dce2681f7514f91fbd787c703 -->
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="61" data-tab="121f0a39964bd0a3ff0fd5003b3e239e" class="a"><span>Text</span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="61" data-tab="a0733226d282863cb7a9a1a52f505608"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="61" data-tab="121f0a39964bd0a3ff0fd5003b3e239e" class="a"><span>Text</span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="61" data-tab="a0733226d282863cb7a9a1a52f505608"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-121f0a39964bd0a3ff0fd5003b3e239e"><!-- Tab ID: 121f0a39964bd0a3ff0fd5003b3e239e -->
 <div class="card-fieldset _tab-a0733226d282863cb7a9a1a52f505608 x"><!-- Tab ID: a0733226d282863cb7a9a1a52f505608 -->
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="-1" data-tab="4a32e9a214cdf469446ec7658bdd4224" class="a"><span>Text</span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="-1" data-tab="a26b77236920c3a67dfb11f7021b0b44"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="-1" data-tab="4a32e9a214cdf469446ec7658bdd4224" class="a"><span>Text</span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="-1" data-tab="a26b77236920c3a67dfb11f7021b0b44"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-4a32e9a214cdf469446ec7658bdd4224"><!-- Tab ID: 4a32e9a214cdf469446ec7658bdd4224 -->
 <div class="card-fieldset _tab-a26b77236920c3a67dfb11f7021b0b44 x"><!-- Tab ID: a26b77236920c3a67dfb11f7021b0b44 -->
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="62" data-tab="05aed549d750791156af7fbc81711056" class="a"><span>Text</span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="62" data-tab="1457d21574bfeab1298367bcb3d32967"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="62" data-tab="05aed549d750791156af7fbc81711056" class="a"><span>Text</span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="62" data-tab="1457d21574bfeab1298367bcb3d32967"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-05aed549d750791156af7fbc81711056"><!-- Tab ID: 05aed549d750791156af7fbc81711056 -->
 <div class="card-fieldset _tab-1457d21574bfeab1298367bcb3d32967 x"><!-- Tab ID: 1457d21574bfeab1298367bcb3d32967 -->
 
@@ -4552,8 +4552,8 @@
                                                         <div class="card-embed-state">[checkout.change.paragraph.changed&amp;]</div>
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="f48a9223a0c4c1286c8e746ba25ada8e" class="a"><span>Text <em class="card-tab-changes" title="[checkout.change.badge&amp;]">2</em></span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="2afbeacdf60b3e3ed18076140ebe85fd"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="f48a9223a0c4c1286c8e746ba25ada8e" class="a"><span>Text <em class="card-tab-changes" title="[checkout.change.badge&amp;]">2</em></span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="2afbeacdf60b3e3ed18076140ebe85fd"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -4630,8 +4630,8 @@
                                                     <div class="card-embed">
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="61" data-tab="355a46bf9ee94b03e5b02b533e1bda74" class="a"><span>Text</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="61" data-tab="a01455f6ceb4b7b858e6ed316448d4b2"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="61" data-tab="355a46bf9ee94b03e5b02b533e1bda74" class="a"><span>Text</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="61" data-tab="a01455f6ceb4b7b858e6ed316448d4b2"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -4673,8 +4673,8 @@
                                                         <div class="card-embed-state">[checkout.change.paragraph.new&amp;]</div>
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="-1" data-tab="a2876f118d49810fdfc45fea4b5139c7" class="a"><span>Text</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="-1" data-tab="f3764e2986c10972803b5d32118c7a55"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="-1" data-tab="a2876f118d49810fdfc45fea4b5139c7" class="a"><span>Text</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="-1" data-tab="f3764e2986c10972803b5d32118c7a55"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -4716,8 +4716,8 @@
                                                         <div class="card-embed-state">[checkout.change.paragraph.removed&amp;]</div>
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="62" data-tab="461d4c43af14d53be31ccd99ff8c9d85" class="a"><span>Text</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="62" data-tab="a9f985abd87b764b62bd53ff06875115"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="62" data-tab="461d4c43af14d53be31ccd99ff8c9d85" class="a"><span>Text</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="62" data-tab="a9f985abd87b764b62bd53ff06875115"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -4760,20 +4760,20 @@
                                         </div>
 --- im Absatz: abweichende Zeilen
 <div class="card-field card-field-inline card-field-changed">
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="88e5cec8d5252cfd85577ab677044a70" class="a"><span>Text <em class="card-tab-changes" title="[checkout.change.badge&amp;]">2</em></span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="b7e9988dce2681f7514f91fbd787c703"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="88e5cec8d5252cfd85577ab677044a70" class="a"><span>Text <em class="card-tab-changes" title="[checkout.change.badge&amp;]">2</em></span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="b7e9988dce2681f7514f91fbd787c703"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-88e5cec8d5252cfd85577ab677044a70"><!-- Tab ID: 88e5cec8d5252cfd85577ab677044a70 -->
 <div class="card-fieldset _tab-b7e9988dce2681f7514f91fbd787c703 x"><!-- Tab ID: b7e9988dce2681f7514f91fbd787c703 -->
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="61" data-tab="121f0a39964bd0a3ff0fd5003b3e239e" class="a"><span>Text</span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="61" data-tab="a0733226d282863cb7a9a1a52f505608"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="61" data-tab="121f0a39964bd0a3ff0fd5003b3e239e" class="a"><span>Text</span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="61" data-tab="a0733226d282863cb7a9a1a52f505608"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-121f0a39964bd0a3ff0fd5003b3e239e"><!-- Tab ID: 121f0a39964bd0a3ff0fd5003b3e239e -->
 <div class="card-fieldset _tab-a0733226d282863cb7a9a1a52f505608 x"><!-- Tab ID: a0733226d282863cb7a9a1a52f505608 -->
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="-1" data-tab="4a32e9a214cdf469446ec7658bdd4224" class="a"><span>Text</span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="-1" data-tab="a26b77236920c3a67dfb11f7021b0b44"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="-1" data-tab="4a32e9a214cdf469446ec7658bdd4224" class="a"><span>Text</span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="-1" data-tab="a26b77236920c3a67dfb11f7021b0b44"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-4a32e9a214cdf469446ec7658bdd4224"><!-- Tab ID: 4a32e9a214cdf469446ec7658bdd4224 -->
 <div class="card-fieldset _tab-a26b77236920c3a67dfb11f7021b0b44 x"><!-- Tab ID: a26b77236920c3a67dfb11f7021b0b44 -->
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="62" data-tab="05aed549d750791156af7fbc81711056" class="a"><span>Text</span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="62" data-tab="1457d21574bfeab1298367bcb3d32967"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="62" data-tab="05aed549d750791156af7fbc81711056" class="a"><span>Text</span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="62" data-tab="1457d21574bfeab1298367bcb3d32967"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-05aed549d750791156af7fbc81711056"><!-- Tab ID: 05aed549d750791156af7fbc81711056 -->
 <div class="card-fieldset _tab-1457d21574bfeab1298367bcb3d32967 x"><!-- Tab ID: 1457d21574bfeab1298367bcb3d32967 -->
 

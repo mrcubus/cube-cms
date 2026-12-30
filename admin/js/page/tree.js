@@ -20,6 +20,7 @@ function toggleRow(button)
         button.dataset.currentState = open ? 'open' : 'closed';
         button.classList.toggle('close', open);
         button.classList.toggle('open', !open);
+        button.setAttribute('aria-expanded', open);
     }
 
     if( button.dataset.currentState === 'open' ) {
@@ -48,6 +49,7 @@ function toggleNavigation(link)
     ajax('subnav', { area, id, set: open ? 'open' : 'close' }).done(() => {
         link.dataset.state = open ? 'open' : 'close';
         link.classList.toggle('open', open);
+        link.setAttribute('aria-expanded', open);
         document.querySelector(`.nav-sub ul[data-parent="${CSS.escape(id)}"]`).classList.toggle('x', !open);
     });
 }

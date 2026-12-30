@@ -2,6 +2,7 @@
 <html lang="<?php echo $lang['htmlLang']; ?>">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title><?php echo cbHtml($lang['cmsName'] ); ?></title>
 
@@ -59,7 +60,7 @@ if( isset($zone) )
 <link rel="shortcut icon" href="<?php echo C_BACKEND_URL; ?>img/favicon.png">
 
 </head>
-<body data-logged-out="<?php echo cbHtml($lang['login']['sessionExpired']); ?>" data-form-unsaved="<?php echo cbHtml(json_encode( $lang['formUnsaved'] + ['close' => $lang['closeModal']] )); ?>">
+<body data-logged-out="<?php echo cbHtml($lang['login']['sessionExpired']); ?>" data-form-unsaved="<?php echo cbHtml(json_encode( $lang['formUnsaved'] + ['close' => $lang['closeModal']] )); ?>" data-reorder="<?php echo cbHtml(json_encode( ['move' => $lang['aria']['move'], 'moved' => $lang['aria']['moved']] )); ?>">
 
 <noscript id="jsalert">
   <p><?php echo cbHtml($lang['jsDeactivated'] ); ?></p>

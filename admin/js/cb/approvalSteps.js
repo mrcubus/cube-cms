@@ -1,6 +1,8 @@
 // Stufen eines Freigabe-Prozesses hinzufügen, löschen und verschieben
 // options: { label } Überschrift einer Stufe mit %d als Nummer
 
+import { reorder } from 'page/reorder';
+
 export default function(element, { label })
 {
     const list = element.querySelector('#approvalStepList');
@@ -34,6 +36,8 @@ export default function(element, { label })
         tolerance: 'pointer',
         update: renumber
     });
+
+    reorder(list, '.approval-step', '.card-embed-controls', renumber);
 
     element.addEventListener('click', event =>
     {

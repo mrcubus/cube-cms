@@ -240,7 +240,7 @@ final class SuperadminController extends AreaController
         $buttons = [];
 
         if( $canResetTwoFactor ) {
-            $buttons[] = ['name' => cbHtml($this->lang['twoFactor']['reset']['button']), 'dataModal' => 'lightboxTwoFactor', 'ghost' => true, 'color' => 'white', 'url' => 'javascript:;'];
+            $buttons[] = ['name' => cbHtml($this->lang['twoFactor']['reset']['button']), 'dataModal' => 'lightboxTwoFactor', 'ghost' => true, 'color' => 'white'];
         }
 
         if( $this->policy->canRestore($user) ) {
@@ -254,7 +254,7 @@ final class SuperadminController extends AreaController
         }
 
         if( $this->policy->canInvite($user) ) {
-            $buttons[] = ['name' => cbHtml($this->lang['user']['inviteResend']), 'dataSubmit' => 'formInvite', 'ghost' => true, 'color' => 'white', 'url' => 'javascript:;'];
+            $buttons[] = ['name' => cbHtml($this->lang['user']['inviteResend']), 'dataSubmit' => 'formInvite', 'ghost' => true, 'color' => 'white'];
         }
 
         if( $this->policy->canEdit($user) ) {

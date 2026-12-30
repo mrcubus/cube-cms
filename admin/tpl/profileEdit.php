@@ -56,11 +56,11 @@ unset($error);
                     <div class="card">
                         <div class="card-tabs">
                             <ul>
-                                <li><a href="javascript:;" data-area="profile" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3, 4, 5] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['personalData']); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="profile" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="profile" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['email']); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="profile" data-tab="4"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 4 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['password']); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="profile" data-tab="5"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 5 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['twoFactor']['title']); ?></span></a></li>
+                                <li><button type="button" data-area="profile" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3, 4, 5] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['personalData']); ?></span></button></li>
+                                <li><button type="button" data-area="profile" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></button></li>
+                                <li><button type="button" data-area="profile" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['email']); ?></span></button></li>
+                                <li><button type="button" data-area="profile" data-tab="4"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 4 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['password']); ?></span></button></li>
+                                <li><button type="button" data-area="profile" data-tab="5"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 5 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['twoFactor']['title']); ?></span></button></li>
                             </ul>
                         </div>
                         <div class="card-body" style="width: 50%">
@@ -100,7 +100,7 @@ unset($error);
                                     <div class="card-content">
                                         <div class="row">
                                             <div class="col noBorder"><input class="form-input" type="text" name="profile[street]" id="_street" value="<?php echo cbHtml($form->profile['street']); ?>"></div>
-                                            <div class="col noBorder" style="width: 100px"><input class="form-input" type="text" name="profile[hnr]" id="_nr" value="<?php echo cbHtml($form->profile['hnr']); ?>"></div>
+                                            <div class="col noBorder" style="width: 100px"><input class="form-input" type="text" name="profile[hnr]" id="_nr" aria-label="<?php echo cbHtml($lang['label']['hnr']); ?>" value="<?php echo cbHtml($form->profile['hnr']); ?>"></div>
                                         </div>
                                     </div>
                                 </div>
@@ -109,7 +109,7 @@ unset($error);
                                     <div class="card-content">
                                         <div class="row">
                                             <div class="col noBorder" style="width: 150px"><input class="form-input" type="text" name="profile[postalCode]" id="_postalCode" value="<?php echo cbHtml($form->profile['postalCode']); ?>"></div>
-                                            <div class="col noBorder"><input class="form-input" type="text" name="profile[city]" id="_city" value="<?php echo cbHtml($form->profile['city']); ?>"></div>
+                                            <div class="col noBorder"><input class="form-input" type="text" name="profile[city]" id="_city" aria-label="<?php echo cbHtml($lang['label']['city']); ?>" value="<?php echo cbHtml($form->profile['city']); ?>"></div>
                                         </div>
                                     </div>
                                 </div>

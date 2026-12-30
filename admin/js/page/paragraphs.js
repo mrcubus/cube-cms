@@ -48,6 +48,7 @@ function toggle(link)
     const closed = !link.classList.toggle('close');
     const { toggle: hash } = link.dataset;
 
+    link.setAttribute('aria-expanded', !closed);
     link.closest('.card-embed').querySelector(':scope > .toggle-class').classList.toggle('x', closed);
 
     // Neue Absätze haben noch keinen Namen, unter dem sich der Zustand merken lässt

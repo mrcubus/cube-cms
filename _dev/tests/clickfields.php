@@ -201,6 +201,11 @@ $part('Verknüpfungen', function(string $label) use ( $tab, $input, $around, $va
     tCheck("$label: gezogen", $value($input('links')) === "$targets[2],$targets[0],$targets[1]", $value($input('links')));
     $tab->click("$list > :nth-child(2) .remove");
     tCheck("$label: entfernt", $value($input('links')) === "$targets[2],$targets[1]" && $tab->count("$list > li") === 2, $value($input('links')));
+    $tab->js('document.querySelector('. json_encode("$list > :nth-child(2) .name") .').focus()');
+    $tab->key('ArrowUp');
+    $up = $value($input('links'));
+    $tab->key('ArrowDown');
+    tCheck("$label: mit den Pfeiltasten hin und zurück", $up === "$targets[1],$targets[2]" && $value($input('links')) === "$targets[2],$targets[1]", [$up, $value($input('links'))]);
 });
 
 /* 3. Bild: Fokuspunkt */
@@ -217,7 +222,7 @@ $part('Fokuspunkt', function(string $label) use ( $tab, $input, $around, $value 
     // Vom Punkt in der Mitte ein Viertel nach rechts ziehen
     $tab->drag("$image .circle", "$image .circle", (int)($size[0] / 4), 0);
     tCheck("$label: gezogen", $near(75, 50), [$size, $value($focus)]);
-    $tab->click("$image .circle a");
+    $tab->click("$image .circle button");
     tCheck("$label: entfernt", $value($focus) === '' && $tab->count("$image .circle") === 0, $value($focus));
     $tab->click("$image i");
     tCheck("$label: Klick setzt ihn", $near(50, 50) && $tab->count("$image .circle") === 1, $value($focus));
@@ -235,8 +240,13 @@ $part('Absätze', function(string $label) use ( $tab, $field, $pdo, $article ): 
     $tab->click('.card-embeds > :nth-child(2) .open-close');
     $tab->drag('.card-embeds > :nth-child(2) .card-embed-controls .space', '.card-embeds > :nth-child(1) .card-embed-controls .space', 0, -10);
     tCheck("$label: gezogen", $titles() === ['Absatz zwei', 'Absatz eins'], $titles());
+    $tab->js('document.querySelector(".card-embeds > :nth-child(1) .card-embed-controls").focus()');
+    $tab->key('ArrowDown');
+    $down = $titles();
+    $tab->key('ArrowUp');
+    tCheck("$label: mit den Pfeiltasten hin und zurück", $down === ['Absatz eins', 'Absatz zwei'] && $titles() === ['Absatz zwei', 'Absatz eins'] && $tab->js('document.activeElement.matches(".card-embeds > :nth-child(1) > .card-embed-controls")'), [$down, $titles()]);
     $tab->js('document.querySelector(".card-lookup").scrollIntoView()');
-    $tab->follow(fn() => $tab->click('a[data-submit="formSubmit"]'));
+    $tab->follow(fn() => $tab->click('[data-submit="formSubmit"]'));
     $saved = $pdo->query("SELECT p.`title` FROM `cube_relation` r JOIN `cube_posts` p ON p.`id` = r.`targetId` WHERE r.`postId` = $article AND r.`fieldId` = {$field[1]['absatz']} ORDER BY r.`order`")->fetchAll(PDO::FETCH_COLUMN);
     tCheck("$label: Reihenfolge gespeichert", str_ends_with($tab->url(), "/content/?id=$article") && $saved === ['Absatz zwei', 'Absatz eins'], [$tab->url(), $saved]);
 });

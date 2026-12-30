@@ -1,6 +1,8 @@
 // Liste verknüpfter Beiträge: entfernen und auf Wunsch sortieren. Das Feld davor enthält die IDs, mit Komma getrennt.
 // options: { sortable }
 
+import { reorder } from 'page/reorder';
+
 export default function(list, { sortable })
 {
     const field = list.previousElementSibling;
@@ -31,5 +33,7 @@ export default function(list, { sortable })
             tolerance: 'pointer',
             update
         });
+
+        reorder(list, 'li', '.name', update);
     }
 }

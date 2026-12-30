@@ -1,9 +1,9 @@
 // Hilfetext eines Feldes im Fenster #fieldHelpModal anzeigen (Info-Icon, siehe cbHelpLabel() in PHP)
 
+import { enterDialog } from 'page/dialog';
+
 export default function(modal)
 {
-    let opener = null;
-
     // Am Dokument, weil Absätze nachgeladen werden
     document.addEventListener('click', event =>
     {
@@ -20,18 +20,7 @@ export default function(modal)
         modal.querySelector('.modal-header h5').textContent = button.dataset.title;
         modal.querySelector('.card-help-text').replaceChildren(...( text ? [text.content.cloneNode(true)] : [] ));
         modal.classList.remove('x');
-        opener = button;
-
-        // Hintergrund nicht mehr scrollbar
-        document.documentElement.style.overflow = 'hidden';
-        modal.querySelector('.close').focus();
+        // Schließen und den Fokus zurücksetzen: page/modal.js
+        enterDialog(modal);
     });
-
-    // Nach dem Schließen den Cursor zurück auf das Info-Icon setzen
-    new MutationObserver(() => {
-        if( opener && modal.classList.contains('x') ) {
-            opener.focus();
-            opener = null;
-        }
-    }).observe(modal, { attributeFilter: ['class'] });
 }

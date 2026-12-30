@@ -6,7 +6,7 @@ export function openFrame(url, width, height) {
 
 document.addEventListener('click', event =>
 {
-    const link = event.target.closest('a.openLightbox, a.rebuildThumbnail');
+    const link = event.target.closest('.openLightbox, .rebuildThumbnail');
 
     if( !link ) {
         return;
@@ -14,10 +14,11 @@ document.addEventListener('click', event =>
 
     event.preventDefault();
 
-    // Beiträge verknüpfen braucht viel Platz, Vorschaubilder neu erzeugen wenig
+    // Beiträge verknüpfen braucht viel Platz, auf dem Handy fast das ganze Fenster. Vorschaubilder neu erzeugen braucht wenig.
     if( link.matches('.openLightbox') ) {
-        openFrame(link.href, Math.round(window.innerWidth * 0.8), Math.round(window.innerHeight * 0.8));
+        const share = window.innerWidth > 900 ? 0.8 : 0.95;
+        openFrame(link.href, Math.round(window.innerWidth * share), Math.round(window.innerHeight * share));
     } else {
-        openFrame(link.href, 800, 600);
+        openFrame(link.href, Math.min(800, Math.round(window.innerWidth * 0.95)), 600);
     }
 });

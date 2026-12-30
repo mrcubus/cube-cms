@@ -1,6 +1,7 @@
-// Fenster (.modal) öffnen und schließen. Ein Link öffnet das Fenster mit der ID aus data-modal.
+// Fenster (.modal) öffnen und schließen. Ein Knopf öffnet das Fenster mit der ID aus data-modal.
 
-// Der Hintergrund ist nicht scrollbar, solange ein Fenster offen ist
+import { enterDialog, leaveDialog } from 'page/dialog';
+
 function openModal(id)
 {
     // Einige Seiten haben nur ein Fenster und verwenden eine abweichende ID
@@ -10,8 +11,11 @@ function openModal(id)
         element.classList.remove('x');
     }
 
-    document.documentElement.style.overflow = 'hidden';
-    ( modal ?? document ).querySelector('.modal .focus')?.focus();
+    const dialog = modal ?? document.querySelector('.modal');
+
+    if( dialog ) {
+        enterDialog(dialog);
+    }
 }
 
 function closeModals()
@@ -20,16 +24,16 @@ function closeModals()
         modal.classList.add('x');
     }
 
-    document.documentElement.style.overflow = 'auto';
+    leaveDialog();
 }
 
 document.addEventListener('click', event =>
 {
-    const link = event.target.closest('a[data-modal]');
+    const button = event.target.closest('[data-modal]');
 
-    if( link ) {
+    if( button ) {
         event.preventDefault();
-        openModal(link.dataset.modal);
+        openModal(button.dataset.modal);
     }
     // Knopf im Fenster oder Klick daneben
     else if( event.target.closest('.modal .close, .modal-blur') ) {

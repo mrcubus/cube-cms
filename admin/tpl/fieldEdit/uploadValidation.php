@@ -7,7 +7,7 @@
                                                 <input class="form-input" type="text" name="field[filesizeMin]" id="_filesizeMin" value="<?php echo cbHtml($field['filesizeMin']); ?>">
                                             </div>
                                             <div>
-                                                <select class="form-select form-select-fit" name="field[filesizeMinUnit]" id="_widthUnit">
+                                                <select class="form-select form-select-fit" name="field[filesizeMinUnit]" id="_filesizeMinUnit" aria-label="<?php echo cbHtml($lang['label']['filesizeMin'] .': '. $lang['aria']['unit']); ?>">
                                                     <option value="byte"<?php if( isset($field['filesizeMinUnit']) && $field['filesizeMinUnit'] == 'byte' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['byte']); ?></option>
                                                     <option value="kb"<?php if( isset($field['filesizeMinUnit']) && $field['filesizeMinUnit'] == 'kb' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['kbyte']); ?></option>
                                                     <option value="mb"<?php if( isset($field['filesizeMinUnit']) && $field['filesizeMinUnit'] == 'mb' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['mbyte']); ?></option>
@@ -24,7 +24,7 @@
                                                 <input class="form-input" type="text" name="field[filesizeMax]" id="_filesizeMax" value="<?php echo cbHtml($field['filesizeMax']); ?>">
                                             </div>
                                             <div>
-                                                <select class="form-select form-select-fit" name="field[filesizeMaxUnit]" id="_widthUnit">
+                                                <select class="form-select form-select-fit" name="field[filesizeMaxUnit]" id="_filesizeMaxUnit" aria-label="<?php echo cbHtml($lang['label']['filesizeMax'] .': '. $lang['aria']['unit']); ?>">
                                                     <option value="byte"<?php if( isset($field['filesizeMaxUnit']) && $field['filesizeMaxUnit'] == 'byte' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['byte']); ?></option>
                                                     <option value="kb"<?php if( isset($field['filesizeMaxUnit']) && $field['filesizeMaxUnit'] == 'kb' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['kbyte']); ?></option>
                                                     <option value="mb"<?php if( isset($field['filesizeMaxUnit']) && $field['filesizeMaxUnit'] == 'mb' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['mbyte']); ?></option>
@@ -56,7 +56,7 @@
                                     <div class="card-content">
                                         <div class="card-content-group" style="width: 150px">
                                             <input type="text" name="field[heightMin]" id="_heightMin" value="<?php echo cbHtml($field['heightMin']); ?>">
-                                            <label for="_widthMin" class="card-content-group-suffix"><?php echo cbHtml($lang['pixel']); ?></label>
+                                            <label for="_heightMin" class="card-content-group-suffix"><?php echo cbHtml($lang['pixel']); ?></label>
                                         </div>
                                     </div>
                                 </div>
@@ -65,7 +65,7 @@
                                     <div class="card-content">
                                         <div class="card-content-group" style="width: 150px">
                                             <input type="text" name="field[heightMax]" id="_heightMax" value="<?php echo cbHtml($field['heightMax']); ?>">
-                                            <label for="_widthMin" class="card-content-group-suffix"><?php echo cbHtml($lang['pixel']); ?></label>
+                                            <label for="_heightMax" class="card-content-group-suffix"><?php echo cbHtml($lang['pixel']); ?></label>
                                         </div>
                                     </div>
                                 </div>

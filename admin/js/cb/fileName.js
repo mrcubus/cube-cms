@@ -4,7 +4,7 @@ export default function(element)
 {
     const input = element.querySelector('input[type="file"]');
     const name = element.querySelector('.fake-field span');
-    const remove = element.querySelector('.fake-field a');
+    const remove = element.querySelector('.fake-field button');
 
     function update() {
         name.textContent = input.files[0]?.name ?? '';
@@ -13,7 +13,7 @@ export default function(element)
 
     input.addEventListener('change', update);
 
-    // Der Link steht in einem <label>, das sonst die Auswahl der Datei öffnen würde
+    // Der Knopf steht in einem <label>, das sonst die Auswahl der Datei öffnen würde
     remove.addEventListener('click', event => {
         event.preventDefault();
         input.value = '';

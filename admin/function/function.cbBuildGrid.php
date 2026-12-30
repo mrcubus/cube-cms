@@ -54,12 +54,14 @@ function cbBuildGrid(
         // Einträge der Tabelle
         foreach( $items as $key => $value )
         {
-            $data .= '                                    <a href="';
+            // Im Dialog zum Verknüpfen wählt der Eintrag aus, sonst öffnet er die Seite
+            $tag = $param['lightbox'] == 1 ? 'button' : 'a';
+            $data .= "                                    <$tag ";
 
             if( $param['lightbox'] != 1 ) {
-                $data .= $baseUrl .'?'. cbBuildQuery(['id' => $value['id']]) .'" class="item">';
+                $data .= 'href="'. $baseUrl .'?'. cbBuildQuery(['id' => $value['id']]) .'" class="item">';
             } else {
-                $data .= 'javascript:;" class="selectPost item" data-attr="'. cbHtml($value['id']) .'">';
+                $data .= 'type="button" class="selectPost item" data-attr="'. cbHtml($value['id']) .'">';
             }
 
             $data .= '

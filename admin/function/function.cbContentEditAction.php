@@ -24,7 +24,7 @@ function cbContentEditAction(
                                             <div class="card-label">'. cbHelpLabel( $lang, '<span class="label">'. cbHtml($field['label']) .'</span>', (string)$field['label'], cbFieldHelpHtml($field['help'] ?? null) ) . ( !empty($field['note']) ? '<p>'. cbHtml($field['note']) .'</p>' : '' ) .'</div>
                                             <div class="card-content">
                                                 <div class="card-action"'. cbPart('fieldAction', ['url' => C_BACKEND_URL .'ajax/fieldAction.php', 'text' => $text]) .'>
-                                                    <a href="javascript:;" class="btn btn-blue _fieldAction" data-field="'. $fieldId .'" data-container="'. (int) $container['id'] .'" data-zone="'. cbHtml($zone) .'" data-prefix="'. cbHtml( 'content'. ( !empty($path) ? cbContentPath($path) : '' ) ) .'" data-hash="'. cbFormHash($zone, 'fieldAction', (string) $fieldId, $permission['ugcId']) .'">'. cbHtml($buttonLabel) .'</a>
+                                                    <button type="button" class="btn btn-blue _fieldAction" data-field="'. $fieldId .'" data-container="'. (int) $container['id'] .'" data-zone="'. cbHtml($zone) .'" data-prefix="'. cbHtml( 'content'. ( !empty($path) ? cbContentPath($path) : '' ) ) .'" data-hash="'. cbFormHash($zone, 'fieldAction', (string) $fieldId, $permission['ugcId']) .'">'. cbHtml($buttonLabel) .'</button>
                                                     <span class="card-action-message" aria-live="polite"></span>
                                                 </div>
                                             </div>

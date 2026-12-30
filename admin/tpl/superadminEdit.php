@@ -70,9 +70,9 @@ unset($error);
                     <div class="card">
                         <div class="card-tabs">
                             <ul>
-                                <li><a href="javascript:;" data-area="settingsSuperadmin" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['personalData'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsSuperadmin" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsSuperadmin" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['email']); ?></span></a></li>
+                                <li><button type="button" data-area="settingsSuperadmin" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['personalData'] ); ?></span></button></li>
+                                <li><button type="button" data-area="settingsSuperadmin" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></button></li>
+                                <li><button type="button" data-area="settingsSuperadmin" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['email']); ?></span></button></li>
                             </ul>
                         </div>
                         <div class="card-body" style="width: 50%">
@@ -256,7 +256,7 @@ unset($value);
                                                 <input class="form-input" name="superadmin[validFrom][date]" id="_validFromDate" type="date" value="<?php echo cbHtml($form->period->from['date']); ?>">
                                             </div>
                                             <div>
-                                                <input class="form-input" name="superadmin[validFrom][time]" type="time" value="<?php echo cbHtml($form->period->from['time']); ?>">
+                                                <input class="form-input" name="superadmin[validFrom][time]" type="time" aria-label="<?php echo cbHtml($lang['label']['validFrom'] .': '. $lang['aria']['time']); ?>" value="<?php echo cbHtml($form->period->from['time']); ?>">
                                             </div>
                                         </div>
                                     </div>
@@ -269,7 +269,7 @@ unset($value);
                                                 <input class="form-input" name="superadmin[validTill][date]" id="_validTillDate" type="date" value="<?php echo cbHtml($form->period->till['date']); ?>">
                                             </div>
                                             <div>
-                                                <input class="form-input" name="superadmin[validTill][time]" type="time" value="<?php echo cbHtml($form->period->till['time']); ?>">
+                                                <input class="form-input" name="superadmin[validTill][time]" type="time" aria-label="<?php echo cbHtml($lang['label']['validTill'] .': '. $lang['aria']['time']); ?>" value="<?php echo cbHtml($form->period->till['time']); ?>">
                                             </div>
                                         </div>
                                     </div>

@@ -75,6 +75,26 @@ $lang['calendarWeekAbbr']                            = 'SEM';
 $lang['character']                                   = 'caractère';
 $lang['characters']                                  = 'caractères';
 $lang['closeModal']                                  = 'Fermer';
+
+// Namen von Knöpfen ohne sichtbaren Text, für Screenreader
+$lang['aria']['blockAdd']                            = 'Ajouter un bloc';
+$lang['aria']['blockDelete']                         = 'Supprimer le bloc';
+$lang['aria']['embed']                               = 'Contenu du paragraphe';
+$lang['aria']['embedDelete']                         = 'Supprimer le paragraphe';
+$lang['aria']['fieldRemove']                         = 'Retirer le champ de la structure';
+$lang['aria']['focusRemove']                         = 'Supprimer le point focal';
+$lang['aria']['linkRemove']                          = 'Supprimer le lien';
+$lang['aria']['move']                                = 'Déplacer avec les flèches haut et bas';
+$lang['aria']['moved']                               = 'Position %1$d sur %2$d';
+$lang['aria']['passwordShow']                        = 'Afficher le mot de passe';
+$lang['aria']['rowDelete']                           = 'Supprimer la ligne';
+$lang['aria']['searchCondition']                     = 'Inclure ou exclure';
+$lang['aria']['searchField']                         = 'Champ';
+$lang['aria']['searchOperator']                      = 'Comparaison';
+$lang['aria']['tabDelete']                           = "Supprimer l'onglet";
+$lang['aria']['time']                                = 'Heure';
+$lang['aria']['unit']                                = 'Unité';
+
 $lang['formUnsaved']['headline']                     = 'Modifications non enregistrées';
 $lang['formUnsaved']['text']                         = 'Vous avez effectué des modifications qui ne sont pas encore enregistrées. Voulez-vous quitter le formulaire et annuler ces modifications ?';
 $lang['formUnsaved']['stay']                         = 'Continuer la modification';
@@ -820,6 +840,7 @@ $lang['group']['warning3']                           = 'Tous les groupes dans la
 // En-tête
 $lang['header']['help']                              = 'Aide';
 $lang['header']['inbox']                             = 'Messages';
+$lang['header']['menu']                              = 'Menu';
 $lang['header']['profile']                           = 'Profil';
 
 // Titres H1

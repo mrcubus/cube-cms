@@ -87,10 +87,15 @@ if( $rebuild ) { ?>
                                                     <p>
                                                         <a href="<?php echo C_BACKEND_URL; ?>rebuild/?<?php echo cbBuildQuery(['id' => $field['id']]); ?>" class="rebuildThumbnail"><?php echo cbHtml($lang['field']['rebuildThumbnail']); ?></a> <?php echo cbHtml($lang['field']['or']); ?>
 
-                                                        <a href="javascript:;" data-id="<?php echo cbHtml($field['id']); ?>" class="rebuildThumbnailCancel"><?php echo cbHtml($lang['field']['rebuildThumbnailCancel']); ?></a>
+                                                        <button type="button" data-submit="formRebuildCancel" class="rebuildThumbnailCancel"><?php echo cbHtml($lang['field']['rebuildThumbnailCancel']); ?></button>
                                                     </p>
                                                 </div>
                                             </div>
                                         </div>
+                                        <form action="<?php echo C_BACKEND_URL; ?>rebuild/?<?php echo cbBuildQuery(['action' => 'cancel', 'id' => $field['id']]); ?>" class="x" id="formRebuildCancel" method="post">
+                                            <input type="hidden" name="id" value="<?php echo cbHtml($field['id']); ?>">
+                                            <input type="hidden" name="hash" value="<?php echo $csrf->token('rebuildCancel', $field['id']); ?>">
+                                            <input type="hidden" name="submitForm" value="1">
+                                        </form>
 <span<?php echo cbPart('openFrame', ['url' => C_BACKEND_URL .'rebuild/?'. cbBuildQuery(['id' => $field['id']])]); ?> hidden></span>
 <?php } ?>

@@ -320,6 +320,25 @@ $run($request);
 tCheck('Thumbnails: fehlende Datei hält die übrigen nicht auf', $job() === [$posts[12]] && [$made($posts[4]), $made($posts[5])] === $old && $made($posts[12])[0]['width'] === 60, [$job(), $made($posts[12])]);
 tCheck('Thumbnails: kleine Bilder werden nur auf Wunsch vergrößert', $made($posts[1])[0]['width'] === 60, $made($posts[1]));
 
+// Abbrechen: nur mit gültigem Formular und nur, wer das Feld verwalten darf
+$cancel = fn(callable $as, array $post = []) => $as("rebuild/?action=cancel&id=$thumbnail", $post ?: null);
+$token = function() use ( $request, $thumbnail ): array {
+    preg_match('~id="formRebuildCancel".*?name="hash" value="([^"]+)"~s', $request("fields/?id=$thumbnail")['html'], $m);
+    return ['id' => $thumbnail, 'hash' => $m[1] ?? '', 'submitForm' => 1];
+};
+$post = $token();
+tCheck('Thumbnails abbrechen: Formular vorhanden', $post['hash'] !== '');
+foreach( ['nur aufgerufen' => [], 'falscher Hash' => ['hash' => 'x'] + $post, 'andere ID' => ['id' => $upload] + $post] as $name => $wrong ) {
+    $cancel($request, $wrong);
+    tCheck("Thumbnails abbrechen: $name ändert nichts", $job() === [$posts[12]], $job());
+}
+foreach( $strangers as $name => $as ) {
+    tCheck("Thumbnails abbrechen: $name darf es nicht", $ends($cancel($as, $post), 'dashboard/') && $job() === [$posts[12]]);
+}
+$fail('Thumbnails abbrechen', 'DELETE', 'job', fn() => $cancel($request, $post), fn(array $response) => $ends($response, "fields/?id=$thumbnail"));
+$response = $cancel($request, $post);
+tCheck('Thumbnails abbrechen: Auftrag ist weg, Hinweis auch', $ends($response, "fields/?id=$thumbnail") && !$job() && !str_contains($request("fields/?id=$thumbnail")['html'], 'rebuildThumbnail'));
+
 /* 5. Abschluss */
 
 $log = tLog('/TESTFEHLER/');

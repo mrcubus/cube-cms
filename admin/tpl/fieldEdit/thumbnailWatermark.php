@@ -42,7 +42,7 @@
                                         <div class="uploadfile"<?php echo cbPart('fileName'); ?>>
                                             <input type="file" name="field[watermarkFile]" id="_watermarkFile">
                                             <div class="fake-table _watermarkFile-wrapper">
-                                                <label for="_watermarkFile" class="fake-cell fake-field"><span></span><a href="javascript:;" class="x"><?php echo cbHtml($lang['field']['removeSelectedFile']); ?></a></label>
+                                                <label for="_watermarkFile" class="fake-cell fake-field"><span></span><button type="button" class="x"><?php echo cbHtml($lang['field']['removeSelectedFile']); ?></button></label>
                                                 <div class="fake-cell"><label for="_watermarkFile" class="button"><?php echo cbHtml($lang['field']['selectFile']); ?></label></div>
                                             </div>
                                         </div>
@@ -60,7 +60,7 @@
                                                 </select>
                                             </div>
                                             <div>
-                                                <select class="form-select form-select-fit" name="field[watermarkY]" id="_watermarkY">
+                                                <select class="form-select form-select-fit" name="field[watermarkY]" id="_watermarkY" aria-label="<?php echo cbHtml($lang['label']['watermarkPosition']); ?>">
                                                     <option value="bottom"<?php if( $field['watermarkY'] == 'bottom' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['field']['watermarkY']['bottom']); ?></option>
                                                     <option value="middle"<?php if( $field['watermarkY'] == 'middle' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['field']['watermarkY']['middle']); ?></option>
                                                     <option value="top"<?php if( $field['watermarkY'] == 'top' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['field']['watermarkY']['top']); ?></option>
@@ -86,7 +86,7 @@
                                                 <input class="form-input" type="text" name="field[watermarkDimensionMax]" id="_watermarkDimensionMax" value="<?php echo cbHtml($field['watermarkDimensionMax']); ?>">
                                             </div>
                                             <div>
-                                                <select class="form-select form-select-fit" name="field[watermarkDimensionMaxUnit]" id="_watermarkDimensionMaxUnit">
+                                                <select class="form-select form-select-fit" name="field[watermarkDimensionMaxUnit]" id="_watermarkDimensionMaxUnit" aria-label="<?php echo cbHtml($lang['label']['watermarkDimensionMax'] .': '. $lang['aria']['unit']); ?>">
                                                     <option value="percent"<?php if( $field['watermarkDimensionMaxUnit'] == 'percent' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['percent']); ?></option>
                                                     <option value="px"<?php if( $field['watermarkDimensionMaxUnit'] == 'px' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['pixel']); ?></option>
                                                 </select>

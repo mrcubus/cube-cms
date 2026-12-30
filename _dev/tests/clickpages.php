@@ -120,8 +120,14 @@ $link = function(string $type) use ( $pdo, $user ): string {
 
 // Eine Seite muss mit Status 200 und ohne Umleitung kommen und darf keinen Fehler melden
 $checkoutPage = $page; # Beitrag mit Auschecken
-$page = function(string $path, ?callable $then = null) use ( $tab, $url ): void
+$audit = file_get_contents(__DIR__ .'/pageaudit.js');
+$defects = []; # Mängel aus pageaudit.js mit den Seiten, auf denen sie vorkommen
+$wide = [];    # Seiten, die auf dem Handy seitlich überlaufen
+$medium = [];  # Seiten, die in einem Fenster mit 1024 Pixeln seitlich überlaufen
+$page = function(string $path, ?callable $then = null) use ( $tab, $url, $audit, &$defects, &$wide, &$medium ): void
 {
+    $short = preg_replace('/\b[0-9a-f]{20,}\b/', '…', $path);
+
     try {
         $tab->open("{$url}admin/$path");
         if( $then ) {
@@ -129,13 +135,36 @@ $page = function(string $path, ?callable $then = null) use ( $tab, $url ): void
         }
         $errors = $tab->errors();
         $same = $tab->url() === "{$url}admin/$path";
-        tCheck('Seite '. preg_replace('/\b[0-9a-f]{20,}\b/', '…', $path), $tab->status === 200 && $same && !$errors && !$tab->dialogs, [$tab->status, $same ? '' : $tab->url(), $errors, $tab->dialogs]);
+        tCheck("Seite $short", $tab->status === 200 && $same && !$errors && !$tab->dialogs, [$tab->status, $same ? '' : $tab->url(), $errors, $tab->dialogs]);
+
+        foreach( $tab->js($audit) as $defect ) {
+            $defects[$defect][] = $short;
+        }
+
+        $measure = 'document.querySelector("link[rel=stylesheet]") ? document.documentElement.scrollWidth : 0'; # 0 = nur eine Zeile Text ohne Seite
+        $tab->size(1024, 900);
+        if( ( $width = $tab->js($measure) ) > 1024 ) {
+            $medium[] = "$short ($width)";
+        }
+
+        // Handybreite: Die Seite selbst darf nicht breiter sein als das Fenster
+        $tab->size(390, 844, true);
+        $width = $tab->js($measure);
+        foreach( $tab->js($audit) as $defect ) {
+            $defects["$defect [Handy]"][] = $short;
+        }
+        $tab->size();
+        // Erst weiter, wenn die Seite wieder breit ist, sonst gehen Klicks daneben
+        $tab->js('new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))');
+        if( $width > 390 ) {
+            $wide[] = "$short ($width)";
+        }
     } catch (RuntimeException $e) {
         tCheck("Seite $path", false, $e->getMessage());
     }
 };
 // Knopf "Speichern" der Maske
-$save = fn() => $tab->follow(fn() => $tab->click('a[data-submit="formSubmit"]'));
+$save = fn() => $tab->follow(fn() => $tab->click('[data-submit="formSubmit"]'));
 
 /* 1. Ohne Anmeldung */
 
@@ -175,9 +204,9 @@ foreach( ["template/?container=$templateFolder", "template/?action=search&contai
 // Ein neuer Zugang zeigt einmalig seinen geheimen Schlüssel
 $tab->open("{$url}admin/apis/?action=new");
 $tab->type('#_name', 'Neu');
-$tab->click('.card-tabs a[data-tab="2"]');
+$tab->click('.card-tabs [data-tab="2"]');
 $tab->type('#_issuer', 'TestIssuer0000000001');
-$tab->click('.card-tabs a[data-tab="5"]');
+$tab->click('.card-tabs [data-tab="5"]');
 $tab->click("label[for=_cb_$group]");
 $save();
 tCheck('Neuer API-Zugang zeigt seinen Schlüssel', $tab->visible('#cbDownloadPrivateKey') && !$tab->errors(), [$tab->url(), $tab->errors()]);
@@ -202,7 +231,7 @@ foreach( $types as $type => $fieldId ) {
 
 // Vorschaubilder neu erzeugen: Nach dem Speichern öffnet sich dafür ein Fenster
 $tab->open("{$url}admin/fields/?action=edit&id={$fields['bild']}");
-$tab->click('.card-tabs a[data-tab="3"]');
+$tab->click('.card-tabs [data-tab="3"]');
 $tab->click('#_rebuild');
 $save();
 tCheck('Vorschaubilder neu erzeugen: Fenster geht auf', $tab->visible('.featherlight iframe') && !$tab->errors(), $tab->errors());
@@ -228,6 +257,13 @@ foreach( ["content/?action=edit&id=$post", "content/?action=new&container=$all"]
 
 // Speichern legt eine Version an
 $tab->open("{$url}admin/content/?action=edit&id=$post");
+$shown = fn() => $tab->js('(button => [button.closest(".card-content-group").querySelector("input").type, button.ariaPressed])(document.querySelector("[data-cb=showPassword]"))');
+$states = [$shown()];
+$tab->click('[data-cb=showPassword]');
+$states[] = $shown();
+$tab->click('[data-cb=showPassword]');
+$states[] = $shown();
+tCheck('Passwort anzeigen und verbergen', $states === [['password', 'false'], ['text', 'true'], ['password', 'false']], $states);
 $save();
 tCheck('Beitrag speichern: danach Lesen-Ansicht ohne Fehler', $tab->url() === "{$url}admin/content/?id=$post" && !$tab->errors(), [$tab->url(), $tab->errors()]);
 $page("content/?action=versions&id=$post");
@@ -243,7 +279,7 @@ $page("$dialog&action=search");
 /* 5. Zwei-Faktor-Anmeldung einrichten */
 
 $page('profile/');
-$tab->click('.card-tabs a[data-tab="5"]');
+$tab->click('.card-tabs [data-tab="5"]');
 $tab->type('form._tab-5 input[name=password]', $password);
 $tab->follow(fn() => $tab->click('form._tab-5 [type=submit]'));
 tCheck('Zwei-Faktor-Anmeldung: QR-Code wird gezeichnet', $tab->count('#twoFactorQr svg') === 1 && !$tab->errors(), [$tab->count('#twoFactorQr'), $tab->errors()]);
@@ -270,7 +306,22 @@ $page('security/');
 file_put_contents($site .'admin/migrations/900_test.sql', "-- Migration 900 (2026-01-01): Test\n");
 $page('update/');
 
-/* 7. Alle Blöcke gelaufen */
+/* 7. Bedienbarkeit aller Seiten */
+
+// Mängel, die es schon am Desktop gibt, nicht zweimal melden
+$defects = array_filter($defects, fn($defect) => !str_ends_with($defect, ' [Handy]') || !isset($defects[substr($defect, 0, -8)]), ARRAY_FILTER_USE_KEY);
+foreach( ['Ohne Namen' => 'Jedes Bedienelement hat einen Namen', 'Link ohne Ziel' => 'Jeder Link hat ein Ziel, alles andere ist ein Knopf', 'Zustand' => 'Zustände stehen nur an Knöpfen und Links',
+    'ID doppelt' => 'Jede ID gibt es nur einmal', 'Kontrast' => 'Text hebt sich vom Hintergrund ab (außer in den festgelegten Farben)', 'Fokus' => 'Fokus ist sichtbar'] as $start => $title ) {
+    $hits = array_filter($defects, fn($defect) => str_starts_with($defect, $start), ARRAY_FILTER_USE_KEY);
+    tCheck($title, !$hits, count($hits) .' Mängel:');
+    foreach( $hits as $defect => $pages ) {
+        tCheck($defect, false, count($pages) .' Seiten, z. B. '. $pages[0]);
+    }
+}
+tCheck('Keine Seite läuft in Handybreite seitlich über', !$wide, $wide);
+tCheck('Keine Seite läuft bei 1024 Pixeln seitlich über', !$medium, $medium);
+
+/* 8. Alle Blöcke gelaufen */
 
 $ran = array_unique(array_map(fn($text) => substr($text, 6), preg_grep('/^Block /', $tab->console)));
 $missing = array_values(array_diff($blocks, $ran));

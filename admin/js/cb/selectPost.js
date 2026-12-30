@@ -14,7 +14,7 @@ export default function(element, { replace })
         event.preventDefault();
 
         const id = link.dataset.attr;
-        const title = ( link.closest('tr')?.querySelector('a.selectPost') ?? link.querySelector('.name') ).textContent;
+        const title = ( link.closest('tr')?.querySelector('.selectPost') ?? link.querySelector('.name') ).textContent;
 
         // Eingabefeld (IDs mit Komma getrennt) und Liste der Titel
         const parentId = element.querySelector('.card-gallery, .card-table').dataset.parent;
@@ -35,8 +35,9 @@ export default function(element, { replace })
             // Der Titel ist reiner Text und darf in der Maske nicht als HTML gelesen werden
             const item = parent.document.createElement('li');
             item.dataset.article = id;
-            item.innerHTML = '<div><span class="name"><a href="javascript:;"></a></span><span class="remove"><a href="javascript:;"></a></span></div>';
-            item.querySelector('.name a').textContent = title;
+            item.innerHTML = '<div><span class="name"><span></span></span><span class="remove"><button type="button"></button></span></div>';
+            item.querySelector('.name span').textContent = title;
+            item.querySelector('.remove button').setAttribute('aria-label', `${list.dataset.remove}: ${title}`);
             list.append(item);
         }
 

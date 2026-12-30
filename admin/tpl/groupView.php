@@ -85,12 +85,12 @@ unset($error);
                     <div class="card">
                         <div class="card-tabs">
                             <ul>
-                                <li><a href="javascript:;" data-area="settingsGroup" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3, 4, 5, 6] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['general'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsGroup" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsGroup" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['status'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsGroup" data-tab="4"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 4 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['role'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsGroup" data-tab="5"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 5 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['trash'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsGroup" data-tab="6"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 6 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['info'] ); ?></span></a></li>
+                                <li><button type="button" data-area="settingsGroup" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3, 4, 5, 6] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['general'] ); ?></span></button></li>
+                                <li><button type="button" data-area="settingsGroup" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></button></li>
+                                <li><button type="button" data-area="settingsGroup" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['status'] ); ?></span></button></li>
+                                <li><button type="button" data-area="settingsGroup" data-tab="4"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 4 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['role'] ); ?></span></button></li>
+                                <li><button type="button" data-area="settingsGroup" data-tab="5"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 5 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['trash'] ); ?></span></button></li>
+                                <li><button type="button" data-area="settingsGroup" data-tab="6"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 6 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['info'] ); ?></span></button></li>
                             </ul>
                         </div>
                         <div class="card-body">
@@ -309,7 +309,7 @@ if( !$group->deleted ) {
         <div class="modal-header">
             <div class="row">
                 <div class="col"><h5><?php echo cbHtml($lightboxHeadline); ?></h5></div>
-                <div class="col"><a href="javascript:;" class="close"><?php echo cbHtml($lang['closeModal']); ?></a></div>
+                <div class="col"><button type="button" class="close"><?php echo cbHtml($lang['closeModal']); ?></button></div>
             </div>
         </div>
         <div class="modal-body">
@@ -317,8 +317,8 @@ if( !$group->deleted ) {
         </div>
         <div class="modal-footer">
             <div class="row">
-                <div class="col"><a href="javascript:;" class="btn btn-ghost btn-white close" data-lightbox="<?php echo $lightboxId; ?>"><?php echo cbHtml($lang['button']['cancel']); ?></a></div>
-                <div class="col"><a href="javascript:;" class="btn btn-red focus" data-submit="formSubmit"><?php echo cbHtml($lightboxButton); ?></a></div>
+                <div class="col"><button type="button" class="btn btn-ghost btn-white close" data-lightbox="<?php echo $lightboxId; ?>"><?php echo cbHtml($lang['button']['cancel']); ?></button></div>
+                <div class="col"><button type="button" class="btn btn-red focus" data-submit="formSubmit"><?php echo cbHtml($lightboxButton); ?></button></div>
             </div>
         </div>
         <form accept-charset="utf-8" action="<?php echo $baseUrl .'?'. cbBuildQuery(['action' => $lightboxAction]); ?>" class="x" enctype="multipart/form-data" id="formSubmit" method="post">

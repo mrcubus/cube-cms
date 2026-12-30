@@ -46,7 +46,7 @@ function cbContentEditDate(
 
         if( $field['time'] == 1 )
         {
-            $data .= '                                                    <div><input class="form-input" name="'. $inputName .'[time]" type="time" value="';
+            $data .= '                                                    <div><input class="form-input" name="'. $inputName .'[time]" type="time" aria-label="'. cbHtml($field['label'] .': '. $context['lang']['aria']['time']) .'" value="';
 
             if( isset($value['content']['time']) && !empty($value['content']['time']) ) {
                 $data .= date( 'H:i', strtotime($value['content']['time']) );

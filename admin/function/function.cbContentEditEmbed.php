@@ -61,16 +61,19 @@ function cbContentEditEmbed(
 
             $data .= '                                                    <div class="card-embed">
                                                         <div class="card-embed-controls">
-                                                            <a href="javascript:;" class="open-close';
+                                                            <button type="button" class="open-close';
 
             // Icon je nach Zustand als Plus oder Minus anzeigen
             if( !isset($_SESSION['embed']['_'. $toggle]) || $_SESSION['embed']['_'. $toggle] != 1 ) {
                 $data .= ' close';
+                $expanded = 'true';
+            } else {
+                $expanded = 'false';
             }
 
-            $data .= '" data-toggle="_'. $toggle .'"></a>
+            $data .= '" data-toggle="_'. $toggle .'" aria-expanded="'. $expanded .'" aria-label="'. cbHtml($lang['aria']['embed']) .'"></button>
                                                             <span class="space"></span>
-                                                            <a href="javascript:;" class="delete">'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/trash.svg') .'</a>
+                                                            <button type="button" class="delete" aria-label="'. cbHtml($lang['aria']['embedDelete']) .'">'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/trash.svg') .'</button>
                                                         </div>
                                                         <div class="toggle-class';
 
@@ -108,7 +111,7 @@ function cbContentEditEmbed(
         $data .= "                                                </div>\n";
     }
 
-    $data .= '                                                <a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="'. json_decode($field['containers'])[0] .'" data-field="'. $fieldId .'" data-path="'. cbHtml($path .'|'. $fieldId) .'" data-sortable="'. ( ( $field['sortable'] == 1 ) ? '1' : '0' ) .'">'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/plus.svg') . cbHtml($lang['content']['addEmbed']) ."</a>\n";
+    $data .= '                                                <button type="button" class="btn btn-icon btn-blue addRelation" data-target="'. json_decode($field['containers'])[0] .'" data-field="'. $fieldId .'" data-path="'. cbHtml($path .'|'. $fieldId) .'" data-sortable="'. ( ( $field['sortable'] == 1 ) ? '1' : '0' ) .'">'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/plus.svg') . cbHtml($lang['content']['addEmbed']) ."</button>\n";
 
     return $data;
 }

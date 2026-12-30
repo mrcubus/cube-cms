@@ -1,5 +1,7 @@
 // Spalten einer Übersicht auswählen und sortieren (die Reihenfolge der Kästchen ist die Reihenfolge der Spalten)
 
+import { reorder } from 'page/reorder';
+
 export default function(form)
 {
     const list = form.querySelector('#overviewColumnsList');
@@ -11,6 +13,8 @@ export default function(form)
         ghostClass: 'sortable-helper',
         chosenClass: 'dragging'
     });
+
+    reorder(list, 'li', '.handle');
 
     // Pflichtspalten lassen sich nicht abwählen
     for( const box of list.querySelectorAll('input[data-required]') ) {

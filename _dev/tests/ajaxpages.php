@@ -84,7 +84,7 @@ $note = fn(string $name, mixed $value) => $case($name, ['code' => 0, 'location' 
 
 /* 1. Tabs: Der angeklickte Tab ist auf der Seite danach aktiv */
 
-$active = fn(callable $browse, string $path) => preg_match('~<li><a [^>]*data-tab="[^"]*" class="a"><span>([^<]*)~', $browse($path)['html'], $m) ? $m[1] : null;
+$active = fn(callable $browse, string $path) => preg_match('~<li><button [^>]*data-tab="[^"]*" class="a"><span>([^<]*)~', $browse($path)['html'], $m) ? $m[1] : null;
 $tabs = function(string $path) use ( $request ): array {
     preg_match_all('~data-area="([^"]*)" data-container="([^"]*)" data-post="([^"]*)" data-tab="([^"]*)"~', $request($path)['html'], $m, PREG_SET_ORDER);
     return array_map(fn($match) => array_combine(['area', 'container', 'post', 'tab'], array_slice($match, 1)), $m);

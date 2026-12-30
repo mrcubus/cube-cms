@@ -71,7 +71,7 @@ foreach( $errors as $error ) {
                         <div class="card-footer">
                             <div class="col">
                                 <div class="buttons">
-                                    <a href="javascript:;" data-rule-add class="btn btn-white btn-icon"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/plus.svg'); ?><?php echo cbHtml($lang['contentContainer']['rulesAdd']); ?></a>
+                                    <button type="button" data-rule-add class="btn btn-white btn-icon"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/plus.svg'); ?><?php echo cbHtml($lang['contentContainer']['rulesAdd']); ?></button>
                                 </div>
                             </div>
                         </div>

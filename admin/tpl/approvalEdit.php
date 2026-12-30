@@ -29,7 +29,7 @@ $renderStep = function( string $key, array $step, int $number ) use ( $lang, $fo
     $html = '                                            <div class="card-embed approval-step" data-step="'. $k .'">
                                                 <div class="card-embed-controls">
                                                     <span class="space approval-step-number">'. cbHtml(sprintf( $lang['approval']['stepNumber'], $number )) .'</span>
-                                                    <a href="javascript:;" class="delete" title="'. cbHtml($lang['approval']['removeStep']) .'" aria-label="'. cbHtml($lang['approval']['removeStep']) .'" data-step-remove>'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/trash.svg') .'</a>
+                                                    <button type="button" class="delete" title="'. cbHtml($lang['approval']['removeStep']) .'" aria-label="'. cbHtml($lang['approval']['removeStep']) .'" data-step-remove>'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/trash.svg') .'</button>
                                                 </div>
                                                 <div class="card-body">
                                                     <div class="card-fieldset">
@@ -174,8 +174,8 @@ $renderStep = function( string $key, array $step, int $number ) use ( $lang, $fo
                     <div class="card">
                         <div class="card-tabs">
                             <ul>
-                                <li><a href="javascript:;" data-area="<?php echo $zone; ?>" data-tab="1"<?php echo ( $activeTab == 1 ) ? ' class="a"' : ''; ?>><span><?php echo cbHtml($lang['tab']['general']); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="<?php echo $zone; ?>" data-tab="2"<?php echo ( $activeTab == 2 ) ? ' class="a"' : ''; ?>><span><?php echo cbHtml($lang['tab']['approvalSteps']); ?></span></a></li>
+                                <li><button type="button" data-area="<?php echo $zone; ?>" data-tab="1"<?php echo ( $activeTab == 1 ) ? ' class="a"' : ''; ?>><span><?php echo cbHtml($lang['tab']['general']); ?></span></button></li>
+                                <li><button type="button" data-area="<?php echo $zone; ?>" data-tab="2"<?php echo ( $activeTab == 2 ) ? ' class="a"' : ''; ?>><span><?php echo cbHtml($lang['tab']['approvalSteps']); ?></span></button></li>
                             </ul>
                         </div>
                         <div class="card-body">
@@ -209,7 +209,7 @@ foreach( $form->steps as $index => $step ) {
 
 ?>
                                         </div>
-                                        <a href="javascript:;" class="btn btn-icon btn-blue" data-step-add><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/plus.svg') . cbHtml($lang['approval']['addStep']); ?></a>
+                                        <button type="button" class="btn btn-icon btn-blue" data-step-add><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/plus.svg') . cbHtml($lang['approval']['addStep']); ?></button>
                                     </div>
                                 </div>
                             </div>

@@ -102,7 +102,7 @@ unset($error);
 <?php
 
 foreach( [1 => 'general', 2 => 'settings', 3 => 'versionControl', 4 => 'trash', 5 => 'info'] as $tabNo => $tabKey ) {
-    echo '                                <li><a href="javascript:;" data-area="'. cbHtml($zone) .'" data-tab="'. $tabNo .'"'. ( $activeTab === $tabNo ? ' class="a"' : '' ) .'><span>'. cbHtml($lang['tab'][$tabKey]) ."</span></a></li>\n";
+    echo '                                <li><button type="button" data-area="'. cbHtml($zone) .'" data-tab="'. $tabNo .'"'. ( $activeTab === $tabNo ? ' class="a"' : '' ) .'><span>'. cbHtml($lang['tab'][$tabKey]) ."</span></button></li>\n";
 }
 
 unset($tabNo, $tabKey);
@@ -306,7 +306,7 @@ if( !$container->deleted ) {
         <div class="modal-header">
             <div class="row">
                 <div class="col"><h5><?php echo cbHtml($lightboxHeadline); ?></h5></div>
-                <div class="col"><a href="javascript:;" class="close"><?php echo cbHtml($lang['closeModal']); ?></a></div>
+                <div class="col"><button type="button" class="close"><?php echo cbHtml($lang['closeModal']); ?></button></div>
             </div>
         </div>
         <div class="modal-body">
@@ -314,9 +314,9 @@ if( !$container->deleted ) {
         </div>
         <div class="modal-footer">
             <div class="row">
-                <div class="col"><a href="javascript:;" class="btn btn-ghost btn-white close" data-lightbox="<?php echo $lightboxId; ?>"><?php echo cbHtml($lang['button']['cancel']); ?></a></div>
+                <div class="col"><button type="button" class="btn btn-ghost btn-white close" data-lightbox="<?php echo $lightboxId; ?>"><?php echo cbHtml($lang['button']['cancel']); ?></button></div>
 <?php if( $obstacle === null ) { ?>
-                <div class="col"><a href="javascript:;" class="btn btn-red focus" data-submit="formSubmit"><?php echo cbHtml($lightboxButton); ?></a></div>
+                <div class="col"><button type="button" class="btn btn-red focus" data-submit="formSubmit"><?php echo cbHtml($lightboxButton); ?></button></div>
 <?php } ?>
             </div>
         </div>

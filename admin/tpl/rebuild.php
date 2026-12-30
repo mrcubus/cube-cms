@@ -2,6 +2,7 @@
 <html lang="de-DE">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <?php if( $progress ) { ?>
 <meta http-equiv="refresh" content="0; URL=<?php echo $nextUrl; ?>">

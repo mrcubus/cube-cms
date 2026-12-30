@@ -153,7 +153,7 @@ null
                                 </tr>
                                 <tr data-area="content" data-container-id="4" data-item-id="6" data-parent-id="5">
                                     <td><span class="secondary">6</span></td>
-                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="closed" class="toggle open"></a><a href="http://test/admin/content/?id=6">Unten &lt;1&gt;</a></div></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><button type="button" data-level="2" data-current-state="closed" class="toggle open" aria-expanded="false" aria-label="Unten &lt;1&gt;"></button><a href="http://test/admin/content/?id=6">Unten &lt;1&gt;</a></div></td>
                                     <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
                                     <td></td>
                                     <td></td>
@@ -193,7 +193,7 @@ null
                                 </tr>
                                 <tr data-area="content" data-container-id="4" data-item-id="6" data-parent-id="5">
                                     <td><span class="secondary">6</span></td>
-                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="open" class="toggle close"></a><a href="http://test/admin/content/?id=6">Unten &lt;1&gt;</a></div></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><button type="button" data-level="2" data-current-state="open" class="toggle close" aria-expanded="true" aria-label="Unten &lt;1&gt;"></button><a href="http://test/admin/content/?id=6">Unten &lt;1&gt;</a></div></td>
                                     <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
                                     <td></td>
                                     <td></td>
@@ -260,7 +260,7 @@ null
                                 </tr>
                                 <tr data-area="media" data-container-id="9" data-item-id="26" data-parent-id="25">
                                     <td><span class="secondary">26</span></td>
-                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="closed" class="toggle open"></a><a href="http://test/admin/media/?id=26">Unten &lt;1&gt;</a></div></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><button type="button" data-level="2" data-current-state="closed" class="toggle open" aria-expanded="false" aria-label="Unten &lt;1&gt;"></button><a href="http://test/admin/media/?id=26">Unten &lt;1&gt;</a></div></td>
                                     <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
                                     <td></td>
                                     <td></td>
@@ -276,36 +276,36 @@ null
 200
                                 <tr data-area="content" data-container-id="4" data-item-id="7" data-parent-id="5" data-lightbox="1">
                                     <td><span class="secondary">7</span></td>
-                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" class="selectPost" data-attr="7">Unten 2</a></div></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><button type="button" class="selectPost" data-attr="7">Unten 2</button></div></td>
                                     <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
-                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="7">Auswählen</a></td>
+                                    <td class="end"><button type="button" class="btn btn-white selectPost" data-attr="7">Auswählen</button></td>
                                 </tr>
                                 <tr data-area="content" data-container-id="4" data-item-id="6" data-parent-id="5" data-lightbox="1">
                                     <td><span class="secondary">6</span></td>
-                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="open" class="toggle close"></a><a href="javascript:;" class="selectPost" data-attr="6">Unten &lt;1&gt;</a></div></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><button type="button" data-level="2" data-current-state="open" class="toggle close" aria-expanded="true" aria-label="Unten &lt;1&gt;"></button><button type="button" class="selectPost" data-attr="6">Unten &lt;1&gt;</button></div></td>
                                     <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
-                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="6">Auswählen</a></td>
+                                    <td class="end"><button type="button" class="btn btn-white selectPost" data-attr="6">Auswählen</button></td>
                                 </tr>
                                 <tr data-area="content" data-container-id="4" data-item-id="8" data-parent-id="6" data-lightbox="1">
                                     <td><span class="secondary">8</span></td>
-                                    <td class="text parent" style="padding-left: 80px"><div class="flexbox"><span class="root" style="left: 65px"></span><a href="javascript:;" class="selectPost" data-attr="8">Ganz unten</a></div></td>
+                                    <td class="text parent" style="padding-left: 80px"><div class="flexbox"><span class="root" style="left: 65px"></span><button type="button" class="selectPost" data-attr="8">Ganz unten</button></div></td>
                                     <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
-                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="8">Auswählen</a></td>
+                                    <td class="end"><button type="button" class="btn btn-white selectPost" data-attr="8">Auswählen</button></td>
                                 </tr>
 
 === Im Auswahl-Dialog Medien aufklappen
 200
                                 <tr data-area="media" data-container-id="9" data-item-id="27" data-parent-id="25" data-lightbox="1">
                                     <td><span class="secondary">27</span></td>
-                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" class="selectPost" data-attr="27">Unten 2</a></div></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><button type="button" class="selectPost" data-attr="27">Unten 2</button></div></td>
                                     <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
-                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="27">Auswählen</a></td>
+                                    <td class="end"><button type="button" class="btn btn-white selectPost" data-attr="27">Auswählen</button></td>
                                 </tr>
                                 <tr data-area="media" data-container-id="9" data-item-id="26" data-parent-id="25" data-lightbox="1">
                                     <td><span class="secondary">26</span></td>
-                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="closed" class="toggle open"></a><a href="javascript:;" class="selectPost" data-attr="26">Unten &lt;1&gt;</a></div></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><button type="button" data-level="2" data-current-state="closed" class="toggle open" aria-expanded="false" aria-label="Unten &lt;1&gt;"></button><button type="button" class="selectPost" data-attr="26">Unten &lt;1&gt;</button></div></td>
                                     <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
-                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="26">Auswählen</a></td>
+                                    <td class="end"><button type="button" class="btn btn-white selectPost" data-attr="26">Auswählen</button></td>
                                 </tr>
 
 === Regel-Ordner aufklappen
@@ -321,15 +321,15 @@ null
 200
                                 <tr data-area="content" data-container-id="6" data-item-id="15" data-parent-id="13" data-lightbox="1">
                                     <td><span class="secondary">15</span></td>
-                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" class="selectPost" data-attr="15">Unten 2</a></div></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><button type="button" class="selectPost" data-attr="15">Unten 2</button></div></td>
                                     <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
-                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="15">Auswählen</a></td>
+                                    <td class="end"><button type="button" class="btn btn-white selectPost" data-attr="15">Auswählen</button></td>
                                 </tr>
                                 <tr data-area="content" data-container-id="6" data-item-id="14" data-parent-id="13" data-lightbox="1">
                                     <td><span class="secondary">14</span></td>
-                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="closed" class="toggle open"></a><a href="javascript:;" class="selectPost" data-attr="14">Unten &lt;1&gt;</a></div></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><button type="button" data-level="2" data-current-state="closed" class="toggle open" aria-expanded="false" aria-label="Unten &lt;1&gt;"></button><button type="button" class="selectPost" data-attr="14">Unten &lt;1&gt;</button></div></td>
                                     <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
-                                    <td class="end"><a href="javascript:;" class="btn btn-white selectPost" data-attr="14">Auswählen</a></td>
+                                    <td class="end"><button type="button" class="btn btn-white selectPost" data-attr="14">Auswählen</button></td>
                                 </tr>
 
 === Beiträge aufklappen: Cora
@@ -346,7 +346,7 @@ null
                                 </tr>
                                 <tr data-area="content" data-container-id="4" data-item-id="6" data-parent-id="5">
                                     <td><span class="secondary">6</span></td>
-                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><a href="javascript:;" data-level="2" data-current-state="closed" class="toggle open"></a><a href="http://test/admin/content/?id=6">Unten &lt;1&gt;</a></div></td>
+                                    <td class="text parent" style="padding-left: 45px"><div class="flexbox"><span class="root" style="left: 30px"></span><button type="button" data-level="2" data-current-state="closed" class="toggle open" aria-expanded="false" aria-label="Unten &lt;1&gt;"></button><a href="http://test/admin/content/?id=6">Unten &lt;1&gt;</a></div></td>
                                     <td class="type"><span class="badge badge-green badge-online">Aktiv</span></td>
                                     <td></td>
                                     <td></td>
@@ -400,13 +400,13 @@ null
 === Neuer Absatz
 200
 <div class="card-embed"><div class="card-embed-controls">
-            <a href="javascript:;" class="open-close close"></a>
+            <button type="button" class="open-close close" aria-expanded="true" aria-label="Inhalt des Absatzes"></button>
             <span class="space"></span>
-            <a href="javascript:;" class="delete"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></a>
+            <button type="button" class="delete" aria-label="Absatz löschen"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></button>
         </div><div class="toggle-class">                                <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung1]"><span>Zwei</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="4" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="4" data-post="" data-tab="[kennung1]"><span>Zwei</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -441,13 +441,13 @@ null
 === Neuer Absatz in einem Absatz
 200
 <div class="card-embed"><div class="card-embed-controls">
-            <a href="javascript:;" class="open-close close"></a>
+            <button type="button" class="open-close close" aria-expanded="true" aria-label="Inhalt des Absatzes"></button>
             <span class="space"></span>
-            <a href="javascript:;" class="delete"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></a>
+            <button type="button" class="delete" aria-label="Absatz löschen"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></button>
         </div><div class="toggle-class">                                <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung1]"><span>Zwei</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="4" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="4" data-post="" data-tab="[kennung1]"><span>Zwei</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -482,13 +482,13 @@ null
 === Neuer Absatz: Medien
 200
 <div class="card-embed"><div class="card-embed-controls">
-            <a href="javascript:;" class="open-close close"></a>
+            <button type="button" class="open-close close" aria-expanded="true" aria-label="Inhalt des Absatzes"></button>
             <span class="space"></span>
-            <a href="javascript:;" class="delete"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></a>
+            <button type="button" class="delete" aria-label="Absatz löschen"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></button>
         </div><div class="toggle-class">                                <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="media" data-container="9" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></a></li>
-                                        <li><a href="javascript:;" data-area="media" data-container="9" data-post="" data-tab="[kennung1]"><span>Zwei</span></a></li>
+                                        <li><button type="button" data-area="media" data-container="9" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></button></li>
+                                        <li><button type="button" data-area="media" data-container="9" data-post="" data-tab="[kennung1]"><span>Zwei</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -523,13 +523,13 @@ null
 === Neuer Absatz: Anna
 200
 <div class="card-embed"><div class="card-embed-controls">
-            <a href="javascript:;" class="open-close close"></a>
+            <button type="button" class="open-close close" aria-expanded="true" aria-label="Inhalt des Absatzes"></button>
             <span class="space"></span>
-            <a href="javascript:;" class="delete"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></a>
+            <button type="button" class="delete" aria-label="Absatz löschen"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></button>
         </div><div class="toggle-class">                                <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung1]"><span>Zwei</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="4" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="4" data-post="" data-tab="[kennung1]"><span>Zwei</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -564,13 +564,13 @@ null
 === Neuer Absatz: Ben
 200
 <div class="card-embed"><div class="card-embed-controls">
-            <a href="javascript:;" class="open-close close"></a>
+            <button type="button" class="open-close close" aria-expanded="true" aria-label="Inhalt des Absatzes"></button>
             <span class="space"></span>
-            <a href="javascript:;" class="delete"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></a>
+            <button type="button" class="delete" aria-label="Absatz löschen"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></button>
         </div><div class="toggle-class">                                <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="4" data-post="" data-tab="[kennung1]"><span>Zwei</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="4" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="4" data-post="" data-tab="[kennung1]"><span>Zwei</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -626,13 +626,13 @@ null
 === Neuer Absatz: Container ausgeblendet
 200
 <div class="card-embed"><div class="card-embed-controls">
-            <a href="javascript:;" class="open-close close"></a>
+            <button type="button" class="open-close close" aria-expanded="true" aria-label="Inhalt des Absatzes"></button>
             <span class="space"></span>
-            <a href="javascript:;" class="delete"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></a>
+            <button type="button" class="delete" aria-label="Absatz löschen"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>trash</title></svg></button>
         </div><div class="toggle-class">                                <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="6" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="6" data-post="" data-tab="[kennung1]"><span>Zwei</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="6" data-post="" data-tab="[kennung0]" class="a"><span>Eins</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="6" data-post="" data-tab="[kennung1]"><span>Zwei</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">

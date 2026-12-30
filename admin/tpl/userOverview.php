@@ -76,11 +76,11 @@ foreach( $list->sortFields as $sortField ) {
 }
 
 // Spalten auswählen
-echo '                                    <a href="javascript:;" class="config" data-modal="lightboxColumns" title="'. cbHtml($lang['overviewColumns']['button']) .'">'. cbRenderSvg(C_BACKEND_PATH .'img/icon/layout-columns.svg') . cbHtml($lang['overviewColumns']['button']) ."</a>\n";
+echo '                                    <button type="button" class="config" data-modal="lightboxColumns" title="'. cbHtml($lang['overviewColumns']['button']) .'">'. cbRenderSvg(C_BACKEND_PATH .'img/icon/layout-columns.svg') . cbHtml($lang['overviewColumns']['button']) ."</button>\n";
 
 // Auswahl des Sortierfelds
 echo '                                    <div class="dropdown">
-                                        <a href="javascript:;" class="sort">'. cbHtml($sortArray[$list->sort]) .'</a>
+                                        <button type="button" class="sort">'. cbHtml($sortArray[$list->sort]) .'</button>
                                         <ul class="x">'."\n";
 
 // Sortierfelder ausgeben
@@ -152,7 +152,7 @@ if( !empty($pagination) ) {
         <div class="modal-header">
             <div class="row">
                 <div class="col"><h5><?php echo cbHtml($lang['overviewColumns']['headline']); ?></h5></div>
-                <div class="col"><a href="javascript:;" class="close"><?php echo cbHtml($lang['closeModal']); ?></a></div>
+                <div class="col"><button type="button" class="close"><?php echo cbHtml($lang['closeModal']); ?></button></div>
             </div>
         </div>
         <form accept-charset="utf-8" action="<?php echo $baseUrl .'?'. cbBuildQuery(['action' => 'columns', 'group' => $group->id]); ?>" class="overview-columns-form" id="formColumns" method="post"<?php echo cbPart('columns'); ?>>
@@ -176,16 +176,16 @@ if( !empty($pagination) ) {
             <div class="modal-footer">
                 <div class="row">
                     <div class="col">
-                        <a href="javascript:;" class="btn btn-ghost btn-white" data-columns-scope="reset"><?php echo cbHtml($lang['overviewColumns']['reset']); ?></a>
+                        <button type="button" class="btn btn-ghost btn-white" data-columns-scope="reset"><?php echo cbHtml($lang['overviewColumns']['reset']); ?></button>
 <?php if( $canSetColumnDefault && $columns->hasGroupDefault ) { ?>
-                        <a href="javascript:;" class="btn btn-ghost btn-white" data-columns-scope="containerReset"><?php echo cbHtml($lang['overviewColumns']['resetDefault']); ?></a>
+                        <button type="button" class="btn btn-ghost btn-white" data-columns-scope="containerReset"><?php echo cbHtml($lang['overviewColumns']['resetDefault']); ?></button>
 <?php } ?>
                     </div>
                     <div class="col">
 <?php if( $canSetColumnDefault ) { ?>
-                        <a href="javascript:;" class="btn btn-white" data-columns-scope="container" title="<?php echo cbHtml($lang['overviewColumns']['saveDefaultTitle']); ?>"><?php echo cbHtml($lang['overviewColumns']['saveDefault']); ?></a>
+                        <button type="button" class="btn btn-white" data-columns-scope="container" title="<?php echo cbHtml($lang['overviewColumns']['saveDefaultTitle']); ?>"><?php echo cbHtml($lang['overviewColumns']['saveDefault']); ?></button>
 <?php } ?>
-                        <a href="javascript:;" class="btn btn-blue focus" data-columns-scope="user"><?php echo cbHtml($lang['overviewColumns']['apply']); ?></a>
+                        <button type="button" class="btn btn-blue focus" data-columns-scope="user"><?php echo cbHtml($lang['overviewColumns']['apply']); ?></button>
                     </div>
                 </div>
             </div>
@@ -205,7 +205,7 @@ if( !empty($pagination) ) {
         <div class="modal-header">
             <div class="row">
                 <div class="col"><h5><?php echo cbHtml($lang['headline']['clearTrash']); ?></h5></div>
-                <div class="col"><a href="javascript:;" class="close"><?php echo cbHtml($lang['closeModal']); ?></a></div>
+                <div class="col"><button type="button" class="close"><?php echo cbHtml($lang['closeModal']); ?></button></div>
             </div>
         </div>
         <div class="modal-body">
@@ -213,8 +213,8 @@ if( !empty($pagination) ) {
         </div>
         <div class="modal-footer">
             <div class="row">
-                <div class="col"><a href="javascript:;" class="btn btn-ghost btn-white close"><?php echo cbHtml($lang['button']['cancel']); ?></a></div>
-                <div class="col"><a href="javascript:;" class="btn btn-red focus" data-submit="formClearTrash"><?php echo cbHtml($lang['button']['emptyTrash']); ?></a></div>
+                <div class="col"><button type="button" class="btn btn-ghost btn-white close"><?php echo cbHtml($lang['button']['cancel']); ?></button></div>
+                <div class="col"><button type="button" class="btn btn-red focus" data-submit="formClearTrash"><?php echo cbHtml($lang['button']['emptyTrash']); ?></button></div>
             </div>
             <form accept-charset="utf-8" action="<?php echo $baseUrl .'?'. cbBuildQuery(['action' => 'clear', 'group' => $group->id]); ?>" class="x" enctype="multipart/form-data" id="formClearTrash" method="post">
                 <input type="hidden" name="hash" value="<?php echo $csrf->token('clear', $group->id); ?>">

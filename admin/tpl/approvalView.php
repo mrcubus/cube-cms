@@ -92,9 +92,9 @@ $renderPerson = function( array $entry ) use ( $lang, $access ): string
                             <div class="card">
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="<?php echo $zone; ?>" data-tab="1"<?php echo ( $activeTab == 1 ) ? ' class="a"' : ''; ?>><span><?php echo cbHtml($lang['tab']['general']); ?></span></a></li>
-                                        <li><a href="javascript:;" data-area="<?php echo $zone; ?>" data-tab="2"<?php echo ( $activeTab == 2 ) ? ' class="a"' : ''; ?>><span><?php echo cbHtml($lang['tab']['approvalSteps']); ?></span></a></li>
-                                        <li><a href="javascript:;" data-area="<?php echo $zone; ?>" data-tab="3"<?php echo ( $activeTab == 3 ) ? ' class="a"' : ''; ?>><span><?php echo cbHtml($lang['tab']['info']); ?></span></a></li>
+                                        <li><button type="button" data-area="<?php echo $zone; ?>" data-tab="1"<?php echo ( $activeTab == 1 ) ? ' class="a"' : ''; ?>><span><?php echo cbHtml($lang['tab']['general']); ?></span></button></li>
+                                        <li><button type="button" data-area="<?php echo $zone; ?>" data-tab="2"<?php echo ( $activeTab == 2 ) ? ' class="a"' : ''; ?>><span><?php echo cbHtml($lang['tab']['approvalSteps']); ?></span></button></li>
+                                        <li><button type="button" data-area="<?php echo $zone; ?>" data-tab="3"<?php echo ( $activeTab == 3 ) ? ' class="a"' : ''; ?>><span><?php echo cbHtml($lang['tab']['info']); ?></span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -255,7 +255,7 @@ if( !$process->deleted ) {
         <div class="modal-header">
             <div class="row">
                 <div class="col"><h5><?php echo cbHtml($lightboxHeadline); ?></h5></div>
-                <div class="col"><a href="javascript:;" class="close"><?php echo cbHtml($lang['closeModal']); ?></a></div>
+                <div class="col"><button type="button" class="close"><?php echo cbHtml($lang['closeModal']); ?></button></div>
             </div>
         </div>
         <div class="modal-body">
@@ -263,8 +263,8 @@ if( !$process->deleted ) {
         </div>
         <div class="modal-footer">
             <div class="row">
-                <div class="col"><a href="javascript:;" class="btn btn-ghost btn-white close" data-lightbox="<?php echo $lightboxId; ?>"><?php echo cbHtml($lang['button']['cancel']); ?></a></div>
-                <div class="col"><a href="javascript:;" class="btn btn-red focus" data-submit="formSubmit"><?php echo cbHtml($lightboxButton); ?></a></div>
+                <div class="col"><button type="button" class="btn btn-ghost btn-white close" data-lightbox="<?php echo $lightboxId; ?>"><?php echo cbHtml($lang['button']['cancel']); ?></button></div>
+                <div class="col"><button type="button" class="btn btn-red focus" data-submit="formSubmit"><?php echo cbHtml($lightboxButton); ?></button></div>
             </div>
         </div>
         <form accept-charset="utf-8" action="<?php echo $baseUrl .'?'. cbBuildQuery(['action' => $lightboxAction]); ?>" class="x" enctype="multipart/form-data" id="formSubmit" method="post">

@@ -60,7 +60,7 @@ unset($error);
                                 <div class="card-footer">
                                     <div class="col">
                                         <div class="buttons">
-                                            <a href="javascript:;" data-search-and class="btn btn-white btn-icon"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/plus.svg'); ?><?php echo $lang['search']['add']; ?></a>
+                                            <button type="button" data-search-and class="btn btn-white btn-icon"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/plus.svg'); ?><?php echo $lang['search']['add']; ?></button>
                                         </div>
                                     </div>
                                 </div>

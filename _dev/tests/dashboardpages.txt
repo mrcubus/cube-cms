@@ -4,6 +4,7 @@
 <html lang="de-DE">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>CUBE CMS</title>
 
@@ -31,7 +32,7 @@
 <link rel="shortcut icon" href="http://test/admin/img/favicon.png">
 
 </head>
-<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}" data-reorder="{&quot;move&quot;:&quot;Verschieben mit den Pfeiltasten nach oben und unten&quot;,&quot;moved&quot;:&quot;Position %1$d von %2$d&quot;}">
 
 <noscript id="jsalert">
   <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
@@ -39,13 +40,14 @@
 
 <header>
     <div class="wrap">
+        <button type="button" class="menu" aria-expanded="false" aria-label="Menü"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>menu-2</title></svg></button>
         <div class="logo">
             <a href="http://test/admin/dashboard/"><img src="http://test/admin/img/logo.svg" alt="CUBE CMS"></a>
         </div>
         <nav class="search">
             <form action="http://test/admin/search/" method="get">
-                <input id="globalSearch" data-cb="focusKey" data-cb-options="{&quot;key&quot;:&quot;/&quot;}" name="s" type="search" placeholder="Suchen" value="" maxlength="200" required>
-                <button type="submit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>search</title></svg></button>
+                <input id="globalSearch" data-cb="focusKey" data-cb-options="{&quot;key&quot;:&quot;/&quot;}" name="s" type="search" aria-label="Suche" placeholder="Suchen" value="" maxlength="200" required>
+                <button type="submit" aria-label="Suche"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>search</title></svg></button>
             </form>
         </nav>
         <div class="meta">
@@ -53,7 +55,7 @@
                 <span class="btn btn-white">Testmandant</span>
             </div>
             <div class="icons">
-                <a href="javascript:;"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>help</title></svg></a>
+                <span aria-hidden="true"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>help</title></svg></span>
             </div>
         </div>
     </div>
@@ -65,7 +67,7 @@
             <nav class="top">
                 <ul>
                     <li class="nav-item active">
-                        <a href="http://test/admin/dashboard/">
+                        <a href="http://test/admin/dashboard/" aria-label="Dashboard">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
                             </span>
@@ -73,7 +75,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/content/">
+                        <a href="http://test/admin/content/" aria-label="Beiträge">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>file</title></svg>
                             </span>
@@ -81,7 +83,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/media/">
+                        <a href="http://test/admin/media/" aria-label="Medien">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>photo</title></svg>
                             </span>
@@ -89,7 +91,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/template/">
+                        <a href="http://test/admin/template/" aria-label="Templates">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>code</title></svg>
                             </span>
@@ -97,7 +99,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/rule/">
+                        <a href="http://test/admin/rule/" aria-label="Regeln">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>status-change</title></svg>
                             </span>
@@ -105,7 +107,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/user/">
+                        <a href="http://test/admin/user/" aria-label="Benutzer">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
                             </span>
@@ -118,22 +120,22 @@
             <nav class="bottom">
                 <ul>
                     <li class="nav-item">
-                        <a href="http://test/admin/profile/">
+                        <a href="http://test/admin/profile/" aria-label="Profil">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
                             <span class="title">Profil</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/settings/">
+                        <a href="http://test/admin/settings/" aria-label="Einstellungen">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
                             <span class="title">Einstellungen</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="javascript:;" data-submit="formLogout">
+                        <button type="button" data-submit="formLogout" aria-label="Ausloggen">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
                             <span class="title">Ausloggen</span>
-                        </a>
+                        </button>
                         <form id="formLogout" action="http://test/admin/" method="post" hidden>
                             <input type="hidden" name="action" value="logout">
                             <input type="hidden" name="hash" value="[hash]">
@@ -203,7 +205,7 @@
             <nav class="top">
                 <ul>
                     <li class="nav-item active">
-                        <a href="http://test/admin/dashboard/">
+                        <a href="http://test/admin/dashboard/" aria-label="Dashboard">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
                             </span>
@@ -216,16 +218,16 @@
             <nav class="bottom">
                 <ul>
                     <li class="nav-item">
-                        <a href="http://test/admin/profile/">
+                        <a href="http://test/admin/profile/" aria-label="Profil">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
                             <span class="title">Profil</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="javascript:;" data-submit="formLogout">
+                        <button type="button" data-submit="formLogout" aria-label="Ausloggen">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
                             <span class="title">Ausloggen</span>
-                        </a>
+                        </button>
                         <form id="formLogout" action="http://test/admin/" method="post" hidden>
                             <input type="hidden" name="action" value="logout">
                             <input type="hidden" name="hash" value="[hash]">
@@ -268,7 +270,7 @@
             <nav class="top">
                 <ul>
                     <li class="nav-item active">
-                        <a href="http://test/admin/dashboard/">
+                        <a href="http://test/admin/dashboard/" aria-label="Dashboard">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
                             </span>
@@ -276,7 +278,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/content/">
+                        <a href="http://test/admin/content/" aria-label="Beiträge">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>file</title></svg>
                             </span>
@@ -284,7 +286,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/media/">
+                        <a href="http://test/admin/media/" aria-label="Medien">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>photo</title></svg>
                             </span>
@@ -292,7 +294,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/template/">
+                        <a href="http://test/admin/template/" aria-label="Templates">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>code</title></svg>
                             </span>
@@ -300,7 +302,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/rule/">
+                        <a href="http://test/admin/rule/" aria-label="Regeln">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>status-change</title></svg>
                             </span>
@@ -308,7 +310,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/user/">
+                        <a href="http://test/admin/user/" aria-label="Benutzer">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
                             </span>
@@ -321,22 +323,22 @@
             <nav class="bottom">
                 <ul>
                     <li class="nav-item">
-                        <a href="http://test/admin/profile/">
+                        <a href="http://test/admin/profile/" aria-label="Profil">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
                             <span class="title">Profil</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/settings/">
+                        <a href="http://test/admin/settings/" aria-label="Einstellungen">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
                             <span class="title">Einstellungen</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="javascript:;" data-submit="formLogout">
+                        <button type="button" data-submit="formLogout" aria-label="Ausloggen">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
                             <span class="title">Ausloggen</span>
-                        </a>
+                        </button>
                         <form id="formLogout" action="http://test/admin/" method="post" hidden>
                             <input type="hidden" name="action" value="logout">
                             <input type="hidden" name="hash" value="[hash]">
@@ -409,7 +411,7 @@
             <nav class="top">
                 <ul>
                     <li class="nav-item active">
-                        <a href="http://test/admin/dashboard/">
+                        <a href="http://test/admin/dashboard/" aria-label="Dashboard">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
                             </span>
@@ -417,7 +419,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/content/">
+                        <a href="http://test/admin/content/" aria-label="Beiträge">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>file</title></svg>
                             </span>
@@ -425,7 +427,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/media/">
+                        <a href="http://test/admin/media/" aria-label="Medien">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>photo</title></svg>
                             </span>
@@ -433,7 +435,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/template/">
+                        <a href="http://test/admin/template/" aria-label="Templates">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>code</title></svg>
                             </span>
@@ -441,7 +443,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/rule/">
+                        <a href="http://test/admin/rule/" aria-label="Regeln">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>status-change</title></svg>
                             </span>
@@ -449,7 +451,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/user/">
+                        <a href="http://test/admin/user/" aria-label="Benutzer">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
                             </span>
@@ -462,22 +464,22 @@
             <nav class="bottom">
                 <ul>
                     <li class="nav-item">
-                        <a href="http://test/admin/profile/">
+                        <a href="http://test/admin/profile/" aria-label="Profil">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
                             <span class="title">Profil</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/settings/">
+                        <a href="http://test/admin/settings/" aria-label="Einstellungen">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
                             <span class="title">Einstellungen</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="javascript:;" data-submit="formLogout">
+                        <button type="button" data-submit="formLogout" aria-label="Ausloggen">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
                             <span class="title">Ausloggen</span>
-                        </a>
+                        </button>
                         <form id="formLogout" action="http://test/admin/" method="post" hidden>
                             <input type="hidden" name="action" value="logout">
                             <input type="hidden" name="hash" value="[hash]">
@@ -801,7 +803,7 @@
             <nav class="top">
                 <ul>
                     <li class="nav-item active">
-                        <a href="http://test/admin/dashboard/">
+                        <a href="http://test/admin/dashboard/" aria-label="Dashboard">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
                             </span>
@@ -809,7 +811,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/content/">
+                        <a href="http://test/admin/content/" aria-label="Beiträge">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>file</title></svg>
                             </span>
@@ -817,7 +819,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/media/">
+                        <a href="http://test/admin/media/" aria-label="Medien">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>photo</title></svg>
                             </span>
@@ -830,16 +832,16 @@
             <nav class="bottom">
                 <ul>
                     <li class="nav-item">
-                        <a href="http://test/admin/profile/">
+                        <a href="http://test/admin/profile/" aria-label="Profil">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
                             <span class="title">Profil</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="javascript:;" data-submit="formLogout">
+                        <button type="button" data-submit="formLogout" aria-label="Ausloggen">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
                             <span class="title">Ausloggen</span>
-                        </a>
+                        </button>
                         <form id="formLogout" action="http://test/admin/" method="post" hidden>
                             <input type="hidden" name="action" value="logout">
                             <input type="hidden" name="hash" value="[hash]">
@@ -1053,7 +1055,7 @@
             <nav class="top">
                 <ul>
                     <li class="nav-item active">
-                        <a href="http://test/admin/dashboard/">
+                        <a href="http://test/admin/dashboard/" aria-label="Dashboard">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
                             </span>
@@ -1066,16 +1068,16 @@
             <nav class="bottom">
                 <ul>
                     <li class="nav-item">
-                        <a href="http://test/admin/profile/">
+                        <a href="http://test/admin/profile/" aria-label="Profil">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
                             <span class="title">Profil</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="javascript:;" data-submit="formLogout">
+                        <button type="button" data-submit="formLogout" aria-label="Ausloggen">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
                             <span class="title">Ausloggen</span>
-                        </a>
+                        </button>
                         <form id="formLogout" action="http://test/admin/" method="post" hidden>
                             <input type="hidden" name="action" value="logout">
                             <input type="hidden" name="hash" value="[hash]">
@@ -1118,7 +1120,7 @@
             <nav class="top">
                 <ul>
                     <li class="nav-item active">
-                        <a href="http://test/admin/dashboard/">
+                        <a href="http://test/admin/dashboard/" aria-label="Dashboard">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
                             </span>
@@ -1126,7 +1128,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/content/">
+                        <a href="http://test/admin/content/" aria-label="Beiträge">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>file</title></svg>
                             </span>
@@ -1139,16 +1141,16 @@
             <nav class="bottom">
                 <ul>
                     <li class="nav-item">
-                        <a href="http://test/admin/profile/">
+                        <a href="http://test/admin/profile/" aria-label="Profil">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
                             <span class="title">Profil</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="javascript:;" data-submit="formLogout">
+                        <button type="button" data-submit="formLogout" aria-label="Ausloggen">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
                             <span class="title">Ausloggen</span>
-                        </a>
+                        </button>
                         <form id="formLogout" action="http://test/admin/" method="post" hidden>
                             <input type="hidden" name="action" value="logout">
                             <input type="hidden" name="hash" value="[hash]">
@@ -1293,6 +1295,7 @@
 <html lang="de-DE">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>CUBE CMS</title>
 
@@ -1320,7 +1323,7 @@
 <link rel="shortcut icon" href="http://test/admin/img/favicon.png">
 
 </head>
-<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}">
+<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}" data-reorder="{&quot;move&quot;:&quot;Verschieben mit den Pfeiltasten nach oben und unten&quot;,&quot;moved&quot;:&quot;Position %1$d von %2$d&quot;}">
 
 <noscript id="jsalert">
   <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
@@ -1328,25 +1331,26 @@
 
 <header>
     <div class="wrap">
+        <button type="button" class="menu" aria-expanded="false" aria-label="Menü"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>menu-2</title></svg></button>
         <div class="logo">
             <a href="http://test/admin/dashboard/"><img src="http://test/admin/img/logo.svg" alt="CUBE CMS"></a>
         </div>
         <nav class="search">
             <form action="http://test/admin/search/" method="get">
-                <input id="globalSearch" data-cb="focusKey" data-cb-options="{&quot;key&quot;:&quot;/&quot;}" name="s" type="search" placeholder="Suchen" value="" maxlength="200" required>
-                <button type="submit"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>search</title></svg></button>
+                <input id="globalSearch" data-cb="focusKey" data-cb-options="{&quot;key&quot;:&quot;/&quot;}" name="s" type="search" aria-label="Suche" placeholder="Suchen" value="" maxlength="200" required>
+                <button type="submit" aria-label="Suche"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>search</title></svg></button>
             </form>
         </nav>
         <div class="meta">
             <div class="clients">
-                <a href="javascript:;" class="btn btn-white btn-icon-right">Testmandant<?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>selector</title></svg></a>
+                <button type="button" class="btn btn-white btn-icon-right">Testmandant<?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>selector</title></svg></button>
                 <ul class="dropdown x">
                     <li><a href="http://test/admin/changeClient/?id=1">Testmandant <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="16" height="16" fill="#FFF"/><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M18.333 2c1.96 0 3.56 1.537 3.662 3.472l.005 .195v12.666c0 1.96 -1.537 3.56 -3.472 3.662l-.195 .005h-12.666a3.667 3.667 0 0 1 -3.662 -3.472l-.005 -.195v-12.666c0 -1.96 1.537 -3.56 3.472 -3.662l.195 -.005h12.666zm-2.626 7.293a1 1 0 0 0 -1.414 0l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.32 1.497l2 2l.094 .083a1 1 0 0 0 1.32 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z"/></svg></span></a></li>
                     <li><a href="http://test/admin/changeClient/?id=2">Zweiter</a></li>
                 </ul>
             </div>
             <div class="icons">
-                <a href="javascript:;"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>help</title></svg></a>
+                <span aria-hidden="true"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>help</title></svg></span>
             </div>
         </div>
     </div>
@@ -1358,7 +1362,7 @@
             <nav class="top">
                 <ul>
                     <li class="nav-item active">
-                        <a href="http://test/admin/dashboard/">
+                        <a href="http://test/admin/dashboard/" aria-label="Dashboard">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
                             </span>
@@ -1366,7 +1370,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/user/">
+                        <a href="http://test/admin/user/" aria-label="Benutzer">
                             <span class="icon">
                                 <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
                             </span>
@@ -1379,22 +1383,22 @@
             <nav class="bottom">
                 <ul>
                     <li class="nav-item">
-                        <a href="http://test/admin/profile/">
+                        <a href="http://test/admin/profile/" aria-label="Profil">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
                             <span class="title">Profil</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="http://test/admin/settings/">
+                        <a href="http://test/admin/settings/" aria-label="Einstellungen">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
                             <span class="title">Einstellungen</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="javascript:;" data-submit="formLogout">
+                        <button type="button" data-submit="formLogout" aria-label="Ausloggen">
                             <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
                             <span class="title">Ausloggen</span>
-                        </a>
+                        </button>
                         <form id="formLogout" action="http://test/admin/" method="post" hidden>
                             <input type="hidden" name="action" value="logout">
                             <input type="hidden" name="hash" value="[hash]">

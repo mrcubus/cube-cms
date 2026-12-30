@@ -54,11 +54,11 @@ if( !empty($buttons) )
 
 foreach( $structure->tabs as $tabId => $tabName )
 {
-    echo '                                <li><a href="javascript:;"';
+    echo '                                <li><button type="button"';
 
     if( (string)$tabId === $activeTab ) { echo ' class="a"'; }
 
-    echo ' data-area="structure" data-tab="'. cbHtml($tabId) .'"><span>'. cbHtml($tabName) ."</span></a></li>\n";
+    echo ' data-area="structure" data-tab="'. cbHtml($tabId) .'"><span>'. cbHtml($tabName) ."</span></button></li>\n";
 }
 
 ?>

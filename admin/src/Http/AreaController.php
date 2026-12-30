@@ -269,7 +269,7 @@ abstract class AreaController
     protected function button(
         string $text,
         string $color,
-        string $url = 'javascript:;',
+        ?string $url = null,
         ?string $icon = null
     ): array
     {

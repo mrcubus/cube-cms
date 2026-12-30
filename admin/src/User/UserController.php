@@ -303,7 +303,7 @@ final class UserController extends AreaController
         $buttons = [];
 
         if( $canResetTwoFactor ) {
-            $buttons[] = ['name' => cbHtml($this->lang['twoFactor']['reset']['button']), 'dataModal' => 'lightboxTwoFactor', 'ghost' => true, 'color' => 'white', 'url' => 'javascript:;'];
+            $buttons[] = ['name' => cbHtml($this->lang['twoFactor']['reset']['button']), 'dataModal' => 'lightboxTwoFactor', 'ghost' => true, 'color' => 'white'];
         }
 
         if( $canRestore ) {
@@ -317,7 +317,7 @@ final class UserController extends AreaController
         }
 
         if( $canInvite ) {
-            $buttons[] = ['name' => cbHtml($this->lang['user']['inviteResend']), 'dataSubmit' => 'formInvite', 'ghost' => true, 'color' => 'white', 'url' => 'javascript:;'];
+            $buttons[] = ['name' => cbHtml($this->lang['user']['inviteResend']), 'dataSubmit' => 'formInvite', 'ghost' => true, 'color' => 'white'];
         }
 
         if( $canEdit ) {

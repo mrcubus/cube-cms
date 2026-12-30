@@ -8,7 +8,7 @@
         <div class="modal-header">
             <div class="row">
                 <div class="col"><h5 id="fieldHelpModalTitle"></h5></div>
-                <div class="col"><a href="javascript:;" class="close focus"><?php echo cbHtml($lang['closeModal']); ?></a></div>
+                <div class="col"><button type="button" class="close focus"><?php echo cbHtml($lang['closeModal']); ?></button></div>
             </div>
         </div>
         <div class="modal-body">

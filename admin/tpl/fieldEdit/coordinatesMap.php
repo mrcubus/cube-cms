@@ -17,7 +17,7 @@
                                                 <input class="form-input" type="text" name="field[width]" id="_width" value="<?php echo cbHtml($field['width']); ?>">
                                             </div>
                                             <div class="col">
-                                                <select class="form-select form-select-fit" name="field[widthUnit]" id="_widthUnit">
+                                                <select class="form-select form-select-fit" name="field[widthUnit]" id="_widthUnit" aria-label="<?php echo cbHtml($lang['label']['width'] .': '. $lang['aria']['unit']); ?>">
                                                     <option value="percent"<?php if( $field['widthUnit'] == 'percent' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['percent']); ?></option>
                                                     <option value="px"<?php if( $field['widthUnit'] == 'px' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['pixel']); ?></option>
                                                 </select>

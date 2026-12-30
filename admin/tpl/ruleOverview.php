@@ -76,7 +76,7 @@ foreach( $list->sortFields as $sortField ) {
 
 // Auswahl des Sortierfelds
 echo '                                    <div class="dropdown">
-                                        <a href="javascript:;" class="sort">'. cbHtml($sortArray[$list->sort]) .'</a>
+                                        <button type="button" class="sort">'. cbHtml($sortArray[$list->sort]) .'</button>
                                         <ul class="x">'."\n";
 
 // Sortierfelder ausgeben
@@ -92,7 +92,7 @@ $urlArray['order'] = ( $list->order == 'desc'  ? 'asc' : 'desc' );
 $urlArray['sort'] = $list->sort;
 
 echo '                                        </ul>
-                                    <a href="'. $baseUrl .'?'. cbBuildQuery($urlArray) .'" class="order">';
+                                    <a href="'. $baseUrl .'?'. cbBuildQuery($urlArray) .'" class="order" title="'. cbHtml($list->order == 'asc' ? $lang['asc'] : $lang['desc']) .'">';
 
 if( $list->order == 'asc' ) {
     echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/arrow-up.svg');
@@ -145,7 +145,7 @@ if( !empty($pagination) ) {
         <div class="modal-header">
             <div class="row">
                 <div class="col"><h5><?php echo cbHtml($lang['headline']['clearTrash']); ?></h5></div>
-                <div class="col"><a href="javascript:;" class="close"><?php echo cbHtml($lang['closeModal']); ?></a></div>
+                <div class="col"><button type="button" class="close"><?php echo cbHtml($lang['closeModal']); ?></button></div>
             </div>
         </div>
         <div class="modal-body">
@@ -153,8 +153,8 @@ if( !empty($pagination) ) {
         </div>
         <div class="modal-footer">
             <div class="row">
-                <div class="col"><a href="javascript:;" class="btn btn-ghost btn-white close"><?php echo cbHtml($lang['button']['cancel']); ?></a></div>
-                <div class="col"><a href="javascript:;" class="btn btn-red focus" data-submit="formClearTrash"><?php echo cbHtml($lang['button']['emptyTrash']); ?></a></div>
+                <div class="col"><button type="button" class="btn btn-ghost btn-white close"><?php echo cbHtml($lang['button']['cancel']); ?></button></div>
+                <div class="col"><button type="button" class="btn btn-red focus" data-submit="formClearTrash"><?php echo cbHtml($lang['button']['emptyTrash']); ?></button></div>
             </div>
         </div>
         <form action="<?php echo $baseUrl .'?'. cbBuildQuery(['action' => 'clear', 'container' => $folder->id]); ?>" accept-charset="utf-8" class="x" enctype="multipart/form-data" id="formClearTrash" method="post">

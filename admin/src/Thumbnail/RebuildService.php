@@ -57,6 +57,15 @@ final class RebuildService
         });
     }
 
+    public function cancel(
+        Field $field
+    ): bool
+    {
+        $this->jobs->finish($field);
+
+        return true;
+    }
+
     // null = Die Datei fehlt oder ist kein Bild. Dann bleibt das bisherige Thumbnail, die übrigen Beiträge folgen trotzdem.
     private function create(
         Field $field,

@@ -64,7 +64,7 @@ unset($error);
 <?php
 
 foreach( $tabs->all() as $number => $tab ) {
-    echo '                                        <li><a href="javascript:;" data-area="fields" data-tab="'. $number .'"'. ( $number === $tabs->active ? ' class="a"' : '' ) .'><span>'. cbHtml($lang['tab'][$tab]) ."</span></a></li>\n";
+    echo '                                        <li><button type="button" data-area="fields" data-tab="'. $number .'"'. ( $number === $tabs->active ? ' class="a"' : '' ) .'><span>'. cbHtml($lang['tab'][$tab]) ."</span></button></li>\n";
 }
 
 ?>
@@ -99,7 +99,7 @@ foreach( $tabs->parts($tab) as $part ) {
         <div class="modal-header">
             <div class="row">
                 <div class="col"><h5><?php echo cbHtml($lang['headline']['fieldDelete']); ?></h5></div>
-                <div class="col"><a href="javascript:;" class="close"><?php echo cbHtml($lang['closeModal']); ?></a></div>
+                <div class="col"><button type="button" class="close"><?php echo cbHtml($lang['closeModal']); ?></button></div>
             </div>
         </div>
         <div class="modal-body">
@@ -107,8 +107,8 @@ foreach( $tabs->parts($tab) as $part ) {
         </div>
         <div class="modal-footer">
             <div class="row">
-                <div class="col"><a href="javascript:;" class="btn btn-ghost btn-white close" data-lightbox="lightboxDelete"><?php echo cbHtml($lang['button']['cancel']); ?></a></div>
-                <div class="col"><a href="javascript:;" class="btn btn-red focus" data-submit="formSubmit"><?php echo cbHtml($lang['button']['delete']); ?></a></div>
+                <div class="col"><button type="button" class="btn btn-ghost btn-white close" data-lightbox="lightboxDelete"><?php echo cbHtml($lang['button']['cancel']); ?></button></div>
+                <div class="col"><button type="button" class="btn btn-red focus" data-submit="formSubmit"><?php echo cbHtml($lang['button']['delete']); ?></button></div>
             </div>
         </div>
         <form action="<?php echo $baseUrl .'?'. cbBuildQuery(['action' => 'delete', 'id' => $param['id']]); ?>" accept-charset="utf-8" class="x" enctype="multipart/form-data" id="formSubmit" method="post">

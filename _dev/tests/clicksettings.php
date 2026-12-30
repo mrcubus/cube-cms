@@ -33,7 +33,7 @@ $text = fn(string $selector) => trim((string)$tab->js('document.querySelector('.
 // Tab öffnen, auf dem ein Element steht
 $show = function(string $selector) use ( $tab ): void {
     $number = $tab->js('document.querySelector('. json_encode($selector) .').closest(".card-fieldset").className.match(/_tab-(\\d+)/)[1]');
-    $tab->click(".card-tabs a[data-tab=\"$number\"]");
+    $tab->click(".card-tabs [data-tab=\"$number\"]");
 };
 // Ein Test, der abbricht, soll die anderen nicht verhindern
 $part = function(string $label, callable $run) use ( $clean ): void
@@ -122,6 +122,14 @@ $part('Freigabe-Stufen', function() use ( $open, $tab, $hidden, $show ): void
     tCheck('Freigabe-Stufen: Anzahl nur bei "mindestens"', $min === 'x-x' && $hidden('#approvalStepList .approval-min') === 'xxx', $min);
     $tab->drag('#approvalStepList > :nth-child(3) .card-embed-controls', '#approvalStepList > :nth-child(1) .card-embed-controls', 0, -30);
     tCheck('Freigabe-Stufen: gezogen, neu nummeriert', $keys() === [$before[2], $before[0], $before[1]] && $steps() === $three && $hidden('#approvalStepList .approval-onreject') === 'x--', $keys());
+    $moved = $keys();
+    $tab->js('document.querySelector("#approvalStepList > :nth-child(1) .card-embed-controls").focus()');
+    $tab->key('ArrowDown');
+    $down = $keys();
+    $focus = $tab->js('[...document.querySelectorAll("#approvalStepList .card-embed-controls")].indexOf(document.activeElement)');
+    $tab->key('ArrowUp');
+    $tab->key('ArrowUp');
+    tCheck('Freigabe-Stufen: mit den Pfeiltasten verschoben, neu nummeriert', $down === [$moved[1], $moved[0], $moved[2]] && $focus === 1 && $keys() === $moved && $steps() === $three && $hidden('#approvalStepList .approval-onreject') === 'x--', [$moved, $down, $focus, $keys()]);
     $tab->click('#approvalStepList > :nth-child(1) [data-step-remove]');
     tCheck('Freigabe-Stufen: gelöscht', $keys() === [$before[0], $before[1]] && $steps() === array_slice($three, 0, 2), $keys());
 });
@@ -155,8 +163,16 @@ foreach( ['content/?container=1' => "cube_content_container", "user/?group=$grou
     $part("Spalten $path", function() use ( $open, $tab, $path, $at, $value ): void
     {
         $open($path);
-        $tab->click('a[data-modal=lightboxColumns]');
+        $tab->click('[data-modal=lightboxColumns]');
         tCheck("Spalten $path: Ziehen vorbereitet", $tab->visible('#lightboxColumns') && $tab->js('Sortable.get(document.getElementById("overviewColumnsList"))?.options.handle') === '.handle');
+        $order = fn() => $tab->js('[...document.querySelectorAll("#overviewColumnsList input")].map(e => e.value)');
+        $before = $order();
+        $tab->js('document.querySelector("#overviewColumnsList .handle").focus()');
+        $tab->key('ArrowDown');
+        $after = $order();
+        $status = $tab->js('document.querySelector("#lightboxColumns > .reorder-status")?.textContent');
+        $tab->key('ArrowUp');
+        tCheck("Spalten $path: mit den Pfeiltasten verschoben und angesagt", $after === [$before[1], $before[0], ...array_slice($before, 2)] && $status === 'Position 2 von '. count($before) && $order() === $before, [$after, $status]);
         $boxes = fn() => $tab->js('[...document.querySelectorAll("#overviewColumnsList input")].map(e => e.checked)');
         $before = $boxes();
         $required = $tab->js('[...document.querySelectorAll("#overviewColumnsList li")].findIndex(e => e.querySelector("[data-required]")) + 1');
@@ -168,7 +184,7 @@ foreach( ['content/?container=1' => "cube_content_container", "user/?group=$grou
         $tab->follow(fn() => $tab->click('[data-columns-scope=user]'));
         $chosen = $tab->js('[...document.querySelectorAll("#overviewColumnsList input:checked")].map(e => e.value)');
         tCheck("Spalten $path: gespeichert", $at($path) && in_array($name, $chosen), [$tab->url(), $chosen]);
-        $tab->click('a[data-modal=lightboxColumns]');
+        $tab->click('[data-modal=lightboxColumns]');
         $tab->follow(fn() => $tab->click('[data-columns-scope=reset]'));
         tCheck("Spalten $path: zurückgesetzt", !in_array($name, $tab->js('[...document.querySelectorAll("#overviewColumnsList input:checked")].map(e => e.value)')));
     });
@@ -247,10 +263,10 @@ $part('Feld Wasserzeichen', function() use ( $open, $tab, $show, $text, $value, 
     // Dateien wählt hier das Skript, das Fenster des Systems lässt sich nicht bedienen
     $tab->js('(field => { const data = new DataTransfer(); data.items.add(new File(["x"], "zeichen.png")); field.files = data.files; field.dispatchEvent(new Event("change", { bubbles: true })); })(document.getElementById("_watermarkFile"))');
     $name = $text('._watermarkFile-wrapper .fake-field span');
-    $button = $hidden('._watermarkFile-wrapper .fake-field a');
+    $button = $hidden('._watermarkFile-wrapper .fake-field button');
     $tab->js('HTMLInputElement.prototype.showPicker = HTMLInputElement.prototype.click = function() {}');
-    $tab->js('document.querySelector("._watermarkFile-wrapper .fake-field a").dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true }))');
-    tCheck('Feld Wasserzeichen: Name der Datei, entfernen', $name === 'zeichen.png' && $button === '-' && $text('._watermarkFile-wrapper .fake-field span') === '' && $value('#_watermarkFile') === '' && $hidden('._watermarkFile-wrapper .fake-field a') === 'x', [$name, $button]);
+    $tab->js('document.querySelector("._watermarkFile-wrapper .fake-field button").dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true }))');
+    tCheck('Feld Wasserzeichen: Name der Datei, entfernen', $name === 'zeichen.png' && $button === '-' && $text('._watermarkFile-wrapper .fake-field span') === '' && $value('#_watermarkFile') === '' && $hidden('._watermarkFile-wrapper .fake-field button') === 'x', [$name, $button]);
 });
 $part('Feld Aktion', function() use ( $open, $tab, $show, $hidden ): void
 {
@@ -285,13 +301,13 @@ $part('Feld Aktion', function() use ( $open, $tab, $show, $hidden ): void
 $part('Geheimer Schlüssel', function() use ( $open, $tab, $group, $text ): void
 {
     $open('apis/?action=new');
-    $tab->click('.card-tabs a[data-tab="1"]');
+    $tab->click('.card-tabs [data-tab="1"]');
     $tab->type('#_name', 'Neu');
-    $tab->click('.card-tabs a[data-tab="2"]');
+    $tab->click('.card-tabs [data-tab="2"]');
     $tab->type('#_issuer', 'TestIssuer0000000001');
-    $tab->click('.card-tabs a[data-tab="5"]');
+    $tab->click('.card-tabs [data-tab="5"]');
     $tab->click("label[for=_cb_$group]");
-    $tab->follow(fn() => $tab->click('a[data-submit="formSubmit"]'));
+    $tab->follow(fn() => $tab->click('[data-submit="formSubmit"]'));
     $before = $text('#cbDownloadPrivateKey');
     $tab->click('#cbDownloadPrivateKey');
     $tab->settle();
@@ -309,11 +325,11 @@ $part('Verknüpfen', function() use ( $open, $tab, $article, $page ): void
     $inside = fn(string $code) => $tab->js('(d => '. $code .')(document.querySelector(".featherlight iframe").contentDocument)');
     $choose = function(string $title) use ( $tab, $inside ): void {
         $tab->click('.addRelation.openLightbox');
-        for( $i = 0; $i < 100 && !$inside('d.readyState === "complete" && !!d.querySelector("a.selectPost")'); $i++ ) {
+        for( $i = 0; $i < 100 && !$inside('d.readyState === "complete" && !!d.querySelector(".selectPost")'); $i++ ) {
             usleep(50000);
         }
         $tab->settle();
-        $inside('[...d.querySelectorAll("a.selectPost")].find(e => e.textContent.trim() === '. json_encode($title) .').click()');
+        $inside('[...d.querySelectorAll(".selectPost")].find(e => e.textContent.trim() === '. json_encode($title) .').click()');
         $tab->settle();
     };
     $state = fn() => $tab->js('(l => [l.previousElementSibling?.value ?? null, [...l.children].map(e => [String(e.dataset.article), e.querySelector(".name").textContent.trim()])])(document.querySelector("[class*=_lookup_]"))');
@@ -335,8 +351,8 @@ $part('Freigabe', function() use ( $open, $tab, $page, $pdo, $action, $request, 
     // Ändern und zur Freigabe einreichen
     $open("content/?action=edit&id=$page");
     $tab->type('#formSubmit .form-input', 'Geändert', true);
-    $tab->follow(fn() => $tab->click('a[data-submit="formSubmit"]'));
-    $tab->follow(fn() => $tab->click('a[data-submit="formApprovalCheckin"], button[form="formApprovalCheckin"]'));
+    $tab->follow(fn() => $tab->click('[data-submit="formSubmit"]'));
+    $tab->follow(fn() => $tab->click('[data-submit="formApprovalCheckin"], button[form="formApprovalCheckin"]'));
     $open("content/?id=$page");
     $tab->click('#approvalComment');
     $tab->key('Enter');

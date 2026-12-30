@@ -85,10 +85,10 @@ unset($error);
                     <div class="card">
                         <div class="card-tabs">
                             <ul>
-                                <li><a href="javascript:;" data-area="<?php echo cbHtml($zone); ?>" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3, 4] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['general']); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="<?php echo cbHtml($zone); ?>" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="<?php echo cbHtml($zone); ?>" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['versionControl']); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="<?php echo cbHtml($zone); ?>" data-tab="4"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 4 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['trash']); ?></span></a></li>
+                                <li><button type="button" data-area="<?php echo cbHtml($zone); ?>" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3, 4] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['general']); ?></span></button></li>
+                                <li><button type="button" data-area="<?php echo cbHtml($zone); ?>" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></button></li>
+                                <li><button type="button" data-area="<?php echo cbHtml($zone); ?>" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['versionControl']); ?></span></button></li>
+                                <li><button type="button" data-area="<?php echo cbHtml($zone); ?>" data-tab="4"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 4 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['trash']); ?></span></button></li>
                             </ul>
                         </div>
                         <div class="card-body">
@@ -230,10 +230,10 @@ $renderOptions(
                                     <div class="card-label"><span class="label"><?php echo cbHtml($lang['label']['icon']); ?></span></div>
                                     <div class="card-content">
                                         <input type="hidden" name="<?php echo $fieldName('icon'); ?>" id="_icon" value="<?php echo cbHtml( $iconSelected !== '' ? $iconSelected : '0' ); ?>">
-                                        <a href="javascript:;" class="form-select form-select-fit icon-picker" data-modal="lightboxIcons" id="_iconPicker" title="<?php echo cbHtml($lang['container']['iconPicker']['headline']); ?>">
+                                        <button type="button" class="form-select form-select-fit icon-picker" data-modal="lightboxIcons" id="_iconPicker" title="<?php echo cbHtml($lang['container']['iconPicker']['headline']); ?>">
                                             <span class="icon-picker-preview"><?php if( $iconSelected !== '' ) { echo cbRenderSvg(C_BACKEND_PATH .'img/icon/'. $iconSelected); } ?></span>
                                             <span class="icon-picker-name"><?php echo cbHtml( $iconSelected !== '' ? $form->choices->icons[$iconSelected] : $lang['container']['iconPicker']['none'] ); ?></span>
-                                        </a>
+                                        </button>
                                     </div>
                                 </div>
 <?php if( $container ) { ?>
@@ -342,7 +342,7 @@ unset($format, $formatName);
         <div class="modal-header">
             <div class="row">
                 <div class="col"><h5><?php echo cbHtml($lang['container']['iconPicker']['headline']); ?></h5></div>
-                <div class="col"><a href="javascript:;" class="close"><?php echo cbHtml($lang['closeModal']); ?></a></div>
+                <div class="col"><button type="button" class="close"><?php echo cbHtml($lang['closeModal']); ?></button></div>
             </div>
         </div>
         <div class="modal-body">
@@ -353,17 +353,17 @@ unset($format, $formatName);
 <?php
 
 // Erste Kachel: kein Icon
-echo '                <a href="javascript:;" class="select'. ( $iconSelected === '' ? ' a' : '' ) .'" data-icon="0" data-search="'. cbHtml($lang['container']['iconPicker']['none']) .'" title="'. cbHtml($lang['container']['iconPicker']['none']) .'">
+echo '                <button type="button" class="select'. ( $iconSelected === '' ? ' a' : '' ) .'" data-icon="0" data-search="'. cbHtml($lang['container']['iconPicker']['none']) .'" title="'. cbHtml($lang['container']['iconPicker']['none']) .'">
                     <span class="icon-picker-none"></span>
                     <span>'. cbHtml($lang['container']['iconPicker']['none']) .'</span>
-                </a>'."\n";
+                </button>'."\n";
 
 // Alle auswählbaren Icons (bereits nach Übersetzung sortiert)
 foreach( $form->choices->icons as $iconFile => $iconName ) {
-    echo '                <a href="javascript:;" class="select'. ( $iconSelected === (string)$iconFile ? ' a' : '' ) .'" data-icon="'. cbHtml($iconFile) .'" data-search="'. cbHtml($iconName .' '. pathinfo($iconFile, PATHINFO_FILENAME)) .'" title="'. cbHtml($iconName) .'">
+    echo '                <button type="button" class="select'. ( $iconSelected === (string)$iconFile ? ' a' : '' ) .'" data-icon="'. cbHtml($iconFile) .'" data-search="'. cbHtml($iconName .' '. pathinfo($iconFile, PATHINFO_FILENAME)) .'" title="'. cbHtml($iconName) .'">
                     '. cbRenderSvg(C_BACKEND_PATH .'img/icon/'. $iconFile) .'
                     <span>'. cbHtml($iconName) .'</span>
-                </a>'."\n";
+                </button>'."\n";
 }
 
 unset($iconFile, $iconName);

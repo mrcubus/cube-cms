@@ -64,7 +64,7 @@ foreach( $list->sortFields as $sortField ) {
 
 // Auswahl des Sortierfelds
 echo '                                            <div class="dropdown">
-                                                <a href="javascript:;" class="sort">'. cbHtml($sortArray[$list->sort]) .'</a>
+                                                <button type="button" class="sort">'. cbHtml($sortArray[$list->sort]) .'</button>
                                                 <ul class="x">'."\n";
 
 // Sortierfelder ausgeben

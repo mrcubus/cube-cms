@@ -318,7 +318,7 @@ $pdo->exec("UPDATE `cube_content_container` SET `visibility` = 'visible' WHERE `
 /* 10. Gemerkter Reiter: welche es gibt (* = aktiv) und welche Bereiche zu sehen sind (- = ausgeblendet) */
 
 $tabs = function(string $html): string {
-    preg_match_all('~<li>(?:<a href="javascript:;" data-area="fields" data-tab="(\d)"( class="a")?>|<span class="a">)<span>([^<]*)~', $html, $heads, PREG_SET_ORDER);
+    preg_match_all('~<li>(?:<button type="button" data-area="fields" data-tab="(\d)"( class="a")?>|<span class="a">)<span>([^<]*)~', $html, $heads, PREG_SET_ORDER);
     preg_match_all('~<div class="[\w-]+ _tab-(\d)( x)?"~', $html, $areas, PREG_SET_ORDER);
 
     return implode(', ', array_map(fn($m) => trim("$m[1] $m[3]") . ( $m[1] === '' || $m[2] !== '' ? '*' : '' ), $heads))

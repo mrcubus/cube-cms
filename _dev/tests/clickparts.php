@@ -50,7 +50,7 @@ $run = function(string $label, string $area = 'body') use ( $tab, $boxes ): void
 // Tab öffnen, auf dem die erste Liste steht
 $show = function() use ( $tab ): void {
     $number = $tab->js('document.querySelector(".card-content-checkbox:has(input[value=all])").closest(".card-fieldset").className.match(/_tab-(\\d+)/)[1]');
-    $tab->click(".card-tabs a[data-tab=\"$number\"]");
+    $tab->click(".card-tabs [data-tab=\"$number\"]");
 };
 
 $pdo->exec("INSERT INTO `cube_group` (`clientId`, `name`, `status`, `valid`) VALUES ($clientId, 'Zweite Gruppe', 'active', 'permanent')");
@@ -82,7 +82,7 @@ $run('Neuer Absatz, Verknüpfung', '.card-embeds > :last-child');
 // Gespeichert wird, was angekreuzt ist, ohne das Kästchen "Alle"
 $tab->open("{$url}admin/content/?action=edit&id=$article");
 $run('Beitrag vor dem Speichern');
-$tab->follow(fn() => $tab->click('a[data-submit="formSubmit"]'));
+$tab->follow(fn() => $tab->click('[data-submit="formSubmit"]'));
 // Die erste Liste der Seite gehört zum ersten Absatz
 $first = (int)$one("SELECT `id` FROM `cube_fields` WHERE `fieldname` = 'eins' AND `containerId` = 2");
 $saved = $pdo->query("SELECT `targetId` FROM `cube_relation` WHERE `fieldId` = $first ORDER BY `targetId`")->fetchAll(PDO::FETCH_COLUMN);

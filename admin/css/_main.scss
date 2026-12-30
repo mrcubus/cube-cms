@@ -787,6 +787,7 @@ header {
             width: 100%;
 
             &:focus-visible {
+                box-shadow: 0 0 0 4px color.scale($color: $blue, $lightness: 45%);
                 outline: none;
             }
         }
@@ -841,19 +842,13 @@ header {
             display: flex;
             gap: 10px;
 
-            a {
+            span {
                 display: block;
                 align-content: center;
                 border-radius: $border-radius;
                 height: 40px;
                 transition: all 0.15s ease-in-out;
                 width: 40px;
-
-                &:hover,
-                &:focus-visible {
-                    background: rgba(0, 0, 0, .25);
-                    outline: none;
-                }
 
                 svg {
                     display: block;
@@ -967,14 +962,14 @@ header {
 
         &.active {
 
-            a {
+            :is(a, button) {
                 background: $blue;
                 color: #FFF;
             }
         }
     }
 
-    a {
+    :is(a, button) {
         align-items: center;
         border-radius: $border-radius;
         display: flex;
@@ -1062,7 +1057,7 @@ header {
                 width: fit-content;
             }
 
-            a {
+            :is(a, button) {
                 transition: all .15s ease-in-out;
 
                 &:hover {
@@ -1365,7 +1360,7 @@ header {
                 right: 10px;
                 top: -11px;
 
-                a {
+                :is(a, button) {
                     display: flex;
 
                     &.more {
@@ -1392,7 +1387,7 @@ header {
             }
         }
 
-        a {
+        :is(a, button) {
             display: block;
             padding: 0 10px;
             transition: all .15s ease-in-out;
@@ -1458,7 +1453,7 @@ header {
             }
         }
 
-        a {
+        :is(a, button) {
 
             &:hover {
                 color: $blue;
@@ -2628,8 +2623,8 @@ header {
                         flex-direction: column;
                         gap: 10px;
 
-                        & + a.addRelation,
-                        & + a[data-step-add] {
+                        & + :is(a, button).addRelation,
+                        & + :is(a, button)[data-step-add] {
                             // background: fuchsia;
                             margin-top: 10px;
                             // padding: 99px;
@@ -2812,17 +2807,12 @@ header {
                             vertical-align: middle;
                             white-space: nowrap;
 
-                            a {
+                            span {
                                 border-radius: $border-radius;
                                 padding: 3px 5px;
 
                                 &:hover {
                                     color: $blue;
-                                }
-
-                                &:focus-visible {
-                                    box-shadow: 0 0 0 4px color.scale($color: $blue, $lightness: 45%);
-                                    outline: none;
                                 }
                             }
                         }
@@ -2833,7 +2823,7 @@ header {
                             vertical-align: middle;
                             width: 36px;
 
-                            a {
+                            :is(a, button) {
                                 border-radius: 30px;
                                 display: block;
                                 margin: 6px;
@@ -2980,12 +2970,12 @@ header {
                             &:hover {
                                 cursor: move;
 
-                                a {
+                                :is(a, button) {
                                     display: block;
                                 }
                             }
 
-                            a {
+                            :is(a, button) {
                                 background: $blue;
                                 border-radius: 20px;
                                 display: none;
@@ -3871,7 +3861,7 @@ header {
                 padding: 0 0 0 40px;
             }
 
-            button {
+            button[type=submit] {
                 align-items: center;
                 background: transparent;
                 border: none;
@@ -4210,7 +4200,7 @@ header {
                     }
                 }
 
-                a.badge {
+                :is(a, button).badge {
                     transition: all 0.15s ease-in-out;
 
                     &:hover {
@@ -4240,7 +4230,7 @@ header {
                     align-items: center;
                     gap: 10px;
 
-                    a {
+                    :is(a, button) {
                         border-radius: $border-radius;
                         margin-left: -10px;
                         padding: 6px 10px;
@@ -4326,7 +4316,7 @@ header {
                     }
                 }
 
-                a {
+                :is(a, button) {
                     // background: red;
                     width: fit-content;
                 }
@@ -4366,7 +4356,7 @@ header {
                     // flex-direction: column;
                 }
 
-                a {
+                :is(a, button) {
                     border-radius: $border-radius;
                     padding: 6px 10px;
                     transition: all 0.15s ease-in-out;
@@ -4392,7 +4382,7 @@ header {
                     padding: 3px 10px 0 10px;
                 }
 
-                a.toggle {
+                :is(a, button).toggle {
                     background: #eee url("../img/plus.svg") no-repeat center center / 14px 14px;
                     box-sizing: border-box;
                     display: block;
@@ -4581,7 +4571,7 @@ header {
                     width: fit-content;
                 }
 
-                a {
+                :is(a, button) {
                     transition: all .15s ease-in-out;
 
                     &:focus-visible {
@@ -4832,7 +4822,7 @@ ul.password-criteria,
                 margin: 0;
             }
 
-            a {
+            :is(a, button) {
                 border-radius: 50px;
                 overflow: hidden;
                 text-indent: -500px;
@@ -4883,7 +4873,7 @@ ul.password-criteria,
                 gap: 20px;
                 padding: 10px 0;
 
-                a {
+                :is(a, button) {
                     align-items: center;
                     background: $bg-second;
                     border-radius: $border-radius;
@@ -4937,7 +4927,7 @@ ul.password-criteria,
                 padding: 14px 20px 10px 4px;
 
                 // Quadratische Kacheln nur mit Icon
-                a {
+                :is(a, button) {
                     aspect-ratio: 1;
                     height: auto;
                     justify-content: center;

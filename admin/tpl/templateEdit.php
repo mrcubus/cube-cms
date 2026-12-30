@@ -58,10 +58,10 @@ foreach( $errors as $error ) {
                     <div class="card">
                         <div class="card-tabs">
                             <ul>
-                                <li><a href="javascript:;" data-area="template" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['code'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="template" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['availability']); ?></span></a></li>
+                                <li><button type="button" data-area="template" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['code'] ); ?></span></button></li>
+                                <li><button type="button" data-area="template" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['availability']); ?></span></button></li>
 <?php if( count($form->folders) > 1 ) { ?>
-                                <li><a href="javascript:;" data-area="template" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['templateContainer']); ?></span></a></li>
+                                <li><button type="button" data-area="template" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['templateContainer']); ?></span></button></li>
 <?php } ?>
                             </ul>
                         </div>
@@ -110,13 +110,13 @@ if( $form->containers )
 
         echo '<label for="_template'. $key .'">'. cbHtml($value['title']) .'</label><input type="checkbox" class="_row" id="_template'. $key .'" hidden></td>
                                                 <td><span class="badge badge-'. ( $value['type'] == 'content' ? 'blue' : 'violet' ) .'">'. cbHtml($lang['template']['type'][$value['type']]) .'</span></td>
-                                                <td><input class="form-checkbox" data-column="templateAvailable" type="checkbox" name="template[available][]" id="_available-'. $key .'" value="'. $key .'"';
+                                                <td><input class="form-checkbox" aria-label="'. cbHtml($value['title'] .': '. $lang['label']['templateAvailable']) .'" data-column="templateAvailable" type="checkbox" name="template[available][]" id="_available-'. $key .'" value="'. $key .'"';
         if( in_array($key, $form->available, true) ) { echo ' checked'; }
         echo '></td>
-                                                <td><input class="form-checkbox" data-column="templateSelectable" type="checkbox" name="template[selectable][]" id="_selectable-'. $key .'" value="'. $key .'"';
+                                                <td><input class="form-checkbox" aria-label="'. cbHtml($value['title'] .': '. $lang['label']['templateSelectable']) .'" data-column="templateSelectable" type="checkbox" name="template[selectable][]" id="_selectable-'. $key .'" value="'. $key .'"';
         if( in_array($key, $form->selectable, true) ) { echo ' checked'; }
         echo '></td>
-                                                <td><input class="form-checkbox" data-column="templateDefault" type="checkbox" name="template[default][]" id="_default-'. $key .'" value="'. $key .'"';
+                                                <td><input class="form-checkbox" aria-label="'. cbHtml($value['title'] .': '. $lang['label']['templateDefault']) .'" data-column="templateDefault" type="checkbox" name="template[default][]" id="_default-'. $key .'" value="'. $key .'"';
         if( in_array($key, $form->default, true) ) { echo ' checked'; }
         echo '></td>
                                         </tr>'."\n";

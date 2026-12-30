@@ -28,7 +28,7 @@ export default function(info, { max, total, text, confirm: question })
     {
         const count = excluded();
 
-        if( !event.target.closest('a[data-submit="formApprovalCheckin"], button[form="formApprovalCheckin"], #formApprovalDecide button[value="approve"]') || count === 0 || count >= max ) {
+        if( !event.target.closest('[data-submit="formApprovalCheckin"], button[form="formApprovalCheckin"], #formApprovalDecide button[value="approve"]') || count === 0 || count >= max ) {
             return;
         }
 

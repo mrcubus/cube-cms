@@ -162,12 +162,21 @@ keine Konventionen anderer CMS annehmen.
   Arten: `scale` passt ein, `crop` schneidet zu, `fill` passt ein und füllt den Rest bis zu den eingestellten Maßen mit der Hintergrundfarbe.
   Maße und Ausschnitt berechnet `function.cbThumbnailSize.php`, das Wasserzeichen `function.cbThumbnailWatermark.php`, das Bild schreibt `function.cbThumbnailImage.php`
   mit Imagick oder, wenn es fehlt, mit GD. Lokal gibt es nur GD: Änderungen am Imagick-Teil auf einem Server mit Imagick prüfen.
-- **JavaScript** gehört nicht in PHP-Dateien, `_dev/tests/nojs.php` meldet jeden Verstoß (`<script>`-Block, `onclick=…`, `javascript:…`; nur `href="javascript:;"` ist erlaubt). Ein Baustein ist eine Datei `js/cb/<name>.js` mit
+- **JavaScript** gehört nicht in PHP-Dateien, `_dev/tests/nojs.php` meldet jeden Verstoß (`<script>`-Block, `onclick=…`, `javascript:…`). Ein Baustein ist eine Datei `js/cb/<name>.js` mit
   `export default function(element, options)`. Das Element bekommt ihn mit `cbPart('<name>', [Daten aus PHP])`, das schreibt die
   Attribute `data-cb` und `data-cb-options`. `js/cb/start.js` lädt und startet nur, was auf der Seite vorkommt.
   Tastenkürzel gibt es mit `cbShortcut()`, `cbShortcutSubmit()` und `cbShortcutSave()`.
   Wer HTML nachlädt und einfügt, ruft danach `cbStart(element)` auf (`import { cbStart } from 'cb/start'`).
   Was auf jeder Seite gilt (Menüs, Fenster, Tabs, Absätze, Rückfrage beim Verlassen), steht nach Themen in `js/page/`, geladen über `js/page/main.js`.
+  Schmale Fenster (bis 900 px): Regeln stehen in `css/_mobile.scss`, `js/page/nav.js` zeigt mit dem Menüknopf Suche und Navigation anstelle der Seite (Klasse `nav-open` an `<html>`).
+  Tabellen lassen sich dort seitlich schieben, die Seite selbst nie (`_dev/tests/clickpages.php` prüft jede Seite bei 390 und 1024 px).
+  Mittlere Fenster (bis 1500 px) sehen aus wie breite, dort greifen nur Regeln gegen das Überlaufen.
+  **Bedienbarkeit:** Was keine Adresse hat, ist ein `<button type="button">` (`cbButtons()` macht das ohne `url` von selbst), im CSS ohne eigene Gestaltung dank `:where()` in `_reset.scss`.
+  Knöpfe nur mit Symbol und Felder ohne `<label>` brauchen ein `aria-label` (Texte in `$lang['aria']`), Aufklappbares ein `aria-expanded`, das das Skript mitführt.
+  Fenster öffnet und schließt `js/page/dialog.js` (Rolle, Fokus hinein und zurück, Rest der Seite gesperrt), Tabs kennzeichnet `js/page/tabs.js`.
+  Was sich ziehen lässt, bekommt mit `reorder()` aus `js/page/reorder.js` auch die Pfeiltasten (nur beim Einrichten der Struktur noch nicht). Text braucht mindestens 4,5 zu 1 Kontrast.
+  Die vorhandenen Farben von Badges, Status, Knöpfen und Hinweisen bleiben, wie sie sind (Wunsch des Nutzers, Ausnahmen in `pageaudit.js`). `_dev/tests/pageaudit.js` meldet Verstöße auf jeder Seite, `clickkeyboard.php` prüft die Bedienung mit der Tastatur.
+  `style.css` entsteht aus den `.scss`-Dateien, beide werden eingecheckt. Breite Fenster dürfen sich durch Regeln fürs Handy nicht ändern, geprüft in `_dev/tests/clickmobile.php`.
   Adressen mit Versionsnummer liefert `View\ImportMap`, neue Dateien brauchen dort keinen Eintrag. Bedienung im Browser testen: `_dev/tests/click*.php`.
   Der Browser sperrt alles andere: `Http\ContentSecurityPolicy` sendet, woher Skripte, Schriften, Bilder usw. kommen dürfen. Ein neuer fremder Server
   muss dort eingetragen werden, sonst lädt der Browser nichts von ihm (Meldung in der Konsole).

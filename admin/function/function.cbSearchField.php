@@ -43,11 +43,11 @@ function cbSearchField(
     {
         $random = cbRandomString(5);
 
-        $data .= '                                                <input class="form-input'. ( $operator == 'empty' ? ' x' : '' ) .'" id="_'. $random .'_date" name="search['. $setId .']['. $lineId .'][value][date]" type="date" value="'. ( !empty($value['date']) ? date( 'Y-m-d', strtotime($value['date']) ) : '' ) .'">'."\n";
+        $data .= '                                                <input class="form-input'. ( $operator == 'empty' ? ' x' : '' ) .'" id="_'. $random .'_date" name="search['. $setId .']['. $lineId .'][value][date]" type="date" aria-label="'. cbHtml($fields[$fieldname]['name']) .'" value="'. ( !empty($value['date']) ? date( 'Y-m-d', strtotime($value['date']) ) : '' ) .'">'."\n";
 
         // Uhrzeit
         if( $fields[$fieldname]['type'] == 'datetime' ) {
-            $data .= '                                                <input class="form-input'. ( $operator == 'empty' ? ' x' : '' ) .'" id="_'. $random .'_time" name="search['. $setId .']['. $lineId .'][value][time]" type="time" value="'. ( !empty($value['time']) ? date( 'H:i', strtotime( $value['date'] .' '. $value['time'] ) ) : '' ) .'">'."\n";
+            $data .= '                                                <input class="form-input'. ( $operator == 'empty' ? ' x' : '' ) .'" id="_'. $random .'_time" name="search['. $setId .']['. $lineId .'][value][time]" type="time" aria-label="'. cbHtml($fields[$fieldname]['name']) .'" value="'. ( !empty($value['time']) ? date( 'H:i', strtotime( $value['date'] .' '. $value['time'] ) ) : '' ) .'">'."\n";
         }
     }
 
@@ -61,7 +61,7 @@ function cbSearchField(
             $data .= ' x';
         }
 
-        $data .= '" name="search['. $setId .']['. $lineId .'][value]">'."\n";
+        $data .= '" name="search['. $setId .']['. $lineId .'][value]" aria-label="'. cbHtml($fields[$fieldname]['name']) .'">'."\n";
 
         // __pre($fields[$fieldname]);
 
@@ -95,7 +95,7 @@ function cbSearchField(
             $data .= ' x';
         }
 
-        $data .= '" name="search['. $setId .']['. $lineId .'][value]" type="text" value="'. cbHtml($value) .'">'."\n";
+        $data .= '" name="search['. $setId .']['. $lineId .'][value]" type="text" aria-label="'. cbHtml($fields[$fieldname]['name']) .'" value="'. cbHtml($value) .'">'."\n";
     }
 
     return $data;

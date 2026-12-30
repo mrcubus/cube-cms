@@ -77,14 +77,14 @@ unset($error);
                     <div class="card">
                         <div class="card-tabs">
                             <ul>
-                                <li><a href="javascript:;" data-area="user" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || in_array( $_SESSION[$zone]['tab'], [1, 6, 7, 8] ) || ( $_SESSION[$zone]['tab'] == 4 && !$form->options->withType ) || ( $_SESSION[$zone]['tab'] == 5 && count($form->options->groups) <= 1 ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['personalData'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="user" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="user" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['email']); ?></span></a></li>
+                                <li><button type="button" data-area="user" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || in_array( $_SESSION[$zone]['tab'], [1, 6, 7, 8] ) || ( $_SESSION[$zone]['tab'] == 4 && !$form->options->withType ) || ( $_SESSION[$zone]['tab'] == 5 && count($form->options->groups) <= 1 ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['personalData'] ); ?></span></button></li>
+                                <li><button type="button" data-area="user" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></button></li>
+                                <li><button type="button" data-area="user" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['email']); ?></span></button></li>
 <?php if( $form->options->withType ) { ?>
-                                <li><a href="javascript:;" data-area="user" data-tab="4"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 4 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['type']); ?></span></a></li>
+                                <li><button type="button" data-area="user" data-tab="4"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 4 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['type']); ?></span></button></li>
 <?php } ?>
 <?php if( count($form->options->groups) > 1 ) { ?>
-                                <li><a href="javascript:;" data-area="user" data-tab="5"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 5 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['group']); ?></span></a></li>
+                                <li><button type="button" data-area="user" data-tab="5"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 5 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['group']); ?></span></button></li>
 <?php } ?>
                             </ul>
                         </div>
@@ -132,7 +132,7 @@ unset($error);
                                     <div class="card-content">
                                         <div class="row">
                                             <div class="col noBorder"><input class="form-input" type="text" name="user[street]" id="_street"<?php echo $disabled; ?> value="<?php echo cbHtml($form->profile['street']); ?>"></div>
-                                            <div class="col noBorder" style="width: 150px"><input class="form-input" type="text" name="user[hnr]" id="_hnr"<?php echo $disabled; ?> value="<?php echo cbHtml($form->profile['hnr']); ?>"></div>
+                                            <div class="col noBorder" style="width: 150px"><input class="form-input" type="text" name="user[hnr]" id="_hnr" aria-label="<?php echo cbHtml($lang['label']['hnr']); ?>"<?php echo $disabled; ?> value="<?php echo cbHtml($form->profile['hnr']); ?>"></div>
                                         </div>
                                     </div>
                                 </div>
@@ -141,7 +141,7 @@ unset($error);
                                     <div class="card-content">
                                         <div class="row">
                                             <div class="col noBorder" style="width: 150px"><input class="form-input" type="text" name="user[postalCode]" id="_postalCode"<?php echo $disabled; ?> value="<?php echo cbHtml($form->profile['postalCode']); ?>"></div>
-                                            <div class="col noBorder"><input class="form-input" type="text" name="user[city]" id="_city"<?php echo $disabled; ?> value="<?php echo cbHtml($form->profile['city']); ?>"></div>
+                                            <div class="col noBorder"><input class="form-input" type="text" name="user[city]" id="_city" aria-label="<?php echo cbHtml($lang['label']['city']); ?>"<?php echo $disabled; ?> value="<?php echo cbHtml($form->profile['city']); ?>"></div>
                                         </div>
                                     </div>
                                 </div>
@@ -292,7 +292,7 @@ unset($value);
                                                 <input class="form-input" type="date" name="user[validFrom][date]" id="_validFromDate" value="<?php echo cbHtml($form->period->from['date']); ?>">
                                             </div>
                                             <div>
-                                                <input class="form-input" type="time" name="user[validFrom][time]" id="_validFromTime" value="<?php echo cbHtml($form->period->from['time']); ?>">
+                                                <input class="form-input" type="time" name="user[validFrom][time]" aria-label="<?php echo cbHtml($lang['label']['validFrom'] .': '. $lang['aria']['time']); ?>" id="_validFromTime" value="<?php echo cbHtml($form->period->from['time']); ?>">
                                             </div>
                                         </div>
                                     </div>
@@ -305,7 +305,7 @@ unset($value);
                                                 <input class="form-input" type="date" name="user[validTill][date]" id="_validTillDate" value="<?php echo cbHtml($form->period->till['date']); ?>">
                                             </div>
                                             <div>
-                                                <input class="form-input" type="time" name="user[validTill][time]" id="_validTillTime" value="<?php echo cbHtml($form->period->till['time']); ?>">
+                                                <input class="form-input" type="time" name="user[validTill][time]" aria-label="<?php echo cbHtml($lang['label']['validTill'] .': '. $lang['aria']['time']); ?>" id="_validTillTime" value="<?php echo cbHtml($form->period->till['time']); ?>">
                                             </div>
                                         </div>
                                     </div>

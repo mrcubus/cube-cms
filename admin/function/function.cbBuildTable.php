@@ -188,12 +188,14 @@ function cbBuildTableLink(
     $isUser = in_array($table['zone'], ['settingsSuperadmin', 'user']);
 
     if( cbBuildTableIsDialog($table) && !$isUser ) {
-        $attributes = 'href="javascript:;" class="'. ( $class ? "$class " : '' ) .'selectPost" data-attr="'. cbHtml($item['id']) .'"';
+        $tag = 'button';
+        $attributes = 'type="button" class="'. ( $class ? "$class " : '' ) .'selectPost" data-attr="'. cbHtml($item['id']) .'"';
     } else {
+        $tag = 'a';
         $attributes = 'href="'. $table['baseUrl'] .'?'. cbBuildQuery(['id' => $item[$isUser ? 'ugcId' : 'id']]) .'"'. ( $class ? ' class="'. $class .'"' : '' );
     }
 
-    return "<a $attributes>". cbHtml($text) .'</a>';
+    return "<$tag $attributes>". cbHtml($text) ."</$tag>";
 }
 
 ?>

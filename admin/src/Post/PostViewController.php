@@ -178,7 +178,7 @@ final class PostViewController extends PostPageController
     private function checkoutButton(
         string $text,
         string $color,
-        string $url = 'javascript:;',
+        ?string $url = null,
         ?string $icon = null
     ): array
     {

@@ -58,8 +58,8 @@ unset($error);
                     <div class="card">
                         <div class="card-tabs">
                             <ul>
-                                <li><a href="javascript:;" data-area="settingsClient" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['general'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsClient" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></a></li>
+                                <li><button type="button" data-area="settingsClient" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['general'] ); ?></span></button></li>
+                                <li><button type="button" data-area="settingsClient" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings']); ?></span></button></li>
                             </ul>
                         </div>
 
@@ -121,7 +121,7 @@ unset($error);
                                     <div class="card-content">
                                         <div class="row row-short">
                                             <div><input class="form-input" type="date" name="client[validFrom][date]" id="_validFromDate" value="<?php echo cbHtml($form->period->from['date']); ?>"></div>
-                                            <div><input class="form-input" type="time" name="client[validFrom][time]" id="_validFromTime" value="<?php echo cbHtml($form->period->from['time']); ?>"></div>
+                                            <div><input class="form-input" type="time" name="client[validFrom][time]" aria-label="<?php echo cbHtml($lang['label']['validFrom'] .': '. $lang['aria']['time']); ?>" id="_validFromTime" value="<?php echo cbHtml($form->period->from['time']); ?>"></div>
                                         </div>
                                     </div>
                                 </div>
@@ -130,7 +130,7 @@ unset($error);
                                     <div class="card-content">
                                         <div class="row row-short">
                                             <div><input class="form-input" type="date" name="client[validTill][date]" id="_validTillDate" value="<?php echo cbHtml($form->period->till['date']); ?>"></div>
-                                            <div><input class="form-input" type="time" name="client[validTill][time]" id="_validTillTime" value="<?php echo cbHtml($form->period->till['time']); ?>"></div>
+                                            <div><input class="form-input" type="time" name="client[validTill][time]" aria-label="<?php echo cbHtml($lang['label']['validTill'] .': '. $lang['aria']['time']); ?>" id="_validTillTime" value="<?php echo cbHtml($form->period->till['time']); ?>"></div>
                                         </div>
                                     </div>
                                 </div>

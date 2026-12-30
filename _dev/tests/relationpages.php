@@ -164,7 +164,7 @@ $request($dialog($both, '&action=resetSearch'));
 $request($dialog($both, '&action=resetOverview'));
 tCheck('Zurücksetzen: Suche des anderen Felds bleibt', $request($dialog($one, '&action=searchResult'))['code'] === 200);
 tCheck('Zurücksetzen: eigene Suche ist weg', $request($dialog($both, '&action=searchResult'))['code'] === 302);
-tCheck('Zurücksetzen: Sortierung des anderen Felds bleibt', str_contains($request($dialog($one))['html'], 'class="sort">ID</a>'));
+tCheck('Zurücksetzen: Sortierung des anderen Felds bleibt', str_contains($request($dialog($one))['html'], 'class="sort">ID</button>'));
 
 // Das JavaScript der Übersicht wiederholt sich: nur beim ersten Mal ausgeben
 $known = [];

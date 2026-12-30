@@ -7,7 +7,7 @@
                                                 <input class="form-input" type="text" name="field[width]" id="_width" value="<?php echo cbHtml($field['width']); ?>">
                                             </div>
                                             <div>
-                                                <select class="form-select" name="field[widthUnit]" id="_widthUnit">
+                                                <select class="form-select" name="field[widthUnit]" id="_widthUnit" aria-label="<?php echo cbHtml($lang['label']['width'] .': '. $lang['aria']['unit']); ?>">
                                                     <option value="percent"<?php if( $field['widthUnit'] == 'percent' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['percent']); ?></option>
                                                     <option value="px"<?php if( $field['widthUnit'] == 'px' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['pixel']); ?></option>
                                                 </select>
@@ -56,7 +56,7 @@ if( $type == 'text' ) { ?>
                                                 <input class="form-input" type="text" name="field[height]" id="_height" value="<?php echo cbHtml($field['height']); ?>">
                                             </div>
                                             <div>
-                                                <select class="form-select" name="field[heightUnit]" id="_heightUnit">
+                                                <select class="form-select" name="field[heightUnit]" id="_heightUnit" aria-label="<?php echo cbHtml($lang['label']['height'] .': '. $lang['aria']['unit']); ?>">
                                                     <option value="line"<?php if( $field['heightUnit'] == 'line' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['lines']); ?></option>
                                                     <option value="px"<?php if( $field['heightUnit'] == 'px' ) { echo ' selected'; } ?>><?php echo cbHtml($lang['pixel']); ?></option>
                                                 </select>

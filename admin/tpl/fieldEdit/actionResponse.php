@@ -19,7 +19,7 @@ $renderMapping = function( string|int $index, array $mapping ) use ( $choices, $
     $html = '                                <div class="card-action-mapping" data-index="'. cbHtml($index) .'">
                                     <div class="card-embed-controls">
                                         <span class="space"></span>
-                                        <a href="javascript:;" class="delete _mappingRemove" title="'. cbHtml($lang['fieldAction']['mappingRemove']) .'" aria-label="'. cbHtml($lang['fieldAction']['mappingRemove']) .'">'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/trash.svg') .'</a>
+                                        <button type="button" class="delete _mappingRemove" title="'. cbHtml($lang['fieldAction']['mappingRemove']) .'" aria-label="'. cbHtml($lang['fieldAction']['mappingRemove']) .'">'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/trash.svg') .'</button>
                                     </div>
                                     <div class="card-action-mapping-body">
                                     <div class="card-field card-field-inline _mappingKey">
@@ -108,6 +108,6 @@ foreach( array_values($mappings) as $index => $mapping ) {
 ?>
                                         </div>
                                         <template id="_mappingTemplate"><?php echo $renderMapping( '__i__', ['condition' => 'always', 'position' => 'replace', 'separator' => ' '] ); ?></template>
-                                        <a href="javascript:;" class="btn btn-icon btn-blue _mappingAdd"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/plus.svg'); ?><?php echo cbHtml($lang['fieldAction']['mappingAdd']); ?></a>
+                                        <button type="button" class="btn btn-icon btn-blue _mappingAdd"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/plus.svg'); ?><?php echo cbHtml($lang['fieldAction']['mappingAdd']); ?></button>
                                     </div>
                                 </div>

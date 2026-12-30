@@ -75,6 +75,26 @@ $lang['calendarWeekAbbr']                            = 'KW';
 $lang['character']                                   = 'Zeichen';
 $lang['characters']                                  = 'Zeichen';
 $lang['closeModal']                                  = 'Schließen';
+
+// Namen von Knöpfen ohne sichtbaren Text, für Screenreader
+$lang['aria']['blockAdd']                            = 'Block hinzufügen';
+$lang['aria']['blockDelete']                         = 'Block löschen';
+$lang['aria']['embed']                               = 'Inhalt des Absatzes';
+$lang['aria']['embedDelete']                         = 'Absatz löschen';
+$lang['aria']['fieldRemove']                         = 'Feld aus der Struktur nehmen';
+$lang['aria']['focusRemove']                         = 'Fokuspunkt entfernen';
+$lang['aria']['linkRemove']                          = 'Verknüpfung entfernen';
+$lang['aria']['move']                                = 'Verschieben mit den Pfeiltasten nach oben und unten';
+$lang['aria']['moved']                               = 'Position %1$d von %2$d';
+$lang['aria']['passwordShow']                        = 'Passwort anzeigen';
+$lang['aria']['rowDelete']                           = 'Reihe löschen';
+$lang['aria']['searchCondition']                     = 'Suchwort einschließen oder ausschließen';
+$lang['aria']['searchField']                         = 'Feld';
+$lang['aria']['searchOperator']                      = 'Vergleich';
+$lang['aria']['tabDelete']                           = 'Tab löschen';
+$lang['aria']['time']                                = 'Uhrzeit';
+$lang['aria']['unit']                                = 'Einheit';
+
 $lang['formUnsaved']['headline']                     = 'Ungespeicherte Änderungen';
 $lang['formUnsaved']['text']                         = 'Sie haben Änderungen vorgenommen, die noch nicht gespeichert sind. Möchten Sie die Maske verlassen und die Änderungen verwerfen?';
 $lang['formUnsaved']['stay']                         = 'Weiter bearbeiten';
@@ -820,6 +840,7 @@ $lang['group']['warning3']                           = 'Alle Gruppen im Papierko
 // Header
 $lang['header']['help']                              = 'Hilfe';
 $lang['header']['inbox']                             = 'Nachrichten';
+$lang['header']['menu']                              = 'Menü';
 $lang['header']['profile']                           = 'Profil';
 
 // Überschriften H1

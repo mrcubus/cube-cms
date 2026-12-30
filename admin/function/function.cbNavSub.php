@@ -47,7 +47,7 @@ function cbNavSub(
 
                 if( isset($item['children']) && !empty($item['children']) )
                 {
-                    echo '                        <a href="javascript:;" data-item="'. $itemId .'" data-area="'. cbHtml($area) .'" data-state="';
+                    echo '                        <button type="button" data-item="'. $itemId .'" data-area="'. cbHtml($area) .'" data-state="';
 
                     if( isset($_SESSION[$area]['subnav'][$itemId]) && $_SESSION[$area]['subnav'][$itemId] === true ) {
                         echo 'open';
@@ -59,9 +59,9 @@ function cbNavSub(
                         echo ' open';
                     }
 
-                    echo '">
+                    echo '" aria-expanded="'. ( isset($_SESSION[$area]['subnav'][$itemId]) && $_SESSION[$area]['subnav'][$itemId] === true ? 'true' : 'false' ) .'" aria-label="'. cbHtml($item['title']) .'">
                                         '. cbRenderSvg(C_BACKEND_PATH . 'img/icon/chevron-right.svg') .'
-                      </a>'."\n";
+                      </button>'."\n";
                 }
                 else
                 {

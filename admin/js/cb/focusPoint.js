@@ -1,6 +1,7 @@
 // Fokuspunkt eines Bildes setzen, ziehen und entfernen. Gespeichert wird "links/oben" in Prozent.
+// options: { remove } Name des Knopfs zum Entfernen
 
-export default function(element)
+export default function(element, { remove })
 {
     const image = element.querySelector('i');
     const area = image.parentElement;
@@ -41,12 +42,13 @@ export default function(element)
         const [left, top] = store(event.clientX - box.x, event.clientY - box.y, box);
 
         area.querySelector('.circle')?.remove();
-        image.insertAdjacentHTML('afterend', `<div class="circle" style="top: ${top}%; left: ${left}%;"><a href="javascript:;"></a></div>`);
+        image.insertAdjacentHTML('afterend', `<div class="circle" style="top: ${top}%; left: ${left}%;"><button type="button"></button></div>`);
+        area.querySelector('.circle button').setAttribute('aria-label', remove);
         drag(area.querySelector('.circle'));
     });
 
     element.addEventListener('click', event => {
-        if( event.target.closest('a') ) {
+        if( event.target.closest('.circle button') ) {
             input.value = '';
             area.querySelector('.circle')?.remove();
         }

@@ -130,7 +130,7 @@ function cbContentEditUploadInput(
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="'. $inputName .'[file]" id="_'. $hash .'" style="display: none;">
+                                                    <input type="file" class="file-input" name="'. $inputName .'[file]" id="_'. $hash .'" style="display: none;" aria-hidden="true">
                                                 </div>'."\n";
 
     return $data;
@@ -147,7 +147,7 @@ function cbContentEditUploadImage(
 {
     ['postId' => $postId, 'path' => $path, 'inputName' => $inputName] = $context;
     $imageHash = substr(md5(serialize($path . $postId . $fieldId)), 0, 7);
-    $data = '                                                    <div class="card-image" id="_file_'. $imageHash .'"'. cbPart('focusPoint') .'>
+    $data = '                                                    <div class="card-image" id="_file_'. $imageHash .'"'. cbPart('focusPoint', ['remove' => $context['lang']['aria']['focusRemove']]) .'>
                                                         <span id="_image_'. $imageHash .'">
                                                             <i><img src="'. C_MEDIA_URL . $value['content'] .'" alt=""></i>'."\n";
 
@@ -155,7 +155,7 @@ function cbContentEditUploadImage(
     if( isset($value['focus']) && preg_match('/^(100|[1-9]?[0-9])\/(100|[1-9]?[0-9])$/', $value['focus']) )
     {
         $focus = explode('/', $value['focus']);
-        $data .= '                                                            <div class="circle" id="_circle_'. $imageHash .'" style="left: '. $focus[0] .'%; top: '. $focus[1] .'%;"><a href="javascript:;"></a></div>'."\n";
+        $data .= '                                                            <div class="circle" id="_circle_'. $imageHash .'" style="left: '. $focus[0] .'%; top: '. $focus[1] .'%;"><button type="button" aria-label="'. cbHtml($context['lang']['aria']['focusRemove']) .'"></button></div>'."\n";
     }
 
     $data .= '                                                        </span>

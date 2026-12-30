@@ -75,6 +75,26 @@ $lang['calendarWeekAbbr']                            = 'WK';
 $lang['character']                                   = 'character';
 $lang['characters']                                  = 'characters';
 $lang['closeModal']                                  = 'Close';
+
+// Namen von Knöpfen ohne sichtbaren Text, für Screenreader
+$lang['aria']['blockAdd']                            = 'Add block';
+$lang['aria']['blockDelete']                         = 'Delete block';
+$lang['aria']['embed']                               = 'Paragraph content';
+$lang['aria']['embedDelete']                         = 'Delete paragraph';
+$lang['aria']['fieldRemove']                         = 'Remove field from structure';
+$lang['aria']['focusRemove']                         = 'Remove focal point';
+$lang['aria']['linkRemove']                          = 'Remove link';
+$lang['aria']['move']                                = 'Move with the up and down arrow keys';
+$lang['aria']['moved']                               = 'Position %1$d of %2$d';
+$lang['aria']['passwordShow']                        = 'Show password';
+$lang['aria']['rowDelete']                           = 'Delete row';
+$lang['aria']['searchCondition']                     = 'Include or exclude';
+$lang['aria']['searchField']                         = 'Field';
+$lang['aria']['searchOperator']                      = 'Comparison';
+$lang['aria']['tabDelete']                           = 'Delete tab';
+$lang['aria']['time']                                = 'Time';
+$lang['aria']['unit']                                = 'Unit';
+
 $lang['formUnsaved']['headline']                     = 'Unsaved changes';
 $lang['formUnsaved']['text']                         = 'You have made changes that have not been saved yet. Do you want to leave this form and discard the changes?';
 $lang['formUnsaved']['stay']                         = 'Continue editing';
@@ -820,6 +840,7 @@ $lang['group']['warning3']                           = 'All groups in the trash 
 // Header
 $lang['header']['help']                              = 'Help';
 $lang['header']['inbox']                             = 'Messages';
+$lang['header']['menu']                              = 'Menu';
 $lang['header']['profile']                           = 'Profile';
 
 // H1 Headings

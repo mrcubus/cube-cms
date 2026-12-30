@@ -79,7 +79,7 @@ foreach( $tabs->all() as $number => $tab )
     if( $type === 'checkbox' ) {
         echo '                                <li><span class="a"><span>'. cbHtml($lang['tab'][$tab]) ."</span></span></li>\n";
     } else {
-        echo '                                <li><a href="javascript:;" data-area="fields" data-tab="'. $number .'"'. ( $number === $tabs->active ? ' class="a"' : '' ) .'><span>'. cbHtml($lang['tab'][$tab]) ."</span></a></li>\n";
+        echo '                                <li><button type="button" data-area="fields" data-tab="'. $number .'"'. ( $number === $tabs->active ? ' class="a"' : '' ) .'><span>'. cbHtml($lang['tab'][$tab]) ."</span></button></li>\n";
     }
 }
 

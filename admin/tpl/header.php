@@ -1,13 +1,14 @@
 <header>
     <div class="wrap">
+        <button type="button" class="menu" aria-expanded="false" aria-label="<?php echo cbHtml($lang['header']['menu']); ?>"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/menu-2.svg'); ?></button>
         <div class="logo">
             <a href="<?php echo C_BACKEND_URL; ?>dashboard/"><img src="<?php echo C_BACKEND_URL; ?>img/logo.svg" alt="<?php echo cbHtml($lang['cmsName'] ); ?>"></a>
         </div>
         <nav class="search">
 <?php if( empty($permission['twoFactorSetup']) ) { ?>
             <form action="<?php echo C_BACKEND_URL; ?>search/" method="get">
-                <input id="globalSearch"<?php echo cbPart('focusKey', ['key' => '/']); ?> name="s" type="search" placeholder="<?php echo cbHtml($lang['globalSearch']['placeholder']); ?>" value="<?php echo cbHtml($globalSearchTerm ?? ''); ?>" maxlength="200" required>
-                <button type="submit"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/search.svg'); ?></button>
+                <input id="globalSearch"<?php echo cbPart('focusKey', ['key' => '/']); ?> name="s" type="search" aria-label="<?php echo cbHtml($lang['globalSearch']['headline']); ?>" placeholder="<?php echo cbHtml($lang['globalSearch']['placeholder']); ?>" value="<?php echo cbHtml($globalSearchTerm ?? ''); ?>" maxlength="200" required>
+                <button type="submit" aria-label="<?php echo cbHtml($lang['globalSearch']['headline']); ?>"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/search.svg'); ?></button>
             </form>
 <?php } ?>
         </nav>
@@ -15,7 +16,7 @@
 <?php if( !empty($permission['clients']) && empty($permission['twoFactorSetup']) ) { ?>
             <div class="clients">
 <?php if( count($permission['clients']) > 1 || empty($permission['clientId']) ) { ?>
-                <a href="javascript:;" class="btn btn-white btn-icon-right"><?php echo cbHtml($permission['clients'][$permission['clientId'] ?? ''] ?? $lang['mdash']); ?><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/selector.svg'); ?></a>
+                <button type="button" class="btn btn-white btn-icon-right"><?php echo cbHtml($permission['clients'][$permission['clientId'] ?? ''] ?? $lang['mdash']); ?><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/selector.svg'); ?></button>
                 <ul class="dropdown x">
 <?php
 
@@ -41,7 +42,7 @@ unset($value );
             </div>
 <?php } ?>
             <div class="icons">
-                <a href="javascript:;"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/help.svg'); ?></a>
+                <?php // Hat noch keine Funktion, deshalb kein Knopf ?><span aria-hidden="true"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/help.svg'); ?></span>
             </div>
         </div>
     </div>

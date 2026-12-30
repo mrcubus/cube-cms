@@ -1,0 +1,490 @@
+// Handy und schmale Fenster: Kopf in einer Zeile, Suche und Navigation öffnet der Menüknopf (js/page/nav.js).
+// Steht zuletzt, damit die Regeln die der breiten Ansicht ersetzen. Ist das Menü offen, hat <html> die Klasse "nav-open".
+@use "config" as *;
+
+header .menu {
+    display: none;
+}
+
+// Nur für Screenreader (js/page/reorder.js)
+.reorder-status {
+    clip-path: inset(50%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+}
+
+// Mittlere Fenster, z.B. Tablet quer oder kleiner Laptop: Aussehen wie in breiten, aber die Seite läuft nicht seitlich über.
+// Tabellen lassen sich schieben, wenn ihre Spalten nicht nebeneinander passen.
+@media (max-width: 1500px) {
+    .page, .page .page-body, .page .row, .page .col, .page .card, .page .card-fieldset, .page .card-field, .page .card-content {
+        min-width: 0;
+    }
+
+    .page .card-table {
+        overflow-x: auto;
+    }
+
+    // Filter und Sortierung stehen untereinander, wenn sie nebeneinander nicht passen
+    .page .card-overview-search .row:has(.quicklinks) {
+        flex-wrap: wrap;
+        row-gap: 10px;
+    }
+
+    .page .card-overview-search .row:has(.quicklinks) .col {
+        flex: 1 0 auto;
+        max-width: 100%;
+        width: auto;
+    }
+
+    .page .card-overview-search .quicklinks {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 1300px) {
+    .page .card-body .card-search .card-search-row, .page .card-body .card-search .card-search-value {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
+
+// Reiter, die neben der Navigation keinen Platz haben, lassen sich schieben
+@media (max-width: 1200px) {
+    .page .subnav ul, .page .card-tabs ul:not(:has(.last)) {
+        contain: inline-size;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .page .subnav li, .page .card-tabs li {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    // Struktur: Neben der Liste der Felder ist es eng, deshalb Beschriftung über dem Feld
+    .page #structure .card-field.card-field-inline {
+        flex-direction: column;
+    }
+
+    .page #structure .card-field.card-field-inline .card-label {
+        padding: 0 0 6px 0;
+        width: auto;
+    }
+}
+
+@media (max-width: 900px) {
+    header {
+        height: auto;
+        // Nicht 100%: Ist eine Seite breiter als das Fenster, wäre es der Kopf auch, und seine Knöpfe rechts stünden außerhalb
+        width: 100vw;
+    }
+
+    header .wrap {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 0 10px;
+    }
+
+    header .menu {
+        align-items: center;
+        background: transparent;
+        border: none;
+        border-radius: $border-radius;
+        color: $white;
+        cursor: pointer;
+        display: flex;
+        height: 44px;
+        justify-content: center;
+        margin: 8px 0;
+        padding: 0;
+        width: 44px;
+    }
+
+    header .menu:focus-visible, .nav-open header .menu {
+        background: rgba(0, 0, 0, 0.25);
+        outline: none;
+    }
+
+    header .logo {
+        // Füllt mit den Knöpfen die erste Zeile, Suche und Mandant stehen darunter
+        flex: 1 0 calc(100% - 84px);
+        width: auto;
+    }
+
+    header .meta {
+        display: contents;
+    }
+
+    header .search, header .meta .clients {
+        display: none;
+    }
+
+    .nav-open header .search {
+        display: flex;
+        flex: 1 1 120px;
+        order: 1;
+        padding: 0 0 10px 0;
+    }
+
+    .nav-open header .search form {
+        max-width: none;
+    }
+
+    .nav-open header .search input {
+        font-size: 16px;
+        max-width: none;
+    }
+
+    .nav-open header .meta .clients {
+        display: block;
+        margin: 0 0 10px 10px;
+        order: 2;
+    }
+
+    .nav-open header .meta .clients > .btn {
+        box-sizing: border-box;
+        max-width: 45vw;
+        overflow: hidden;
+    }
+
+    header .meta .dropdown {
+        top: 45px;
+    }
+
+    .body {
+        padding: 60px 0 0 0;
+    }
+
+    .nav-main, .nav-sub {
+        display: none;
+    }
+
+    .nav-open .body {
+        background: $bg-second;
+        display: block;
+        padding: 110px 0 20px 0;
+    }
+
+    .nav-open .page {
+        display: none;
+    }
+
+    .nav-open .nav-main, .nav-open .nav-sub {
+        border: none;
+        display: block;
+        width: auto;
+    }
+
+    .nav-main .sticky {
+        border: none;
+        border-radius: 0;
+        display: block;
+        height: auto;
+        padding: 10px;
+        position: static;
+        width: auto;
+    }
+
+    .nav-main ul {
+        display: grid;
+        gap: 5px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 0;
+    }
+
+    .nav-main .bottom {
+        border-top: 1px solid $input-border;
+        margin: 10px 0 0 0;
+        padding: 10px 0 0 0;
+    }
+
+    .nav-main :is(a, button) {
+        height: 44px;
+    }
+
+    .nav-main .title {
+        display: block;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .nav-sub .sticky {
+        position: static;
+    }
+
+    .nav-sub ul div > .icon {
+        margin: 0;
+        padding: 12px;
+    }
+
+    .nav-sub ul div .text {
+        flex: 1;
+        margin: 0;
+        padding: 13px 5px;
+    }
+
+    .nav-sub ul {
+        padding: 0 10px;
+    }
+
+    .page {
+        border-radius: 0;
+        min-width: 0;
+    }
+
+    .page .sticky {
+        border-radius: 0;
+        top: 60px;
+    }
+
+    // Reiter in einer Zeile, seitlich zu schieben. Nicht beim Einrichten der Struktur: Dort ragen Knöpfe aus der Leiste.
+    .page .subnav ul, .page .card-tabs ul:not(:has(.last)) {
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .page .subnav li, .page .card-tabs li {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    // Beim Scrollen bleiben Überschrift und Knöpfe stehen, die Reiter darüber (56px) verschwinden unter dem Kopf
+    .page .subnav {
+        box-sizing: border-box;
+        height: 56px;
+        padding: 8px 0 8px 5px;
+    }
+
+    .page .sticky:has(.subnav) {
+        top: 4px;
+    }
+
+    .page .page-header {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 12px 15px;
+    }
+
+    .page .page-header .col {
+        flex: 0 1 auto;
+        flex-wrap: wrap;
+        gap: 10px;
+        width: auto;
+    }
+
+    .page .page-header .col:first-child {
+        flex-grow: 1;
+    }
+
+    .page .page-header .col:not(:first-child) {
+        margin-left: auto;
+    }
+
+    .page .page-header h1 {
+        font-size: 20px;
+        overflow-wrap: anywhere;
+    }
+
+    .page .page-header .buttons, .page .page-header .pagination ul {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .page .page-empty {
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    .page .page-empty .page-empty-img svg {
+        height: auto;
+        max-width: 100%;
+    }
+
+    // Code und breite Tabellen dürfen die Seite nicht auseinanderziehen, sie lassen sich selbst schieben
+    .page .page-body, .page .row, .page .col, .page .card, .page .card-fieldset, .page .card-field, .page .card-content {
+        min-width: 0;
+    }
+
+    .page .page-body > .row, .page .page-body > form > .row {
+        flex-direction: column;
+    }
+
+    .page .sidebar, .page .sidebar .fixed {
+        box-sizing: border-box;
+        height: auto;
+        max-width: 100%;
+        position: static;
+        width: auto;
+    }
+
+    // Lesen und Bearbeiten: eine Spalte, Beschriftung über dem Feld
+    .page .card-body {
+        padding: 15px 15px 0 15px;
+    }
+
+    .page .card-body .card-fieldset .row:not(.row-short) {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .page .card-body .card-fieldset .col {
+        border-right: none;
+        box-sizing: border-box;
+        min-width: 0;
+        padding: 0;
+    }
+
+    .page .card-body .card-fieldset .row-short {
+        flex-wrap: wrap;
+    }
+
+    .page .card-body .card-fieldset .card-field.card-field-inline {
+        flex-direction: column;
+    }
+
+    .page .card-body .card-fieldset .card-field.card-field-inline .card-label {
+        padding: 0 0 6px 0;
+        width: auto;
+    }
+
+    .page .card-body .card-fieldset .card-field.card-field-inline .card-label .label, .page .card-body .card-fieldset .card-field.card-field-inline .card-label label {
+        margin: 0;
+    }
+
+    .page .card-body .card-fieldset .card-field.card-field-inline .card-label.required:after {
+        padding: 0 0 0 5px;
+    }
+
+    .page .card-body .card-fieldset .card-field .card-content {
+        max-width: 100%;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .page .card-body .card-fieldset .card-field.card-field-inline .card-content .card-plaintext {
+        margin: 0;
+    }
+
+    .page .card-body .card-fieldset .card-field .card-content .card-content-group input {
+        min-width: 0;
+    }
+
+    .page .card-body .card-fieldset .card-field .card-content .card-embeds .card-body {
+        padding: 12px 12px 0 12px;
+    }
+
+    // Unter 16px vergrößert das iPhone die Seite, sobald man in ein Feld tippt
+    .form-input, .form-select, .form-textarea {
+        font-size: 16px;
+        max-width: 100%;
+    }
+
+    // Übersichten: Tabellen lassen sich seitlich schieben, die Seite nicht
+    .page .card-table {
+        overflow-x: auto;
+        padding: 0 15px;
+    }
+
+    .page .card-table table td {
+        padding: 10px;
+    }
+
+    .page .card-overview-search {
+        padding: 0 15px 15px 15px;
+    }
+
+    .page .card-overview-search .row {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .page .card-overview-search .col, .page .card-overview-search .col:first-child {
+        justify-content: flex-start;
+    }
+
+    // Der Rand lässt Platz für den Rahmen, der den Fokus anzeigt
+    .page .card-overview-search .quicklinks {
+        flex-wrap: nowrap;
+        margin: 0 -5px;
+        overflow-x: auto;
+        padding: 5px;
+        scrollbar-width: none;
+    }
+
+    .page .card-overview-search .quicklinks a {
+        flex-shrink: 0;
+    }
+
+    .page .card-overview-search .manage {
+        flex-wrap: wrap;
+    }
+
+    // Die Listen der Auswahlmenüs nehmen die ganze Breite ein, egal an welcher Stelle der Knopf steht
+    .page .card-overview-search .manage {
+        position: relative;
+        width: 100%;
+    }
+
+    .page .card-overview-search .manage .dropdown {
+        position: static;
+    }
+
+    .page .card-overview-search .manage .dropdown ul {
+        left: 0;
+        top: 100%;
+        width: auto;
+        z-index: 101;
+    }
+
+    .page .card-overview-search .manage .dropdown ul a {
+        height: 44px;
+        line-height: 44px;
+    }
+
+    .page .card-gallery {
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+        padding: 0 15px;
+    }
+
+    // Suchmasken
+    .page .card-body .card-search .card-search-row, .page .card-body .card-search .card-search-value {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .page .card-body .card-search .card-search-field {
+        max-width: 100%;
+    }
+
+    .page .card-body .card-search .card-search-action {
+        margin: 0;
+    }
+
+    .modal .modal-content {
+        box-sizing: border-box;
+        max-width: calc(100vw - 20px);
+    }
+
+    .modal .modal-content .modal-footer .row {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    // Bei offener Tastatur ist das Fenster niedriger als die Anmeldung
+    .login {
+        overflow-y: auto;
+    }
+
+    .login .login-body {
+        max-width: 450px;
+        width: 100%;
+    }
+
+    .login .login-body .login-content {
+        padding: 30px 20px;
+    }
+}

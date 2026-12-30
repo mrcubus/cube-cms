@@ -1,10 +1,10 @@
-// Link schickt ein Formular ab: data-submit = ID des Formulars
+// Knopf schickt ein Formular ab: data-submit = ID des Formulars
 
 document.addEventListener('click', event => {
-    const link = event.target.closest('a[data-submit]');
+    const button = event.target.closest('[data-submit]');
 
-    if( link ) {
+    if( button ) {
         event.preventDefault();
-        document.getElementById(link.dataset.submit).submit();
+        document.getElementById(button.dataset.submit).submit();
     }
 });

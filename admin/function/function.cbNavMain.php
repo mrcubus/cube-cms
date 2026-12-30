@@ -102,7 +102,7 @@ function cbNavMain(
         }
 
         echo '">
-                        <a href="'. C_BACKEND_URL . $item['url'] .'">
+                        <a href="'. C_BACKEND_URL . $item['url'] .'" aria-label="'. cbHtml($item['name']) .'">
                             <span class="icon">
                                 '. $item['icon'] .'
                             </span>
@@ -120,7 +120,7 @@ function cbNavMain(
         $_SESSION['globalSearch']['clientId'] == $permission['clientId']
     ) {
         echo '                    <li class="nav-item'. ( $zone == 'search' ? ' active' : '' ) .'">
-                        <a href="'. C_BACKEND_URL .'search/">
+                        <a href="'. C_BACKEND_URL .'search/" aria-label="'. cbHtml($lang['globalSearch']['headline']) .'">
                             <span class="icon">'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/search.svg') .'</span>
                             <span class="title">'. cbHtml($lang['globalSearch']['headline']) .'</span>
                         </a>
@@ -140,7 +140,7 @@ function cbNavMain(
     }
 
     echo '">
-                        <a href="'. C_BACKEND_URL .'profile/">
+                        <a href="'. C_BACKEND_URL .'profile/" aria-label="'. cbHtml($lang['header']['profile']) .'">
                             <span class="icon">'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/user.svg') .'</span>
                             <span class="title">'. cbHtml($lang['header']['profile']) .'</span>
                         </a>
@@ -167,7 +167,7 @@ function cbNavMain(
             }
 
             echo '">
-                        <a href="'. C_BACKEND_URL .'settings/">
+                        <a href="'. C_BACKEND_URL .'settings/" aria-label="'. cbHtml($lang['navMain']['settings']) .'">
                             <span class="icon">'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/settings.svg') .'</span>
                             <span class="title">'. cbHtml($lang['navMain']['settings']) .'</span>
                         </a>
@@ -176,13 +176,13 @@ function cbNavMain(
     }
 
     // Logout per POST mit Formular-Hash, damit fremde Seiten niemanden per Link/Bild ausloggen können.
-    // Der Menüpunkt bleibt ein normaler Link (gleiches Aussehen/Verhalten wie die anderen); ein Klick
+    // Der Menüpunkt sieht aus wie die anderen, ist aber ein Knopf; ein Klick
     // schickt per JavaScript das versteckte Formular ab (siehe js/page/submit.js).
     echo '                    <li class="nav-item">
-                        <a href="javascript:;" data-submit="formLogout">
+                        <button type="button" data-submit="formLogout" aria-label="'. cbHtml($lang['button']['logout']) .'">
                             <span class="icon">'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/logout-2.svg') .'</span>
                             <span class="title">'. cbHtml($lang['button']['logout']) .'</span>
-                        </a>
+                        </button>
                         <form id="formLogout" action="'. C_BACKEND_URL .'" method="post" hidden>
                             <input type="hidden" name="action" value="logout">
                             <input type="hidden" name="hash" value="'. cbHtml(cbFormHash('index', 'logout', null, $permission['ugcId'] ?? '')) .'">

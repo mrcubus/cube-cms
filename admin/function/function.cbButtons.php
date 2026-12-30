@@ -3,7 +3,7 @@
 /* Button erzeugen */
 
 function cbButtons(
-    array $buttons  # Buttons: je Eintrag name, url und optional class, color, ghost, icon, dataSubmit, dataModal, dataSource, target,
+    array $buttons  # Buttons: je Eintrag name, url (null = Knopf, den ein Skript bedient) und optional class, color, ghost, icon, dataSubmit, dataModal, dataSource, target,
                     # leave (verlässt eine Maske: bei ungespeicherten Änderungen erst nach Rückfrage)
                     # unsaved (Maske enthält von Anfang an ungespeicherte Änderungen, z. B. eine geladene Version)
 ): void
@@ -11,7 +11,10 @@ function cbButtons(
     // Nur ausgeben, wenn Buttons vorhanden
     foreach( $buttons as $button )
     {
-        echo '                    <a href="'. $button['url'] .'" class="btn';
+        // Was keine Adresse hat, ist kein Link
+        $isLink = isset($button['url']);
+
+        echo '                    '. ( $isLink ? '<a href="'. $button['url'] .'"' : '<button type="button"' ) .' class="btn';
 
         if( !empty($button['class']) ) {
             echo ' '. $button['class'];
@@ -56,7 +59,7 @@ function cbButtons(
             echo $button['icon'];
         }
 
-        echo cbHtml($button['name']) ."</a>\n";
+        echo cbHtml($button['name']) .( $isLink ? '</a>' : '</button>' ) ."\n";
     }
 
     return;

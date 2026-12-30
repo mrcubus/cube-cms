@@ -155,7 +155,7 @@ $configure([]);
 
 // Knopf in der Maske eines neuen Beitrags: Angaben, die er mitschickt
 $button = function(callable $browse) use ( $container ): array {
-    preg_match('~<a[^>]*_fieldAction[^>]*>~', $browse("content/?action=new&container=$container")['html'], $m);
+    preg_match('~<button[^>]*_fieldAction[^>]*>~', $browse("content/?action=new&container=$container")['html'], $m);
     preg_match_all('~data-(\w+)="([^"]*)"~', $m[0] ?? '', $m);
     return array_combine($m[1], $m[2]) + ['values' => '{}'];
 };

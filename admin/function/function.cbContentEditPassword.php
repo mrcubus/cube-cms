@@ -40,7 +40,7 @@ function cbContentEditPassword(
         $data .= '                                                <div class="card-content-group">
                                                     <input class="form-input" name="'. $passwordName .'[new]" id="'. $passwordId .'" style="width: '. cbHtml($field['width']) . ( ( $field['widthUnit'] == 'px' ) ? 'px' : '%' ) .'" type="password" value="'. cbHtml($password['new']) .'" autocomplete="new-password"'. ( $password['stored'] ? ' placeholder="'. cbHtml($lang['label']['passwordKeep']) .'"' : '' ) .'>
                                                     <span class="card-content-group-text">
-                                                        <a href="javascript:;">Show password</a>
+                                                        <button type="button" aria-pressed="false"'. cbPart('showPassword', ['id' => $passwordId]) .'>'. cbHtml($lang['aria']['passwordShow']) .'</button>
                                                     </span>
                                                 </div>'."\n";
 

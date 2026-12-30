@@ -63,8 +63,8 @@ if( !empty($sg['pagination']) || !empty($buttons) )
                                 <div class="col">
                                     <form action="<?php echo cbHtml($baseUrl); ?>" method="get">
                                         <input type="hidden" name="action" value="searchGlobal">
-                                        <input class="form-input" id="searchGlobal" name="s" type="search" placeholder="<?php echo cbHtml($lang['searchGlobal']['placeholder'][$zone]); ?>" value="<?php echo cbHtml($sg['term']); ?>" maxlength="200"<?php if( $sg['term'] === '' ) { echo ' autofocus'; } ?>>
-                                        <button type="submit"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/search.svg'); ?></button>
+                                        <input class="form-input" id="searchGlobal" aria-label="<?php echo cbHtml($lang['searchGlobal']['headline'][$zone]); ?>" name="s" type="search" placeholder="<?php echo cbHtml($lang['searchGlobal']['placeholder'][$zone]); ?>" value="<?php echo cbHtml($sg['term']); ?>" maxlength="200"<?php if( $sg['term'] === '' ) { echo ' autofocus'; } ?>>
+                                        <button type="submit" aria-label="<?php echo cbHtml($lang['searchGlobal']['headline'][$zone]); ?>"><?php echo cbRenderSvg(C_BACKEND_PATH . 'img/icon/search.svg'); ?></button>
                                     </form>
                                 </div>
 <?php
@@ -78,7 +78,7 @@ if( count($sg['containers']) > 1 )
 
     echo '                                <div class="col manage">
                                     <div class="dropdown containers'. ( !empty($sg['selected']) ? ' selected' : '' ) .'">
-                                        <a href="javascript:;" class="sort">'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/'. ( $zone == 'user' ? 'users.svg' : 'folder.svg' )) .'<span>'. cbHtml($sg['containerLabel']) .'</span></a>
+                                        <button type="button" class="sort">'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/'. ( $zone == 'user' ? 'users.svg' : 'folder.svg' )) .'<span>'. cbHtml($sg['containerLabel']) .'</span></button>
                                         <ul class="x">
                                             <li><a href="'. $baseUrl .'?'. cbBuildQuery( $containerQuery + ['in' => 0] ) .'"'. ( empty($sg['selected']) ? ' class="a"' : '' ) .'><span class="check">'. ( empty($sg['selected']) ? $checkIcon : '' ) .'</span>'. cbHtml($lang['searchGlobal']['containerAll'][$zone]) ."</a></li>\n";
 
@@ -132,7 +132,7 @@ foreach( $list->sortFields as $sortField ) {
 
 // Auswahl des Sortierfelds
 echo '                                    <div class="dropdown">
-                                        <a href="javascript:;" class="sort">'. cbHtml($sortArray[$list->sort]) .'</a>
+                                        <button type="button" class="sort">'. cbHtml($sortArray[$list->sort]) .'</button>
                                         <ul class="x">'."\n";
 
 // Sortierfelder ausgeben

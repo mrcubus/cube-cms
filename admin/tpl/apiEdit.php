@@ -66,10 +66,10 @@ unset($error);
                     <div class="card">
                         <div class="card-tabs">
                             <ul>
-                                <li><a href="javascript:;" data-area="settingsApi" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3, 5] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['general'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsApi" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsApi" data-tab="5"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 5 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['rightsApi'] ); ?></span></a></li>
-                                <li><a href="javascript:;" data-area="settingsApi" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['status'] ); ?></span></a></li>
+                                <li><button type="button" data-area="settingsApi" data-tab="1"<?php if( !isset($_SESSION[$zone]['tab']) || !in_array( $_SESSION[$zone]['tab'], [2, 3, 5] ) ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['general'] ); ?></span></button></li>
+                                <li><button type="button" data-area="settingsApi" data-tab="2"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 2 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['settings'] ); ?></span></button></li>
+                                <li><button type="button" data-area="settingsApi" data-tab="5"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 5 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['rightsApi'] ); ?></span></button></li>
+                                <li><button type="button" data-area="settingsApi" data-tab="3"<?php if( isset($_SESSION[$zone]['tab']) && $_SESSION[$zone]['tab'] == 3 ) { echo ' class="a"'; } ?>><span><?php echo cbHtml($lang['tab']['status'] ); ?></span></button></li>
                             </ul>
                         </div>
                         <div class="card-body">
@@ -202,7 +202,7 @@ foreach( $valid as $key => $value )
                                     <div class="card-content">
                                         <div class="row row-short">
                                             <div><input class="form-input" id="_validFromDate" name="api[validFrom][date]" type="date" value="<?php echo cbHtml($form->period->from['date']); ?>"></div>
-                                            <div><input class="form-input" id="_validFromTime" name="api[validFrom][time]" type="time" value="<?php echo cbHtml($form->period->from['time']); ?>"></div>
+                                            <div><input class="form-input" id="_validFromTime" aria-label="<?php echo cbHtml($lang['label']['validFrom'] .': '. $lang['aria']['time']); ?>" name="api[validFrom][time]" type="time" value="<?php echo cbHtml($form->period->from['time']); ?>"></div>
                                         </div>
                                     </div>
                                 </div>
@@ -211,7 +211,7 @@ foreach( $valid as $key => $value )
                                     <div class="card-content">
                                         <div class="row row-short">
                                             <div><input class="form-input" id="_validTillDate" name="api[validTill][date]" type="date" value="<?php echo cbHtml($form->period->till['date']); ?>"></div>
-                                            <div><input class="form-input" id="_validTillTime" name="api[validTill][time]" type="time" value="<?php echo cbHtml($form->period->till['time']); ?>"></div>
+                                            <div><input class="form-input" id="_validTillTime" aria-label="<?php echo cbHtml($lang['label']['validTill'] .': '. $lang['aria']['time']); ?>" name="api[validTill][time]" type="time" value="<?php echo cbHtml($form->period->till['time']); ?>"></div>
                                         </div>
                                     </div>
                                 </div>

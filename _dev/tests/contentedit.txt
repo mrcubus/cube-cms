@@ -83,8 +83,8 @@
 === Rahmen: zwei Tabs
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a" class="a"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add"><span>Zweiter</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a" class="a"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add"><span>Zweiter</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -111,8 +111,8 @@
 === Rahmen: zwei Tabs, zweiter offen
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add" class="a"><span>Zweiter</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add" class="a"><span>Zweiter</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -139,8 +139,8 @@
 === Rahmen: zwei Tabs, erster offen
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a" class="a"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add"><span>Zweiter</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a" class="a"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add"><span>Zweiter</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -167,8 +167,8 @@
 === Rahmen: zwei Tabs, offener Tab gelöscht
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a" class="a"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add"><span>Zweiter</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a" class="a"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add"><span>Zweiter</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -195,8 +195,8 @@
 === Rahmen: zwei Tabs im Absatz, Medien
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="media" data-container="1" data-post="50" data-tab="afb7aecb6dec4157715fbb8af1ed6d84"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="media" data-container="1" data-post="50" data-tab="3744f674bca0b451ee887b20133bedbc" class="a"><span>Zweiter</span></a></li>
+                                        <li><button type="button" data-area="media" data-container="1" data-post="50" data-tab="afb7aecb6dec4157715fbb8af1ed6d84"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="media" data-container="1" data-post="50" data-tab="3744f674bca0b451ee887b20133bedbc" class="a"><span>Zweiter</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -223,8 +223,8 @@
 === Rahmen: zusätzlicher Tab
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a" class="a"><span>Inhalt</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="04e5cbce97c7a43d95273565a64834ee"><span>Zusatz &amp; Tab</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a" class="a"><span>Inhalt</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="04e5cbce97c7a43d95273565a64834ee"><span>Zusatz &amp; Tab</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -245,8 +245,8 @@ ZUSATZ
 === Rahmen: zusätzlicher Tab offen
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a"><span>Inhalt</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="04e5cbce97c7a43d95273565a64834ee" class="a"><span>Zusatz &amp; Tab</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a"><span>Inhalt</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="04e5cbce97c7a43d95273565a64834ee" class="a"><span>Zusatz &amp; Tab</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -267,9 +267,9 @@ ZUSATZ
 === Rahmen: zwei Tabs und zusätzlicher Tab
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a" class="a"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add"><span>Zweiter</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="04e5cbce97c7a43d95273565a64834ee"><span>Zusatz &amp; Tab</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a" class="a"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add"><span>Zweiter</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="04e5cbce97c7a43d95273565a64834ee"><span>Zusatz &amp; Tab</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -299,9 +299,9 @@ ZUSATZ
 === Rahmen: zwei Tabs und zusätzlicher Tab, zweiter offen
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add" class="a"><span>Zweiter</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="04e5cbce97c7a43d95273565a64834ee"><span>Zusatz &amp; Tab</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add" class="a"><span>Zweiter</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="04e5cbce97c7a43d95273565a64834ee"><span>Zusatz &amp; Tab</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -331,9 +331,9 @@ ZUSATZ
 === Rahmen: zwei Tabs und zusätzlicher Tab, offener Tab gelöscht
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a" class="a"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add"><span>Zweiter</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="04e5cbce97c7a43d95273565a64834ee"><span>Zusatz &amp; Tab</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a" class="a"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add"><span>Zweiter</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="04e5cbce97c7a43d95273565a64834ee"><span>Zusatz &amp; Tab</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -376,8 +376,8 @@ ZUSATZ
 === Rahmen: Tab ohne Felder
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a" class="a"><span>Erster &amp; Tab</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add"><span>Zweiter</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="ea9fde88ff2cedeefee860ed18be152a" class="a"><span>Erster &amp; Tab</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="9f9b36052d82c0de5d3db673c67e1add"><span>Zweiter</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -397,8 +397,8 @@ ZUSATZ
 === Rahmen: Zahl als Tab-ID, zwei Fieldsets
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="5290d4ef899e5cd9a0afa908aa333c00" class="a"><span>Null</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="1" data-post="50" data-tab="ab3c0ce390b081515505401c3d7ffa35"><span>Sieben</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="5290d4ef899e5cd9a0afa908aa333c00" class="a"><span>Null</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="1" data-post="50" data-tab="ab3c0ce390b081515505401c3d7ffa35"><span>Sieben</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -475,26 +475,26 @@ ZUSATZ
                                             <div class="card-label"><div class="card-label-help"><span class="label">Label &amp; &lt;b&gt;</span><button type="button" class="card-help-button _fieldHelp" data-title="Label &amp; &lt;b&gt;" title="[content.helpShow&amp;]" aria-label="[content.helpShow&amp;]: Label &amp; &lt;b&gt;" aria-haspopup="dialog">{Symbol info-circle}</button><template class="_fieldHelpContent"><p>Hilfe</p></template></div><p>Hinweis &amp; mehr</p></div>
                                             <div class="card-content">
                                                 <div class="card-action" data-cb="fieldAction" data-cb-options="{&quot;url&quot;:&quot;http://backend.test/ajax/fieldAction.php&quot;,&quot;text&quot;:{&quot;run&quot;:&quot;[fieldAction.run&amp;]&quot;,&quot;error&quot;:&quot;[fieldAction.errorRequest&amp;]&quot;,&quot;access&quot;:&quot;[fieldAction.errorAccess&amp;]&quot;}}">
-                                                    <a href="javascript:;" class="btn btn-blue _fieldAction" data-field="10" data-container="1" data-zone="media" data-prefix="content" data-hash="a259fa4ceedf058033085b99b404e9a78658938c7d4546f2639a2421359b5ded">Los &amp; weiter</a>
+                                                    <button type="button" class="btn btn-blue _fieldAction" data-field="10" data-container="1" data-zone="media" data-prefix="content" data-hash="a259fa4ceedf058033085b99b404e9a78658938c7d4546f2639a2421359b5ded">Los &amp; weiter</button>
                                                     <span class="card-action-message" aria-live="polite"></span>
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
-<a href="javascript:;" class="btn btn-blue _fieldAction" data-field="10" data-container="1" data-zone="media" data-prefix="content[8][new-1]" data-hash="a259fa4ceedf058033085b99b404e9a78658938c7d4546f2639a2421359b5ded">Los &amp; weiter</a>
+<button type="button" class="btn btn-blue _fieldAction" data-field="10" data-container="1" data-zone="media" data-prefix="content[8][new-1]" data-hash="a259fa4ceedf058033085b99b404e9a78658938c7d4546f2639a2421359b5ded">Los &amp; weiter</button>
 
 === Aktion ohne Einstellungen
                                         <div class="card-field" data-field-id="10">
                                             <div class="card-label"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content">
                                                 <div class="card-action" data-cb="fieldAction" data-cb-options="{&quot;url&quot;:&quot;http://backend.test/ajax/fieldAction.php&quot;,&quot;text&quot;:{&quot;run&quot;:&quot;[fieldAction.run&amp;]&quot;,&quot;error&quot;:&quot;[fieldAction.errorRequest&amp;]&quot;,&quot;access&quot;:&quot;[fieldAction.errorAccess&amp;]&quot;}}">
-                                                    <a href="javascript:;" class="btn btn-blue _fieldAction" data-field="10" data-container="1" data-zone="content" data-prefix="content" data-hash="f2c2fd7dd74f235252e9d7d6b2b32bb84e407f144acd2a36e4165aff676f1549">Label &amp; &lt;b&gt;</a>
+                                                    <button type="button" class="btn btn-blue _fieldAction" data-field="10" data-container="1" data-zone="content" data-prefix="content" data-hash="f2c2fd7dd74f235252e9d7d6b2b32bb84e407f144acd2a36e4165aff676f1549">Label &amp; &lt;b&gt;</button>
                                                     <span class="card-action-message" aria-live="polite"></span>
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
-<a href="javascript:;" class="btn btn-blue _fieldAction" data-field="10" data-container="1" data-zone="content" data-prefix="content[8][new-1]" data-hash="f2c2fd7dd74f235252e9d7d6b2b32bb84e407f144acd2a36e4165aff676f1549">Label &amp; &lt;b&gt;</a>
+<button type="button" class="btn btn-blue _fieldAction" data-field="10" data-container="1" data-zone="content" data-prefix="content[8][new-1]" data-hash="f2c2fd7dd74f235252e9d7d6b2b32bb84e407f144acd2a36e4165aff676f1549">Label &amp; &lt;b&gt;</button>
 
 === Label: Spalte, Hinweis, Hilfe
                                         <div class="card-field" data-field-id="10">
@@ -616,7 +616,7 @@ ZUSATZ
                                                 <div class="card-content-group">
                                                     <input class="form-input" name="content[10][new]" id="_b9bcb44f" style="width: 100%" type="password" value="" autocomplete="new-password">
                                                     <span class="card-content-group-text">
-                                                        <a href="javascript:;">Show password</a>
+                                                        <button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_b9bcb44f&quot;}">[aria.passwordShow&amp;]</button>
                                                     </span>
                                                 </div>
                                             </div>
@@ -624,6 +624,7 @@ ZUSATZ
 --- im Absatz: abweichende Zeilen
 <div class="card-label required"><label for="_705d3210">Label &amp; &lt;b&gt;</label><p>Hinweis</p></div>
 <input class="form-input" name="content[8][new-1][10][new]" id="_705d3210" style="width: 100%" type="password" value="" autocomplete="new-password">
+<button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_705d3210&quot;}">[aria.passwordShow&amp;]</button>
 
 === Label: Pflichtfeld upload
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -639,13 +640,13 @@ ZUSATZ
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <div class="card-label required"><label for="_705d3210">Label &amp; &lt;b&gt;</label><p>Hinweis</p></div>
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Checkbox aus
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -1141,14 +1142,14 @@ ZUSATZ
                                             <div class="card-content">
                                                 <div class="row row-short">
                                                     <div><input class="form-input" id="_b9bcb44f" name="content[10][date]" type="date" value=""></div>
-                                                    <div><input class="form-input" name="content[10][time]" type="time" value=""></div>
+                                                    <div><input class="form-input" name="content[10][time]" type="time" aria-label="Label &amp; &lt;b&gt;: [aria.time&amp;]" value=""></div>
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <div class="card-label"><label for="_705d3210">Label &amp; &lt;b&gt;</label></div>
 <div><input class="form-input" id="_705d3210" name="content[8][new-1][10][date]" type="date" value=""></div>
-<div><input class="form-input" name="content[8][new-1][10][time]" type="time" value=""></div>
+<div><input class="form-input" name="content[8][new-1][10][time]" type="time" aria-label="Label &amp; &lt;b&gt;: [aria.time&amp;]" value=""></div>
 
 === Datum mit Zeit
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -1156,14 +1157,14 @@ ZUSATZ
                                             <div class="card-content">
                                                 <div class="row row-short">
                                                     <div><input class="form-input" id="_b9bcb44f" name="content[10][date]" type="date" value="2026-03-09"></div>
-                                                    <div><input class="form-input" name="content[10][time]" type="time" value="14:05"></div>
+                                                    <div><input class="form-input" name="content[10][time]" type="time" aria-label="Label &amp; &lt;b&gt;: [aria.time&amp;]" value="14:05"></div>
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <div class="card-label"><label for="_705d3210">Label &amp; &lt;b&gt;</label></div>
 <div><input class="form-input" id="_705d3210" name="content[8][new-1][10][date]" type="date" value="2026-03-09"></div>
-<div><input class="form-input" name="content[8][new-1][10][time]" type="time" value="14:05"></div>
+<div><input class="form-input" name="content[8][new-1][10][time]" type="time" aria-label="Label &amp; &lt;b&gt;: [aria.time&amp;]" value="14:05"></div>
 
 === Datum ohne Zeitwert
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -1171,14 +1172,14 @@ ZUSATZ
                                             <div class="card-content">
                                                 <div class="row row-short">
                                                     <div><input class="form-input" id="_b9bcb44f" name="content[10][date]" type="date" value=""></div>
-                                                    <div><input class="form-input" name="content[10][time]" type="time" value=""></div>
+                                                    <div><input class="form-input" name="content[10][time]" type="time" aria-label="Label &amp; &lt;b&gt;: [aria.time&amp;]" value=""></div>
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <div class="card-label"><label for="_705d3210">Label &amp; &lt;b&gt;</label></div>
 <div><input class="form-input" id="_705d3210" name="content[8][new-1][10][date]" type="date" value=""></div>
-<div><input class="form-input" name="content[8][new-1][10][time]" type="time" value=""></div>
+<div><input class="form-input" name="content[8][new-1][10][time]" type="time" aria-label="Label &amp; &lt;b&gt;: [aria.time&amp;]" value=""></div>
 
 === Datum lesen
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -2301,7 +2302,7 @@ Zeile &amp; 2</textarea>
                                                 <div class="card-content-group">
                                                     <input class="form-input" name="content[10][new]" id="_b9bcb44f" style="width: 100%" type="password" value="" autocomplete="new-password" placeholder="[label.passwordKeep&amp;]">
                                                     <span class="card-content-group-text">
-                                                        <a href="javascript:;">Show password</a>
+                                                        <button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_b9bcb44f&quot;}">[aria.passwordShow&amp;]</button>
                                                     </span>
                                                 </div>
                                                 <div class="card-content-checkbox">
@@ -2315,6 +2316,7 @@ Zeile &amp; 2</textarea>
 --- im Absatz: abweichende Zeilen
 <div class="card-label"><label for="_705d3210">Label &amp; &lt;b&gt;</label></div>
 <input class="form-input" name="content[8][new-1][10][new]" id="_705d3210" style="width: 100%" type="password" value="" autocomplete="new-password" placeholder="[label.passwordKeep&amp;]">
+<button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_705d3210&quot;}">[aria.passwordShow&amp;]</button>
 <label for="_705d3210-delete">
 <input class="form-checkbox" type="checkbox" name="content[8][new-1][10][delete]" id="_705d3210-delete" value="1">
 
@@ -2325,7 +2327,7 @@ Zeile &amp; 2</textarea>
                                                 <div class="card-content-group">
                                                     <input class="form-input" name="content[10][new]" id="_b9bcb44f" style="width: 100%" type="password" value="" autocomplete="new-password">
                                                     <span class="card-content-group-text">
-                                                        <a href="javascript:;">Show password</a>
+                                                        <button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_b9bcb44f&quot;}">[aria.passwordShow&amp;]</button>
                                                     </span>
                                                 </div>
                                             </div>
@@ -2333,6 +2335,7 @@ Zeile &amp; 2</textarea>
 --- im Absatz: abweichende Zeilen
 <div class="card-label"><label for="_705d3210">Label &amp; &lt;b&gt;</label></div>
 <input class="form-input" name="content[8][new-1][10][new]" id="_705d3210" style="width: 100%" type="password" value="" autocomplete="new-password">
+<button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_705d3210&quot;}">[aria.passwordShow&amp;]</button>
 
 === Passwort Fehler
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -2341,7 +2344,7 @@ Zeile &amp; 2</textarea>
                                                 <div class="card-content-group">
                                                     <input class="form-input" name="content[10][new]" id="_b9bcb44f" style="width: 50%" type="password" value="" autocomplete="new-password" placeholder="[label.passwordKeep&amp;]">
                                                     <span class="card-content-group-text">
-                                                        <a href="javascript:;">Show password</a>
+                                                        <button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_b9bcb44f&quot;}">[aria.passwordShow&amp;]</button>
                                                     </span>
                                                 </div>
                                                 <div class="card-content-checkbox">
@@ -2355,6 +2358,7 @@ Zeile &amp; 2</textarea>
 --- im Absatz: abweichende Zeilen
 <div class="card-label error"><label for="_705d3210">Label &amp; &lt;b&gt;</label></div>
 <input class="form-input" name="content[8][new-1][10][new]" id="_705d3210" style="width: 50%" type="password" value="" autocomplete="new-password" placeholder="[label.passwordKeep&amp;]">
+<button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_705d3210&quot;}">[aria.passwordShow&amp;]</button>
 <label for="_705d3210-delete">
 <input class="form-checkbox" type="checkbox" name="content[8][new-1][10][delete]" id="_705d3210-delete" value="1">
 
@@ -2365,7 +2369,7 @@ Zeile &amp; 2</textarea>
                                                 <div class="card-content-group">
                                                     <input class="form-input" name="content[10][new]" id="_b9bcb44f" style="width: 50%" type="password" value="neu&quot;1" autocomplete="new-password" placeholder="[label.passwordKeep&amp;]">
                                                     <span class="card-content-group-text">
-                                                        <a href="javascript:;">Show password</a>
+                                                        <button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_b9bcb44f&quot;}">[aria.passwordShow&amp;]</button>
                                                     </span>
                                                 </div>
                                                 <div class="card-content-checkbox">
@@ -2379,6 +2383,7 @@ Zeile &amp; 2</textarea>
 --- im Absatz: abweichende Zeilen
 <div class="card-label error"><label for="_705d3210">Label &amp; &lt;b&gt;</label></div>
 <input class="form-input" name="content[8][new-1][10][new]" id="_705d3210" style="width: 50%" type="password" value="neu&quot;1" autocomplete="new-password" placeholder="[label.passwordKeep&amp;]">
+<button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_705d3210&quot;}">[aria.passwordShow&amp;]</button>
 <label for="_705d3210-delete">
 <input class="form-checkbox" type="checkbox" name="content[8][new-1][10][delete]" id="_705d3210-delete" value="1" checked>
 
@@ -2389,7 +2394,7 @@ Zeile &amp; 2</textarea>
                                                 <div class="card-content-group">
                                                     <input class="form-input" name="content[10][new]" id="_b9bcb44f" style="width: 100%" type="password" value="" autocomplete="new-password" placeholder="[label.passwordKeep&amp;]">
                                                     <span class="card-content-group-text">
-                                                        <a href="javascript:;">Show password</a>
+                                                        <button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_b9bcb44f&quot;}">[aria.passwordShow&amp;]</button>
                                                     </span>
                                                 </div>
                                             </div>
@@ -2397,6 +2402,7 @@ Zeile &amp; 2</textarea>
 --- im Absatz: abweichende Zeilen
 <div class="card-label"><label for="_705d3210">Label &amp; &lt;b&gt;</label></div>
 <input class="form-input" name="content[8][new-1][10][new]" id="_705d3210" style="width: 100%" type="password" value="" autocomplete="new-password" placeholder="[label.passwordKeep&amp;]">
+<button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_705d3210&quot;}">[aria.passwordShow&amp;]</button>
 
 === Passwort Pflichtfeld
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -2405,7 +2411,7 @@ Zeile &amp; 2</textarea>
                                                 <div class="card-content-group">
                                                     <input class="form-input" name="content[10][new]" id="_b9bcb44f" style="width: 100%" type="password" value="" autocomplete="new-password" placeholder="[label.passwordKeep&amp;]">
                                                     <span class="card-content-group-text">
-                                                        <a href="javascript:;">Show password</a>
+                                                        <button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_b9bcb44f&quot;}">[aria.passwordShow&amp;]</button>
                                                     </span>
                                                 </div>
                                             </div>
@@ -2413,6 +2419,7 @@ Zeile &amp; 2</textarea>
 --- im Absatz: abweichende Zeilen
 <div class="card-label required"><label for="_705d3210">Label &amp; &lt;b&gt;</label></div>
 <input class="form-input" name="content[8][new-1][10][new]" id="_705d3210" style="width: 100%" type="password" value="" autocomplete="new-password" placeholder="[label.passwordKeep&amp;]">
+<button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_705d3210&quot;}">[aria.passwordShow&amp;]</button>
 
 === Passwort Muster, leer erlaubt
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -2421,7 +2428,7 @@ Zeile &amp; 2</textarea>
                                                 <div class="card-content-group">
                                                     <input class="form-input" name="content[10][new]" id="_b9bcb44f" style="width: 100%" type="password" value="" autocomplete="new-password" placeholder="[label.passwordKeep&amp;]">
                                                     <span class="card-content-group-text">
-                                                        <a href="javascript:;">Show password</a>
+                                                        <button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_b9bcb44f&quot;}">[aria.passwordShow&amp;]</button>
                                                     </span>
                                                 </div>
                                                 <div class="card-content-checkbox">
@@ -2435,6 +2442,7 @@ Zeile &amp; 2</textarea>
 --- im Absatz: abweichende Zeilen
 <div class="card-label"><label for="_705d3210">Label &amp; &lt;b&gt;</label></div>
 <input class="form-input" name="content[8][new-1][10][new]" id="_705d3210" style="width: 100%" type="password" value="" autocomplete="new-password" placeholder="[label.passwordKeep&amp;]">
+<button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_705d3210&quot;}">[aria.passwordShow&amp;]</button>
 <label for="_705d3210-delete">
 <input class="form-checkbox" type="checkbox" name="content[8][new-1][10][delete]" id="_705d3210-delete" value="1">
 
@@ -2445,7 +2453,7 @@ Zeile &amp; 2</textarea>
                                                 <div class="card-content-group">
                                                     <input class="form-input" name="content[10][new]" id="_b9bcb44f" style="width: 100%" type="password" value="" autocomplete="new-password" placeholder="[label.passwordKeep&amp;]">
                                                     <span class="card-content-group-text">
-                                                        <a href="javascript:;">Show password</a>
+                                                        <button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_b9bcb44f&quot;}">[aria.passwordShow&amp;]</button>
                                                     </span>
                                                 </div>
                                             </div>
@@ -2453,6 +2461,7 @@ Zeile &amp; 2</textarea>
 --- im Absatz: abweichende Zeilen
 <div class="card-label"><label for="_705d3210">Label &amp; &lt;b&gt;</label></div>
 <input class="form-input" name="content[8][new-1][10][new]" id="_705d3210" style="width: 100%" type="password" value="" autocomplete="new-password" placeholder="[label.passwordKeep&amp;]">
+<button type="button" aria-pressed="false" data-cb="showPassword" data-cb-options="{&quot;id&quot;:&quot;_705d3210&quot;}">[aria.passwordShow&amp;]</button>
 
 === Passwort lesen
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -2478,23 +2487,23 @@ Zeile &amp; 2</textarea>
                                             <div class="card-label"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content">
                                                 <input id="_b9bcb44f" name="content[10]" type="hidden" value="30,36,40">
-                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
                                                     <li data-article="30">
                                                         <div>
-                                                            <span class="name"><a href="javascript:;">Berta &amp; Co</a></span>
-                                                            <span class="remove"><a href="javascript:;"></a></span>
+                                                            <span class="name"><span>Berta &amp; Co</span></span>
+                                                            <span class="remove"><button type="button" aria-label="[aria.linkRemove&amp;]: Berta &amp; Co"></button></span>
                                                         </div>
                                                     </li>
                                                     <li data-article="36">
                                                         <div>
-                                                            <span class="name"><a href="javascript:;">[untitled&amp;]</a></span>
-                                                            <span class="remove"><a href="javascript:;"></a></span>
+                                                            <span class="name"><span>[untitled&amp;]</span></span>
+                                                            <span class="remove"><button type="button" aria-label="[aria.linkRemove&amp;]: [untitled&amp;]"></button></span>
                                                         </div>
                                                     </li>
                                                     <li data-article="40">
                                                         <div>
-                                                            <span class="name"><a href="javascript:;">Medium</a></span>
-                                                            <span class="remove"><a href="javascript:;"></a></span>
+                                                            <span class="name"><span>Medium</span></span>
+                                                            <span class="remove"><button type="button" aria-label="[aria.linkRemove&amp;]: Medium"></button></span>
                                                         </div>
                                                     </li>
                                                 </ul>
@@ -2503,7 +2512,7 @@ Zeile &amp; 2</textarea>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <input id="_705d3210" name="content[8][new-1][10]" type="hidden" value="30,36,40">
-<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
 <a class="btn btn-icon btn-blue addRelation openLightbox" href="http://backend.test/relation/?container=3&field=10&hash=_705d3210&lightbox=1">{Symbol plus}[content.addRelation&amp;]</a>
 
 === link Suche leer
@@ -2511,14 +2520,14 @@ Zeile &amp; 2</textarea>
                                             <div class="card-label required"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content">
                                                 <input id="_b9bcb44f" name="content[10]" type="hidden" value="">
-                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
                                                 </ul>
                                                 <a class="btn btn-icon btn-blue addRelation openLightbox" href="http://backend.test/relation/?container=3&field=10&hash=_b9bcb44f&lightbox=1">{Symbol plus}[content.addRelation&amp;]</a>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <input id="_705d3210" name="content[8][new-1][10]" type="hidden" value="">
-<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
 <a class="btn btn-icon btn-blue addRelation openLightbox" href="http://backend.test/relation/?container=3&field=10&hash=_705d3210&lightbox=1">{Symbol plus}[content.addRelation&amp;]</a>
 
 === link Suche sortierbar
@@ -2526,11 +2535,11 @@ Zeile &amp; 2</textarea>
                                             <div class="card-label"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content">
                                                 <input id="_b9bcb44f" name="content[10]" type="hidden" value="30">
-                                                <ul class="card-lookup sortable _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:true}">
+                                                <ul class="card-lookup sortable _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:true}" data-remove="[aria.linkRemove&amp;]">
                                                     <li data-article="30">
                                                         <div>
-                                                            <span class="name"><a href="javascript:;">Berta &amp; Co</a></span>
-                                                            <span class="remove"><a href="javascript:;"></a></span>
+                                                            <span class="name"><span>Berta &amp; Co</span></span>
+                                                            <span class="remove"><button type="button" aria-label="[aria.linkRemove&amp;]: Berta &amp; Co"></button></span>
                                                         </div>
                                                     </li>
                                                 </ul>
@@ -2539,7 +2548,7 @@ Zeile &amp; 2</textarea>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <input id="_705d3210" name="content[8][new-1][10]" type="hidden" value="30">
-<ul class="card-lookup sortable _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:true}">
+<ul class="card-lookup sortable _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:true}" data-remove="[aria.linkRemove&amp;]">
 <a class="btn btn-icon btn-blue addRelation openLightbox" href="http://backend.test/relation/?container=3&field=10&hash=_705d3210&lightbox=1">{Symbol plus}[content.addRelation&amp;]</a>
 
 === link Suche, Benutzer mit Recht an einem Container
@@ -2547,11 +2556,11 @@ Zeile &amp; 2</textarea>
                                             <div class="card-label"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content">
                                                 <input id="_b9bcb44f" name="content[10]" type="hidden" value="30">
-                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
                                                     <li data-article="30">
                                                         <div>
-                                                            <span class="name"><a href="javascript:;">Berta &amp; Co</a></span>
-                                                            <span class="remove"><a href="javascript:;"></a></span>
+                                                            <span class="name"><span>Berta &amp; Co</span></span>
+                                                            <span class="remove"><button type="button" aria-label="[aria.linkRemove&amp;]: Berta &amp; Co"></button></span>
                                                         </div>
                                                     </li>
                                                 </ul>
@@ -2560,7 +2569,7 @@ Zeile &amp; 2</textarea>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <input id="_705d3210" name="content[8][new-1][10]" type="hidden" value="30">
-<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
 <a class="btn btn-icon btn-blue addRelation openLightbox" href="http://backend.test/relation/?container=3&field=10&hash=_705d3210&lightbox=1">{Symbol plus}[content.addRelation&amp;]</a>
 
 === link Suche, Benutzer ohne Recht
@@ -2568,11 +2577,11 @@ Zeile &amp; 2</textarea>
                                             <div class="card-label"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content">
                                                 <input id="_b9bcb44f" name="content[10]" type="hidden" value="40">
-                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
                                                     <li data-article="40">
                                                         <div>
-                                                            <span class="name"><a href="javascript:;">Medium</a></span>
-                                                            <span class="remove"><a href="javascript:;"></a></span>
+                                                            <span class="name"><span>Medium</span></span>
+                                                            <span class="remove"><button type="button" aria-label="[aria.linkRemove&amp;]: Medium"></button></span>
                                                         </div>
                                                     </li>
                                                 </ul>
@@ -2580,7 +2589,7 @@ Zeile &amp; 2</textarea>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <input id="_705d3210" name="content[8][new-1][10]" type="hidden" value="40">
-<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
 
 === link Suche lesen
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -4259,23 +4268,23 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                             <div class="card-label"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content">
                                                 <input id="_b9bcb44f" name="content[10]" type="hidden" value="30,36,40">
-                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
                                                     <li data-article="30">
                                                         <div>
-                                                            <span class="name"><a href="javascript:;">Berta &amp; Co</a></span>
-                                                            <span class="remove"><a href="javascript:;"></a></span>
+                                                            <span class="name"><span>Berta &amp; Co</span></span>
+                                                            <span class="remove"><button type="button" aria-label="[aria.linkRemove&amp;]: Berta &amp; Co"></button></span>
                                                         </div>
                                                     </li>
                                                     <li data-article="36">
                                                         <div>
-                                                            <span class="name"><a href="javascript:;">[untitled&amp;]</a></span>
-                                                            <span class="remove"><a href="javascript:;"></a></span>
+                                                            <span class="name"><span>[untitled&amp;]</span></span>
+                                                            <span class="remove"><button type="button" aria-label="[aria.linkRemove&amp;]: [untitled&amp;]"></button></span>
                                                         </div>
                                                     </li>
                                                     <li data-article="40">
                                                         <div>
-                                                            <span class="name"><a href="javascript:;">Medium</a></span>
-                                                            <span class="remove"><a href="javascript:;"></a></span>
+                                                            <span class="name"><span>Medium</span></span>
+                                                            <span class="remove"><button type="button" aria-label="[aria.linkRemove&amp;]: Medium"></button></span>
                                                         </div>
                                                     </li>
                                                 </ul>
@@ -4284,7 +4293,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                         </div>
 --- im Absatz: abweichende Zeilen
 <input id="_705d3210" name="content[8][new-1][10]" type="hidden" value="30,36,40">
-<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
 <a class="btn btn-icon btn-blue addRelation openLightbox" href="http://backend.test/relation/?container=3&field=10&hash=_705d3210&lightbox=1">{Symbol plus}[content.addRelation&amp;]</a>
 
 === relation Suche leer
@@ -4292,14 +4301,14 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                             <div class="card-label required"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content">
                                                 <input id="_b9bcb44f" name="content[10]" type="hidden" value="">
-                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
                                                 </ul>
                                                 <a class="btn btn-icon btn-blue addRelation openLightbox" href="http://backend.test/relation/?container=3&field=10&hash=_b9bcb44f&lightbox=1">{Symbol plus}[content.addRelation&amp;]</a>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <input id="_705d3210" name="content[8][new-1][10]" type="hidden" value="">
-<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
 <a class="btn btn-icon btn-blue addRelation openLightbox" href="http://backend.test/relation/?container=3&field=10&hash=_705d3210&lightbox=1">{Symbol plus}[content.addRelation&amp;]</a>
 
 === relation Suche sortierbar
@@ -4307,11 +4316,11 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                             <div class="card-label"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content">
                                                 <input id="_b9bcb44f" name="content[10]" type="hidden" value="30">
-                                                <ul class="card-lookup sortable _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:true}">
+                                                <ul class="card-lookup sortable _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:true}" data-remove="[aria.linkRemove&amp;]">
                                                     <li data-article="30">
                                                         <div>
-                                                            <span class="name"><a href="javascript:;">Berta &amp; Co</a></span>
-                                                            <span class="remove"><a href="javascript:;"></a></span>
+                                                            <span class="name"><span>Berta &amp; Co</span></span>
+                                                            <span class="remove"><button type="button" aria-label="[aria.linkRemove&amp;]: Berta &amp; Co"></button></span>
                                                         </div>
                                                     </li>
                                                 </ul>
@@ -4320,7 +4329,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                         </div>
 --- im Absatz: abweichende Zeilen
 <input id="_705d3210" name="content[8][new-1][10]" type="hidden" value="30">
-<ul class="card-lookup sortable _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:true}">
+<ul class="card-lookup sortable _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:true}" data-remove="[aria.linkRemove&amp;]">
 <a class="btn btn-icon btn-blue addRelation openLightbox" href="http://backend.test/relation/?container=3&field=10&hash=_705d3210&lightbox=1">{Symbol plus}[content.addRelation&amp;]</a>
 
 === relation Suche, Benutzer mit Recht an einem Container
@@ -4328,11 +4337,11 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                             <div class="card-label"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content">
                                                 <input id="_b9bcb44f" name="content[10]" type="hidden" value="30">
-                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
                                                     <li data-article="30">
                                                         <div>
-                                                            <span class="name"><a href="javascript:;">Berta &amp; Co</a></span>
-                                                            <span class="remove"><a href="javascript:;"></a></span>
+                                                            <span class="name"><span>Berta &amp; Co</span></span>
+                                                            <span class="remove"><button type="button" aria-label="[aria.linkRemove&amp;]: Berta &amp; Co"></button></span>
                                                         </div>
                                                     </li>
                                                 </ul>
@@ -4341,7 +4350,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                         </div>
 --- im Absatz: abweichende Zeilen
 <input id="_705d3210" name="content[8][new-1][10]" type="hidden" value="30">
-<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
 <a class="btn btn-icon btn-blue addRelation openLightbox" href="http://backend.test/relation/?container=3&field=10&hash=_705d3210&lightbox=1">{Symbol plus}[content.addRelation&amp;]</a>
 
 === relation Suche, Benutzer ohne Recht
@@ -4349,11 +4358,11 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                             <div class="card-label"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content">
                                                 <input id="_b9bcb44f" name="content[10]" type="hidden" value="40">
-                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+                                                <ul class="card-lookup _lookup_b9bcb44f" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
                                                     <li data-article="40">
                                                         <div>
-                                                            <span class="name"><a href="javascript:;">Medium</a></span>
-                                                            <span class="remove"><a href="javascript:;"></a></span>
+                                                            <span class="name"><span>Medium</span></span>
+                                                            <span class="remove"><button type="button" aria-label="[aria.linkRemove&amp;]: Medium"></button></span>
                                                         </div>
                                                     </li>
                                                 </ul>
@@ -4361,7 +4370,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                         </div>
 --- im Absatz: abweichende Zeilen
 <input id="_705d3210" name="content[8][new-1][10]" type="hidden" value="40">
-<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}">
+<ul class="card-lookup _lookup_705d3210" data-cb="lookup" data-cb-options="{&quot;sortable&quot;:false}" data-remove="[aria.linkRemove&amp;]">
 
 === relation Suche lesen
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -5906,16 +5915,16 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                 <div class="card-embeds" data-embed="|10" data-embeds="_6651899c">
                                                     <div class="card-embed">
                                                         <div class="card-embed-controls">
-                                                            <a href="javascript:;" class="open-close close" data-toggle="_c9bb9aa5"></a>
+                                                            <button type="button" class="open-close close" data-toggle="_c9bb9aa5" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
                                                             <span class="space"></span>
-                                                            <a href="javascript:;" class="delete">{Symbol trash}</a>
+                                                            <button type="button" class="delete" aria-label="[aria.embedDelete&amp;]">{Symbol trash}</button>
                                                         </div>
                                                         <div class="toggle-class" data-attr="_c9bb9aa5">
                                                             <input type="hidden" name="content[10][60][embed]" value="1">
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="04a2ca3dd3bcceaced3b436b354e0200" class="a"><span>Text</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="becc59d62e2144f150785e2a3dd4028f"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="04a2ca3dd3bcceaced3b436b354e0200" class="a"><span>Text</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="becc59d62e2144f150785e2a3dd4028f"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -5932,7 +5941,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                             <div class="card-content">
                                                 <div class="row row-short">
                                                     <div><input class="form-input" id="_5ef09af7" name="content[10][60][21][date]" type="date" value="2026-03-09"></div>
-                                                    <div><input class="form-input" name="content[10][60][21][time]" type="time" value="14:05"></div>
+                                                    <div><input class="form-input" name="content[10][60][21][time]" type="time" aria-label="Datum: [aria.time&amp;]" value="14:05"></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -5945,9 +5954,9 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                 <div class="card-embeds" data-embed="|10|60|22" data-embeds="_58c2430d">
                                                     <div class="card-embed">
                                                         <div class="card-embed-controls">
-                                                            <a href="javascript:;" class="open-close close" data-toggle="_2017a03e"></a>
+                                                            <button type="button" class="open-close close" data-toggle="_2017a03e" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
                                                             <span class="space"></span>
-                                                            <a href="javascript:;" class="delete">{Symbol trash}</a>
+                                                            <button type="button" class="delete" aria-label="[aria.embedDelete&amp;]">{Symbol trash}</button>
                                                         </div>
                                                         <div class="toggle-class" data-attr="_2017a03e">
                                                             <input type="hidden" name="content[10][60][22][new-7][embed]" value="1">
@@ -5965,7 +5974,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                         </div>
                                                     </div>
                                                 </div>
-                                                <a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|10|60|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+                                                <button type="button" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|10|60|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
                                             </div>
                                         </div>
 
@@ -5981,16 +5990,16 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                     </div>
                                                     <div class="card-embed">
                                                         <div class="card-embed-controls">
-                                                            <a href="javascript:;" class="open-close close" data-toggle="_780f26b5"></a>
+                                                            <button type="button" class="open-close close" data-toggle="_780f26b5" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
                                                             <span class="space"></span>
-                                                            <a href="javascript:;" class="delete">{Symbol trash}</a>
+                                                            <button type="button" class="delete" aria-label="[aria.embedDelete&amp;]">{Symbol trash}</button>
                                                         </div>
                                                         <div class="toggle-class" data-attr="_780f26b5">
                                                             <input type="hidden" name="content[10][new-2][embed]" value="1">
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="new-2" data-tab="e322e207b6a3b4b315ccdef599db96a2" class="a"><span>Text</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="new-2" data-tab="8a97213bc00edce33e48fd022154a703"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="new-2" data-tab="e322e207b6a3b4b315ccdef599db96a2" class="a"><span>Text</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="new-2" data-tab="8a97213bc00edce33e48fd022154a703"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -6007,7 +6016,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                             <div class="card-content">
                                                 <div class="row row-short">
                                                     <div><input class="form-input" id="_4a207f3c" name="content[10][new-2][21][date]" type="date" value=""></div>
-                                                    <div><input class="form-input" name="content[10][new-2][21][time]" type="time" value=""></div>
+                                                    <div><input class="form-input" name="content[10][new-2][21][time]" type="time" aria-label="Datum: [aria.time&amp;]" value=""></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -6017,7 +6026,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                         <div class="card-field card-field-inline" data-field-id="22">
                                             <div class="card-label"><span class="label">Unter</span></div>
                                             <div class="card-content _1febcbc2">
-                                                <a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|10|new-2|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+                                                <button type="button" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|10|new-2|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
                                             </div>
                                         </div>
 
@@ -6032,60 +6041,60 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                         </div>
                                                     </div>
                                                 </div>
-                                                <a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+                                                <button type="button" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <div class="card-content _705d3210">
 <div class="card-embeds" data-embed="|8|new-1|10" data-embeds="_2a90bdb5">
-<a href="javascript:;" class="open-close close" data-toggle="_713747f5"></a>
+<button type="button" class="open-close close" data-toggle="_713747f5" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
 <div class="toggle-class" data-attr="_713747f5">
 <input type="hidden" name="content[8][new-1][10][60][embed]" value="1">
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="301732f22db66bbd196328f749699e7f" class="a"><span>Text</span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="5e0d1d74ac7e11975f81d40f9765367b"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="301732f22db66bbd196328f749699e7f" class="a"><span>Text</span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="5e0d1d74ac7e11975f81d40f9765367b"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-301732f22db66bbd196328f749699e7f"><!-- Tab ID: 301732f22db66bbd196328f749699e7f -->
 <div class="card-label"><label for="_f2246254">Titel</label></div>
 <input class="form-input" id="_f2246254" name="content[8][new-1][10][60][20]" type="text" value="Absatz &amp; eins">
 <div class="card-label"><label for="_71722aba">Datum</label></div>
 <div><input class="form-input" id="_71722aba" name="content[8][new-1][10][60][21][date]" type="date" value="2026-03-09"></div>
-<div><input class="form-input" name="content[8][new-1][10][60][21][time]" type="time" value="14:05"></div>
+<div><input class="form-input" name="content[8][new-1][10][60][21][time]" type="time" aria-label="Datum: [aria.time&amp;]" value="14:05"></div>
 <div class="card-fieldset _tab-5e0d1d74ac7e11975f81d40f9765367b x"><!-- Tab ID: 5e0d1d74ac7e11975f81d40f9765367b -->
 <div class="card-content _e965a0aa">
 <div class="card-embeds" data-embed="|8|new-1|10|60|22" data-embeds="_af74946a">
-<a href="javascript:;" class="open-close close" data-toggle="_0a4414f1"></a>
+<button type="button" class="open-close close" data-toggle="_0a4414f1" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
 <div class="toggle-class" data-attr="_0a4414f1">
 <input type="hidden" name="content[8][new-1][10][60][22][new-7][embed]" value="1">
 <div class="card-label"><label for="_184600a8">Zahl</label></div>
 <input class="form-input" id="_184600a8" name="content[8][new-1][10][60][22][new-7][25]" type="text" value="5">
-<a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|8|new-1|10|60|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+<button type="button" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|8|new-1|10|60|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
 <div class="card-label"><label for="_9a5c3a01">Workflow</label></div>
-<a href="javascript:;" class="open-close close" data-toggle="_5776262c"></a>
+<button type="button" class="open-close close" data-toggle="_5776262c" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
 <div class="toggle-class" data-attr="_5776262c">
 <input type="hidden" name="content[8][new-1][10][new-2][embed]" value="1">
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="new-2" data-tab="64ef928bc7d88a363233d1616fe194dc" class="a"><span>Text</span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="new-2" data-tab="c525344bbb677d8979aa812f86e19a2b"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="new-2" data-tab="64ef928bc7d88a363233d1616fe194dc" class="a"><span>Text</span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="new-2" data-tab="c525344bbb677d8979aa812f86e19a2b"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-64ef928bc7d88a363233d1616fe194dc"><!-- Tab ID: 64ef928bc7d88a363233d1616fe194dc -->
 <div class="card-label error"><label for="_3f6ab225">Titel</label></div>
 <input class="form-input error" id="_3f6ab225" name="content[8][new-1][10][new-2][20]" type="text" value="">
 <div class="card-label"><label for="_1bc363d0">Datum</label></div>
 <div><input class="form-input" id="_1bc363d0" name="content[8][new-1][10][new-2][21][date]" type="date" value=""></div>
-<div><input class="form-input" name="content[8][new-1][10][new-2][21][time]" type="time" value=""></div>
+<div><input class="form-input" name="content[8][new-1][10][new-2][21][time]" type="time" aria-label="Datum: [aria.time&amp;]" value=""></div>
 <div class="card-fieldset _tab-c525344bbb677d8979aa812f86e19a2b x"><!-- Tab ID: c525344bbb677d8979aa812f86e19a2b -->
 <div class="card-content _42298125">
-<a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|8|new-1|10|new-2|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+<button type="button" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|8|new-1|10|new-2|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
 <div class="card-label"><label for="_0911fc4d">Workflow</label></div>
-<a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|8|new-1|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+<button type="button" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|8|new-1|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
 
 === Absätze leer
                                         <div class="card-field card-field-inline" data-field-id="10">
                                             <div class="card-label"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content _b9bcb44f">
-                                                <a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+                                                <button type="button" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <div class="card-content _705d3210">
-<a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|8|new-1|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+<button type="button" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|8|new-1|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
 
 === Absätze sortierbar, zugeklappt
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -6094,16 +6103,16 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                 <div class="card-embeds sortable" data-embed="|10" data-embeds="_6651899c" data-cb="embeds">
                                                     <div class="card-embed">
                                                         <div class="card-embed-controls">
-                                                            <a href="javascript:;" class="open-close" data-toggle="_c9bb9aa5"></a>
+                                                            <button type="button" class="open-close" data-toggle="_c9bb9aa5" aria-expanded="false" aria-label="[aria.embed&amp;]"></button>
                                                             <span class="space"></span>
-                                                            <a href="javascript:;" class="delete">{Symbol trash}</a>
+                                                            <button type="button" class="delete" aria-label="[aria.embedDelete&amp;]">{Symbol trash}</button>
                                                         </div>
                                                         <div class="toggle-class x" data-attr="_c9bb9aa5">
                                                             <input type="hidden" name="content[10][60][embed]" value="1">
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="04a2ca3dd3bcceaced3b436b354e0200" class="a"><span>Text</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="becc59d62e2144f150785e2a3dd4028f"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="04a2ca3dd3bcceaced3b436b354e0200" class="a"><span>Text</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="becc59d62e2144f150785e2a3dd4028f"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -6120,7 +6129,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                             <div class="card-content">
                                                 <div class="row row-short">
                                                     <div><input class="form-input" id="_5ef09af7" name="content[10][60][21][date]" type="date" value="2026-03-09"></div>
-                                                    <div><input class="form-input" name="content[10][60][21][time]" type="time" value="14:05"></div>
+                                                    <div><input class="form-input" name="content[10][60][21][time]" type="time" aria-label="Datum: [aria.time&amp;]" value="14:05"></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -6133,9 +6142,9 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                 <div class="card-embeds" data-embed="|10|60|22" data-embeds="_58c2430d">
                                                     <div class="card-embed">
                                                         <div class="card-embed-controls">
-                                                            <a href="javascript:;" class="open-close close" data-toggle="_2017a03e"></a>
+                                                            <button type="button" class="open-close close" data-toggle="_2017a03e" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
                                                             <span class="space"></span>
-                                                            <a href="javascript:;" class="delete">{Symbol trash}</a>
+                                                            <button type="button" class="delete" aria-label="[aria.embedDelete&amp;]">{Symbol trash}</button>
                                                         </div>
                                                         <div class="toggle-class" data-attr="_2017a03e">
                                                             <input type="hidden" name="content[10][60][22][new-7][embed]" value="1">
@@ -6153,7 +6162,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                         </div>
                                                     </div>
                                                 </div>
-                                                <a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|10|60|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+                                                <button type="button" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|10|60|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
                                             </div>
                                         </div>
 
@@ -6169,16 +6178,16 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                     </div>
                                                     <div class="card-embed">
                                                         <div class="card-embed-controls">
-                                                            <a href="javascript:;" class="open-close close" data-toggle="_780f26b5"></a>
+                                                            <button type="button" class="open-close close" data-toggle="_780f26b5" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
                                                             <span class="space"></span>
-                                                            <a href="javascript:;" class="delete">{Symbol trash}</a>
+                                                            <button type="button" class="delete" aria-label="[aria.embedDelete&amp;]">{Symbol trash}</button>
                                                         </div>
                                                         <div class="toggle-class" data-attr="_780f26b5">
                                                             <input type="hidden" name="content[10][new-2][embed]" value="1">
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="new-2" data-tab="e322e207b6a3b4b315ccdef599db96a2" class="a"><span>Text</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="new-2" data-tab="8a97213bc00edce33e48fd022154a703"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="new-2" data-tab="e322e207b6a3b4b315ccdef599db96a2" class="a"><span>Text</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="new-2" data-tab="8a97213bc00edce33e48fd022154a703"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -6195,7 +6204,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                             <div class="card-content">
                                                 <div class="row row-short">
                                                     <div><input class="form-input" id="_4a207f3c" name="content[10][new-2][21][date]" type="date" value=""></div>
-                                                    <div><input class="form-input" name="content[10][new-2][21][time]" type="time" value=""></div>
+                                                    <div><input class="form-input" name="content[10][new-2][21][time]" type="time" aria-label="Datum: [aria.time&amp;]" value=""></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -6205,7 +6214,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                         <div class="card-field card-field-inline" data-field-id="22">
                                             <div class="card-label"><span class="label">Unter</span></div>
                                             <div class="card-content _1febcbc2">
-                                                <a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|10|new-2|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+                                                <button type="button" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|10|new-2|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
                                             </div>
                                         </div>
 
@@ -6220,49 +6229,49 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                         </div>
                                                     </div>
                                                 </div>
-                                                <a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|10" data-sortable="1">{Symbol plus}[content.addEmbed&amp;]</a>
+                                                <button type="button" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|10" data-sortable="1">{Symbol plus}[content.addEmbed&amp;]</button>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <div class="card-content _705d3210">
 <div class="card-embeds sortable" data-embed="|8|new-1|10" data-embeds="_2a90bdb5" data-cb="embeds">
-<a href="javascript:;" class="open-close" data-toggle="_713747f5"></a>
+<button type="button" class="open-close" data-toggle="_713747f5" aria-expanded="false" aria-label="[aria.embed&amp;]"></button>
 <div class="toggle-class x" data-attr="_713747f5">
 <input type="hidden" name="content[8][new-1][10][60][embed]" value="1">
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="301732f22db66bbd196328f749699e7f" class="a"><span>Text</span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="5e0d1d74ac7e11975f81d40f9765367b"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="301732f22db66bbd196328f749699e7f" class="a"><span>Text</span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="5e0d1d74ac7e11975f81d40f9765367b"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-301732f22db66bbd196328f749699e7f"><!-- Tab ID: 301732f22db66bbd196328f749699e7f -->
 <div class="card-label"><label for="_f2246254">Titel</label></div>
 <input class="form-input" id="_f2246254" name="content[8][new-1][10][60][20]" type="text" value="Absatz &amp; eins">
 <div class="card-label"><label for="_71722aba">Datum</label></div>
 <div><input class="form-input" id="_71722aba" name="content[8][new-1][10][60][21][date]" type="date" value="2026-03-09"></div>
-<div><input class="form-input" name="content[8][new-1][10][60][21][time]" type="time" value="14:05"></div>
+<div><input class="form-input" name="content[8][new-1][10][60][21][time]" type="time" aria-label="Datum: [aria.time&amp;]" value="14:05"></div>
 <div class="card-fieldset _tab-5e0d1d74ac7e11975f81d40f9765367b x"><!-- Tab ID: 5e0d1d74ac7e11975f81d40f9765367b -->
 <div class="card-content _e965a0aa">
 <div class="card-embeds" data-embed="|8|new-1|10|60|22" data-embeds="_af74946a">
-<a href="javascript:;" class="open-close close" data-toggle="_0a4414f1"></a>
+<button type="button" class="open-close close" data-toggle="_0a4414f1" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
 <div class="toggle-class" data-attr="_0a4414f1">
 <input type="hidden" name="content[8][new-1][10][60][22][new-7][embed]" value="1">
 <div class="card-label"><label for="_184600a8">Zahl</label></div>
 <input class="form-input" id="_184600a8" name="content[8][new-1][10][60][22][new-7][25]" type="text" value="5">
-<a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|8|new-1|10|60|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+<button type="button" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|8|new-1|10|60|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
 <div class="card-label"><label for="_9a5c3a01">Workflow</label></div>
-<a href="javascript:;" class="open-close close" data-toggle="_5776262c"></a>
+<button type="button" class="open-close close" data-toggle="_5776262c" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
 <div class="toggle-class" data-attr="_5776262c">
 <input type="hidden" name="content[8][new-1][10][new-2][embed]" value="1">
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="new-2" data-tab="64ef928bc7d88a363233d1616fe194dc" class="a"><span>Text</span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="new-2" data-tab="c525344bbb677d8979aa812f86e19a2b"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="new-2" data-tab="64ef928bc7d88a363233d1616fe194dc" class="a"><span>Text</span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="new-2" data-tab="c525344bbb677d8979aa812f86e19a2b"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-64ef928bc7d88a363233d1616fe194dc"><!-- Tab ID: 64ef928bc7d88a363233d1616fe194dc -->
 <div class="card-label error"><label for="_3f6ab225">Titel</label></div>
 <input class="form-input error" id="_3f6ab225" name="content[8][new-1][10][new-2][20]" type="text" value="">
 <div class="card-label"><label for="_1bc363d0">Datum</label></div>
 <div><input class="form-input" id="_1bc363d0" name="content[8][new-1][10][new-2][21][date]" type="date" value=""></div>
-<div><input class="form-input" name="content[8][new-1][10][new-2][21][time]" type="time" value=""></div>
+<div><input class="form-input" name="content[8][new-1][10][new-2][21][time]" type="time" aria-label="Datum: [aria.time&amp;]" value=""></div>
 <div class="card-fieldset _tab-c525344bbb677d8979aa812f86e19a2b x"><!-- Tab ID: c525344bbb677d8979aa812f86e19a2b -->
 <div class="card-content _42298125">
-<a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|8|new-1|10|new-2|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+<button type="button" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|8|new-1|10|new-2|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
 <div class="card-label"><label for="_0911fc4d">Workflow</label></div>
-<a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|8|new-1|10" data-sortable="1">{Symbol plus}[content.addEmbed&amp;]</a>
+<button type="button" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|8|new-1|10" data-sortable="1">{Symbol plus}[content.addEmbed&amp;]</button>
 
 === Absätze Medien
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -6271,16 +6280,16 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                 <div class="card-embeds" data-embed="|10" data-embeds="_6651899c">
                                                     <div class="card-embed">
                                                         <div class="card-embed-controls">
-                                                            <a href="javascript:;" class="open-close close" data-toggle="_27972892"></a>
+                                                            <button type="button" class="open-close close" data-toggle="_27972892" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
                                                             <span class="space"></span>
-                                                            <a href="javascript:;" class="delete">{Symbol trash}</a>
+                                                            <button type="button" class="delete" aria-label="[aria.embedDelete&amp;]">{Symbol trash}</button>
                                                         </div>
                                                         <div class="toggle-class" data-attr="_27972892">
                                                             <input type="hidden" name="content[10][40][embed]" value="1">
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="media" data-container="4" data-post="40" data-tab="de5ffb859386216d3ce04f0c9a5f885c" class="a"><span>Bild</span></a></li>
-                                        <li><a href="javascript:;" data-area="media" data-container="4" data-post="40" data-tab="40756d76a65e54b723166b9f206146a4"><span>Autor</span></a></li>
+                                        <li><button type="button" data-area="media" data-container="4" data-post="40" data-tab="de5ffb859386216d3ce04f0c9a5f885c" class="a"><span>Bild</span></button></li>
+                                        <li><button type="button" data-area="media" data-container="4" data-post="40" data-tab="40756d76a65e54b723166b9f206146a4"><span>Autor</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -6306,24 +6315,24 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                         </div>
                                                     </div>
                                                 </div>
-                                                <a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="4" data-field="10" data-path="|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+                                                <button type="button" class="btn btn-icon btn-blue addRelation" data-target="4" data-field="10" data-path="|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <div class="card-content _705d3210">
 <div class="card-embeds" data-embed="|8|new-1|10" data-embeds="_2a90bdb5">
-<a href="javascript:;" class="open-close close" data-toggle="_425f6c49"></a>
+<button type="button" class="open-close close" data-toggle="_425f6c49" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
 <div class="toggle-class" data-attr="_425f6c49">
 <input type="hidden" name="content[8][new-1][10][40][embed]" value="1">
-<li><a href="javascript:;" data-area="media" data-container="4" data-post="40" data-tab="49c62ba04503a725977925c9f8f85d66" class="a"><span>Bild</span></a></li>
-<li><a href="javascript:;" data-area="media" data-container="4" data-post="40" data-tab="f1d34b237a6625acdc5e9427f282db01"><span>Autor</span></a></li>
+<li><button type="button" data-area="media" data-container="4" data-post="40" data-tab="49c62ba04503a725977925c9f8f85d66" class="a"><span>Bild</span></button></li>
+<li><button type="button" data-area="media" data-container="4" data-post="40" data-tab="f1d34b237a6625acdc5e9427f282db01"><span>Autor</span></button></li>
 <div class="card-fieldset _tab-49c62ba04503a725977925c9f8f85d66"><!-- Tab ID: 49c62ba04503a725977925c9f8f85d66 -->
 <div class="card-label"><label for="_a5fb4225">Titel</label></div>
 <input class="form-input" id="_a5fb4225" name="content[8][new-1][10][40][26]" type="text" value="Medium">
 <div class="card-fieldset _tab-f1d34b237a6625acdc5e9427f282db01 x"><!-- Tab ID: f1d34b237a6625acdc5e9427f282db01 -->
 <div class="card-label"><label for="_4c7ad58c">Autor</label></div>
 <input class="form-input" id="_4c7ad58c" name="content[8][new-1][10][40][27]" type="text" value="">
-<a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="4" data-field="10" data-path="|8|new-1|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+<button type="button" class="btn btn-icon btn-blue addRelation" data-target="4" data-field="10" data-path="|8|new-1|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
 
 === Absätze nur lesen
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -6332,16 +6341,16 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                 <div class="card-embeds" data-embed="|10" data-embeds="_6651899c">
                                                     <div class="card-embed">
                                                         <div class="card-embed-controls">
-                                                            <a href="javascript:;" class="open-close close" data-toggle="_c9bb9aa5"></a>
+                                                            <button type="button" class="open-close close" data-toggle="_c9bb9aa5" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
                                                             <span class="space"></span>
-                                                            <a href="javascript:;" class="delete">{Symbol trash}</a>
+                                                            <button type="button" class="delete" aria-label="[aria.embedDelete&amp;]">{Symbol trash}</button>
                                                         </div>
                                                         <div class="toggle-class" data-attr="_c9bb9aa5">
                                                             <input type="hidden" name="content[10][60][embed]" value="1">
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="04a2ca3dd3bcceaced3b436b354e0200" class="a"><span>Text</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="becc59d62e2144f150785e2a3dd4028f"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="04a2ca3dd3bcceaced3b436b354e0200" class="a"><span>Text</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="becc59d62e2144f150785e2a3dd4028f"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -6358,7 +6367,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                             <div class="card-content">
                                                 <div class="row row-short">
                                                     <div><input class="form-input" id="_5ef09af7" name="content[10][60][21][date]" type="date" value="2026-03-09"></div>
-                                                    <div><input class="form-input" name="content[10][60][21][time]" type="time" value="14:05"></div>
+                                                    <div><input class="form-input" name="content[10][60][21][time]" type="time" aria-label="Datum: [aria.time&amp;]" value="14:05"></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -6371,9 +6380,9 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                 <div class="card-embeds" data-embed="|10|60|22" data-embeds="_58c2430d">
                                                     <div class="card-embed">
                                                         <div class="card-embed-controls">
-                                                            <a href="javascript:;" class="open-close close" data-toggle="_2017a03e"></a>
+                                                            <button type="button" class="open-close close" data-toggle="_2017a03e" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
                                                             <span class="space"></span>
-                                                            <a href="javascript:;" class="delete">{Symbol trash}</a>
+                                                            <button type="button" class="delete" aria-label="[aria.embedDelete&amp;]">{Symbol trash}</button>
                                                         </div>
                                                         <div class="toggle-class" data-attr="_2017a03e">
                                                             <input type="hidden" name="content[10][60][22][new-7][embed]" value="1">
@@ -6391,7 +6400,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                         </div>
                                                     </div>
                                                 </div>
-                                                <a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|10|60|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+                                                <button type="button" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|10|60|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
                                             </div>
                                         </div>
 
@@ -6407,16 +6416,16 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                     </div>
                                                     <div class="card-embed">
                                                         <div class="card-embed-controls">
-                                                            <a href="javascript:;" class="open-close close" data-toggle="_780f26b5"></a>
+                                                            <button type="button" class="open-close close" data-toggle="_780f26b5" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
                                                             <span class="space"></span>
-                                                            <a href="javascript:;" class="delete">{Symbol trash}</a>
+                                                            <button type="button" class="delete" aria-label="[aria.embedDelete&amp;]">{Symbol trash}</button>
                                                         </div>
                                                         <div class="toggle-class" data-attr="_780f26b5">
                                                             <input type="hidden" name="content[10][new-2][embed]" value="1">
                                 <div class="card-tabs">
                                     <ul>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="new-2" data-tab="e322e207b6a3b4b315ccdef599db96a2" class="a"><span>Text</span></a></li>
-                                        <li><a href="javascript:;" data-area="content" data-container="2" data-post="new-2" data-tab="8a97213bc00edce33e48fd022154a703"><span>Mehr</span></a></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="new-2" data-tab="e322e207b6a3b4b315ccdef599db96a2" class="a"><span>Text</span></button></li>
+                                        <li><button type="button" data-area="content" data-container="2" data-post="new-2" data-tab="8a97213bc00edce33e48fd022154a703"><span>Mehr</span></button></li>
                                     </ul>
                                 </div>
                                 <div class="card-body">
@@ -6433,7 +6442,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                             <div class="card-content">
                                                 <div class="row row-short">
                                                     <div><input class="form-input" id="_4a207f3c" name="content[10][new-2][21][date]" type="date" value=""></div>
-                                                    <div><input class="form-input" name="content[10][new-2][21][time]" type="time" value=""></div>
+                                                    <div><input class="form-input" name="content[10][new-2][21][time]" type="time" aria-label="Datum: [aria.time&amp;]" value=""></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -6443,7 +6452,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                         <div class="card-field card-field-inline" data-field-id="22">
                                             <div class="card-label"><span class="label">Unter</span></div>
                                             <div class="card-content _1febcbc2">
-                                                <a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|10|new-2|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+                                                <button type="button" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|10|new-2|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
                                             </div>
                                         </div>
 
@@ -6458,49 +6467,49 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                         </div>
                                                     </div>
                                                 </div>
-                                                <a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+                                                <button type="button" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <div class="card-content _705d3210">
 <div class="card-embeds" data-embed="|8|new-1|10" data-embeds="_2a90bdb5">
-<a href="javascript:;" class="open-close close" data-toggle="_713747f5"></a>
+<button type="button" class="open-close close" data-toggle="_713747f5" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
 <div class="toggle-class" data-attr="_713747f5">
 <input type="hidden" name="content[8][new-1][10][60][embed]" value="1">
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="301732f22db66bbd196328f749699e7f" class="a"><span>Text</span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="60" data-tab="5e0d1d74ac7e11975f81d40f9765367b"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="301732f22db66bbd196328f749699e7f" class="a"><span>Text</span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="60" data-tab="5e0d1d74ac7e11975f81d40f9765367b"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-301732f22db66bbd196328f749699e7f"><!-- Tab ID: 301732f22db66bbd196328f749699e7f -->
 <div class="card-label"><label for="_f2246254">Titel</label></div>
 <input class="form-input" id="_f2246254" name="content[8][new-1][10][60][20]" type="text" value="Absatz &amp; eins">
 <div class="card-label"><label for="_71722aba">Datum</label></div>
 <div><input class="form-input" id="_71722aba" name="content[8][new-1][10][60][21][date]" type="date" value="2026-03-09"></div>
-<div><input class="form-input" name="content[8][new-1][10][60][21][time]" type="time" value="14:05"></div>
+<div><input class="form-input" name="content[8][new-1][10][60][21][time]" type="time" aria-label="Datum: [aria.time&amp;]" value="14:05"></div>
 <div class="card-fieldset _tab-5e0d1d74ac7e11975f81d40f9765367b x"><!-- Tab ID: 5e0d1d74ac7e11975f81d40f9765367b -->
 <div class="card-content _e965a0aa">
 <div class="card-embeds" data-embed="|8|new-1|10|60|22" data-embeds="_af74946a">
-<a href="javascript:;" class="open-close close" data-toggle="_0a4414f1"></a>
+<button type="button" class="open-close close" data-toggle="_0a4414f1" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
 <div class="toggle-class" data-attr="_0a4414f1">
 <input type="hidden" name="content[8][new-1][10][60][22][new-7][embed]" value="1">
 <div class="card-label"><label for="_184600a8">Zahl</label></div>
 <input class="form-input" id="_184600a8" name="content[8][new-1][10][60][22][new-7][25]" type="text" value="5">
-<a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|8|new-1|10|60|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+<button type="button" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|8|new-1|10|60|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
 <div class="card-label"><label for="_9a5c3a01">Workflow</label></div>
-<a href="javascript:;" class="open-close close" data-toggle="_5776262c"></a>
+<button type="button" class="open-close close" data-toggle="_5776262c" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
 <div class="toggle-class" data-attr="_5776262c">
 <input type="hidden" name="content[8][new-1][10][new-2][embed]" value="1">
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="new-2" data-tab="64ef928bc7d88a363233d1616fe194dc" class="a"><span>Text</span></a></li>
-<li><a href="javascript:;" data-area="content" data-container="2" data-post="new-2" data-tab="c525344bbb677d8979aa812f86e19a2b"><span>Mehr</span></a></li>
+<li><button type="button" data-area="content" data-container="2" data-post="new-2" data-tab="64ef928bc7d88a363233d1616fe194dc" class="a"><span>Text</span></button></li>
+<li><button type="button" data-area="content" data-container="2" data-post="new-2" data-tab="c525344bbb677d8979aa812f86e19a2b"><span>Mehr</span></button></li>
 <div class="card-fieldset _tab-64ef928bc7d88a363233d1616fe194dc"><!-- Tab ID: 64ef928bc7d88a363233d1616fe194dc -->
 <div class="card-label error"><label for="_3f6ab225">Titel</label></div>
 <input class="form-input error" id="_3f6ab225" name="content[8][new-1][10][new-2][20]" type="text" value="">
 <div class="card-label"><label for="_1bc363d0">Datum</label></div>
 <div><input class="form-input" id="_1bc363d0" name="content[8][new-1][10][new-2][21][date]" type="date" value=""></div>
-<div><input class="form-input" name="content[8][new-1][10][new-2][21][time]" type="time" value=""></div>
+<div><input class="form-input" name="content[8][new-1][10][new-2][21][time]" type="time" aria-label="Datum: [aria.time&amp;]" value=""></div>
 <div class="card-fieldset _tab-c525344bbb677d8979aa812f86e19a2b x"><!-- Tab ID: c525344bbb677d8979aa812f86e19a2b -->
 <div class="card-content _42298125">
-<a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|8|new-1|10|new-2|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+<button type="button" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="22" data-path="|8|new-1|10|new-2|22" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
 <div class="card-label"><label for="_0911fc4d">Workflow</label></div>
-<a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|8|new-1|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+<button type="button" class="btn btn-icon btn-blue addRelation" data-target="2" data-field="10" data-path="|8|new-1|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
 
 === Absätze ohne Struktur
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -6509,9 +6518,9 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                 <div class="card-embeds" data-embed="|10" data-embeds="_6651899c">
                                                     <div class="card-embed">
                                                         <div class="card-embed-controls">
-                                                            <a href="javascript:;" class="open-close close" data-toggle="_2c7e236c"></a>
+                                                            <button type="button" class="open-close close" data-toggle="_2c7e236c" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
                                                             <span class="space"></span>
-                                                            <a href="javascript:;" class="delete">{Symbol trash}</a>
+                                                            <button type="button" class="delete" aria-label="[aria.embedDelete&amp;]">{Symbol trash}</button>
                                                         </div>
                                                         <div class="toggle-class" data-attr="_2c7e236c">
                                                             <input type="hidden" name="content[10][70][embed]" value="1">
@@ -6521,9 +6530,9 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                     </div>
                                                     <div class="card-embed">
                                                         <div class="card-embed-controls">
-                                                            <a href="javascript:;" class="open-close close" data-toggle="_1558e9b2"></a>
+                                                            <button type="button" class="open-close close" data-toggle="_1558e9b2" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
                                                             <span class="space"></span>
-                                                            <a href="javascript:;" class="delete">{Symbol trash}</a>
+                                                            <button type="button" class="delete" aria-label="[aria.embedDelete&amp;]">{Symbol trash}</button>
                                                         </div>
                                                         <div class="toggle-class" data-attr="_1558e9b2">
                                                             <input type="hidden" name="content[10][71][embed]" value="1">
@@ -6532,19 +6541,19 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                         </div>
                                                     </div>
                                                 </div>
-                                                <a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="10" data-path="|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+                                                <button type="button" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="10" data-path="|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <div class="card-content _705d3210">
 <div class="card-embeds" data-embed="|8|new-1|10" data-embeds="_2a90bdb5">
-<a href="javascript:;" class="open-close close" data-toggle="_56b44da4"></a>
+<button type="button" class="open-close close" data-toggle="_56b44da4" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
 <div class="toggle-class" data-attr="_56b44da4">
 <input type="hidden" name="content[8][new-1][10][70][embed]" value="1">
-<a href="javascript:;" class="open-close close" data-toggle="_2378091c"></a>
+<button type="button" class="open-close close" data-toggle="_2378091c" aria-expanded="true" aria-label="[aria.embed&amp;]"></button>
 <div class="toggle-class" data-attr="_2378091c">
 <input type="hidden" name="content[8][new-1][10][71][embed]" value="1">
-<a href="javascript:;" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="10" data-path="|8|new-1|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</a>
+<button type="button" class="btn btn-icon btn-blue addRelation" data-target="5" data-field="10" data-path="|8|new-1|10" data-sortable="0">{Symbol plus}[content.addEmbed&amp;]</button>
 
 === Suchvorschau
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -7543,20 +7552,20 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <div class="card-label required"><label for="_705d3210">Label &amp; &lt;b&gt;</label><p>Hinweis</p></div>
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload Bild
                                         <div class="card-field card-field-inline" data-field-id="10">
                                             <div class="card-label required"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
-                                                    <div class="card-image" id="_file_3d09b02" data-cb="focusPoint">
+                                                    <div class="card-image" id="_file_3d09b02" data-cb="focusPoint" data-cb-options="{&quot;remove&quot;:&quot;[aria.focusRemove&amp;]&quot;}">
                                                         <span id="_image_3d09b02">
                                                             <i><img src="http://media.test/1/bild.png" alt=""></i>
                                                         </span>
@@ -7591,12 +7600,12 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
-<div class="card-image" id="_file_fd19e29" data-cb="focusPoint">
+<div class="card-image" id="_file_fd19e29" data-cb="focusPoint" data-cb-options="{&quot;remove&quot;:&quot;[aria.focusRemove&amp;]&quot;}">
 <span id="_image_fd19e29">
 <input class="hidden" id="_coordinates_fd19e29" name="content[8][new-1][10][focus]" type="hidden" value="">
 <input id="_51116483" name="content[8][new-1][10][rename]" class="form-input" type="text" value="bild">
@@ -7607,17 +7616,17 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
 <input class="form-checkbox" id="_60631e43" name="content[8][new-1][10][newPath]" type="checkbox" value="1">
 <label for="_364af33d">
 <input class="form-checkbox" id="_364af33d" name="content[8][new-1][10][delete]" type="checkbox" value="1">
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload Bild mit Fokus
                                         <div class="card-field card-field-inline" data-field-id="10">
                                             <div class="card-label required"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
-                                                    <div class="card-image" id="_file_3d09b02" data-cb="focusPoint">
+                                                    <div class="card-image" id="_file_3d09b02" data-cb="focusPoint" data-cb-options="{&quot;remove&quot;:&quot;[aria.focusRemove&amp;]&quot;}">
                                                         <span id="_image_3d09b02">
                                                             <i><img src="http://media.test/1/bild.png" alt=""></i>
-                                                            <div class="circle" id="_circle_3d09b02" style="left: 25%; top: 100%;"><a href="javascript:;"></a></div>
+                                                            <div class="circle" id="_circle_3d09b02" style="left: 25%; top: 100%;"><button type="button" aria-label="[aria.focusRemove&amp;]"></button></div>
                                                         </span>
                                                         <input class="hidden" id="_coordinates_3d09b02" name="content[10][focus]" type="hidden" value="25/100">
                                                     </div>
@@ -7650,14 +7659,14 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
-<div class="card-image" id="_file_fd19e29" data-cb="focusPoint">
+<div class="card-image" id="_file_fd19e29" data-cb="focusPoint" data-cb-options="{&quot;remove&quot;:&quot;[aria.focusRemove&amp;]&quot;}">
 <span id="_image_fd19e29">
-<div class="circle" id="_circle_fd19e29" style="left: 25%; top: 100%;"><a href="javascript:;"></a></div>
+<div class="circle" id="_circle_fd19e29" style="left: 25%; top: 100%;"><button type="button" aria-label="[aria.focusRemove&amp;]"></button></div>
 <input class="hidden" id="_coordinates_fd19e29" name="content[8][new-1][10][focus]" type="hidden" value="25/100">
 <input id="_51116483" name="content[8][new-1][10][rename]" class="form-input" type="text" value="bild">
 <label for="_51116483" class="card-content-group-suffix">.png</label>
@@ -7667,14 +7676,14 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
 <input class="form-checkbox" id="_60631e43" name="content[8][new-1][10][newPath]" type="checkbox" value="1" checked>
 <label for="_364af33d">
 <input class="form-checkbox" id="_364af33d" name="content[8][new-1][10][delete]" type="checkbox" value="1" checked>
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload Bild, falscher Fokus
                                         <div class="card-field card-field-inline" data-field-id="10">
                                             <div class="card-label required"><span class="label">Label &amp; &lt;b&gt;</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
-                                                    <div class="card-image" id="_file_3d09b02" data-cb="focusPoint">
+                                                    <div class="card-image" id="_file_3d09b02" data-cb="focusPoint" data-cb-options="{&quot;remove&quot;:&quot;[aria.focusRemove&amp;]&quot;}">
                                                         <span id="_image_3d09b02">
                                                             <i><img src="http://media.test/1/bild.png" alt=""></i>
                                                         </span>
@@ -7709,12 +7718,12 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
-<div class="card-image" id="_file_fd19e29" data-cb="focusPoint">
+<div class="card-image" id="_file_fd19e29" data-cb="focusPoint" data-cb-options="{&quot;remove&quot;:&quot;[aria.focusRemove&amp;]&quot;}">
 <span id="_image_fd19e29">
 <input class="hidden" id="_coordinates_fd19e29" name="content[8][new-1][10][focus]" type="hidden" value="">
 <input id="_51116483" name="content[8][new-1][10][rename]" class="form-input" type="text" value="bild">
@@ -7725,7 +7734,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
 <input class="form-checkbox" id="_60631e43" name="content[8][new-1][10][newPath]" type="checkbox" value="1">
 <label for="_364af33d">
 <input class="form-checkbox" id="_364af33d" name="content[8][new-1][10][delete]" type="checkbox" value="1">
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload Datei
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -7758,7 +7767,7 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
@@ -7772,7 +7781,7 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
 <input class="form-checkbox" id="_60631e43" name="content[8][new-1][10][newPath]" type="checkbox" value="1">
 <label for="_364af33d">
 <input class="form-checkbox" id="_364af33d" name="content[8][new-1][10][delete]" type="checkbox" value="1">
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload Leerstring
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -7788,13 +7797,13 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
 <div class="card-label required"><label for="_705d3210">Label &amp; &lt;b&gt;</label><p>Hinweis</p></div>
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload Datei fehlt
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -7810,12 +7819,12 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload Fehler 48
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -7848,7 +7857,7 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
@@ -7862,7 +7871,7 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
 <input class="form-checkbox" id="_60631e43" name="content[8][new-1][10][newPath]" type="checkbox" value="1">
 <label for="_364af33d">
 <input class="form-checkbox" id="_364af33d" name="content[8][new-1][10][delete]" type="checkbox" value="1">
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload Fehler 55
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -7895,7 +7904,7 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
@@ -7909,7 +7918,7 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
 <input class="form-checkbox" id="_60631e43" name="content[8][new-1][10][newPath]" type="checkbox" value="1">
 <label for="_364af33d">
 <input class="form-checkbox" id="_364af33d" name="content[8][new-1][10][delete]" type="checkbox" value="1">
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload Fehler 56
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -7942,7 +7951,7 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
@@ -7956,7 +7965,7 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
 <input class="form-checkbox" id="_60631e43" name="content[8][new-1][10][newPath]" type="checkbox" value="1">
 <label for="_364af33d">
 <input class="form-checkbox" id="_364af33d" name="content[8][new-1][10][delete]" type="checkbox" value="1">
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload Fehler 57
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -7989,7 +7998,7 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
@@ -8003,7 +8012,7 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
 <input class="form-checkbox" id="_60631e43" name="content[8][new-1][10][newPath]" type="checkbox" value="1">
 <label for="_364af33d">
 <input class="form-checkbox" id="_364af33d" name="content[8][new-1][10][delete]" type="checkbox" value="1">
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload Fehler 49
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -8036,7 +8045,7 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
@@ -8050,7 +8059,7 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
 <input class="form-checkbox" id="_60631e43" name="content[8][new-1][10][newPath]" type="checkbox" value="1">
 <label for="_364af33d">
 <input class="form-checkbox" id="_364af33d" name="content[8][new-1][10][delete]" type="checkbox" value="1">
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload abgeschickt
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -8066,12 +8075,12 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload abgeschickt, ohne Datei
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -8087,12 +8096,12 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload abgeschickt, Datei aus der Datenbank
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -8125,7 +8134,7 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
@@ -8139,7 +8148,7 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
 <input class="form-checkbox" id="_60631e43" name="content[8][new-1][10][newPath]" type="checkbox" value="1">
 <label for="_364af33d">
 <input class="form-checkbox" id="_364af33d" name="content[8][new-1][10][delete]" type="checkbox" value="1">
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload abgeschickt, neuer Beitrag
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -8155,12 +8164,12 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload abgeschickt, Datei vorhanden
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -8176,12 +8185,12 @@ PHP: getimagesize(): Error reading from media/1/text.txt!
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
 --- im Absatz: abweichende Zeilen
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 
 === Upload lesen, Bild
                                         <div class="card-field card-field-inline" data-field-id="10">
@@ -8357,12 +8366,12 @@ PDO error cbContentEdit #09: SQLSTATE[42S02]: Base table or view not found: 1146
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;">
+                                                    <input type="file" class="file-input" name="content[10][file]" id="_b9bcb44f" style="display: none;" aria-hidden="true">
                                                 </div>
                                             </div>
                                         </div>
 
 PDO error cbContentEdit #01: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'DB.cube_content' doesn't exist
 --- im Absatz: abweichende Zeilen
-<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;">
+<input type="file" class="file-input" name="content[8][new-1][10][file]" id="_705d3210" style="display: none;" aria-hidden="true">
 

@@ -86,7 +86,7 @@ unset($error);
                         <div class="card-tabs">
                             <ul>
 <?php foreach( $tabs as $i => $tab ) { ?>
-                                <li><a href="javascript:;" data-area="settingsRole" data-tab="<?php echo $i; ?>"<?php echo $activeTab === $i ? ' class="a"' : ''; ?>><span><?php echo cbHtml($lang['tab'][$tab]); ?></span></a></li>
+                                <li><button type="button" data-area="settingsRole" data-tab="<?php echo $i; ?>"<?php echo $activeTab === $i ? ' class="a"' : ''; ?>><span><?php echo cbHtml($lang['tab'][$tab]); ?></span></button></li>
 <?php } ?>
                             </ul>
                         </div>
@@ -282,7 +282,7 @@ if( !$role->deleted ) {
         <div class="modal-header">
             <div class="row">
                 <div class="col"><h5><?php echo cbHtml($lightboxHeadline); ?></h5></div>
-                <div class="col"><a href="javascript:;" class="close"><?php echo cbHtml($lang['closeModal']); ?></a></div>
+                <div class="col"><button type="button" class="close"><?php echo cbHtml($lang['closeModal']); ?></button></div>
             </div>
         </div>
         <div class="modal-body">
@@ -290,8 +290,8 @@ if( !$role->deleted ) {
         </div>
         <div class="modal-footer">
             <div class="row">
-                <div class="col"><a href="javascript:;" class="btn btn-ghost btn-white close" data-lightbox="<?php echo $lightboxId; ?>"><?php echo cbHtml($lang['button']['cancel']); ?></a></div>
-                <div class="col"><a href="javascript:;" class="btn btn-red focus" data-submit="formSubmit"><?php echo cbHtml($lightboxButton); ?></a></div>
+                <div class="col"><button type="button" class="btn btn-ghost btn-white close" data-lightbox="<?php echo $lightboxId; ?>"><?php echo cbHtml($lang['button']['cancel']); ?></button></div>
+                <div class="col"><button type="button" class="btn btn-red focus" data-submit="formSubmit"><?php echo cbHtml($lightboxButton); ?></button></div>
             </div>
         </div>
         <form accept-charset="utf-8" action="<?php echo $baseUrl .'?'. cbBuildQuery(['action' => $lightboxAction]); ?>" class="x" enctype="multipart/form-data" id="formSubmit" method="post">

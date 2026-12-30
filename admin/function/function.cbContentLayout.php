@@ -61,7 +61,7 @@ function cbContentLayoutTabs(
                                     <ul>'."\n";
 
     foreach( $layout['tabs'] as $tabId => $tab ) {
-        $data .= '                                        <li><a href="javascript:;" data-area="'. $layout['zone'] .'" data-container="'. $layout['containerId'] .'" data-post="'. $layout['postId'] .'" data-tab="'. $tabId .'"'. ( $tabId === $layout['active'] ? ' class="a"' : '' ) .'><span>'. cbHtml($tab) . ( $badges[$tabId] ?? '' ) ."</span></a></li>\n";
+        $data .= '                                        <li><button type="button" data-area="'. $layout['zone'] .'" data-container="'. $layout['containerId'] .'" data-post="'. $layout['postId'] .'" data-tab="'. $tabId .'"'. ( $tabId === $layout['active'] ? ' class="a"' : '' ) .'><span>'. cbHtml($tab) . ( $badges[$tabId] ?? '' ) ."</span></button></li>\n";
     }
 
     return $data ."                                    </ul>

@@ -1,14 +1,16 @@
 // Struktur eines Containers: Tabs, Reihen, Blöcke und Felder anordnen
-// options: { newTab, tabName, headline } Texte für neue Tabs und Reihen
+// options: { newTab, tabName, headline, aria } Texte für neue Tabs und Reihen, aria = Namen der Knöpfe
 //
 // Aufbau: Tab (li) → .card-fieldset → Reihe .card-inside → .flex → .block → .field. Rechts steht die Liste der übrigen Felder.
 
-export default function(page, { newTab, tabName, headline })
+import { markTabs } from 'page/tabs';
+
+export default function(page, { newTab, tabName, headline, aria }) 
 {
     const tabs = page.querySelector('.card-tabs ul');
     const list = page.querySelector('.structure-fields');
     const all = (selector, root = page) => [...root.querySelectorAll(selector)];
-    const tabLinks = () => all('a[data-tab]', tabs);
+    const tabLinks = () => all('button[data-tab]', tabs);
     const fieldsetOf = tab => page.querySelector(`.card-fieldset[data-group="${CSS.escape(tab)}"]`);
 
     /* Speichern: Nach jeder Änderung steht die ganze Struktur als JSON im Formular */
@@ -103,7 +105,8 @@ export default function(page, { newTab, tabName, headline })
 
     function createBlock()
     {
-        const block = create('<div class="block"><a href="javascript:;" class="deleteBlock"></a></div>');
+        const block = create('<div class="block"><button type="button" class="deleteBlock"></button></div>');
+        block.firstElementChild.setAttribute('aria-label', aria.blockDelete);
         sortableBlock(block);
 
         return block;
@@ -130,10 +133,12 @@ export default function(page, { newTab, tabName, headline })
                 </div>
                 <div class="flex"></div>
             </div>
-            <a href="javascript:;" class="addBlock"></a>
-            <a href="javascript:;" class="deleteRow"></a>
+            <button type="button" class="addBlock"></button>
+            <button type="button" class="deleteRow"></button>
         </div>`);
 
+        row.querySelector('.addBlock').setAttribute('aria-label', aria.blockAdd);
+        row.querySelector('.deleteRow').setAttribute('aria-label', aria.rowDelete);
         connect(row, `_${randomId()}`, headline);
         sortableFlex(row.querySelector('.flex'));
         fieldsetOf(tab).append(row);
@@ -144,10 +149,12 @@ export default function(page, { newTab, tabName, headline })
         // Beginnt mit einem Buchstaben: Eine Zahl würde JSON.stringify vor alle anderen Tabs stellen
         const id = `t${randomId()}`;
 
-        const item = create('<li><a href="javascript:;" data-area="structure"><span></span></a><a href="javascript:;" class="deleteTab"></a></li>');
+        const item = create('<li><button type="button" data-area="structure"><span></span></button><button type="button" class="deleteTab"></button></li>');
         item.firstElementChild.dataset.tab = id;
         item.querySelector('span').textContent = newTab;
+        item.querySelector('.deleteTab').setAttribute('aria-label', aria.tabDelete);
         tabs.querySelector('.last').before(item);
+        markTabs(tabs);
 
         const fieldset = create(`<div class="card-fieldset _tab-${id} x" data-group="${id}">
             <div class="card-field card-field-inline _tabNames" data-tab="${id}">
@@ -165,7 +172,7 @@ export default function(page, { newTab, tabName, headline })
 
     function deleteTab(item)
     {
-        const link = item.querySelector('a[data-tab]');
+        const link = item.querySelector('button[data-tab]');
         const fieldset = fieldsetOf(link.dataset.tab);
 
         releaseFields(all('.field', fieldset));
@@ -181,6 +188,7 @@ export default function(page, { newTab, tabName, headline })
     function showTab(link)
     {
         tabLinks().forEach(other => other.classList.toggle('a', other === link));
+        markTabs(tabs);
         all('.card-fieldset').forEach(fieldset => fieldset.classList.toggle('x', fieldset.dataset.group !== link.dataset.tab));
     }
 
@@ -189,7 +197,7 @@ export default function(page, { newTab, tabName, headline })
     const actions = {
         '.addTab': addTab,
         '.deleteTab': link => deleteTab(link.closest('li')),
-        '.addRow': () => addRow(tabs.querySelector('a.a').dataset.tab),
+        '.addRow': () => addRow(tabs.querySelector('button.a').dataset.tab),
         '.deleteRow': link => {
             const row = link.closest('.card-inside');
             releaseFields(all('.field', row));
@@ -225,7 +233,7 @@ export default function(page, { newTab, tabName, headline })
         const { tab } = event.target.dataset;
 
         if( event.target.matches('.tabText') ) {
-            tabs.querySelector(`a[data-tab="${CSS.escape(tab)}"] span`).textContent = event.target.value || 'Tab';
+            tabs.querySelector(`button[data-tab="${CSS.escape(tab)}"] span`).textContent = event.target.value || 'Tab';
         }
 
         update();
@@ -234,7 +242,7 @@ export default function(page, { newTab, tabName, headline })
     // Wer ein Feld über einen Tab zieht, öffnet ihn
     tabs.addEventListener('dragover', event =>
     {
-        const link = event.target.closest('a[data-tab]');
+        const link = event.target.closest('button[data-tab]');
 
         if( link ) {
             event.preventDefault();

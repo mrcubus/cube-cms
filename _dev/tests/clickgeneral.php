@@ -70,14 +70,14 @@ $enter('super@example.test');
 $part('Mandanten-Auswahl', function(string $label) use ( $tab, $hidden ): void
 {
     $states = [$hidden('header .clients .dropdown')];
-    $tab->click('header .clients a.btn');
+    $tab->click('header .clients button');
     $states[] = $hidden('header .clients .dropdown');
-    $tab->click('header .clients a.btn');
+    $tab->click('header .clients button');
     $states[] = $hidden('header .clients .dropdown');
-    $tab->click('header .clients a.btn');
+    $tab->click('header .clients button');
     $tab->key('Escape');
     $states[] = $hidden('header .clients .dropdown');
-    $tab->click('header .clients a.btn');
+    $tab->click('header .clients button');
     $tab->click('.page');
     $states[] = $hidden('header .clients .dropdown');
     tCheck("$label: auf, zu, Escape, Klick daneben", implode($states) === 'x-xxx', $states);
@@ -155,51 +155,56 @@ $part('Fenster', function(string $label) use ( $tab, $open, $at, $role, $pdo ): 
     $open("role/?id=$role");
     $states = [];
     foreach( ['.close', '.modal-blur', 'Escape'] as $way ) {
-        $tab->click('a[data-modal]');
+        $tab->click('[data-modal]');
         $states[] = $tab->visible('.modal') && $tab->js('document.documentElement.style.overflow') === 'hidden' && $tab->js('document.activeElement.classList.contains("focus") || !document.querySelector(".modal .focus")');
         // Der Hintergrund liegt auch unter dem Fenster, deshalb an seinen Rand klicken
         $way === 'Escape' ? $tab->key($way) : ( $way === '.close' ? $tab->click('.modal .close') : $tab->js('document.querySelector(".modal-blur").click()') );
         $states[] = !$tab->visible('.modal') && $tab->js('document.documentElement.style.overflow') === 'auto';
     }
     tCheck("$label: öffnen und auf drei Wegen schließen", $states === array_fill(0, 6, true), $states);
-    $tab->click('a[data-modal]');
+    $tab->click('[data-modal]');
     $tab->js('document.querySelector(".modal-content").click()');
     tCheck("$label: Klick ins Fenster schließt es nicht", $tab->visible('.modal'));
-    $tab->follow(fn() => $tab->click('.modal a[data-submit]'));
+    $tab->follow(fn() => $tab->click('.modal [data-submit]'));
     tCheck("$label: Löschen abgeschickt", $at('role/') && !$pdo->query("SELECT COUNT(*) FROM `cube_role` WHERE `id` = $role AND `deleted` IS NULL")->fetchColumn(), $tab->url());
 });
 $part('Vorschaubilder neu erzeugen', function(string $label) use ( $tab, $open, $thumbnail ): void
 {
     // Der Link steht nur nach einer Änderung dort
     $open("fields/?action=edit&id=$thumbnail");
-    $tab->click('.card-tabs a[data-tab="3"]');
+    $tab->click('.card-tabs [data-tab="3"]');
     $tab->click('#_rebuild');
-    $tab->follow(fn() => $tab->click('a[data-submit="formSubmit"]'));
+    $tab->follow(fn() => $tab->click('[data-submit="formSubmit"]'));
     $tab->js('document.querySelector(".featherlight")?.remove()');
-    if( !$tab->visible('a.rebuildThumbnail') ) {
-        $number = $tab->js('document.querySelector("a.rebuildThumbnail").closest(".card-fieldset").className.match(/_tab-(\d+)/)[1]');
-        $tab->click(".card-tabs a[data-tab=\"$number\"]");
+    if( !$tab->visible('.rebuildThumbnail') ) {
+        $number = $tab->js('document.querySelector(".rebuildThumbnail").closest(".card-fieldset").className.match(/_tab-(\d+)/)[1]');
+        $tab->click(".card-tabs [data-tab=\"$number\"]");
     }
-    $tab->click('a.rebuildThumbnail');
+    $tab->click('.rebuildThumbnail');
     $tab->settle();
     tCheck("$label: Fenster öffnet sich über der Seite", $tab->visible('.featherlight iframe') && str_contains($tab->url(), 'fields/?id='), $tab->url());
+    if( $tab->count('.rebuildThumbnailCancel') ) {
+        $tab->js('document.querySelector(".featherlight").remove()');
+        $tab->follow(fn() => $tab->click('.rebuildThumbnailCancel'));
+        tCheck("$label: abgebrochen", str_contains($tab->url(), 'fields/?id=') && !$tab->count('.rebuildThumbnail, .featherlight'), $tab->url());
+    }
 });
 
 /* 4. Tabs */
 
 $part('Tabs', function(string $label) use ( $tab, $open, $article ): void
 {
-    $state = fn() => $tab->js('[document.querySelector(".card-tabs a.a").dataset.tab, [...document.querySelector(".card-body").children].filter(e => e.matches(".card-fieldset")).map(e => e.classList.contains("x") ? "x" : "-").join("")]');
+    $state = fn() => $tab->js('[document.querySelector(".card-tabs button.a").dataset.tab, [...document.querySelector(".card-body").children].filter(e => e.matches(".card-fieldset")).map(e => e.classList.contains("x") ? "x" : "-").join("")]');
     foreach( ["content/?id=$article", "content/?action=edit&id=$article", 'role/?action=new'] as $path ) {
         $open($path);
-        $last = $tab->js('[...document.querySelectorAll(".card-tabs a[data-tab]")].at(-1).dataset.tab');
+        $last = $tab->js('[...document.querySelectorAll(".card-tabs [data-tab]")].at(-1).dataset.tab');
         $before = $state();
-        $tab->click(".card-tabs a[data-tab=\"$last\"]");
+        $tab->click(".card-tabs [data-tab=\"$last\"]");
         $tab->settle();
         $after = $state();
         $open($path);
         tCheck("$label: $path wechselt und merkt sich den Tab", $before !== $after && $after[0] === $last && ( $path === 'role/?action=new' || $state() === $after ), [$before, $after, $state()]);
-        $tab->click('.card-tabs a[data-tab]');
+        $tab->click('.card-tabs [data-tab]');
         $tab->settle();
     }
 });
@@ -249,7 +254,7 @@ $part('Suchmaske', function(string $label) use ( $tab, $open, $hidden, $value ):
     $click('.card-body > .card-search:last-child .card-search-action .icon');
     tCheck("$label: ODER und UND hinzufügen und löschen", $shapes === ['1', '2', '2,1', '1,1', '1'] && $and === 1 && $tab->count('.card-search-and') === 0, [$shapes, $and]);
 
-    $tab->follow(fn() => $tab->click('a[data-submit="formSubmit"]'));
+    $tab->follow(fn() => $tab->click('[data-submit="formSubmit"]'));
     tCheck("$label: Treffer", $tab->count('tr[data-item-id]') === 1, $tab->url());
     $open('content/?action=search&container=1');
     $click('.card-search-action .icon');
@@ -303,7 +308,7 @@ foreach( ['coordinates' => 'showMap', 'text' => 'counter', 'thumbnail' => 'water
         $open("fields/?action=new&container=1&type=$type");
         if( !$tab->visible("label[for=_$switch]") ) {
             $number = $tab->js("document.querySelector('#_$switch').closest('.card-fieldset').className.match(/_tab-(\\d+)/)[1]");
-            $tab->click(".card-tabs a[data-tab=\"$number\"]");
+            $tab->click(".card-tabs [data-tab=\"$number\"]");
         }
         $states = [$hidden("._$switch")];
         foreach( [1, 2] as $_ ) {
@@ -319,7 +324,7 @@ foreach( ['coordinates' => 'showMap', 'text' => 'counter', 'thumbnail' => 'water
 $part('Rolle', function(string $label) use ( $tab, $open ): void
 {
     $open('role/?action=new');
-    $tab->click('.card-tabs a[data-tab="2"]');
+    $tab->click('.card-tabs [data-tab="2"]');
     $boxes = '.card-rights-role:first-child input[data-column]';
     $state = fn() => $tab->js('[...document.querySelectorAll("tr[class^=_content] input[data-column]")].map(e => +e.checked).join("")');
     $all = strlen($state());
@@ -391,7 +396,7 @@ $part('Datei', function(string $label) use ( $tab, $open, $edit, $upload, $text,
     $tab->js('(form => { form.dataset.uploadFile = 100; })(document.querySelector("form[data-upload-text]"))');
     $upload($input, 'gross.txt', str_repeat('x', 200));
     $message = $text('.upload-error');
-    $tab->click('a[data-submit="formSubmit"]');
+    $tab->click('[data-submit="formSubmit"]');
     tCheck("$label: zu groß, Meldung am Feld und beim Speichern", str_contains($message, 'gross.txt') && $text('#uploadError') === $message && str_contains($tab->url(), 'action=edit'), [$message, $text('#uploadError')]);
     $tab->key('s', true);
     $tab->key('s', true);
@@ -418,7 +423,7 @@ $part('Datei', function(string $label) use ( $tab, $open, $edit, $upload, $text,
 
     // Speichern wartet auf die Vorschau
     $upload($input, 'heft.pdf', $pdf);
-    $tab->follow(fn() => $tab->click('a[data-submit="formSubmit"]'));
+    $tab->follow(fn() => $tab->click('[data-submit="formSubmit"]'));
     tCheck("$label: PDF mit Vorschau gespeichert", !str_contains($tab->url(), 'action=edit') && $tab->count('a[href$=".pdf"]') > 0, $tab->url());
 });
 
@@ -434,7 +439,7 @@ $part('Arbeitskopie', function(string $label) use ( $tab, $open, $page, $field, 
     }
     $tab->type("[name$=\"[{$field[3]['title']}]\"]", 'Neu', true);
     $tab->type("[name$=\"[{$field[3]['text']}]\"]", 'Neuer Text', true);
-    $tab->follow(fn() => $tab->click('a[data-submit="formSubmit"]'));
+    $tab->follow(fn() => $tab->click('[data-submit="formSubmit"]'));
     $count = $text('.approval-take');
     tCheck("$label: Anzahl der Änderungen", $tab->count('input[name="changeTake[]"]') === 2 && str_contains($count, '2'), $count);
     $tab->click('a[data-change-link]');
@@ -498,18 +503,18 @@ $part('Struktur', function(string $label) use ( $tab, $open, $text, $structure, 
     $tabs = $serial()['tabs'];
     $new = array_key_last($tabs);
     tCheck("$label: Tab umbenennen und hinzufügen", count($tabs) === 3 && $tabs['a'] === 'Umbenannt' && $tabs[$new] !== '' && $blocks((string)$new) === [[[]]], $serial());
-    $tab->click("#structure .card-tabs a[data-tab=\"$new\"]");
+    $tab->click("#structure .card-tabs [data-tab=\"$new\"]");
     $tab->settle();
     $tab->type("#_tabName$new", 'Dritter Tab', true);
     $tab->click('.addRow');
-    tCheck("$label: neuer Tab, Name und zweite Reihe", $serial()['tabs'][$new] === 'Dritter Tab' && count($blocks((string)$new)) === 2 && $text("#structure .card-tabs a[data-tab=\"$new\"]") === 'Dritter Tab', $serial());
+    tCheck("$label: neuer Tab, Name und zweite Reihe", $serial()['tabs'][$new] === 'Dritter Tab' && count($blocks((string)$new)) === 2 && $text("#structure .card-tabs [data-tab=\"$new\"]") === 'Dritter Tab', $serial());
     $tab->click('#structure .card-tabs li:nth-child(2) .deleteTab');
     $left = $serial();
     tCheck("$label: Tab löschen", array_keys($left['tabs']) === ['a', $new] && $tab->count(".structure-fields [data-id=\"{$f['text']}\"]") === 1 && $tab->visible("._tab-$new") && !$tab->visible('._tab-a'), [$left, $tab->js('[...document.querySelectorAll(".card-fieldset")].map(e => e.className)')]);
 
     // Tabs ohne Felder speichert der Server nicht
     $tab->drag(".structure-fields [data-id=\"{$f['text']}\"]", "$row .block");
-    $tab->follow(fn() => $tab->click('a[data-submit="formSubmit"]'));
+    $tab->follow(fn() => $tab->click('[data-submit="formSubmit"]'));
     $saved = json_decode($pdo->query('SELECT `structure` FROM `cube_content_container` WHERE `id` = 1')->fetchColumn(), true);
     tCheck("$label: gespeichert", array_values($saved['tabs'] ?? []) === ['Umbenannt', 'Dritter Tab'] && !str_contains($tab->url(), 'action=edit'), [$tab->url(), $saved]);
 });

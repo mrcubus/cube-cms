@@ -59,7 +59,7 @@ function cbContentEditLookup(
             $data .= ' sortable';
         }
 
-        $data .= ' _lookup_'. $hash .'"'. cbPart('lookup', ['sortable' => !is_null($field['sortable'])]) .'>'."\n";
+        $data .= ' _lookup_'. $hash .'"'. cbPart('lookup', ['sortable' => !is_null($field['sortable'])]) .' data-remove="'. cbHtml($lang['aria']['linkRemove']) .'">'."\n";
 
         // Bestehende/vorhandene Posts
         if( isset($value['content']) )
@@ -68,8 +68,8 @@ function cbContentEditLookup(
             {
                 $data .= '                                                    <li data-article="'. cbHtml($linkId) .'">
                                                         <div>
-                                                            <span class="name"><a href="javascript:;">'. cbHtml( !is_null($link['title']) ? $link['title'] : $lang['untitled'] ) .'</a></span>
-                                                            <span class="remove"><a href="javascript:;"></a></span>
+                                                            <span class="name"><span>'. cbHtml( !is_null($link['title']) ? $link['title'] : $lang['untitled'] ) .'</span></span>
+                                                            <span class="remove"><button type="button" aria-label="'. cbHtml($lang['aria']['linkRemove'] .': '. ( $link['title'] ?? $lang['untitled'] )) .'"></button></span>
                                                         </div>
                                                     </li>'."\n";
             }

@@ -31,7 +31,7 @@ function cbSearchLine(
     {
         $data .= '                                        <div class="card-search-row" data-line="'. $lineId .'">
                                             <div class="card-search-condition">
-                                                <select class="form-select" name="search['. $setId .']['. $lineId .'][condition]">
+                                                <select class="form-select" name="search['. $setId .']['. $lineId .'][condition]" aria-label="'. cbHtml($lang['aria']['searchCondition']) .'">
                                                     <option value="include"';
 
         $data .= ( ( $line['condition'] == 'include' ) ? ' selected' : '' );
@@ -45,7 +45,7 @@ function cbSearchLine(
                                                 </select>
                                             </div>
                                             <div class="card-search-field">
-                                                <select class="form-select" name="search['. $setId .']['. $lineId .'][field]">'."\n";
+                                                <select class="form-select" name="search['. $setId .']['. $lineId .'][field]" aria-label="'. cbHtml($lang['aria']['searchField']) .'">'."\n";
 
         // Auswahl aller Felder erzeugen
         foreach( $fields as $fieldName => $field ) {
@@ -55,7 +55,7 @@ function cbSearchLine(
         $data .= '                                                </select>
                                             </div>
                                             <div class="card-search-operator">
-                                                <select class="form-select" name="search['. $setId .']['. $lineId .'][operator]" data-hide="'. cbHtml($setId) .'-'. cbHtml($lineId) .'">'."\n";
+                                                <select class="form-select" name="search['. $setId .']['. $lineId .'][operator]" aria-label="'. cbHtml($lang['aria']['searchOperator']) .'" data-hide="'. cbHtml($setId) .'-'. cbHtml($lineId) .'">'."\n";
 
         // Operatoren
         foreach( $lang['search']['operator'] as $key => $name )
@@ -89,8 +89,8 @@ function cbSearchLine(
 
         $data .= '                                            </div>
                                             <div class="card-search-action">
-                                                <a href="javascript:;" data-search-or class="btn btn-blue">'. cbHtml($lang['search']['or']) .'</a>
-                                                <a href="javascript:;" data-search-delete class="icon" title="'. cbHtml($lang['search']['remove']) .'">'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/trash.svg') .'</a>
+                                                <button type="button" data-search-or class="btn btn-blue">'. cbHtml($lang['search']['or']) .'</button>
+                                                <button type="button" data-search-delete class="icon" title="'. cbHtml($lang['search']['remove']) .'">'. cbRenderSvg(C_BACKEND_PATH . 'img/icon/trash.svg') .'</button>
                                             </div>
                                         </div>'."\n";
     }

@@ -17,7 +17,7 @@ $code = fn(string $source) => implode('', array_map(
 $find = function(string $source, bool $isPhp) use ( $code ): array
 {
     // Erlaubt sind Dateien (src) und Blöcke mit einmaligem Wert (nonce)
-    $rules = ['~javascript:(?!;["\'])~i', '~(?<![\w$>:-])on[a-z]{3,}\s*=\s*\\\\?["\'](?!\s*\.)~i'];
+    $rules = ['~javascript:~i', '~(?<![\w$>:-])on[a-z]{3,}\s*=\s*\\\\?["\'](?!\s*\.)~i'];
     $rules = array_merge($rules, $isPhp ? ['~<script\b(?![^\n]*\b(src|nonce)=)~i'] : ['~\beval\(|\bnew Function\b|\bdocument\.write\(~']);
     $result = [];
 
@@ -34,10 +34,10 @@ $find = function(string $source, bool $isPhp) use ( $code ): array
 
 /* 1. Die Suche selbst findet, was sie finden soll */
 
-foreach( ['<script>alert(1)</script>', '<script type="module">import "x";</script>', '<a href="javascript:go(1)">', '<a href="javascript:void(0)">', '<p onclick="go()">', "<?php echo '<select onchange=\"go()\">';", "<?php echo \"<img onerror=\\\"go()\\\">\";"] as $bad ) {
+foreach( ['<script>alert(1)</script>', '<script type="module">import "x";</script>', '<a href="javascript:go(1)">', '<a href="javascript:void(0)">', '<a href="javascript:;">', '<p onclick="go()">', "<?php echo '<select onchange=\"go()\">';", "<?php echo \"<img onerror=\\\"go()\\\">\";"] as $bad ) {
     tCheck("Erkannt: $bad", count($find($bad, true)) === 1, $find($bad, true));
 }
-foreach( ['<script src="a.js"></script>', '<a href="javascript:;">', "<?php // früher: <script>\n", '<a data-action="on">', '<?php $only = "a"; $online = \'b\';'] as $good ) {
+foreach( ['<script src="a.js"></script>', "<?php // früher: <script>\n", '<a data-action="on">', '<?php $only = "a"; $online = \'b\';'] as $good ) {
     tCheck("Erlaubt: ". trim($good), $find($good, true) === [], $find($good, true));
 }
 
