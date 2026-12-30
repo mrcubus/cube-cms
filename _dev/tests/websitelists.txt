@@ -230,6 +230,66 @@ Kirsche,
 === Suche: gleiches Feld zweimal
 Banane,
 
+=== Zahl: Sortierung Kommazahl
+Leer,Ohne,Minus,Neun,Zehn,Hundert,
+
+=== Zahl: Sortierung Kommazahl absteigend
+Hundert,Zehn,Neun,Minus,Leer,Ohne,
+
+=== Zahl: Sortierung Ganzzahl
+Ohne,Leer,Minus,Neun,Zehn,Hundert,
+
+=== Zahl: Sortierung zusammen mit einem Textfeld
+Leer,Ohne,Text,Minus,Neun,Zehn,Hundert,
+
+=== Zahl: größer
+Zehn,Hundert,
+
+=== Zahl: größer gleich, Wert als Kommazahl
+Zehn,Hundert,
+
+=== Zahl: kleiner, ohne Wert zählt mit
+Minus,Leer,Ohne,
+
+=== Zahl: kleiner bei leerem Text
+Minus,Leer,Ohne,
+
+=== Zahl: leer ist nicht 0
+
+
+=== Zahl: von bis
+Neun,Zehn,
+
+=== Zahl: gleich in anderer Schreibweise
+Zehn,
+
+=== Zahl: ungleich
+Neun,Hundert,Minus,Leer,Ohne,
+
+=== Zahl: in mit Liste
+Neun,Hundert,
+
+=== Zahl: in mit Liste ausgeschlossen
+Zehn,Minus,Leer,Ohne,
+
+=== Zahl: in mit Liste ohne Zahl
+
+
+=== Zahl: Anfang bleibt Text
+Zehn,Hundert,
+
+=== Zahl: leer
+Leer,Ohne,
+
+=== Zahl: zusammen mit einem Textfeld
+Neun,Zehn,Hundert,Text,
+
+=== Zahl: Suche hinter Verknüpfung
+Hundert,
+
+=== Zahl: Suche hinter Verknüpfung ausgeschlossen
+Neun,Zehn,Minus,Leer,Ohne,
+
 === Verknüpfung: Feld
 Banane,Apfel,
 
@@ -664,6 +724,11 @@ counter=NULL
 counterAll=NULL
 ids=NULL
 gibtsnicht=NULL
+
+
+=== Zahl: Verknüpfungen nach Kommazahl sortiert
+["Leer","Ohne","Minus","Zehn","Hundert"] | Leer,Ohne,Minus,Zehn,Hundert,
+["Hundert","Zehn","Minus","Leer","Ohne"] | Hundert,Zehn,Minus,Leer,Ohne,
 
 
 === cbPagination und cbSubstrFullwords

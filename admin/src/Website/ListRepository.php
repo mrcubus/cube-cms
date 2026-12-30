@@ -94,7 +94,7 @@ final class ListRepository extends Repository
             PostColumn::order('p', $sort) !== null => ['', PostColumn::order('p', $sort) ." {$direction}, p.`id` ASC", []],
             default => [
                 " LEFT JOIN `{$this->prefix}content` AS c ON c.`postId` = p.`id` AND c.`fieldname` = :sort",
-                "MIN(c.`content`) {$direction}, p.`id` ASC",
+                NumberColumn::order('c', $direction, true) .', p.`id` ASC',
                 [':sort' => $sort]
             ]
         };

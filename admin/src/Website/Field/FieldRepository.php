@@ -4,6 +4,7 @@ namespace Cube\Website\Field;
 
 use Cube\Database\Repository;
 use Cube\Website\ListSearch;
+use Cube\Website\NumberColumn;
 use Cube\Website\PostColumn;
 use Cube\Website\PostVisibility;
 use Cube\Website\Preload;
@@ -136,17 +137,17 @@ WHERE r.`postId` IN (". $this->marks($ids) .") AND r.`fieldname` = ? AND ". Post
         {
             // title und url stehen auch in der Tabelle "posts"
             if( in_array($sort, ['title', 'url'], true) ) {
-                $order = "p.`{$sort}`";
+                $order = "p.`{$sort}` {$direction}";
             } elseif( PostColumn::order('p', $sort) !== null ) {
-                $order = PostColumn::order('p', $sort);
+                $order = PostColumn::order('p', $sort) ." {$direction}";
             } else {
                 $from .= " LEFT JOIN `{$this->prefix}content` AS cs ON cs.`postId` = p.`id` AND cs.`fieldname` = :sort";
                 $params[':sort'] = $sort;
-                $order = 'MIN(cs.`content`)';
+                $order = NumberColumn::order('cs', $direction, true);
             }
 
             // Bei gleichem Wert entscheidet die Reihenfolge der Verknüpfungen
-            $order .= " {$direction}, ". implode(' ASC, ', $orders) .' ASC, p.`id` ASC';
+            $order .= ', '. implode(' ASC, ', $orders) .' ASC, p.`id` ASC';
         }
 
         // Ein Beitrag kann über mehrere Wege verknüpft sein
@@ -188,7 +189,7 @@ WHERE r.`postId` IN (". $this->marks($ids) .") AND r.`fieldname` = ? AND ". Post
         else {
             $from .= " LEFT JOIN `{$this->prefix}content` AS cs ON cs.`postId` = p.`id` AND cs.`fieldname` = :sort";
             $params[':sort'] = $sort;
-            $order = "cs.`content` {$direction}, r1.`order` ASC, p.`id` ASC";
+            $order = NumberColumn::order('cs', $direction) .', r1.`order` ASC, p.`id` ASC';
         }
 
         return [

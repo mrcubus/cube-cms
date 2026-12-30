@@ -24,13 +24,13 @@ $template = function(int $id, string $filename, ?string $code, array $values = [
     }
 };
 
-// Beitrag mit Feldern anlegen; title und url stehen in beiden Tabellen
-$post = function(int $id, string $title, array $values = [], array $fields = []) use ( $pdo ): void
+// Beitrag mit Feldern anlegen; title und url stehen in beiden Tabellen. $types: [Feldname => Feldtyp], sonst Text
+$post = function(int $id, string $title, array $values = [], array $fields = [], array $types = []) use ( $pdo ): void
 {
     $values += ['clientId' => 1, 'containerId' => 1, 'title' => $title, 'url' => "seite-$id", 'workflow' => 'active', 'online' => '2020-01-01'];
     tInsert($pdo, 'posts', ['id' => $id] + $values);
 
     foreach( ['title' => $values['title'], 'url' => $values['url']] + $fields as $fieldname => $content ) {
-        tInsert($pdo, 'content', ['clientId' => $values['clientId'], 'containerId' => $values['containerId'], 'postId' => $id, 'fieldname' => $fieldname, 'type' => 'text', 'content' => $content]);
+        tInsert($pdo, 'content', ['clientId' => $values['clientId'], 'containerId' => $values['containerId'], 'postId' => $id, 'fieldname' => $fieldname, 'type' => $types[$fieldname] ?? 'text', 'content' => $content]);
     }
 };

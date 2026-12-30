@@ -116,6 +116,7 @@ keine Konventionen anderer CMS annehmen.
 - **Listen der Website:** `Website\ListRepository` sucht die Beiträge für `cbTemplate()` mit Abfrage, `Website\ListSearch` macht aus `sv` die Bedingungen (auch für `cbData()`),
   neue Vergleiche dort in `OPERATORS` ergänzen. Was auf der Website erscheinen darf, steht nur in `Website\PostVisibility::sql()`, einzelne Beiträge prüft `isVisible()`.
   `created` und `changed` haben in `content` nur leere Zeilen, ihre Werte stehen in `posts`: Lesen, Suchen und Sortieren auf der Website immer über `Website\PostColumn`.
+  Zahlenfelder (`integer`, `float`) stehen als Text in `content`: Sortieren und Vergleichen auf der Website immer über `Website\NumberColumn`, sonst steht 10 vor 9.
 - **Cache der Website (`src/Cache/`):** `OutputCache` sucht, zeichnet auf, speichert und gibt aus, für ganze Seiten (`PageOutput`) und für Teile mit eigener Cachezeit
   (`Template\PartCache`). `CacheKey` legt fest, welche Angaben eine eigene Datei ergeben, `CacheEntry` den Aufbau der Datei: Wer ihn ändert,
   ändert auch `FORMAT`. Kopfzeilen und `$tempvar` des Templates werden mitgespeichert, und `$tempvar` vor der Ausgabe gehört bei Teilen zum Schlüssel. Nicht gespeichert wird eine Ausgabe mit eigenem Status, Weiterleitung oder Cookie und nach einem

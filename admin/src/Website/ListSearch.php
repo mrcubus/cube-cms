@@ -8,6 +8,7 @@ namespace Cube\Website;
 // [Gruppe => [Bedingung => ['field', 'operator', 'value', 'condition' => 'include' oder 'exclude']]]
 //
 // Felder: id, title, url, created, changed, ein anderes Feld des Beitrags oder ein Feld hinter Verknüpfungen, z.B. "autor.verlag.title".
+// Zahlenfelder vergleicht "equal", "greater", "greaterEqual" und "in" mit einer Liste nach ihrem Wert, wenn auch der gesuchte Wert eine Zahl ist.
 // Eine ungültige Bedingung trifft nie zu und wird protokolliert.
 final class ListSearch
 {
@@ -98,6 +99,8 @@ final class ListSearch
         bool $exclude
     ): string
     {
+        $content = null;
+
         if( in_array($field, ['id', 'title', 'url'], true) ) {
             $column = "p.`{$field}`";
         }
@@ -105,12 +108,12 @@ final class ListSearch
             $column = $date;
         }
         else {
-            $alias = 'sv'. $this->joins++;
+            $alias = $content = 'sv'. $this->joins++;
             $column = "{$alias}.`content`";
             $this->join .= " LEFT JOIN `{$this->prefix}content` AS {$alias} ON {$alias}.`postId` = p.`id` AND {$alias}.`fieldname` = ". $this->bind($field);
         }
 
-        $sql = $this->compare($column, $operator, $value, $exclude);
+        $sql = $this->compare($column, $operator, $value, $exclude, $content);
 
         // Beiträge ohne Wert werden nicht ausgeschlossen
         return $exclude && $operator !== 'empty' ? "( {$sql} OR {$column} IS NULL )" : "( {$sql} )";
@@ -139,9 +142,11 @@ final class ListSearch
 
         $target = 't'. ( count($relations) - 1 );
         $column = PostColumn::date($target, $field) ?? "{$target}.`id`";
+        $content = null;
 
         if( $field !== 'id' && PostColumn::date($target, $field) === null ) {
             $from .= " INNER JOIN `{$this->prefix}content` AS c0 ON c0.`postId` = {$target}.`id` AND c0.`fieldname` = ". $this->bind($field);
+            $content = 'c0';
             $column = 'c0.`content`';
         }
 
@@ -151,7 +156,7 @@ final class ListSearch
             $compare = $this->compare($column, 'empty', null, true);
         } else {
             $not = $exclude;
-            $compare = $this->compare($column, $operator, $value, false);
+            $compare = $this->compare($column, $operator, $value, false, $content);
         }
 
         return '( '. ( $not ? 'NOT ' : '' ) ."EXISTS ( SELECT 1 FROM {$from} WHERE r0.`postId` = p.`id` AND r0.`fieldname` = ". $this->bind($relations[0]) ." AND {$compare} ) )";
@@ -161,13 +166,57 @@ final class ListSearch
         string $column,
         string $operator,
         mixed $value,
-        bool $not
+        bool $not,
+        ?string $content = null  # Kürzel der Tabelle "content", wenn die Spalte der Inhalt eines Felds ist
     ): string
     {
         if( $operator === 'empty' ) {
             return $not ? "{$column} != '' AND {$column} IS NOT NULL" : "{$column} = '' OR {$column} IS NULL";
         }
 
+        $number = $content === null ? null : $this->compareNumber($content, $operator, $value, $not);
+        $text = $this->compareText($column, $operator, $value, $not);
+
+        return $number === null ? $text : 'CASE WHEN '. NumberColumn::is($content) ." THEN {$number} ELSE {$text} END";
+    }
+
+    // Vergleich für Zahlenfelder, null = nur als Text vergleichbar
+    private function compareNumber(
+        string $content,
+        string $operator,
+        mixed $value,
+        bool $not
+    ): ?string
+    {
+        $isList = is_array($value);
+
+        if( !$isList && !in_array($operator, ['equal', 'greater', 'greaterEqual'], true) ) {
+            return null;
+        }
+
+        // In einer Liste kann nur eine Zahl dem Feld entsprechen
+        $numbers = array_filter($isList ? $value : [$value], 'is_numeric');
+        if( !$numbers ) {
+            return null;
+        }
+
+        $numbers = array_map(fn(mixed $number) => NumberColumn::cast($this->bind($number)), $numbers);
+        $column = NumberColumn::value($content);
+        $sql = $isList
+            ? $column .( $not ? ' NOT' : '' ) .' IN ('. implode(', ', $numbers) .')'
+            : $column .' '. self::OPERATORS[$operator][(int)$not] .' '. $numbers[0];
+
+        // Beiträge ohne Wert werden nicht ausgeschlossen
+        return $not ? "( {$sql} OR {$column} IS NULL )" : $sql;
+    }
+
+    private function compareText(
+        string $column,
+        string $operator,
+        mixed $value,
+        bool $not
+    ): string
+    {
         if( is_array($value) ) {
             return $column .( $not ? ' NOT' : '' ) .' IN ('. implode(', ', array_map($this->bind(...), $value)) .')';
         }
