@@ -38,6 +38,7 @@ Prüfen die Stellen des CMS, an denen ein Fehler Daten kostet und nicht sofort a
 | `superadminpages` | `superadminpages.php` | HTML und Weiterleitungen aller Superadmin-Seiten, mit `superadminpages.txt` verglichen |
 | `clients` | `clients.php` | Mandanten: anlegen, Eingabefehler, bearbeiten, Papierkorb, endgültig löschen samt Benutzern, Feldern, Freigaben und Dateien, kein Zugriff für Admins |
 | `clientpages` | `clientpages.php` | HTML und Weiterleitungen aller Mandanten-Seiten, mit `clientpages.txt` verglichen |
+| `api` | `api.php` | API für Beiträge: blättern, sortieren, filtern, Fehlermeldungen, Dateien hochladen, austauschen, umbenennen und löschen, auch in Absätzen |
 | `apis` | `apis.php` | API-Zugänge: anlegen samt Schlüsselpaar, Private Key einmal abholen, Anmeldung an der API mit dem Schlüssel, Eingabefehler, bearbeiten, Papierkorb, Rechte, kein Zugriff für Superadmins und Benutzer |
 | `apipages` | `apipages.php` | HTML und Weiterleitungen aller API-Seiten, mit `apipages.txt` verglichen |
 | `profile` | `profile.php` | Profil: eigene Angaben, Eingabefehler, neue E-Mail-Adresse samt Bestätigung, neues Passwort mit allen Folgen, Sperre, Datenbankfehler |

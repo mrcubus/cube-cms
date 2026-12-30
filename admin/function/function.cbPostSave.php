@@ -196,8 +196,9 @@ function cbPostSaveFields(
                 $inherit = array_merge($inherit, $embedIds);
             }
 
-            // Die Verknüpfungen stehen in der Relation-Tabelle, die Zeile der Content-Tabelle bleibt leer
-            if( is_null($old) ) {
+            // Die Verknüpfungen stehen in der Relation-Tabelle, die Zeile der Content-Tabelle bleibt leer. Wurden alle
+            // bisherigen Absätze durch neue ersetzt, hat cbPostDelete() sie mit dem letzten alten Absatz gelöscht.
+            if( is_null($old) || ( $embedIds && !cbPostSaveEmbedHasRow($pdo, $post, $fieldId) ) ) {
                 $rows['insert'][] = cbPostSaveFieldInsert($post, $fieldId, $field['fieldname'], 'relation');
             }
         }

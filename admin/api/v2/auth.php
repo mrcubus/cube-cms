@@ -36,7 +36,7 @@ function authenticate(PDO $pdo): array
     }
 
     if( !preg_match('/Bearer\s+(\S+)/', $authHeader, $matches) ) {
-        respondError(401, 'Kein oder ungültiger Authorization Bearer Token');
+        respondError(401, 'Missing or invalid Authorization header (Bearer token)');
     }
 
     $jwt = $matches[1];
@@ -49,29 +49,29 @@ function authenticate(PDO $pdo): array
         // -----------------------------------------------------------------------------------------
         $tokenParts = explode('.', $jwt);
         if( count($tokenParts) !== 3 ) {
-            respondError(401, 'Ungültiges JWT-Format');
+            respondError(401, 'Invalid token format');
         }
 
         $headerJson  = base64_decode(strtr($tokenParts[0], '-_', '+/'), true);
         $payloadJson = base64_decode(strtr($tokenParts[1], '-_', '+/'), true);
 
         if( $headerJson === false || $payloadJson === false ) {
-            respondError(401, 'Ungültige Token-Kodierung');
+            respondError(401, 'Invalid token encoding');
         }
 
         $decodedHeader  = json_decode($headerJson, true);
         $decodedPayload = json_decode($payloadJson, true);
 
         if( !is_array($decodedHeader) || !is_array($decodedPayload) ) {
-            respondError(401, 'Ungültiger Token-Inhalt');
+            respondError(401, 'Invalid token content');
         }
 
         if( !isset($decodedHeader['kid']) ) {
-            respondError(401, 'Token enthält keinen "kid"-Header');
+            respondError(401, 'Token has no "kid" header');
         }
 
         if( !isset($decodedPayload['iss']) ) {
-            respondError(401, 'Token enthält keinen "iss"-Claim');
+            respondError(401, 'Token has no "iss" claim');
         }
 
         // userId aus dem Token – wird weiter unten gegen die erlaubten
@@ -81,7 +81,7 @@ function authenticate(PDO $pdo): array
             : null;
 
         if (!$userIdFromToken) {
-            respondError(401, 'Token enthält keine gültige userId');
+            respondError(401, 'Token has no valid data.userId');
         }
 
         // Optional: groupId aus dem Token, falls der User in mehreren Gruppen dieser API ist.
@@ -90,7 +90,7 @@ function authenticate(PDO $pdo): array
         if( isset($decodedPayload['data']['groupId']) ) {
             $groupIdFromToken = (int) $decodedPayload['data']['groupId'];
             if( $groupIdFromToken <= 0 ) {
-                respondError(401, 'Token enthält keine gültige groupId');
+                respondError(401, 'Token has no valid data.groupId');
             }
         }
 
@@ -185,13 +185,13 @@ function authenticate(PDO $pdo): array
         // __pre($rows, 'dark', 'API-Zugriff prüfen: issuer + kid + userId');
 
         if( !$rows || empty($rows[0]['publicKey']) ) {
-            respondError(401, 'Zugriff verweigert – API nicht gefunden oder keine Berechtigung');
+            respondError(401, 'Access denied: unknown API access or user not allowed');
         }
 
         // Mehrere Gruppen ohne Angabe im Token: nicht raten, sondern abweisen –
         // sonst wären die Rechte zufällig.
         if( count($rows) > 1 ) {
-            respondError(401, 'User ist in mehreren Gruppen dieser API – bitte "groupId" im Token (data.groupId) angeben');
+            respondError(401, 'User belongs to several groups of this API access: add data.groupId to the token');
         }
 
         $result = $rows[0];
@@ -212,7 +212,7 @@ function authenticate(PDO $pdo): array
         // 5. Audience prüfen
         // -----------------------------------------------------------------------------------------
         if( !isset($payload['aud']) || $payload['aud'] !== C_API_AUD ) {
-            respondError(401, 'Ungültige Token-Zielgruppe');
+            respondError(401, 'Invalid token audience');
         }
 
         // CMS-Funktionen laden die cbPostSave() intern braucht
@@ -246,8 +246,10 @@ function authenticate(PDO $pdo): array
             'lang'       => (array)$lang,                # Sprach-Array
         ];
 
+    } catch (PDOException $e) {
+        respondError(500, 'Database error while checking the token', $e->getMessage());
     } catch (\Throwable $e) {
-        respondError(401, 'JWT Verifizierung fehlgeschlagen', $e->getMessage());
+        respondError(401, 'Token verification failed', $e->getMessage());
     }
 }
 

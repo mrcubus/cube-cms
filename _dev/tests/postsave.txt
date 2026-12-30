@@ -1094,6 +1094,7 @@ INSERT INTO `cube_content` (`containerId`, `clientId`, `postId`, `fieldId`, `fie
 INSERT INTO `cube_content` SET `clientId` = :clientId, `containerId` = :containerId, `post => PDO error cbPostSave #17: TESTFEHLER
 INSERT INTO `cube_relation` (`fieldId`, `fieldname`, `postId`, `targetId`, `order`) VALUES => PDO error cbPostSave #05: TESTFEHLER
 INSERT `cube_content` (`clientId`, `containerId`, `postId`, `fieldId`, `fieldname`, `type` => PDO error cbPostSave #23: TESTFEHLER
+SELECT 1 FROM `cube_content` WHERE `clientId` = :clientId AND `postId` = :postId AND `fiel => PDO error cbPostSave #09: TESTFEHLER
 SELECT 1 FROM `cube_posts` WHERE `id` = :postId AND `containerId` = :containerId AND `clie => PDO error cbPostSave #09: TESTFEHLER
 SELECT 1 FROM `cube_relation` WHERE `postId` = ? AND `fieldId` = ? LIMIT 1 => PDO error cbPostSave #09: TESTFEHLER
 SELECT DISTINCT `postId`, `fieldId` FROM `cube_relation` WHERE `targetId` IN (?) => PDO error cbPostSave #09: TESTFEHLER

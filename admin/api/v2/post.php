@@ -7,13 +7,20 @@ declare(strict_types=1);
  * --------
  * API-Endpoint für Posts.
  *
- * GET    /api/v2/post.php?cid=5        → Liste der Posts in Container 5
+ * GET    /api/v2/post.php?cid=5        → Liste der Posts in Container 5, siehe Cube\Api\PostQuery für Filter und Blättern
  * GET    /api/v2/post.php?id=123       → Einzelner Post
  * POST   /api/v2/post.php              → Neuen Post erstellen
  * PUT    /api/v2/post.php?id=123       → Post aktualisieren
+ * POST   /api/v2/post.php?id=123       → dasselbe, für Dateien nötig: PHP nimmt sie nur bei POST an
  * DELETE /api/v2/post.php?id=123       → Post löschen (in den Papierkorb, wenn der Container einen hat)
  * DELETE /api/v2/post.php?id=123&final=1 → Post endgültig löschen (bei aktivem Papierkorb nur aus dem Papierkorb)
+ *
+ * Mit Dateien: multipart/form-data mit dem JSON im Feld "json" und den Dateien in files[Feld-ID], siehe Cube\Api\UploadedFiles.
  */
+
+use Cube\Api\PostQuery;
+use Cube\Api\RequestError;
+use Cube\Api\UploadedFiles;
 
 require_once __DIR__ . '/api_bootstrap.php';
 require_once __DIR__ . '/auth.php';
@@ -55,34 +62,54 @@ $permission = $user['permission'];
 // __pre($permission, 'data', '#02 - Rechte für eingeloggten Benutzer auslesen');
 
 // ------------------------------------------------------------------
-// 3. JSON-Body lesen
+// 3. JSON und Dateien lesen
 // ------------------------------------------------------------------
-$rawBody = file_get_contents('php://input');
+$isMultipart = str_starts_with(strtolower(trim($_SERVER['CONTENT_TYPE'] ?? '')), 'multipart/form-data');
+
+if( $isMultipart && $_SERVER['REQUEST_METHOD'] !== 'POST' ) {
+    respondError(415, 'Files can only be sent with POST. Use POST with the parameter "id" to update a post.');
+}
+
+// Einen zu großen Aufruf verwirft PHP ganz
+if( $isMultipart && !$_POST && !$_FILES && (int)( $_SERVER['CONTENT_LENGTH'] ?? 0 ) > Cube\Http\UploadLimit::total() && Cube\Http\UploadLimit::total() > 0 ) {
+    respondError(413, 'Request is larger than the server allows ('. Cube\Http\UploadLimit::total() .' bytes)');
+}
+
+$rawBody = $isMultipart ? ( is_string($_POST['json'] ?? null) ? $_POST['json'] : '' ) : file_get_contents('php://input');
 $data    = (!empty($rawBody)) ? (json_decode($rawBody, true) ?? []) : [];
 // __pre($data, 'peru', '#03 - Zu verarbeitende Daten inkl. Container-ID');
 
 if( !empty($rawBody) && json_last_error() !== JSON_ERROR_NONE ) {
-    respondError(400, 'Ungültige JSON-Daten im Request-Body');
+    respondError(400, 'Invalid JSON', code: 'invalid_json');
+}
+if( !is_array($data) ) {
+    respondError(400, 'JSON must be an object', code: 'invalid_json');
 }
 
 // ------------------------------------------------------------------
 // 4. Routing
 // ------------------------------------------------------------------
-match( $_SERVER['REQUEST_METHOD'] )
-{
-    'GET'    => handleRead($pdo, $user, $data),
-    'POST'   => handleCreate($pdo, $user, $data),
-    'PUT'    => handleUpdate($pdo, $user, $data),
-    'DELETE' => handleDelete($pdo, $user, $data),
-    default  => respondError(405, 'Methode nicht erlaubt'),
-};
+try {
+    $files = new UploadedFiles($_FILES);
+
+    match( $_SERVER['REQUEST_METHOD'] )
+    {
+        'GET'    => handleRead($pdo, $user, $data),
+        'POST'   => isset($_GET['id']) ? handleUpdate($pdo, $user, $data, $files) : handleCreate($pdo, $user, $data, $files),
+        'PUT'    => handleUpdate($pdo, $user, $data, $files),
+        'DELETE' => handleDelete($pdo, $user, $data),
+        default  => respondError(405, 'Method not allowed'),
+    };
+} catch( RequestError $e ) {
+    respondError(400, $e->getMessage());
+}
 
 // -----------------------------------------------------------------------
 // Handler-Funktionen
 // -----------------------------------------------------------------------
 
 /**
- * GET /api/v2/post.php?cid=5     → alle Posts im Container
+ * GET /api/v2/post.php?cid=5     → Posts im Container, seitenweise: Angaben und Filter siehe Cube\Api\PostQuery
  * GET /api/v2/post.php?id=123    → einzelner Post
  */
 function handleRead(
@@ -98,21 +125,21 @@ function handleRead(
         // Einzelnen Post lesen
         if ($id !== null) {
             if (!is_numeric($id)) {
-                respondError(400, 'Ungültige id');
+                respondError(400, 'Parameter "id" is missing or invalid');
             }
 
             $post = cbPostRead($pdo, $user['permission'], (int) $id);
             if (!$post) {
-                respondError(404, 'Post nicht gefunden');
+                respondError(404, 'Post not found');
             }
 
             // Leserecht auf den Container des Posts prüfen
             $container = apiContainer($pdo, $user['permission'], (int) $post['containerId']);
             if( !$container ) {
-                respondError(404, 'Post nicht gefunden');
+                respondError(404, 'Post not found');
             }
             if( !apiHasContainerPermission($user['permission'], $container, 'view') ) {
-                respondError(403, 'Keine Berechtigung für diesen Container');
+                respondError(403, 'Not allowed to read posts in this container');
             }
 
             // Stand für ein späteres Update (siehe handleUpdate), vor dem Inhalt lesen
@@ -132,35 +159,26 @@ function handleRead(
 
         // Liste aller Posts in einem Container
         if ($cid === null || !is_numeric($cid)) {
-            respondError(400, 'Parameter "cid" (Container-ID) fehlt oder ist ungültig');
+            respondError(400, 'Parameter "cid" is missing or invalid');
         }
 
         // Leserecht auf den Container prüfen
         $container = apiContainer($pdo, $user['permission'], (int) $cid);
         if( !$container ) {
-            respondError(404, 'Container nicht gefunden');
+            respondError(404, 'Container not found');
         }
         if( !apiHasContainerPermission($user['permission'], $container, 'view') ) {
-            respondError(403, 'Keine Berechtigung für diesen Container');
+            respondError(403, 'Not allowed to read posts in this container');
         }
 
-        // Private Beiträge (workflow 'private' oder NULL) sieht nur der Ersteller – wie cbPostRead()
-        $stmt = $pdo->prepare(
-            'SELECT id, title, workflow, created, changed
-             FROM `' . C_TABLEPREFIX . 'posts`
-             WHERE containerId = :cid AND clientId = :clientId AND deleted IS NULL
-               AND ( workflow IN(\'active\', \'inactive\', \'draft\') OR ( ( workflow = \'private\' OR workflow IS NULL ) AND createdBy = :createdBy ) )
-             ORDER BY id DESC LIMIT 100'
-        );
-        $stmt->execute([
-            'cid'       => (int) $cid,
-            'clientId'  => $user['permission']['clientId'],
-            'createdBy' => $user['permission']['ugcId'],
-        ]);
+        $fields = cbContentContainerFields($pdo, $user['permission'], (int) $cid);
+        if( isset($fields['failed']) ) {
+            respondError(500, 'Database error while reading');
+        }
 
-        respondSuccess(['posts' => $stmt->fetchAll()]);
+        respondSuccess(( new PostQuery($pdo, C_TABLEPREFIX, $user['permission'], $container, $fields['view'], $_GET) )->read());
     } catch (PDOException $e) {
-        respondError(500, 'Datenbankfehler beim Lesen', $e->getMessage());
+        respondError(500, 'Database error while reading', $e->getMessage());
     }
 }
 
@@ -171,24 +189,34 @@ function handleRead(
 function handleCreate(
     PDO $pdo,
     array $user,
-    array $data
+    array $data,
+    UploadedFiles $uploads
 ): void
 {
     // Die Container-ID ist Pflichtfeld, damit wir wissen in welchem Container der Post erstellt
     // werden soll.
     if( !isset($data['cid']) || !is_numeric($data['cid']) ) {
-        respondError(400, 'Required field "cid" (Container-ID) is missing or invalid');
+        respondError(400, 'Field "cid" is missing or invalid');
+    }
+
+    // Ein Medium kann auch nur aus einer Datei bestehen
+    if( $uploads->fieldIds() ) {
+        $data += ['data' => ['new-1' => []]];
     }
 
     // "data" ist Pflichtfeld und muss ein Array (JSON-Objekt) sein
     if( !isset($data['data']) || !is_array($data['data']) ) {
-        respondError(400, 'Required field "data" is missing or has an invalid structure');
+        respondError(400, 'Field "data" is missing or invalid');
     }
 
     // Content-Array aus den übergebenen Daten. Es spielt zunächst keine Rolle, ob die Daten valide
     // sind. Wir validieren sie später. Wenn sie  zu einem Feld passen, werden sie übernommen. Wenn
     // nicht, werden sie ignoriert.
     $rawContent = $data['data'];
+
+    if( !is_array(reset($rawContent)) ) {
+        respondError(400, 'Field "data" must have the form {"new-1": {"<field ID>": value}}');
+    }
     // __pre($rawContent, 'data', '#01 - Content-Array aus den übergebenen Daten');
 
     // Container-ID aus den übergebenen Daten
@@ -205,7 +233,7 @@ function handleCreate(
 
     // Recht zum Anlegen in diesem Container prüfen
     if( !apiHasContainerPermission($user['permission'], $container, 'new') ) {
-        respondError(403, 'Keine Berechtigung, in diesem Container Posts anzulegen');
+        respondError(403, 'Not allowed to create posts in this container');
     }
 
     // Zone bestimmen
@@ -239,7 +267,7 @@ function handleCreate(
         $user['permission'],  # Zugriffsrechte
         $param,               # URL-Parameter
         $rawContent,          # POST-Array
-        [],                   # FILES-Array
+        $uploads->forPost(key($rawContent)),  # FILES-Array
         $structure['edit'],   # Struktur des Containers
         $structure['all'],    # Gesamte Struktur (inkl. ausgeblendeter Felder)
         $allFields,           # Alle Felder des Containers
@@ -254,8 +282,9 @@ function handleCreate(
 
     // Wenn Validierungsfehler aufgetreten sind, wird eine Fehlerantwort ausgegeben
     if( !empty($errors) ) {
-        respondError(400, 'Validierungsfehler', null, $errors);
+        respondError(400, 'Validation failed', null, apiFieldErrors($errors, $result['data']), 'validation_failed');
     }
+    $uploads->assertUsed($result['data'][key($rawContent)] ?? []);
 
     // Daten-Array
     $content = $result['data'];
@@ -279,7 +308,7 @@ function handleCreate(
     // __pre($postId, 'data', '#07 - Post-ID von cbPostSave()');
 
     if( !$postId ) {
-        respondError(500, 'Post konnte nicht erstellt werden');
+        respondError(500, 'Post could not be created');
     }
 
     respondSuccess([
@@ -295,20 +324,25 @@ function handleCreate(
  * "state" ist freiwillig: der Wert aus GET /api/v2/post.php?id=123. Wurde der Post seitdem geändert, wird nichts
  * gespeichert und mit 409 geantwortet. Ohne "state" werden die geschickten Felder immer überschrieben.
  */
-function handleUpdate(PDO $pdo, array $user, array $data): void
+function handleUpdate(PDO $pdo, array $user, array $data, UploadedFiles $uploads): void
 {
     $id = $_GET['id'] ?? null;
 
     if( $id === null || !is_numeric($id) ) {
-        respondError(400, 'Parameter "id" fehlt oder ist ungültig');
+        respondError(400, 'Parameter "id" is missing or invalid');
     }
 
     $id = (int) $id;
     // __pre($id, 'fuchsia', '#00 - Post-ID, die aktualisiert werden soll');
 
+    // Es lässt sich auch nur eine Datei austauschen
+    if( $uploads->fieldIds() ) {
+        $data += ['data' => []];
+    }
+
     // "data" ist Pflichtfeld und muss ein Array (JSON-Objekt) sein
     if( !isset($data['data']) || !is_array($data['data']) ) {
-        respondError(400, 'Required field "data" is missing or has an invalid structure');
+        respondError(400, 'Field "data" is missing or invalid');
     }
 
     if( isset($data['state']) && !is_string($data['state']) ) {
@@ -332,7 +366,7 @@ function handleUpdate(PDO $pdo, array $user, array $data): void
 
     // Recht zum Bearbeiten in diesem Container prüfen
     if( !apiHasContainerPermission($user['permission'], $container, 'edit') ) {
-        respondError(403, 'Keine Berechtigung, Posts in diesem Container zu bearbeiten');
+        respondError(403, 'Not allowed to edit posts in this container');
     }
 
     $zone      = ($container['type'] === 'content') ? 'content' : 'media';
@@ -378,7 +412,7 @@ function handleUpdate(PDO $pdo, array $user, array $data): void
         $user['permission'],  # Zugriffsrechte
         $param,                # URL-Parameter
         $rawContent,           # POST-Array (bestehend + überschriebene Felder)
-        [],                    # FILES-Array
+        $uploads->forPost($id), # FILES-Array
         $structure['edit'],    # Struktur des Containers
         $structure['all'],     # Gesamte Struktur (inkl. ausgeblendeter Felder)
         $allFields,            # Alle Felder des Containers
@@ -392,8 +426,9 @@ function handleUpdate(PDO $pdo, array $user, array $data): void
     $errors = $result['error'];
 
     if( !empty($errors) ) {
-        respondError(400, 'Validation error', null, $errors);
+        respondError(400, 'Validation failed', null, apiFieldErrors($errors, $result['data']), 'validation_failed');
     }
+    $uploads->assertUsed($result['data'][$id] ?? []);
 
     // Daten-Array
     $content = $result['data'];
@@ -402,7 +437,7 @@ function handleUpdate(PDO $pdo, array $user, array $data): void
     $files = $result['files'];
 
     // Vom Client geschickte Felder, die es im Container gibt und die bearbeitet werden dürfen
-    $sentFields = array_keys(array_intersect_key($data['data'], $content[$id] ?? []));
+    $sentFields = array_keys(array_intersect_key($data['data'] + array_flip($uploads->fieldIds()), $content[$id] ?? []));
 
     // Ohne solche Felder gibt es nichts zu speichern
     if( empty($sentFields) ) {
@@ -457,7 +492,7 @@ function handleDelete(PDO $pdo, array $user, array $data): void
     $id = $_GET['id'] ?? null;
 
     if ($id === null || !is_numeric($id)) {
-        respondError(400, 'Parameter "id" is missing or invalid.');
+        respondError(400, 'Parameter "id" is missing or invalid');
     }
 
     $id   = (int) $id;
@@ -473,7 +508,7 @@ function handleDelete(PDO $pdo, array $user, array $data): void
         respondError(404, 'Post not found');
     }
     if( !apiHasContainerPermission($user['permission'], $container, 'delete', $post) ) {
-        respondError(403, 'Keine Berechtigung, diesen Post zu löschen');
+        respondError(403, 'Not allowed to delete this post');
     }
 
     $permission  = $user['permission'];
@@ -497,17 +532,17 @@ function handleDelete(PDO $pdo, array $user, array $data): void
         $children = $stmt->fetch(PDO::FETCH_ASSOC);
     } catch (PDOException $e) {
         error_log('PDO error post.php #01: ' . $e->getMessage());
-        respondError(500, 'Datenbankfehler beim Löschen');
+        respondError(500, 'Database error while deleting');
     }
 
     // In den Papierkorb verschieben ----------------------------------------------------------------
     if( !$final )
     {
         if( $isInTrash ) {
-            respondError(409, 'Post ist bereits im Papierkorb. Zum endgültigen Löschen final=1 angeben.');
+            respondError(409, 'Post is already in the trash. Add final=1 to delete it permanently.');
         }
         if( (int) $children['active'] > 0 ) {
-            respondError(409, 'Post hat aktive Unter-Posts und kann nicht gelöscht werden.');
+            respondError(409, 'Post has active child posts and cannot be deleted.');
         }
 
         try {
@@ -520,11 +555,11 @@ function handleDelete(PDO $pdo, array $user, array $data): void
             ]);
         } catch (PDOException $e) {
             error_log('PDO error post.php #02: ' . $e->getMessage());
-            respondError(500, 'Post konnte nicht in den Papierkorb verschoben werden');
+            respondError(500, 'Post could not be moved to the trash');
         }
 
         if( $stmt->rowCount() !== 1 ) {
-            respondError(409, 'Post konnte nicht in den Papierkorb verschoben werden');
+            respondError(409, 'Post could not be moved to the trash');
         }
 
         cbUpdateLastAction($pdo, (int) $permission['ugcId']);
@@ -538,14 +573,14 @@ function handleDelete(PDO $pdo, array $user, array $data): void
 
     // Endgültig löschen ----------------------------------------------------------------------------
     if( $useTrash && !$isInTrash ) {
-        respondError(409, 'Bei aktivem Papierkorb kann nur aus dem Papierkorb endgültig gelöscht werden.');
+        respondError(409, 'Move the post to the trash before deleting it permanently.');
     }
     if( (int) $children['all'] > 0 ) {
-        respondError(409, 'Post hat Unter-Posts und kann nicht endgültig gelöscht werden.');
+        respondError(409, 'Post has child posts and cannot be deleted permanently.');
     }
 
     if( !cbPostDelete($pdo, $permission, $id, $containerId) ) {
-        respondError(500, 'Post konnte nicht gelöscht werden');
+        respondError(500, 'Post could not be deleted');
     }
 
     cbUpdateLastAction($pdo, (int) $permission['ugcId']);
@@ -555,6 +590,43 @@ function handleDelete(PDO $pdo, array $user, array $data): void
         'id'      => $id,
         'trash'   => false,
     ]);
+}
+
+// -----------------------------------------------------------------------
+// Hilfsfunktion: Meldungen der Prüfung den Feldern zuordnen
+// -----------------------------------------------------------------------
+
+/**
+ * cbValidatePost() nennt Felder als sha1('Post-ID-Feld-ID'), das passt zur Bearbeiten-Maske. Der Client bekommt die Feld-ID,
+ * in Absätzen "Feld-ID.Absatz.Feld-ID".
+ *
+ * @param array  $errors  Meldungen aus cbValidatePost()
+ * @param array  $data    Geprüfte Felder aus cbValidatePost(): [Post-ID => [Feld-ID => Feld]]
+ * @param string $path    Feld und Absatz, in dem gesucht wird
+ */
+function apiFieldErrors(array $errors, array $data, string $path = ''): array
+{
+    $result = [];
+
+    foreach( $data as $postId => $fields )
+    {
+        foreach( $fields as $fieldId => $field )
+        {
+            $message = $errors[sha1($postId .'-'. $fieldId)] ?? null;
+
+            if( $message !== null ) {
+                $result[$path . $fieldId] = $message;
+            }
+
+            if( ( $field['mode'] ?? null ) === 'embed' && is_array($field['content'] ?? null) ) {
+                foreach( $field['content'] as $paragraphId => $paragraph ) {
+                    $result += is_array($paragraph) ? apiFieldErrors($errors, [$paragraphId => $paragraph], "$path$fieldId.$paragraphId.") : [];
+                }
+            }
+        }
+    }
+
+    return $result;
 }
 
 // -----------------------------------------------------------------------
@@ -594,7 +666,7 @@ function apiUpdateStructure(
         $saveFields = array_merge($saveFields, $stmt->fetchAll(PDO::FETCH_COLUMN));
     } catch (PDOException $e) {
         error_log('PDO error post.php #03: ' . $e->getMessage());
-        respondError(500, 'Datenbankfehler beim Speichern');
+        respondError(500, 'Database error while saving');
     }
 
     // Workflow und Onlinedatum werden an Absätze vererbt
@@ -696,71 +768,4 @@ function apiHasContainerPermission(array $permission, array $container, string $
     }
 
     return in_array($containerId, (array) ($permission[$zone][$right] ?? []));
-}
-
-// -----------------------------------------------------------------------
-// Hilfsfunktion: Felder-Array für cbPostSave() aufbauen
-// -----------------------------------------------------------------------
-
-/**
- * Wandelt die flachen API-Daten in das verschachtelte Format um das cbPostSave() erwartet.
- *
- * API-Input:   { "title": "Mein Titel", "text": "Inhalt" }
- * cbPostSave:  [ $postId => [ $fieldId => ['content' => '...', 'type' => '...'] ] ]
- *
- * @param string|int $postId     Post-ID oder temporäre ID (z.B. "new-abc123")
- * @param array      $fields     Felder vom API-Client { "fieldname": "wert" }
- * @param array      $allFields  Alle editierbaren Felder des Containers aus cbContentContainerFields()
- * @param array      $existing   Bestehender Inhalt (bei Updates), bereits im cbPostSave-Format
- */
-function buildContentArray(string|int $postId, array $fields, array $allFields, array $existing = []): array
-{
-    // Mit bestehendem Inhalt starten (bei Updates), damit Felder
-    // die der Client nicht mitschickt unverändert bleiben
-    $content = [$postId => $existing];
-
-    // Felder vom Client per Fieldname zuordnen
-    // Client schickt Feldnamen ("title", "text"), cbPostSave braucht Feld-IDs
-    $fieldsByName = [];
-    foreach ($allFields as $fieldId => $field) {
-        $fieldsByName[$field['fieldname']] = $fieldId;
-    }
-
-    foreach ($fields as $fieldname => $value) {
-        if (!isset($fieldsByName[$fieldname])) {
-            continue; // unbekannte Felder ignorieren
-        }
-
-        $fieldId   = $fieldsByName[$fieldname];
-        $fieldType = $allFields[$fieldId]['type'];
-
-        // Wert in das von cbPostSave() erwartete Format bringen
-        $content[$postId][$fieldId] = match ($fieldType) {
-            'date'        => [
-                'content' => [
-                    'date' => is_array($value) ? ($value['date'] ?? '') : $value,
-                    'time' => is_array($value) ? ($value['time'] ?? '00:00') : '00:00',
-                ],
-                'type' => $fieldType,
-            ],
-            'coordinates' => [
-                'content' => [
-                    'lat'  => $value['lat']  ?? null,
-                    'lng'  => $value['lng']  ?? null,
-                    'zoom' => $value['zoom'] ?? null,
-                ],
-                'type' => $fieldType,
-            ],
-            'checkbox'    => [
-                'content' => ($value == 1 || $value === true) ? 1 : null,
-                'type'    => $fieldType,
-            ],
-            default       => [
-                'content' => $value,
-                'type'    => $fieldType,
-            ],
-        };
-    }
-
-    return $content;
 }

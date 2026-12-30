@@ -101,6 +101,8 @@ keine Konventionen anderer CMS annehmen.
 - `admin/include/config.php` – Konstanten (`C_DBNAME`, `C_DBUSER`, `C_DBPASSWORD`, `C_DBHOST`, `C_TABLEPREFIX`,
   `C_BACKEND_PATH`, `C_BACKEND_URL`, `C_RULE_PATH`, `C_TEMPLATE_PATH`).
 - `admin/api/v2/` – API; `api_bootstrap.php` definiert `C_API_REQUEST = true`. Container dort nur mit `apiContainer()` lesen: Im Papierkorb gelten sie als nicht vorhanden.
+  Listen (blättern, sortieren, filtern) baut `Api\PostQuery`, erlaubt sind nur im Lesen-Modus sichtbare Felder. Dateien nimmt `Api\UploadedFiles` an und bringt sie in die Form der Maske.
+  Fehler immer mit `respondError()`: Meldung englisch, dazu ein fester `code` (`API_ERROR_CODES`). Ungültige Angaben in der Adresse werfen einen `Api\RequestError` (400).
 - Außerhalb von `admin/`: Frontend, `rules/` und `templates/` (je Mandant ein Unterordner mit `*.cube`-Dateien),
   Medien, DB-Dump `cube_*.sql`.
 - **Website (`index.php` im Hauptordner, Klassen in `src/Website/`):** `PageRequest` liest die Adresse, `Website` verbindet mit der Datenbank, `PageFinder` wählt

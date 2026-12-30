@@ -18,6 +18,7 @@ include_once(__DIR__ .'/function.cbPostDelete.php');
 //   cbPostSaveEmbedRelations()  Verknüpfungen und Reihenfolge
 //   cbPostSaveEmbedClear()      Beitrag ohne Absätze
 //   cbPostSaveEmbedCurrent()    IDs der bisherigen Absätze
+//   cbPostSaveEmbedHasRow()     Gibt es die Zeile des Feldes in der Content-Tabelle?
 //
 // Absätze werden nur gelöscht, wenn das Feld seine Aktionen vererbt („inherit“). Sonst wird nur die Verknüpfung entfernt.
 //
@@ -273,6 +274,25 @@ function cbPostSaveEmbedCurrent( PDO $pdo, array $post, int|string $fieldId ): a
     ]);
 
     return array_unique($stmt->fetchAll(PDO::FETCH_COLUMN));
+}
+
+
+
+function cbPostSaveEmbedHasRow( PDO $pdo, array $post, int|string $fieldId ): bool
+{
+    try {
+        $stmt = $pdo->prepare("SELECT 1 FROM `". C_TABLEPREFIX ."content` WHERE `clientId` = :clientId AND `postId` = :postId AND `fieldId` = :fieldId LIMIT 1");
+        $stmt->execute([
+            ':clientId' => $post['clientId'],
+            ':postId' => $post['postId'],
+            ':fieldId' => $fieldId
+        ]);
+
+        return $stmt->fetchColumn() !== false;
+
+    } catch (PDOException $e) {
+        throw new cbSaveException('PDO error cbPostSave #09: ' . $e->getMessage(), 0, $e);
+    }
 }
 
 ?>

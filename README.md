@@ -110,7 +110,7 @@ Other programs can read, create, change and delete entries through `/admin/api/v
 curl -H "Authorization: Bearer $TOKEN" "https://www.example.com/admin/api/v2/post.php?cid=3"
 ```
 
-File uploads and changes to content types that use check-out are not possible through the API.
+Lists can be paged, sorted and filtered, and files can be uploaded. Changes to content types that use check-out are not possible through the API.
 
 ## Updating
 

@@ -228,7 +228,7 @@ if( !is_file(__DIR__ . '/config.php') )
         !is_file(__DIR__ . '/../../install/index.php')
     ) {
         http_response_code(503);
-        exit('CUBE CMS is not installed yet.');
+        exit(defined('C_API_REQUEST') ? json_encode(['status' => 'error', 'code' => 'unavailable', 'message' => 'CUBE CMS is not installed yet.']) : 'CUBE CMS is not installed yet.');
     }
 
     header('Location: ' . $installUrl, true, 302);
@@ -546,6 +546,11 @@ try {
 } catch (PDOException $e) {
     // Logge den Fehler, zeige ihn aber nicht direkt dem Nutzer
     error_log("Database connection error: " . $e->getMessage());
+    // API: maschinenlesbare Antwort
+    if( defined('C_API_REQUEST') ) {
+        http_response_code(503);
+        exit(json_encode(['status' => 'error', 'code' => 'unavailable', 'message' => 'Database is not available. Please try again later.']));
+    }
     // Zeige eine generische Fehlermeldung
     die('An error occurred. Please try again later.');
 }
@@ -562,7 +567,7 @@ if( !empty($cbSchema['pending']) && !in_array(basename($_SERVER['SCRIPT_NAME'] ?
     if( defined('C_API_REQUEST') ) {
         http_response_code(503);
         header('Retry-After: 600');
-        echo json_encode(['status' => 'error', 'message' => 'Maintenance: database update required.']);
+        echo json_encode(['status' => 'error', 'code' => 'maintenance', 'message' => 'Maintenance: database update required.']);
         exit;
     }
 

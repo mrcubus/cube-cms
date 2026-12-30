@@ -44,6 +44,7 @@ $tests = [
     'superadminpages' => ['superadminpages.php', [], 'HTML und Weiterleitungen der Superadmin-Seiten'],
     'clients' => ['clients.php', [], 'Mandanten: anlegen, bearbeiten, löschen samt Benutzern und Dateien, Rechte'],
     'clientpages' => ['clientpages.php', [], 'HTML und Weiterleitungen der Mandanten-Seiten'],
+    'api' => ['api.php', [], 'API: Listen blättern und filtern, Fehlermeldungen, Dateien'],
     'apis' => ['apis.php', [], 'API-Zugänge: anlegen, Schlüssel, Anmeldung an der API, bearbeiten, löschen, Rechte'],
     'apipages' => ['apipages.php', [], 'HTML und Weiterleitungen der API-Seiten'],
     'profile' => ['profile.php', [], 'Profil: eigene Angaben, neue E-Mail-Adresse, neues Passwort'],

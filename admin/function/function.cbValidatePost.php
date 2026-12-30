@@ -170,7 +170,7 @@ function cbValidatePostFiles(
 
     foreach( ['name', 'full_path', 'type', 'tmp_name', 'error', 'size'] as $key ) {
         $value = $filesArray[$key][$postId][$fieldId];
-        $files[$key] = $isUpload ? $value['file'] : $value;
+        $files[$key] = $isUpload ? $value['file'] ?? null : $value;
     }
 
     // Vorschaubild einer PDF (im Browser mit pdf.js erzeugt)

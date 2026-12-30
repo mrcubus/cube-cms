@@ -63,8 +63,12 @@ final class PostCriteria
                     continue;
                 }
 
-                // Zahlen stehen als Text in der Tabelle, "+ 0" macht wieder Zahlen daraus
-                $value = in_array($type, ['float', 'integer'], true) ? "NULLIF(c.`content`, '') + 0" : 'c.`content`';
+                // Zahlen und Daten stehen als Text in der Tabelle: "2026-05-01" läge sonst vor "2026-05-01 00:00:00"
+                $value = match( true ) {
+                    in_array($type, ['float', 'integer'], true) => "NULLIF(c.`content`, '') + 0",
+                    in_array($type, ['date', 'datetime'], true) => "CAST(NULLIF(c.`content`, '') AS DATETIME)",
+                    default => 'c.`content`'
+                };
                 $columns[$field] = "(SELECT $value FROM `{$prefix}content` AS c WHERE c.`postId` = p.`id` AND c.`fieldname` = $name LIMIT 1)";
 
                 if( $type === 'select' ) {
