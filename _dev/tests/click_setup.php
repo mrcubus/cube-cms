@@ -20,12 +20,10 @@ foreach( ['css', 'img', 'js'] as $directory ) {
     tCopy(T_ROOT .'admin/'. $directory, $site .'admin/'. $directory);
 }
 
-// Die Karten kommen von einem fremden Server, der gesperrt ist. Der Ersatz merkt sich je Karte, was mit ihr geschieht:
+// Kartenbilder kommen von einem fremden Server, der gesperrt ist. Statt Leaflet (liegt daneben als original.js) läuft ein Ersatz, er merkt sich je Karte, was mit ihr geschieht:
 // maps[ID des Elements] = { view: [Mitte, Zoom], markers: [Orte], fire(Ereignis, Daten) }
-$start = file_get_contents($site .'admin/tpl/htmlStart.php');
-$start = preg_replace('~<script src="https://unpkg\.com/leaflet[^>]*>~', '<script src="<?php echo C_BACKEND_URL; ?>js/leaflet.js">', $start, -1, $replaced);
-file_put_contents($site .'admin/tpl/htmlStart.php', $start);
-file_put_contents($site .'admin/js/leaflet.js', 'const maps = {}; const L = {
+$replaced = rename($site .'admin/js/leaflet/leaflet.js', $site .'admin/js/leaflet/original.js');
+file_put_contents($site .'admin/js/leaflet/leaflet.js', 'const maps = {}; const L = {
     map(place) {
         const element = typeof place === "string" ? document.getElementById(place) : place;
         if( !element ) throw new Error("Karte ohne Element: "+ place);
@@ -46,7 +44,7 @@ file_put_contents($site .'admin/js/leaflet.js', 'const maps = {}; const L = {
     tileLayer: () => ({ addTo: () => ({}) }),
     marker: place => ({ place, addTo(map) { map.markers.push(place); return this; } })
 };');
-tCheck('Karten ersetzt', $replaced === 1);
+tCheck('Karten ersetzt', $replaced);
 
 // Fenster ohne eigenes Symbol fragen danach, das hat nichts mit der Seite zu tun
 copy(T_ROOT .'admin/img/favicon.png', $site .'favicon.ico');

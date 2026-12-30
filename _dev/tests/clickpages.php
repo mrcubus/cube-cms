@@ -255,6 +255,20 @@ foreach( ["content/?action=edit&id=$post", "content/?action=new&container=$all"]
     });
 }
 
+// Das echte Leaflet samt Markerbild und die Schriften kommen vom eigenen Server
+$map = $tab->js('(async () => {
+    await new Promise((done, failed) => document.head.append(Object.assign(document.createElement("script"), { src: document.querySelector("script[src*=leaflet]").src.replace("leaflet.js", "original.js"), onload: done, onerror: failed })));
+    const place = document.body.appendChild(document.createElement("div"));
+    place.style.height = "200px";
+    window.L.marker([48, 11]).addTo(window.L.map(place).setView([48, 11], 5));
+    const icon = place.querySelector(".leaflet-marker-icon");
+    await icon.decode();
+    return [window.L.version, new URL(icon.src).pathname.split("/").slice(-3).join("/"), icon.naturalWidth, getComputedStyle(place).overflow];
+})()');
+tCheck('Leaflet: läuft, Markerbild und Gestaltung geladen', $map[0] === '1.9.4' && str_starts_with($map[1], 'leaflet/images/marker-icon') && $map[2] > 0 && $map[3] === 'hidden', $map);
+$fonts = $tab->js('Promise.all(["400 14px Roboto", "500 14px Roboto", "700 14px Roboto", "14px Roboto Mono"].map(font => document.fonts.load(font, "Aä"))).then(all => all.map(faces => faces.map(face => face.status).join()))');
+tCheck('Schriften: alle vier Schnitte geladen', count($fonts) === 4 && !array_filter($fonts, fn($status) => !str_contains($status, 'loaded')), $fonts);
+
 // Speichern legt eine Version an
 $tab->open("{$url}admin/content/?action=edit&id=$post");
 $shown = fn() => $tab->js('(button => [button.closest(".card-content-group").querySelector("input").type, button.ariaPressed])(document.querySelector("[data-cb=showPassword]"))');
@@ -331,9 +345,9 @@ $missing = array_diff(array_map('basename', glob($site .'admin/tpl/*.php')), $us
 tCheck('Jede Vorlage aus admin/tpl ist benutzt', !$missing, implode(', ', $missing));
 $log = tLog();
 
-// Von fremden Servern kommt nur, was hier steht. Neues fällt auf, Weggefallenes hier streichen.
+// Von fremden Servern kommt nichts (Kartenbilder fehlen hier, weil der Ersatz keine lädt)
 $foreign = array_values(array_unique(array_map(fn($address) => parse_url($address, PHP_URL_HOST), array_keys($tab->foreign))));
 sort($foreign);
-tCheck('Fremde Server: nur Google (Schriften) und unpkg.com (Karten)', $foreign === ['fonts.googleapis.com', 'unpkg.com'], $foreign);
+tCheck('Fremde Server: keine', !$foreign, $foreign);
 tCheck('Keine PHP-Meldungen', !$log, implode(' | ', array_slice($log, 0, 5)));
 tDone();

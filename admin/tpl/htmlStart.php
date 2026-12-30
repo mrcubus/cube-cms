@@ -10,9 +10,7 @@
 <link rel="stylesheet" href="<?php echo C_BACKEND_URL; ?>css/style.css">
 <!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
 <link rel="stylesheet" href="<?php echo C_BACKEND_URL; ?>css/featherlight.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="<?php echo C_BACKEND_URL; ?>css/fonts.css">
 
 <!-- JavaScript -->
 <script src="<?php echo C_BACKEND_URL; ?>js/jquery-3.7.1.min.js"></script>
@@ -38,9 +36,9 @@ if( isset($zone) )
 <!-- CKEditor -->
 <link href="<?php echo C_BACKEND_URL; ?>js/ckeditor5/ckeditor5.css" rel="stylesheet">
 
-<!-- OpenStreetMap -->
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<!-- Leaflet (Karten) -->
+<link rel="stylesheet" href="<?php echo C_BACKEND_URL; ?>js/leaflet/leaflet.css">
+<script src="<?php echo C_BACKEND_URL; ?>js/leaflet/leaflet.js"></script>
 
 <?php
     }

@@ -24,16 +24,13 @@ final class ContentSecurityPolicy
         // Das Backend kann auch unter einer zweiten Adresse aufgerufen werden (z.B. ohne www), seine Dateien haben immer C_BACKEND_URL
         $own = "'self' ". self::origin($backendUrl);
 
-        // Karten: Leaflet
-        $leaflet = 'https://unpkg.com/leaflet@1.9.4/';
-
         $rules = [
             'default-src'     => $own,
-            'script-src'      => "$own 'nonce-". self::nonce() ."' $leaflet",
-            'style-src'       => "$own 'unsafe-inline' $leaflet https://fonts.googleapis.com",
-            'font-src'        => "$own data: https://fonts.gstatic.com",
+            'script-src'      => "$own 'nonce-". self::nonce() ."'",
+            'style-src'       => "$own 'unsafe-inline'",
+            'font-src'        => "$own data:",
 
-            // Kartenbilder und Bilder in Texten können von überall kommen
+            // Kartenbilder (OpenStreetMap) und Bilder in Texten können von überall kommen
             'img-src'         => "$own ". self::origin($mediaUrl) .' data: blob: https:',
             'media-src'       => "$own ". self::origin($mediaUrl),
 

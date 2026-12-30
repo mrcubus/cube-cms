@@ -180,6 +180,7 @@ keine Konventionen anderer CMS annehmen.
   Adressen mit Versionsnummer liefert `View\ImportMap`, neue Dateien brauchen dort keinen Eintrag. Bedienung im Browser testen: `_dev/tests/click*.php`.
   Der Browser sperrt alles andere: `Http\ContentSecurityPolicy` sendet, woher Skripte, Schriften, Bilder usw. kommen dürfen. Ein neuer fremder Server
   muss dort eingetragen werden, sonst lädt der Browser nichts von ihm (Meldung in der Konsole).
+  Fremde Server gibt es nur noch für Kartenbilder. Schriften liegen in `css/fonts/` (`css/fonts.css`, Dateien von Google Fonts), Leaflet unverändert in `js/leaflet/`.
 - CKEditor (`js/ckeditor5/`, eingerichtet in `js/cb/richText.js`) kommt unverändert aus dem npm-Paket `ckeditor5` (`dist/browser` und `dist/translations`, ohne `*.map`), `licenseKey: 'GPL'` ist Pflicht.
   Beim Aktualisieren prüfen, ob er vorhandene Texte beim Laden und Speichern unverändert lässt: Neue Versionen ergänzen gern Attribute und Klassen (z. B. `data-list-item-id`).
 - Mehrschrittige Änderungen (Löschen mit Abhängigkeiten) in einer Transaktion; Dateien erst nach erfolgreichem Commit löschen.

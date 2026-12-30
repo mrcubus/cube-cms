@@ -12,9 +12,7 @@
 <link rel="stylesheet" href="http://test/admin/css/style.css">
 <!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
 <link rel="stylesheet" href="http://test/admin/css/featherlight.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="http://test/admin/css/fonts.css">
 
 <!-- JavaScript -->
 <script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
@@ -7725,9 +7723,7 @@ Zeile &amp; 2</textarea>
 <link rel="stylesheet" href="http://test/admin/css/style.css">
 <!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
 <link rel="stylesheet" href="http://test/admin/css/featherlight.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="http://test/admin/css/fonts.css">
 
 <!-- JavaScript -->
 <script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
@@ -8004,9 +8000,7 @@ Zeile &amp; 2</textarea>
 <link rel="stylesheet" href="http://test/admin/css/style.css">
 <!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
 <link rel="stylesheet" href="http://test/admin/css/featherlight.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="http://test/admin/css/fonts.css">
 
 <!-- JavaScript -->
 <script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
@@ -8344,9 +8338,7 @@ Zeile &amp; 2</textarea>
 <link rel="stylesheet" href="http://test/admin/css/style.css">
 <!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
 <link rel="stylesheet" href="http://test/admin/css/featherlight.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="http://test/admin/css/fonts.css">
 
 <!-- JavaScript -->
 <script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
@@ -8620,9 +8612,7 @@ Zeile &amp; 2</textarea>
 <link rel="stylesheet" href="http://test/admin/css/style.css">
 <!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
 <link rel="stylesheet" href="http://test/admin/css/featherlight.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="http://test/admin/css/fonts.css">
 
 <!-- JavaScript -->
 <script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
@@ -9248,9 +9238,7 @@ Zeile &amp; 2</textarea>
 <link rel="stylesheet" href="http://test/admin/css/style.css">
 <!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
 <link rel="stylesheet" href="http://test/admin/css/featherlight.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="http://test/admin/css/fonts.css">
 
 <!-- JavaScript -->
 <script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
@@ -9716,9 +9704,7 @@ Zeile &amp; 2</textarea>
 <link rel="stylesheet" href="http://test/admin/css/style.css">
 <!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
 <link rel="stylesheet" href="http://test/admin/css/featherlight.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="http://test/admin/css/fonts.css">
 
 <!-- JavaScript -->
 <script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
@@ -10190,9 +10176,7 @@ Zeile &amp; 2</textarea>
 <link rel="stylesheet" href="http://test/admin/css/style.css">
 <!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
 <link rel="stylesheet" href="http://test/admin/css/featherlight.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="http://test/admin/css/fonts.css">
 
 <!-- JavaScript -->
 <script src="http://test/admin/js/jquery-3.7.1.min.js"></script>
@@ -11647,9 +11631,7 @@ Zeile &amp; 2</textarea>
 <link rel="stylesheet" href="http://test/admin/css/style.css">
 <!-- <link rel="stylesheet" href="../../../cube2026/css/style.css"> -->
 <link rel="stylesheet" href="http://test/admin/css/featherlight.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="http://test/admin/css/fonts.css">
 
 <!-- JavaScript -->
 <script src="http://test/admin/js/jquery-3.7.1.min.js"></script>

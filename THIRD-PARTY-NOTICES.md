@@ -18,10 +18,12 @@ CUBE CMS contains the following software by other authors. It remains under its 
 | [Featherlight](https://github.com/noelboss/featherlight) | 1.7.13 | `admin/js/featherlight.js`, `admin/css/featherlight.css` | 2018 Noël Raoul Bossart | MIT, see below |
 | [IMask](https://github.com/uNmAnNeR/imaskjs) | – | `admin/js/imask.js` | 2016 uNmAnNeR | MIT, see below |
 | [Sortable](https://github.com/SortableJS/Sortable) | 1.15.0 | `admin/js/Sortable.min.js` | 2019 All contributors to Sortable | MIT, see below |
+| [Leaflet](https://github.com/Leaflet/Leaflet) | 1.9.4 | `admin/js/leaflet/` | 2010-2023 Volodymyr Agafonkin, 2010-2011 CloudMade | [BSD 2-Clause](admin/js/leaflet/LICENSE) |
+| [Roboto](https://github.com/googlefonts/roboto-classic) | Google Fonts v51 | `admin/css/fonts/` | 2011 The Roboto Project Authors | [SIL OFL 1.1](admin/css/fonts/OFL.txt) |
+| [Roboto Mono](https://github.com/googlefonts/robotomono) | Google Fonts v31 | `admin/css/fonts/` | 2015 The Roboto Mono Project Authors | [SIL OFL 1.1](admin/css/fonts/OFL.txt) |
 | [Tabler Icons](https://github.com/tabler/tabler-icons) | – | `admin/img/icon/`, `admin/img/badge-*.svg`, icons in the templates | 2020-2026 Paweł Kuna | MIT, see below |
 
-Not included, but loaded from other servers by the administration area: Leaflet 1.9.4 (BSD 2-Clause, unpkg.com), the font
-Roboto (fonts.googleapis.com) and map tiles (© OpenStreetMap contributors).
+Not included, but loaded from another server by the administration area: map tiles (© OpenStreetMap contributors).
 
 ## MIT License
 

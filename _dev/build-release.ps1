@@ -76,7 +76,7 @@ foreach ($f in $files) { $relSet[$f.Rel.ToLower()] = $true }
 $required = @(
     'index.php', '.htaccess',
     'README.md', '_dev/readme/backend.png', 'LICENSE', 'LICENSE-EXCEPTION.md', 'THIRD-PARTY-NOTICES.md', 'licenses/GPL-3.0.txt', 'licenses/LGPL-2.1.txt',
-    'admin/js/ckeditor5/LICENSE-ckeditor5.md', 'admin/js/pdfjs/LICENSE',
+    'admin/js/ckeditor5/LICENSE-ckeditor5.md', 'admin/js/pdfjs/LICENSE', 'admin/js/leaflet/LICENSE', 'admin/css/fonts/OFL.txt',
     'admin/.htaccess', 'admin/include/ini.php', 'admin/include/config.sample.php', 'admin/update.php',
     'admin/migrations/.htaccess', 'admin/migrations/web.config',
     'admin/src/autoload.php', 'admin/src/.htaccess', 'admin/src/web.config',

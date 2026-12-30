@@ -81,7 +81,8 @@ foreach( explode('; ', $policy) as $rule ) {
 
 $nonce = ContentSecurityPolicy::nonce();
 tCheck('Einmaliger Wert: bleibt innerhalb eines Aufrufs gleich, 144 Bit', $nonce === ContentSecurityPolicy::nonce() && strlen(base64_decode($nonce, true)) === 18, $nonce);
-tCheck('Skripte: nur eigene Dateien, Blöcke mit einmaligem Wert und Leaflet', $rules['script-src'] === ["'self'", 'https://www.example.test:8080', "'nonce-$nonce'", 'https://unpkg.com/leaflet@1.9.4/'], $rules['script-src']);
+tCheck('Skripte: nur eigene Dateien und Blöcke mit einmaligem Wert', $rules['script-src'] === ["'self'", 'https://www.example.test:8080', "'nonce-$nonce'"], $rules['script-src']);
+tCheck('Gestaltung und Schriften: nur eigene Dateien', !preg_grep('~//~', array_diff([...$rules['style-src'], ...$rules['font-src']], ['https://www.example.test:8080'])), [$rules['style-src'], $rules['font-src']]);
 tCheck('Bilder: auch vom Server der Medien', in_array('http://media.example.test', $rules['img-src'], true), $rules['img-src']);
 tCheck('Fremde Frames, Plugins, <base> und Formulare zu anderen Servern gesperrt', [$rules['frame-ancestors'], $rules['object-src'], $rules['base-uri'], $rules['form-action']] === [["'self'"], ["'none'"], ["'none'"], ["'self'", 'https://www.example.test:8080']], $rules);
 tCheck('Adresse aus der Konfiguration kann keine Regel anfügen', !str_contains(ContentSecurityPolicy::value("https://a.test; script-src *", ''), '*'));
