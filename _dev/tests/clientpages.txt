@@ -3327,7 +3327,7 @@ Zeile &amp; 2</p>
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
-                                    <div class="card-label required"><label for="_domain">Domain</label></div>
+                                    <div class="card-label"><label for="_domain">Domain</label></div>
                                     <div class="card-content">
                                         <input class="form-input" type="text" name="client[domain]" id="_domain" value="">
                                     </div>
@@ -3548,7 +3548,7 @@ Zeile &amp; 2</textarea>
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
-                                    <div class="card-label required"><label for="_domain">Domain</label></div>
+                                    <div class="card-label"><label for="_domain">Domain</label></div>
                                     <div class="card-content">
                                         <input class="form-input" type="text" name="client[domain]" id="_domain" value="voll.test">
                                     </div>
@@ -3769,7 +3769,7 @@ Zeile &amp; 2</textarea>
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
-                                    <div class="card-label required"><label for="_domain">Domain</label></div>
+                                    <div class="card-label"><label for="_domain">Domain</label></div>
                                     <div class="card-content">
                                         <input class="form-input" type="text" name="client[domain]" id="_domain" value="frist.test">
                                     </div>
@@ -3997,7 +3997,7 @@ Zeile &amp; 2</textarea>
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
-                                    <div class="card-label required"><label for="_domain">Domain</label></div>
+                                    <div class="card-label"><label for="_domain">Domain</label></div>
                                     <div class="card-content">
                                         <input class="form-input" type="text" name="client[domain]" id="_domain" value="frist.test">
                                     </div>
@@ -4224,7 +4224,7 @@ Zeile &amp; 2</textarea>
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
-                                    <div class="card-label required"><label for="_domain">Domain</label></div>
+                                    <div class="card-label"><label for="_domain">Domain</label></div>
                                     <div class="card-content">
                                         <input class="form-input" type="text" name="client[domain]" id="_domain" value="frist.test">
                                     </div>
@@ -5690,7 +5690,7 @@ Zeile &amp; 2</p>
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
-                                    <div class="card-label required"><label for="_domain">Domain</label></div>
+                                    <div class="card-label"><label for="_domain">Domain</label></div>
                                     <div class="card-content">
                                         <input class="form-input" type="text" name="client[domain]" id="_domain" value="">
                                     </div>
@@ -5912,7 +5912,7 @@ Zeile &amp; 2</textarea>
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
-                                    <div class="card-label required"><label for="_domain">Domain</label></div>
+                                    <div class="card-label"><label for="_domain">Domain</label></div>
                                     <div class="card-content">
                                         <input class="form-input" type="text" name="client[domain]" id="_domain" value="voll.test">
                                     </div>

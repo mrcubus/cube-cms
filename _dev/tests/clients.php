@@ -69,7 +69,11 @@ foreach( [
     'Name leer'             => [['name' => ' '], $text[1]],
     'Name als Liste'        => [['name' => ['x']], $text[1]],
     'Name zu lang'          => [['name' => str_repeat('x', 201)], 'max. 200 Zeichen'],
-    'Domain leer'           => [['domain' => ''], $text[2]],
+    'Domain mit Protokoll'  => [['domain' => 'https://kunde.test'], $text[2]],
+    'Domain mit Pfad'       => [['domain' => 'kunde.test/pfad'], $text[2]],
+    'Protokoll unbekannt'   => [['protocol' => 'ftp'], $text[11]],
+    'Port keine Zahl'       => [['port' => '80a'], $text[12]],
+    'Port zu groß'          => [['port' => '65536'], $text[12]],
     'Domain zu lang'        => [['domain' => str_repeat('x', 201)], 'max. 200 Zeichen'],
     'Domain vergeben'       => [['domain' => 'ANDERER.test'], $text[4]],
     'Protokoll zu lang'     => [['protocol' => str_repeat('x', 51)], 'max. 50 Zeichen'],
@@ -90,7 +94,39 @@ $edit($kunde, ['name' => 'Falsch'], ['id' => (string)$other]);
 tCheck('Nichts davon gespeichert, auch nicht mit falschem Hash', $all() === $before);
 tCheck('Domain aus dem Papierkorb ist frei', $newId($new(['name' => 'Neu', 'domain' => 'entsorgt.test'])) > 0);
 
+$first = $newId($new(['name' => 'Ohne Domain 1', 'domain' => '']));
+$second = $newId($new(['name' => 'Ohne Domain 2', 'domain' => ' ']));
+tCheck('Domain ist freiwillig, auch für mehrere Mandanten', $first > 0 && $second > 0 && $row($second)['domain'] === '', [$first, $second]);
+$delete('delete', $second);
+$recover($second);
+tCheck('Wiederherstellen ohne Domain', $row($second)['deleted'] === null);
+$id = $newId($new(['name' => 'Schreibweise', 'protocol' => ' HTTPS ', 'domain' => ' WWW.Müller.test ', 'port' => ' 8443 ']));
+tCheck('Leerzeichen und Großschreibung werden bereinigt', [$row($id)['protocol'] ?? null, $row($id)['domain'] ?? null, $row($id)['port'] ?? null] === ['https', 'www.müller.test', '8443'], $row($id));
+
 /* 3. Bearbeiten */
+
+// Cache: Nur eine andere Adresse leert ihn, und nur den des Mandanten
+$cacheFile = fn(int $id) => $site ."cache/$id/noid/abc/def/". str_repeat('0', 26) .'.cache';
+$fill = function(int $id) use ( $pdo, $cacheFile ): void {
+    @mkdir(dirname($cacheFile($id)), 0777, true);
+    file_put_contents($cacheFile($id), 'x');
+    $pdo->exec("DELETE FROM `cube_cache` WHERE `clientId` = $id");
+    tInsert($pdo, 'cache', ['clientId' => $id, 'path' => "$id/noid/abc/def", 'filename' => str_repeat('0', 26) .'.cache']);
+};
+$cached = function(int $id) use ( $one, $cacheFile ): array {
+    clearstatcache();  # Gelöscht hat der Webserver, nicht dieser Prozess
+    return [is_file($cacheFile($id)), (int)$one("SELECT COUNT(*) FROM `cube_cache` WHERE `clientId` = $id")];
+};
+$fill($first);
+$fill($second);
+$edit($first, ['name' => 'Anderer Name']);
+tCheck('Cache bleibt ohne neue Adresse', $row($first)['name'] === 'Anderer Name' && $cached($first) === [true, 1], $cached($first));
+foreach( ['protocol' => 'https', 'domain' => 'cache.test', 'port' => '8443'] as $field => $value ) {
+    $fill($first);
+    $edit($first, [$field => $value]);
+    tCheck("Cache geleert: $field", $row($first)[$field] === $value && $cached($first) === [false, 0], $cached($first));
+}
+tCheck('Cache anderer Mandanten bleibt', $cached($second) === [true, 1] && is_dir($site .'cache'), $cached($second));
 
 $edit($kunde);
 tCheck('Unverändert gespeichert: Version bleibt, geändert von', $row($kunde)['version'] == 1 && $row($kunde)['changedBy'] == $superUgc && $row($kunde)['changed'] !== null);

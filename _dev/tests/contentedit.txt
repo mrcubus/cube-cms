@@ -6570,6 +6570,30 @@ PDO error cbContentEdit #03: SQLSTATE[42000]: Syntax error or access violation: 
 --- im Absatz: abweichende Zeilen
 <div class="card-serp" id="_705d3210" data-cb="searchPreview" data-cb-options="{&quot;title&quot;:&quot;_1ba2240a&quot;,&quot;text&quot;:&quot;_cedc6a81&quot;}">
 
+=== Suchvorschau mit Domain des Mandanten
+                                        <div class="card-field card-field-inline" data-field-id="10">
+                                            <div class="card-label"><span class="label">Label &amp; &lt;b&gt;</span></div>
+                                            <div class="card-content">
+                                                <div class="card-serp" id="_b9bcb44f" data-cb="searchPreview" data-cb-options="{&quot;title&quot;:&quot;_1b729493&quot;,&quot;text&quot;:&quot;_f69593f0&quot;}">
+                                                    <div class="card-serp-header">
+                                                        <div class="card-serp-favicon">
+                                                            {Symbol world}
+                                                        </div>
+                                                        <div class="card-serp-website">
+                                                            <div class="card-serp-name">[field.search.websiteName&amp;]</div>
+                                                            <div class="card-serp-url">https://kunde.test/ [field.search.loremIpsum&amp;]</div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="card-serp-body">
+                                                        <div class="card-serp-title"></div>
+                                                        <div class="card-serp-text"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+--- im Absatz: abweichende Zeilen
+<div class="card-serp" id="_705d3210" data-cb="searchPreview" data-cb-options="{&quot;title&quot;:&quot;_1ba2240a&quot;,&quot;text&quot;:&quot;_cedc6a81&quot;}">
+
 === Suchvorschau leer
                                         <div class="card-field card-field-inline" data-field-id="10">
                                             <div class="card-label"><span class="label">Label &amp; &lt;b&gt;</span></div>

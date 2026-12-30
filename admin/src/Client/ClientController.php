@@ -3,6 +3,7 @@
 namespace Cube\Client;
 
 use Cube\App;
+use Cube\Cache\CacheCleaner;
 use Cube\Http\AreaController;
 use Cube\Http\Request;
 use Cube\Http\Response;
@@ -33,7 +34,7 @@ final class ClientController extends AreaController
 
         $this->clients = new ClientRepository($app->pdo, C_TABLEPREFIX, new AccountRepository($app->pdo, C_TABLEPREFIX));
         $this->policy = new ClientPolicy($app->access);
-        $this->service = new ClientService($this->clients, new ClientFiles([C_MEDIA_PATH, C_CACHE_PATH, C_TEMPLATE_PATH, C_RULE_PATH]), $app->access, $app->lang);
+        $this->service = new ClientService($this->clients, new ClientFiles([C_MEDIA_PATH, C_CACHE_PATH, C_TEMPLATE_PATH, C_RULE_PATH]), $app->access, $app->lang, fn(int $clientId) => ( new CacheCleaner($app->pdo, C_TABLEPREFIX, C_CACHE_PATH, $clientId) )->all());
     }
 
     public function handle(
@@ -213,7 +214,7 @@ final class ClientController extends AreaController
     {
         return $this->attempt('restore', function() use ( $client ): ?int
         {
-            if( $client->domain !== null && $this->clients->domainTaken($client->domain, $client->id) ) {
+            if( (string)$client->domain !== '' && $this->clients->domainTaken($client->domain, $client->id) ) {
                 return 9;
             }
 

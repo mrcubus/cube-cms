@@ -282,6 +282,9 @@ $case('Absätze ohne Struktur', ['containers' => '["5"]'] + $embed, ['content' =
 
 $serp = [11 => ['content' => 'Titel & mehr'], 12 => ['content' => 'Beschreibung <b>']];
 $case('Suchvorschau', ['type' => 'search', 'serpTitle' => 11, 'serpDescription' => 12, 'note' => 'Hinweis'], null, ['content' => ['50' => $serp]]);
+$pdo->exec("INSERT INTO `cube_client` SET `id` = 1, `name` = 'Test', `protocol` = 'https', `domain` = 'kunde.test'");
+$case('Suchvorschau mit Domain des Mandanten', ['type' => 'search', 'serpTitle' => 11, 'serpDescription' => 12]);
+$pdo->exec('DELETE FROM `cube_client`');
 $case('Suchvorschau leer', ['type' => 'search', 'serpTitle' => 11, 'serpDescription' => 12]);
 $case('Suchvorschau Sterne', ['type' => 'search', 'serpTitle' => 11, 'serpDescription' => 12, 'richSnippet' => 1], null, ['content' => ['50' => $serp]]);
 

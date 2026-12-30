@@ -13,7 +13,7 @@ final class Client
         public readonly string $name,
         public readonly ?string $comment,
         public readonly ?string $protocol,
-        public readonly ?string $domain,    # Der erste Mandant hat nach der Installation evtl. noch keine
+        public readonly ?string $domain,    # Freiwillig, leer oder null = keine
         public readonly ?string $port,
         public readonly string $status,     # active|inactive, wie eingestellt (siehe isActive)
         public readonly bool $limited,

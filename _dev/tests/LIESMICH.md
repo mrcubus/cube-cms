@@ -13,6 +13,7 @@ Prüfen die Stellen des CMS, an denen ein Fehler Daten kostet und nicht sofort a
 | `transaction` | `transaction.php` | `cbTransaction()`, Abbruch mitten im Speichern, Dateien wiederherstellen |
 | `index` | `index.php` | Index-Felder |
 | `cache` | `cache.php` | Inhalte werden nie als PHP ausgeführt, `cachetime = never`, Leeren je Beitrag und Template (`CacheCleaner`) |
+| `clienturl` | `clienturl.php` | Adresse der Website aus Protokoll, Domain und Port (`ClientUrl`), Ersatz durch `C_FRONTEND_URL`, `cbClientUrl()` in Templates, auch bei einer Störung |
 | `data` | `data.php` | `cbData()` und `cbRaw()`: Sichtbarkeit, Vorschau, Passwortfelder, `details`, Zwischenspeicher, Datenbankfehler |
 | `preload` | `preload.php` | Vorladen in Listen: richtige Werte, Anzahl der Abfragen, verschachtelte Listen, Vorschau, Datenbankfehler |
 | `options` | `options.php` | `cbData()`: Optionen für Text, Datum, Zahlen, Dateien, Relationen und Templates |

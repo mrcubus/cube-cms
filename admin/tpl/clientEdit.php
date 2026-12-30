@@ -84,7 +84,7 @@ unset($error);
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
-                                    <div class="card-label required"><label for="_domain"><?php echo cbHtml($lang['label']['domain']); ?></label></div>
+                                    <div class="card-label"><label for="_domain"><?php echo cbHtml($lang['label']['domain']); ?></label></div>
                                     <div class="card-content">
                                         <input class="form-input" type="text" name="client[domain]" id="_domain" value="<?php echo cbHtml($form->domain); ?>">
                                     </div>

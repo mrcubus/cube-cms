@@ -9,6 +9,7 @@ use Cube\Form\Period;
 
 final class ClientForm
 {
+    // Höchstlängen in Zeichen
     private const LENGTHS = ['name' => 200, 'protocol' => 50, 'domain' => 200, 'port' => 50];
 
     // Meldungen in $lang['client']['error'] zu den Fehlern einer Frist
@@ -65,9 +66,9 @@ final class ClientForm
         $form = new self(
             $text('name'),
             $text('comment'),
-            $text('protocol'),
-            $text('domain'),
-            $text('port'),
+            mb_strtolower(trim($text('protocol'))),
+            mb_strtolower(trim($text('domain'))),
+            trim($text('port')),
             $text('status') === 'active' ? 'active' : 'inactive',
             $limited,
             $limited ? Period::fromPost($post['validFrom'] ?? null, $post['validTill'] ?? null) : Period::none()
@@ -120,12 +121,18 @@ final class ClientForm
             // Zeichen, nicht Bytes: Umlaute zählen einfach
             if( $empty && $field === 'name' ) {
                 $errors[] = $text[1];
-            } elseif( $empty && $field === 'domain' ) {
-                $errors[] = $text[2];
             } elseif( mb_strlen($this->$field) > $length ) {
                 $errors[] = sprintf($text[3], $lang['label'][$field], $length);
+            } elseif( $empty ) {
+                continue;
+            } elseif( $field === 'protocol' && !ClientUrl::isProtocol($this->protocol) ) {
+                $errors[] = $text[11];
+            } elseif( $field === 'domain' && ClientUrl::host($this->domain) === null ) {
+                $errors[] = $text[2];
             } elseif( $field === 'domain' && $domainTaken($this->domain) ) {
                 $errors[] = $text[4];
+            } elseif( $field === 'port' && !ClientUrl::isPort($this->port) ) {
+                $errors[] = $text[12];
             }
         }
 

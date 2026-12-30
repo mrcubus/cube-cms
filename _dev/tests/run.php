@@ -19,6 +19,7 @@ $tests = [
     'transaction' => ['transaction.php', [], 'Transaktion und Dateien'],
     'index'       => ['index.php', [], 'Index-Felder'],
     'cache'       => ['cache.php', [], 'Cache im Frontend'],
+    'clienturl'   => ['clienturl.php', [], 'Adresse der Website eines Mandanten, cbClientUrl()'],
     'data'        => ['data.php', [], 'cbData und cbRaw im Frontend'],
     'preload'     => ['preload.php', [], 'Vorladen in Listen'],
     'options'     => ['options.php', [], 'Ausgabe-Optionen von cbData'],

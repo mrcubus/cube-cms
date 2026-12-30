@@ -103,6 +103,15 @@ final class CacheFiles
         }
     }
 
+    public function deleteClient(
+        int $clientId
+    ): void
+    {
+        if( $clientId > 0 ) {
+            $this->deleteDirectory($this->root . $clientId);
+        }
+    }
+
     private function deleteDirectory(
         string $path
     ): void

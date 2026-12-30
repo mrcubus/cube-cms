@@ -2,6 +2,8 @@
 
 /* Lesen-Ansicht: Suchmaschinen-Vorschau */
 
+include_once(__DIR__ .'/function.cbContentSearchUrl.php');
+
 // Gibt das HTML des Feldes ohne Label zurück. Aufruf und Aufbau von $context: siehe cbContentView()
 function cbContentViewSearch(
     array $context,       # Umgebung: Sprache, DB-Verbindung, Beitrag usw.
@@ -21,7 +23,7 @@ function cbContentViewSearch(
                                                         </div>
                                                         <div class="card-serp-website">
                                                             <div class="card-serp-name">'. cbHtml($text['websiteName']) .'</div>
-                                                            <div class="card-serp-url">'. C_FRONTEND_URL .' '. cbHtml($text['loremIpsum']) .'</div>
+                                                            <div class="card-serp-url">'. cbHtml(cbContentSearchUrl($context['pdo'], (int)$context['permission']['clientId'])) .' '. cbHtml($text['loremIpsum']) .'</div>
                                                         </div>
                                                     </div>
                                                     <div class="card-serp-body">

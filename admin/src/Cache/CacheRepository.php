@@ -80,6 +80,11 @@ ON DUPLICATE KEY UPDATE `postId` = VALUES(`postId`), `templateId` = VALUES(`temp
         ]);
     }
 
+    public function deleteAll(): void
+    {
+        $this->run("DELETE FROM `{$this->prefix}cache` WHERE `clientId` = :clientId", [':clientId' => $this->clientId]);
+    }
+
     public function deleteTemplate(
         int $templateId
     ): void

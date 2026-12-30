@@ -5,7 +5,7 @@ namespace Cube\Cache;
 use PDO;
 use PDOException;
 
-/* Cache leeren, nachdem sich ein Beitrag oder ein Template geändert hat */
+/* Cache leeren, nachdem sich ein Beitrag, ein Template oder die Adresse der Website geändert hat */
 
 // Für Backend und API. Innerhalb einer Transaktion erst nach ihr aufrufen (cbTransactionAfterCommit()), sonst landet der
 // alte Stand sofort wieder im Cache. Ein Fehler wird nur protokolliert, die Änderung selbst ist dann schon gespeichert.
@@ -35,6 +35,18 @@ final class CacheCleaner
             $this->entries->deletePost($postId);
         } catch( PDOException $e ) {
             error_log('PDO error CacheCleaner post: '. $e->getMessage());
+        }
+    }
+
+    // Alle Ausgaben des Mandanten
+    public function all(): void
+    {
+        $this->files->deleteClient($this->clientId);
+
+        try {
+            $this->entries->deleteAll();
+        } catch( PDOException $e ) {
+            error_log('PDO error CacheCleaner all: '. $e->getMessage());
         }
     }
 

@@ -190,7 +190,7 @@ $lang['button']['versionOverview']                   = 'Versionen';
 // Mandanten
 $lang['client']['activeClient']                      = 'Aktiver Mandant';
 $lang['client']['error'][1]                          = 'Der Name darf nicht leer sein.';
-$lang['client']['error'][2]                          = 'Die Domain darf nicht leer sein.';
+$lang['client']['error'][2]                          = 'Die Domain ist ungültig. Bitte nur den Namen angeben, ohne http:// und ohne Pfad (z. B. beispiel.de).';
 $lang['client']['error'][3]                          = '%1$s darf max. %2$s Zeichen haben.';
 $lang['client']['error'][4]                          = 'Die Domain wird bereits verwendet.';
 $lang['client']['error'][5]                          = 'Bitte geben Sie ein Start- und/oder Enddatum für die Gültigkeit des Status an.';
@@ -199,6 +199,8 @@ $lang['client']['error'][7]                          = 'Bitte geben Sie ein korr
 $lang['client']['error'][8]                          = 'Das Ablaufdatum des Status darf nicht vor dem Startdatum liegen.';
 $lang['client']['error'][9]                          = 'Es gibt bereits einen Mandant mit der Domain.';
 $lang['client']['error'][10]                         = 'Ein technischer Fehler ist aufgetreten, es wurde nichts geändert.';
+$lang['client']['error'][11]                         = 'Das Protokoll muss http oder https sein.';
+$lang['client']['error'][12]                         = 'Der Port muss eine Zahl zwischen 1 und 65535 sein.';
 $lang['client']['noLanguages']                       = 'Es wurde noch keine Sprache angelegt.';
 $lang['client']['warning']                           = 'Der Mandant wird in den Papierkorb verschoben.';
 $lang['client']['warning2']                          = 'Der Mandant wird unwiderruflich gelöscht. Alle Gruppen, Benutzer und Inhalte werden deaktiviert. Dieser Schritt kann nicht rückgängig gemacht werden!';

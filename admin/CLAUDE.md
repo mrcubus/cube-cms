@@ -89,7 +89,8 @@ keine Konventionen anderer CMS annehmen.
   Wer hat etwas wann geändert? Das liefert `historyOf()` aus `Database\Repository`.
   Superadmins (`Superadmin/`) nutzen Maske und Konto der Benutzer mit: `User\UserForm`, `User\User`, `User\AccountRepository` (Tabelle `user`).
   Mandanten (`Client/`): `ClientRepository::deleteFinal()` löscht, was die Datenbank beim Löschen eines Mandanten nicht selbst mitlöscht,
-  danach entfernt `ClientFiles` seine Ordner. Neue Tabellen mit `clientId` per `ON DELETE CASCADE` anbinden oder dort ergänzen.
+  danach entfernt `ClientFiles` seine Ordner. Protokoll, Domain und Port sind freiwillig; die Adresse der Website baut daraus nur `ClientUrl`
+  (für `cbClientUrl()` und die Suchmaschinen-Vorschau), ohne Domain gilt `C_FRONTEND_URL`. Ändert sich die Adresse, leert `ClientService` den Cache des Mandanten. Neue Tabellen mit `clientId` per `ON DELETE CASCADE` anbinden oder dort ergänzen.
   API-Zugänge (`Api/`, Adresse `apis/`): Den Private Key erzeugt `KeyPair`, er steht nie in der Datenbank. Bis zum einmaligen Download
   (`KeyDownloadController`) hält ihn `PendingKey` in der Session. Die Anmeldung an der API prüft weiterhin `admin/api/v2/auth.php`.
   Profil (`Profile/`): Maske und Konto kommen auch hier aus `User/`, gespeichert wird immer das Konto der aktuellen Anmeldung. `Profile\TwoFactor`

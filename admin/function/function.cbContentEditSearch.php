@@ -2,6 +2,8 @@
 
 /* Bearbeiten-Maske: Suchmaschinen-Vorschau */
 
+include_once(__DIR__ .'/function.cbContentSearchUrl.php');
+
 // Gibt das HTML des Feldes ohne Label zurück. Aufruf und Aufbau von $context: siehe cbContentEdit()
 function cbContentEditSearch(
     array $context,       # Umgebung: Sprache, DB-Verbindung, Beitrag usw.
@@ -19,7 +21,7 @@ function cbContentEditSearch(
                                                         </div>
                                                         <div class="card-serp-website">
                                                             <div class="card-serp-name">'. cbHtml($lang['field']['search']['websiteName']) .'</div>
-                                                            <div class="card-serp-url">'. C_FRONTEND_URL .' '. cbHtml($lang['field']['search']['loremIpsum']) .'</div>
+                                                            <div class="card-serp-url">'. cbHtml(cbContentSearchUrl($context['pdo'], (int)$context['permission']['clientId'])) .' '. cbHtml($lang['field']['search']['loremIpsum']) .'</div>
                                                         </div>
                                                     </div>
                                                     <div class="card-serp-body">

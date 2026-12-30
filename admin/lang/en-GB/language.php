@@ -190,7 +190,7 @@ $lang['button']['versionOverview']                   = 'Versions';
 // Clients
 $lang['client']['activeClient']                      = 'Active client';
 $lang['client']['error'][1]                          = 'The name must not be empty.';
-$lang['client']['error'][2]                          = 'The domain must not be empty.';
+$lang['client']['error'][2]                          = 'The domain is invalid. Please enter the name only, without http:// and without a path (e.g. example.com).';
 $lang['client']['error'][3]                          = '%1$s must have at most %2$s characters.';
 $lang['client']['error'][4]                          = 'The domain is already in use.';
 $lang['client']['error'][5]                          = 'Please enter a start and/or end date for the validity of the status.';
@@ -199,6 +199,8 @@ $lang['client']['error'][7]                          = 'Please enter a valid dat
 $lang['client']['error'][8]                          = 'The expiration date of the status must not be before the start date.';
 $lang['client']['error'][9]                          = 'A client with this domain already exists.';
 $lang['client']['error'][10]                         = 'A technical error occurred, nothing was changed.';
+$lang['client']['error'][11]                         = 'The protocol must be http or https.';
+$lang['client']['error'][12]                         = 'The port must be a number between 1 and 65535.';
 $lang['client']['noLanguages']                       = 'No language has been created yet.';
 $lang['client']['warning']                           = 'The client will be moved to the trash.';
 $lang['client']['warning2']                          = 'The client will be permanently deleted. All groups, users, and content will be deactivated. This action cannot be undone!';

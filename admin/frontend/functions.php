@@ -13,6 +13,9 @@ include_once __DIR__ . '/function.cbData.php';
 include_once __DIR__ . '/function.cbRaw.php';
 include_once __DIR__ . '/function.cbSubstrFullwords.php';
 
+// Adresse der Website
+include_once __DIR__ . '/function.cbClientUrl.php';
+
 // Templates und Listen
 include_once __DIR__ . '/function.cbList.php';
 include_once __DIR__ . '/function.cbPagination.php';

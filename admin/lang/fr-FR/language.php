@@ -190,7 +190,7 @@ $lang['button']['versionOverview']                   = 'Versions';
 // Clients
 $lang['client']['activeClient']                      = 'Client actif';
 $lang['client']['error'][1]                          = 'Le nom ne doit pas être vide.';
-$lang['client']['error'][2]                          = 'Le domaine ne doit pas être vide.';
+$lang['client']['error'][2]                          = 'Le domaine n’est pas valide. Veuillez saisir uniquement le nom, sans http:// ni chemin (p. ex. exemple.fr).';
 $lang['client']['error'][3]                          = '%1$s doit contenir au maximum %2$s caractères.';
 $lang['client']['error'][4]                          = 'Le domaine est déjà utilisé.';
 $lang['client']['error'][5]                          = 'Veuillez saisir une date de début et/ou de fin pour la validité du statut.';
@@ -199,6 +199,8 @@ $lang['client']['error'][7]                          = 'Veuillez saisir une date
 $lang['client']['error'][8]                          = 'La date d’expiration du statut ne doit pas être antérieure à la date de début.';
 $lang['client']['error'][9]                          = 'Un client avec ce domaine existe déjà.';
 $lang['client']['error'][10]                         = 'Une erreur technique s’est produite, rien n’a été modifié.';
+$lang['client']['error'][11]                         = 'Le protocole doit être http ou https.';
+$lang['client']['error'][12]                         = 'Le port doit être un nombre compris entre 1 et 65535.';
 $lang['client']['noLanguages']                       = 'Aucune langue n’a encore été créée.';
 $lang['client']['warning']                           = 'Le client sera déplacé dans la corbeille.';
 $lang['client']['warning2']                          = 'Le client sera supprimé définitivement. Tous les groupes, utilisateurs et contenus seront désactivés. Cette action est irréversible !';
