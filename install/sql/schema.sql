@@ -1,5 +1,5 @@
 -- CUBE CMS – Datenbankschema für Neuinstallationen
--- Erzeugt mit _dev/build-schema.php am 2026-12-30 15:35 – nicht von Hand bearbeiten.
+-- Erzeugt mit _dev/build-schema.php am 2026-12-30 15:56 – nicht von Hand bearbeiten.
 -- {PREFIX} wird vom Installer durch das gewählte Tabellenpräfix ersetzt.
 -- Jede Anweisung endet mit ';' am Zeilenende (der Installer trennt danach).
 

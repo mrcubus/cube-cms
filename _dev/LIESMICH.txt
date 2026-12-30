@@ -5,7 +5,7 @@ Voraussetzungen
 ---------------
 - PHP 8.1 oder neuer mit den Erweiterungen pdo_mysql, mbstring, openssl, fileinfo, json
   (empfohlen außerdem: gd oder imagick, curl, zlib)
-- MariaDB 10.3+ oder MySQL 5.7.7+
+- MariaDB 10.3+ oder MySQL 8.0+
 - Apache 2.4 mit mod_rewrite und AllowOverride All (IIS: web.config-Dateien werden mitgeliefert;
   nginx: siehe unten)
 
@@ -38,6 +38,18 @@ Update gespeichert wurden, lassen sich erst nach Bestätigung mit „Trotzdem ei
 
 Hinweis zum Update auf 6.2.2: Das Onlinedatum älterer Beiträge war teils unter dem Feldnamen „online“ gespeichert und
 heißt danach einheitlich „onlinedate“. Templates und Regeln, die noch „online“ als Feldnamen verwenden, vorher anpassen.
+
+Hinweise zum Update auf 6.5:
+- Den Ordner admin/ vor dem Hochladen löschen, dabei admin/include/config.php sichern und danach zurücklegen (wie bei 6.4).
+- Es gibt eine Änderung an der Datenbank (siehe Schritt 3): ein Index für die Adressen der Beiträge.
+- Mit MySQL ist mindestens Version 8.0 nötig. Das galt schon bisher, angegeben war fälschlich 5.7.7. Für MariaDB bleibt es bei 10.3.
+- Listen der Website sortieren und vergleichen Ganzzahl und Fließkomma nach ihrem Wert, bisher als Text. Listen, die nach einem solchen
+  Feld sortiert sind oder danach suchen, zeigen eine andere Reihenfolge oder andere Treffer. Vorher die Abfragen prüfen.
+- API: Meldungen sind einheitlich englisch, dazu kommt ein fester „code“. In „errors“ ist der Schlüssel jetzt die Feld-ID, bisher war es
+  eine Prüfsumme. Programme, die Texte oder Schlüssel auswerten, vorher anpassen.
+- API: POST mit „id“ in der Adresse ändert den Beitrag, bisher legte es einen neuen an. Ist die Datenbank nicht erreichbar, antwortet
+  die API mit 503 statt mit 200.
+- Schriften und Leaflet liefert CUBE selbst aus, Google Fonts und unpkg.com werden nicht mehr benötigt.
 
 Hinweise zum Update auf 6.4:
 - Dateien der Website-Ausgabe sind weggefallen. Den Ordner admin/ vor dem Hochladen wie bei 6.3 beschrieben löschen, dabei
