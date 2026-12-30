@@ -44,7 +44,7 @@ $name = "cube-$version"
 # 2. Dateien sammeln ===============================================================================
 # Regeln für den relativen Pfad (Schrägstriche, Groß-/Kleinschreibung egal)
 $exclude = @(
-    '^(_dev|api_test)/'                                         # Entwicklungswerkzeuge, API-Tests (mit Schlüsseln)
+    '^(_dev/(?!readme/backend\.png$)|api_test/)'                # Entwicklungswerkzeuge (außer dem Bild der README.md), API-Tests (mit Schlüsseln)
     '^(css|js)/'                                                # Assets einer eigenen Website (Backend nutzt admin/css, admin/js)
     '^(media|rules|templates|cache)/(?!(\.htaccess|web\.config)$)' # Inhalte der Mandanten, nur Schutzdateien mitnehmen
     '^[^/]+\.sql$'                                              # DB-Dumps und alte Migrationen im Hauptordner
@@ -75,7 +75,7 @@ foreach ($f in $files) { $relSet[$f.Rel.ToLower()] = $true }
 # Pflichtdateien (fehlende Schutzdateien wären eine Sicherheitslücke)
 $required = @(
     'index.php', '.htaccess',
-    'LICENSE', 'LICENSE-EXCEPTION.md', 'THIRD-PARTY-NOTICES.md', 'licenses/GPL-3.0.txt', 'licenses/LGPL-2.1.txt',
+    'README.md', '_dev/readme/backend.png', 'LICENSE', 'LICENSE-EXCEPTION.md', 'THIRD-PARTY-NOTICES.md', 'licenses/GPL-3.0.txt', 'licenses/LGPL-2.1.txt',
     'admin/js/ckeditor5/LICENSE-ckeditor5.md', 'admin/js/pdfjs/LICENSE',
     'admin/.htaccess', 'admin/include/ini.php', 'admin/include/config.sample.php', 'admin/update.php',
     'admin/migrations/.htaccess', 'admin/migrations/web.config',
