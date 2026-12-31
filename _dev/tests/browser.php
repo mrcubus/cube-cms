@@ -205,6 +205,8 @@ final class TBrowser
         $mouse('mousePressed', $x1, $y1);
         for( $i = 1; $i <= 10; $i++ ) {
             $mouse('mouseMoved', $x1 + ( $x2 + $x - $x1 ) * $i / 10, $y1 + ( $y2 + $y - $y1 ) * $i / 10);
+            // Das Ziehen beginnt im Browser verzögert. Ohne Pause ist die Maus auf einem langsamen Rechner schon wieder losgelassen.
+            $this->js('new Promise(done => setTimeout(done, 20))');
         }
         $mouse('mouseReleased', $x2 + $x, $y2 + $y);
         // Das Element gleitet an seinen Platz, erst danach gilt die neue Reihenfolge

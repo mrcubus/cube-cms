@@ -132,13 +132,20 @@ $checks = 0;
 $skipped = [];
 $running = [];
 
-$waiting = $tests;
+// Browser brauchen viel Rechenzeit. Bekommen sie zu wenig, sehen die Tests zu früh nach. Sie starten zuerst, weil sie am längsten laufen.
+$browser = fn(string $name) => str_starts_with($name, 'click');
+$browsers = max(2, intdiv($parallel, 3));
+$waiting = array_filter($tests, $browser, ARRAY_FILTER_USE_KEY) + $tests;
 
 while( $waiting || $running )
 {
     // Alle auf einmal überlasten die Datenbank ("MySQL server has gone away"). Kleine Rechner schaffen weniger als 20
     while( $waiting && count($running) < $parallel ) {
-        $name = array_key_first($waiting);
+        $full = count(array_filter(array_keys($running), $browser)) >= $browsers;
+        $name = array_key_first($full ? array_filter($waiting, fn($name) => !$browser($name), ARRAY_FILTER_USE_KEY) : $waiting);
+        if( $name === null ) {
+            break;
+        }
         [$file, $options, $label] = $waiting[$name];
         unset($waiting[$name]);
 

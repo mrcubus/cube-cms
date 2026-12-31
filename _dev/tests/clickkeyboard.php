@@ -57,7 +57,8 @@ $places = [];
 foreach( [false, true] as $shift ) {
     for( $i = 0; $i < 8; $i++ ) {
         $tab->key('Tab', shift: $shift);
-        $places[] = $has("$dialog *") ? 'Fenster' : $tab->js('document.activeElement.localName');
+        // In einer Abfrage: Der Fokus kann dazwischen weiterspringen
+        $places[] = $tab->js("document.activeElement.matches('$dialog *') ? 'Fenster' : document.activeElement.localName");
     }
 }
 // "body" heißt: beim Browser selbst, danach geht es im Fenster weiter
