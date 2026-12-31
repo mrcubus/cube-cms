@@ -12,7 +12,7 @@ Prüfen die Stellen des CMS, an denen ein Fehler Daten kostet und nicht sofort a
 | `autoload` | `autoload.php` | Klassen aus `admin/src` laden, Namespace passt zum Pfad, Ordner gesperrt |
 | `transaction` | `transaction.php` | `cbTransaction()`, Abbruch mitten im Speichern, Dateien wiederherstellen |
 | `index` | `index.php` | Index-Felder |
-| `cache` | `cache.php` | Inhalte werden nie als PHP ausgeführt, `cachetime = never`, Leeren je Beitrag und Template (`CacheCleaner`) |
+| `cache` | `cache.php` | Inhalte werden nie als PHP ausgeführt, `cachetime = never`, Leeren je Beitrag und Template (`CacheCleaner`), keine Angaben über Besucher in der Datenbank (Migration 021) |
 | `clienturl` | `clienturl.php` | Adresse der Website aus Protokoll, Domain und Port (`ClientUrl`), Ersatz durch `C_FRONTEND_URL`, `cbClientUrl()` in Templates, auch bei einer Störung |
 | `data` | `data.php` | `cbData()` und `cbRaw()`: Sichtbarkeit, Vorschau, Passwortfelder, `details`, Zwischenspeicher, Datenbankfehler |
 | `preload` | `preload.php` | Vorladen in Listen: richtige Werte, Anzahl der Abfragen, verschachtelte Listen, Vorschau, Datenbankfehler |

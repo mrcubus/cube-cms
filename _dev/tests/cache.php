@@ -80,6 +80,17 @@ $uncacheable = '&search='. str_repeat('a', 201);
 tCheck('PHP im Inhalt: beim ersten Aufruf nicht ausgeführt', str_contains($a, $php), $a);
 tCheck('PHP im Inhalt: aus dem Cache nicht ausgeführt', str_contains($b, $php), $b);
 tCheck('Zweiter Aufruf kommt aus dem Cache', $same($a, $b, 'S') && $a === $b, "$a || $b");
+// Browserkennung und Herkunft sind personenbezogen
+tGet("{$url}index.php?client=1&id=1&template=php&skip=5", ['header' => "User-Agent: Testbrowser-4711\r\nReferer: https://herkunft.example/\r\n"]);
+$rows = $pdo->query('SELECT * FROM `cube_cache`')->fetchAll();
+tCheck('Keine Angaben über Besucher in der Datenbank', preg_grep('/skip=5/', array_column($rows, 'url')) && !preg_match('/Testbrowser|herkunft/', json_encode($rows)), $rows);
+
+// Ältere Versionen haben sie gespeichert: Migration 021 entfernt sie, die Einträge bleiben
+$pdo->exec("ALTER TABLE `cube_cache` ADD `agent` varchar(255) DEFAULT NULL AFTER `type`, ADD `referrer` varchar(255) DEFAULT NULL AFTER `agent`");
+$pdo->exec("UPDATE `cube_cache` SET `agent` = 'Testbrowser-4711', `referrer` = 'https://herkunft.example/'");
+$pdo->exec(str_replace('{PREFIX}', 'cube_', preg_replace('/^--.*$/m', '', file_get_contents($site .'admin/migrations/021_cache_visitor_data.sql'))));
+tCheck('Migration 021 entfernt alte Angaben, Einträge bleiben', $rows && $pdo->query('SELECT * FROM `cube_cache`')->fetchAll() === $rows, $rows);
+
 $a = $get('php', $uncacheable);
 tCheck('PHP im Inhalt: ohne Cache nicht ausgeführt', str_contains($a, $php), $a);
 

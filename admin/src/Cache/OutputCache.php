@@ -85,7 +85,7 @@ final class OutputCache
         if( $this->files->write($key, $entry, $expires) )
         {
             try {
-                $this->entries->save($key, $postId, $templateId, $type, $expires, $_SERVER, cbBuildQuery($_GET));
+                $this->entries->save($key, $postId, $templateId, $type, $expires, cbBuildQuery($_GET));
             } catch( PDOException $e ) {
                 error_log('PDO error OutputCache save: '. $e->getMessage());
             }

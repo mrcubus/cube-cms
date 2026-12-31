@@ -1,5 +1,5 @@
 -- CUBE CMS – Datenbankschema für Neuinstallationen
--- Erzeugt mit _dev/build-schema.php am 2026-12-30 15:56 – nicht von Hand bearbeiten.
+-- Erzeugt mit _dev/build-schema.php am 2026-12-31 08:56 – nicht von Hand bearbeiten.
 -- {PREFIX} wird vom Installer durch das gewählte Tabellenpräfix ersetzt.
 -- Jede Anweisung endet mit ';' am Zeilenende (der Installer trennt danach).
 
@@ -153,8 +153,6 @@ CREATE TABLE `{PREFIX}cache` (
   `filename` varchar(50) DEFAULT NULL,
   `expires` datetime DEFAULT NULL,
   `type` varchar(255) DEFAULT NULL,
-  `agent` varchar(255) DEFAULT NULL,
-  `referrer` varchar(255) DEFAULT NULL,
   `url` varchar(255) DEFAULT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `id` (`id`),

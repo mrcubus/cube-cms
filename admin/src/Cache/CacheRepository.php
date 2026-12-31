@@ -38,7 +38,6 @@ final class CacheRepository extends Repository
         int $templateId,
         int $type,        # Siehe OutputCache
         int $expires,
-        array $server,    # $_SERVER
         string $url
     ): void
     {
@@ -50,8 +49,6 @@ final class CacheRepository extends Repository
             'filename'   => $key->filename,
             'expires'    => date('Y-m-d H:i:s', $expires),
             'type'       => $type,
-            'agent'      => mb_substr($server['HTTP_USER_AGENT'] ?? '', 0, 250),
-            'referrer'   => mb_substr($server['HTTP_REFERER'] ?? '', 0, 250),
             'url'        => mb_substr($url, 0, 1000)
         ]);
 
