@@ -113,13 +113,14 @@ final class TBrowser
         $this->settle();
     }
 
-    // Warten, bis keine Anfrage mehr läuft und auch danach keine neue beginnt (AJAX, Editoren)
+    // Warten, bis keine Anfrage mehr läuft und auch danach keine neue beginnt (AJAX). Text-Editoren starten erst nach dem Laden.
     public function settle(): void
     {
         $end = microtime(true) + self::TIMEOUT;
         do {
             $this->js('new Promise(done => setTimeout(done, 30))');
-        } while( $this->loading && microtime(true) < $end );
+            $editors = $this->js('[...document.querySelectorAll("textarea[data-cb=richText]")].every(element => element.nextElementSibling?.matches(".ck-editor"))');
+        } while( ( $this->loading || !$editors ) && microtime(true) < $end );
         $this->js('new Promise(done => setTimeout(done, 30))');
     }
 
@@ -185,7 +186,7 @@ final class TBrowser
     public function drag(string $from, string $to, int $x = 0, int $y = 0): void
     {
         // Beide müssen im Fenster liegen, das Ziel zuerst: Danach rückt die Seite nur noch so weit wie nötig
-        $points = $this->js('(([from, to]) => {
+        $find = fn() => $this->js('(([from, to]) => {
             to.scrollIntoView({block: "center", behavior: "instant"});
             from.scrollIntoView({block: "nearest", behavior: "instant"});
             return [from, to].map(element => {
@@ -193,6 +194,12 @@ final class TBrowser
                 return [box.x + box.width / 2, box.y + box.height / 2];
             });
         })('. json_encode([$from, $to]) .'.map(selector => document.querySelector(selector)))');
+        // Rückt die Seite noch nach, würde die Maus danebengreifen
+        $end = microtime(true) + self::TIMEOUT;
+        do {
+            $points = $find();
+            $this->js('new Promise(done => setTimeout(done, 50))');
+        } while( $points !== $find() && microtime(true) < $end );
         [[$x1, $y1], [$x2, $y2]] = $points;
         $mouse = fn(string $type, float $x, float $y) => $this->send('Input.dispatchMouseEvent', ['type' => $type, 'x' => $x, 'y' => $y, 'button' => 'left', 'buttons' => $type === 'mouseReleased' ? 0 : 1, 'clickCount' => 1]);
         $mouse('mousePressed', $x1, $y1);
@@ -200,7 +207,10 @@ final class TBrowser
             $mouse('mouseMoved', $x1 + ( $x2 + $x - $x1 ) * $i / 10, $y1 + ( $y2 + $y - $y1 ) * $i / 10);
         }
         $mouse('mouseReleased', $x2 + $x, $y2 + $y);
-        $this->js('new Promise(done => setTimeout(done, 350))');
+        // Das Element gleitet an seinen Platz, erst danach gilt die neue Reihenfolge
+        do {
+            $this->js('new Promise(done => setTimeout(done, 350))');
+        } while( $this->js('!!document.querySelector(".ui-sortable-helper")') && microtime(true) < $end );
     }
 
     // Größe des Fensters ändern, $mobile: wie ein Handy (beachtet die Viewport-Angabe der Seite). Ohne Angaben wieder wie zu Beginn.
