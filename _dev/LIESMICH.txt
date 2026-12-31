@@ -39,6 +39,11 @@ Update gespeichert wurden, lassen sich erst nach Bestätigung mit „Trotzdem ei
 Hinweis zum Update auf 6.2.2: Das Onlinedatum älterer Beiträge war teils unter dem Feldnamen „online“ gespeichert und
 heißt danach einheitlich „onlinedate“. Templates und Regeln, die noch „online“ als Feldnamen verwenden, vorher anpassen.
 
+Hinweise zum Update auf 6.5.1:
+- Von 6.5 aus reicht es, die Dateien zu ersetzen. Von älteren Versionen aus gelten zusätzlich die Hinweise zu 6.5.
+- Es gibt eine Änderung an der Datenbank (siehe Schritt 3): Der Cache der Website hat zu jeder Datei Browserkennung und Herkunftsseite
+  des Besuchers gespeichert. Das entfällt, vorhandene Angaben werden gelöscht. Die Datenschutzerklärung der Website bei Bedarf anpassen.
+
 Hinweise zum Update auf 6.5:
 - Den Ordner admin/ vor dem Hochladen löschen, dabei admin/include/config.php sichern und danach zurücklegen (wie bei 6.4).
 - Es gibt eine Änderung an der Datenbank (siehe Schritt 3): ein Index für die Adressen der Beiträge.

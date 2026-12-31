@@ -182,7 +182,7 @@ function highlightSql(string $sql, string $mode = 'select', string $customBorder
 }
 
 // Informationen über die CUBE CMS Version
-$cmsVersion = '6.5';
+$cmsVersion = '6.5.1';
 
 // Seite mit GZIP komprimieren, wenn die zlib extension verfügbar ist
 if( in_array( 'zlib', get_loaded_extensions() ) ) {
