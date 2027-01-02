@@ -26,6 +26,8 @@ Prüfen die Stellen des CMS, an denen ein Fehler Daten kostet und nicht sofort a
 | `search` | `search.php` | Suche in Benutzern, Rollen, Regeln, Templates usw.: Operator „Enthalten in“, „Gesetzt“ und „Nicht gesetzt“, eingeschleustes SQL |
 | `fieldsave` | `fieldsave.php` | Einstellungen eines Feldes (`Field\FieldService`): je Feldtyp gespeicherte Werte und Meldungen, Umbenennen, Relationen, Systemfelder, Wasserzeichen, Datenbankfehler in jedem einzelnen Schritt |
 | `fieldpages` | `fieldpages.php` | HTML und Weiterleitungen der Seiten für Felder (je Feldtyp neu, lesen, bearbeiten, Eingabefehler), Struktur, Regel-Zuweisung und „Thumbnails neu erzeugen“ für Admin, Superadmin und Benutzer mit weniger Rechten, dazu jeder gemerkte Reiter, mit `fieldpages.txt` verglichen |
+| `fieldlabels` | `fieldlabels.php` | Klasse `FieldLabel`: Vorgaben aller Sprachen, eigene Namen bleiben, Seiten des Backends je Sprache, Speichern ändert den Namen nicht ungewollt |
+| `installlang` | `installlang.php` | Installer: jeder Text übersetzt, Platzhalter und HTML gleich, Wahl der Sprache |
 | `fieldtabs` | `fieldtabs.php` | Klasse `FieldTabs`: Reiter je Feldtyp und Systemfeld, offener Reiter, zu jedem Reiter eine Vorlage und keine Vorlage ohne Reiter; Schriftfarbe `cbContrastColor()` |
 | `containersetup` | `containersetup.php` | Container einrichten: Felder löschen samt Inhalten, Dateien, Gegenstücken und Verweisen, Struktur und Regel-Zuweisung speichern, Thumbnails in Schritten neu erzeugen, Rechte je Aktion (auch ohne Knopf abgeschickt), Datenbankfehler |
 | `htmlfilter` | `htmlfilter.php` | Filter für HTML aus dem Editor (`cbHtmlFilter()`): was unverändert bleibt, unerlaubte Tags, Attribute und Adressen, kaputtes HTML, automatische Links, 100.000 zufällige Eingaben |

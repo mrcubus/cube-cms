@@ -199,6 +199,7 @@ function authenticate(PDO $pdo): array
         // Sprache laden
         include_once(C_BACKEND_PATH .'function/function.cbLanguageLoad.php');
         $lang = cbLanguageLoad($result['htmlLang']);
+        Cube\Field\FieldLabel::useLanguage($lang);
 
         // -----------------------------------------------------------------------------------------
         // 4. JWT kryptographisch verifizieren

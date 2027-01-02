@@ -163,7 +163,7 @@ $response = $request("content/?action=versions&id=$article");
 tCheck('Ansehen: Liste mit Person und Titel', $shows($response, "action=version&id=$article&version=$old") && $shows($response, 'Admin Test') && $shows($response, 'Alt'), $brief($response));
 $response = $show($article, $old);
 $box = $plain($response);
-tCheck('Ansehen: Unterschiede', $response['code'] === 200 && str_contains($box, 'Unterschiede: Title · Text · Notiz · Farbe · Menge · Fein') && $shows($response, 'In dieser Version') && $shows($response, 'Rot') && $shows($response, 'Blau'), $box);
+tCheck('Ansehen: Unterschiede', $response['code'] === 200 && str_contains($box, 'Unterschiede: Titel · Text · Notiz · Farbe · Menge · Fein') && $shows($response, 'In dieser Version') && $shows($response, 'Rot') && $shows($response, 'Blau'), $box);
 tCheck('Ansehen: verstecktes Feld bleibt verborgen', !$shows($response, 'eheim'));
 tCheck('Ansehen: unbekannte Version führt zur Liste', $show($article, 9999)['code'] === 302 && $show($page, $old)['code'] === 302);
 
@@ -187,6 +187,7 @@ tCheck('Gleichnamiges und neues Feld gelten nicht als Unterschied', preg_match('
 // Wer den Container nicht verwalten darf, sieht gelöschte Felder nicht
 $reader = ['clientId' => $clientId, 'ugcId' => $ugcId, 'userId' => $userId, 'type' => 'user'];
 if( !defined('C_TABLEPREFIX') ) { define('C_TABLEPREFIX', 'cube_'); define('C_BACKEND_PATH', $site .'admin/'); }
+include_once $site .'admin/src/autoload.php';
 include_once $site .'admin/function/function.cbPostVersion.php';
 include_once $site .'admin/function/function.cbPostVersionView.php';
 include $site .'admin/lang/de-DE/language.php';

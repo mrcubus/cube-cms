@@ -1,5 +1,7 @@
 <?php
 
+use Cube\Field\FieldLabel;
+
 /* Durchsuchbare Felder: Beiträge und Medien */
 
 // Aufruf und Aufbau von $context: siehe cbSearchFields()
@@ -88,7 +90,7 @@ function cbSearchFieldsPostField(
 ): array
 {
     $field = [
-        'name' => $row['label'],
+        'name' => FieldLabel::of($row['fieldname'], $row['label']),
         'id' => $row['id'],
         'type' => match( true ) {
             $row['type'] == 'checkbox' => 'boolean',

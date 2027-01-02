@@ -1,5 +1,7 @@
 <?php
 
+use Cube\Field\FieldLabel;
+
 /* Alle Felder eines Containers auslesen */
 
 function cbContentContainerFields(
@@ -67,6 +69,9 @@ function cbContentContainerFields(
             unset($row['changedBy']);
             unset($row['created']);
             unset($row['createdBy']);
+
+            // Feste Felder heißen in jeder Sprache anders
+            $row['label'] = FieldLabel::of($row['fieldname'], $row['label']);
 
             // Daten in Array aller Felder speichern
             $allFields[$row['id']] = $row;

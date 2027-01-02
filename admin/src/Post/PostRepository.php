@@ -3,6 +3,7 @@
 namespace Cube\Post;
 
 use Cube\Database\Repository;
+use Cube\Field\FieldLabel;
 use PDO;
 
 /* Datenbankabfragen für Beiträge und ihre Arbeitskopien */
@@ -55,6 +56,7 @@ final class PostRepository extends Repository
         $rows = $this->run("SELECT
     f.`id` AS `fieldId`,
     f.`label`,
+    f.`fieldname`,
     p.`id`,
     p.`containerId`,
     p.`title`,
@@ -77,7 +79,7 @@ ORDER BY f.`label`, f.`id`, p.`title`, r.`order`", [
 
         foreach( $rows as $row )
         {
-            $relations[$row['fieldId']]['label'] = $row['label'];
+            $relations[$row['fieldId']]['label'] = FieldLabel::of($row['fieldname'], $row['label']);
             $relations[$row['fieldId']]['items'][$row['id']] = [
                 'containerId' => $row['containerId'],
                 'title' => $row['title'],

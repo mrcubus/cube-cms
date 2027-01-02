@@ -11,7 +11,7 @@
 // Vor allem anderen die PHP-Version prüfen (nur Syntax, die auch alte PHP-Versionen verstehen)
 if( version_compare(PHP_VERSION, '8.1.0', '<') ) {
     header('Content-Type: text/html; charset=utf-8');
-    echo '<!DOCTYPE html><meta charset="utf-8"><title>CUBE CMS</title><p style="font-family:sans-serif">CUBE CMS benötigt mindestens PHP 8.1. Auf diesem Server läuft PHP ' . htmlspecialchars(PHP_VERSION) . '.</p>';
+    echo '<!DOCTYPE html><meta charset="utf-8"><title>CUBE CMS</title><p style="font-family:sans-serif">CUBE CMS requires PHP 8.1 or later. This server runs PHP ' . htmlspecialchars(PHP_VERSION) . '.</p><p style="font-family:sans-serif" lang="de">CUBE CMS benötigt mindestens PHP 8.1. Auf diesem Server läuft PHP ' . htmlspecialchars(PHP_VERSION) . '.</p>';
     exit;
 }
 
@@ -38,12 +38,15 @@ session_set_cookie_params([
 ]);
 session_start();
 
+// Sprache des Assistenten. Getrennt von 'install', weil sie auch nach dem Abschluss gilt.
+$_SESSION['installLang'] = ciLanguage(ciChooseLanguage($_GET['lang'] ?? null, $_SESSION['installLang'] ?? null, (string)( $_SERVER['HTTP_ACCEPT_LANGUAGE'] ?? '' )));
+
 // Schritte in fester Reihenfolge
 $steps = [
-    'check'    => 'Systemprüfung',
-    'database' => 'Datenbank',
-    'account'  => 'Zugang & Mandant',
-    'settings' => 'Einstellungen',
+    'check'    => ciText('Systemprüfung'),
+    'database' => ciText('Datenbank'),
+    'account'  => ciText('Zugang & Mandant'),
+    'settings' => ciText('Einstellungen'),
     'summary'  => 'Installation',
 ];
 $stepKeys = array_keys($steps);
@@ -104,7 +107,7 @@ else
     if( $_SERVER['REQUEST_METHOD'] === 'POST' )
     {
         if( !ciTokenValid() ) {
-            $errors[] = 'Die Sitzung ist abgelaufen. Bitte das Formular erneut absenden.';
+            $errors[] = ciText('Die Sitzung ist abgelaufen. Bitte das Formular erneut absenden.');
         } else {
             require __DIR__ . '/inc/steps.php';
             $errors = ciHandleStep($view, $state);

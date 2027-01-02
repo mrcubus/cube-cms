@@ -38,7 +38,9 @@ final class FieldRepository extends Repository
             return null;
         }
 
-        $values = [];
+        // Gespeicherter Name, siehe FieldService::commonColumns()
+        $values = ['storedLabel' => $row['label']];
+        $row['label'] = FieldLabel::of($row['fieldname'], $row['label']);
         $targets = Field::targets($row);
 
         if( is_array($targets) && in_array($row['type'], ['link', 'relation'], true) )
@@ -70,10 +72,12 @@ final class FieldRepository extends Repository
         int $id
     ): ?array
     {
-        return $this->run("SELECT `id`, `containerId`, `fieldname`, `label` FROM `{$this->prefix}fields` WHERE `id` = :id AND `clientId` = :clientId LIMIT 1", [
+        $row = $this->run("SELECT `id`, `containerId`, `fieldname`, `label` FROM `{$this->prefix}fields` WHERE `id` = :id AND `clientId` = :clientId LIMIT 1", [
             ':id' => $id,
             ':clientId' => $this->clientId
-        ])->fetch(PDO::FETCH_ASSOC) ?: null;
+        ])->fetch(PDO::FETCH_ASSOC);
+
+        return $row ? ['label' => FieldLabel::of($row['fieldname'], $row['label'])] + $row : null;
     }
 
     // Alle Felder eines Containers, sortiert nach Label: [ID => ['id' => ..., 'label' => ..., 'fieldname' => ..., 'type' => ...]]
@@ -81,10 +85,10 @@ final class FieldRepository extends Repository
         int $containerId
     ): array
     {
-        $fields = $this->run("SELECT `id`, `id`, `label`, `fieldname`, `type` FROM `{$this->prefix}fields` WHERE `containerId` = :containerId AND `clientId` = :clientId ORDER BY `label`", [
+        $fields = FieldLabel::rows($this->run("SELECT `id`, `id`, `label`, `fieldname`, `type` FROM `{$this->prefix}fields` WHERE `containerId` = :containerId AND `clientId` = :clientId ORDER BY `label`", [
             ':containerId' => $containerId,
             ':clientId' => $this->clientId
-        ])->fetchAll(PDO::FETCH_ASSOC | PDO::FETCH_UNIQUE);
+        ])->fetchAll(PDO::FETCH_ASSOC | PDO::FETCH_UNIQUE));
 
         $labels = cbSortAlphabet(array_column($fields, 'label', 'id'));
 
@@ -97,11 +101,13 @@ final class FieldRepository extends Repository
         array $types
     ): array
     {
-        return cbSortAlphabet($this->run("SELECT `id`, `label` FROM `{$this->prefix}fields` WHERE `containerId` = ? AND `clientId` = ? AND `type` IN (". implode(', ', array_fill(0, count($types), '?')) .')', [
+        $rows = $this->run("SELECT `id`, `label`, `fieldname` FROM `{$this->prefix}fields` WHERE `containerId` = ? AND `clientId` = ? AND `type` IN (". implode(', ', array_fill(0, count($types), '?')) .')', [
             $containerId,
             $this->clientId,
             ...$types
-        ])->fetchAll(PDO::FETCH_KEY_PAIR));
+        ])->fetchAll(PDO::FETCH_ASSOC | PDO::FETCH_UNIQUE);
+
+        return cbSortAlphabet(array_map(fn(array $row) => FieldLabel::of($row['fieldname'], $row['label']), $rows));
     }
 
     // Felder, die eine Relation von den Beiträgen eines Containers zusätzlich zeigen kann
@@ -136,10 +142,10 @@ final class FieldRepository extends Repository
         int $containerId
     ): array
     {
-        return $this->run("SELECT `id`, `label`, `type`, `fieldname` FROM `{$this->prefix}fields` WHERE `containerId` = :containerId AND `clientId` = :clientId AND `type` IN ('text', 'integer', 'float', 'date', 'coordinates') AND `fieldname` NOT IN ('id', 'changed', 'changedBy', 'created', 'createdBy') ORDER BY `label`", [
+        return FieldLabel::rows($this->run("SELECT `id`, `label`, `type`, `fieldname` FROM `{$this->prefix}fields` WHERE `containerId` = :containerId AND `clientId` = :clientId AND `type` IN ('text', 'integer', 'float', 'date', 'coordinates') AND `fieldname` NOT IN ('id', 'changed', 'changedBy', 'created', 'createdBy') ORDER BY `label`", [
             ':containerId' => $containerId,
             ':clientId' => $this->clientId
-        ])->fetchAll(PDO::FETCH_ASSOC | PDO::FETCH_UNIQUE);
+        ])->fetchAll(PDO::FETCH_ASSOC | PDO::FETCH_UNIQUE));
     }
 
     // Gegenstück einer Relation: ['containerId' => ..., 'fieldname' => ..., 'label' => ..., 'mode' => ...], null = fehlt

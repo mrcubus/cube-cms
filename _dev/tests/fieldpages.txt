@@ -242,7 +242,7 @@
                                     <td class="end"><a href="http://test/admin/fields/?id=5" class="btn btn-white">Öffnen</a></td>
                                 </tr>
                                 <tr>
-                                    <td class="start text"><a href="http://test/admin/fields/?id=1">Title</a></td>
+                                    <td class="start text"><a href="http://test/admin/fields/?id=1">Titel</a></td>
                                     <td class="type"><span class="badge badge-blue badge-field-text">Text</span></td>
                                     <td>title</td>
                                     <td class="end"><a href="http://test/admin/fields/?id=1" class="btn btn-white">Öffnen</a></td>
@@ -966,7 +966,7 @@
                                     <td class="end"><a href="http://test/admin/fields/?id=13" class="btn btn-white">Öffnen</a></td>
                                 </tr>
                                 <tr>
-                                    <td class="start text"><a href="http://test/admin/fields/?id=9">Title</a></td>
+                                    <td class="start text"><a href="http://test/admin/fields/?id=9">Titel</a></td>
                                     <td class="type"><span class="badge badge-blue badge-field-text">Text</span></td>
                                     <td>title</td>
                                     <td class="end"><a href="http://test/admin/fields/?id=9" class="btn btn-white">Öffnen</a></td>
@@ -4343,7 +4343,7 @@ Zeile 2</textarea>
                                                     </span>
                                                     <span class="label">
                                                         <span class="checkbox-read checked"></span>
-                                                        <span class="outer"><span class="form-check-label">Title <code>title</code></span></span>
+                                                        <span class="outer"><span class="form-check-label">Titel <code>title</code></span></span>
                                                     </span>
                                                     <span class="label">
                                                         <span class="checkbox-read"></span>
@@ -4912,7 +4912,7 @@ Zeile 2</textarea>
                                             </label>
                                             <label for="_source-1">
                                                 <input class="form-checkbox" type="checkbox" name="field[action][sourceFields][]" id="_source-1" value="1" checked>
-                                                <span class="outer"><span class="form-check-label">Title <code>title</code></span></span>
+                                                <span class="outer"><span class="form-check-label">Titel <code>title</code></span></span>
                                             </label>
                                             <label for="_source-2">
                                                 <input class="form-checkbox" type="checkbox" name="field[action][sourceFields][]" id="_source-2" value="2">
@@ -4973,7 +4973,7 @@ Zeile 2</textarea>
                                                 <option value="23" data-type="integer">Anzahl (Ganzzahl)</option>
                                                 <option value="6" data-type="date">Onlinedate (Datum/Zeit)</option>
                                                 <option value="3" data-type="text" selected>Text (Text)</option>
-                                                <option value="1" data-type="text">Title (Text)</option>
+                                                <option value="1" data-type="text">Titel (Text)</option>
                                                 <option value="2" data-type="text">Url (Text)</option>
                                                 <option value="26" data-type="coordinates">Voll &lt;coordinates&gt; (Koordinaten)</option>
                                                 <option value="27" data-type="date">Voll &lt;date&gt; (Datum/Zeit)</option>
@@ -5039,7 +5039,7 @@ y</textarea>
                                                 <option value="23" data-type="integer" selected>Anzahl (Ganzzahl)</option>
                                                 <option value="6" data-type="date">Onlinedate (Datum/Zeit)</option>
                                                 <option value="3" data-type="text">Text (Text)</option>
-                                                <option value="1" data-type="text">Title (Text)</option>
+                                                <option value="1" data-type="text">Titel (Text)</option>
                                                 <option value="2" data-type="text">Url (Text)</option>
                                                 <option value="26" data-type="coordinates">Voll &lt;coordinates&gt; (Koordinaten)</option>
                                                 <option value="27" data-type="date">Voll &lt;date&gt; (Datum/Zeit)</option>
@@ -5104,7 +5104,7 @@ y</textarea>
                                                 <option value="23" data-type="integer">Anzahl (Ganzzahl)</option>
                                                 <option value="6" data-type="date">Onlinedate (Datum/Zeit)</option>
                                                 <option value="3" data-type="text">Text (Text)</option>
-                                                <option value="1" data-type="text">Title (Text)</option>
+                                                <option value="1" data-type="text">Titel (Text)</option>
                                                 <option value="2" data-type="text">Url (Text)</option>
                                                 <option value="26" data-type="coordinates">Voll &lt;coordinates&gt; (Koordinaten)</option>
                                                 <option value="27" data-type="date">Voll &lt;date&gt; (Datum/Zeit)</option>
@@ -5170,7 +5170,7 @@ y</textarea>
                                                 <option value="23" data-type="integer">Anzahl (Ganzzahl)</option>
                                                 <option value="6" data-type="date">Onlinedate (Datum/Zeit)</option>
                                                 <option value="3" data-type="text">Text (Text)</option>
-                                                <option value="1" data-type="text">Title (Text)</option>
+                                                <option value="1" data-type="text">Titel (Text)</option>
                                                 <option value="2" data-type="text">Url (Text)</option>
                                                 <option value="26" data-type="coordinates">Voll &lt;coordinates&gt; (Koordinaten)</option>
                                                 <option value="27" data-type="date">Voll &lt;date&gt; (Datum/Zeit)</option>
@@ -5612,7 +5612,7 @@ y</textarea>
                                             </label>
                                             <label for="_source-1">
                                                 <input class="form-checkbox" type="checkbox" name="field[action][sourceFields][]" id="_source-1" value="1">
-                                                <span class="outer"><span class="form-check-label">Title <code>title</code></span></span>
+                                                <span class="outer"><span class="form-check-label">Titel <code>title</code></span></span>
                                             </label>
                                             <label for="_source-2">
                                                 <input class="form-checkbox" type="checkbox" name="field[action][sourceFields][]" id="_source-2" value="2">
@@ -5673,7 +5673,7 @@ y</textarea>
                                                 <option value="23" data-type="integer">Anzahl (Ganzzahl)</option>
                                                 <option value="6" data-type="date">Onlinedate (Datum/Zeit)</option>
                                                 <option value="3" data-type="text">Text (Text)</option>
-                                                <option value="1" data-type="text">Title (Text)</option>
+                                                <option value="1" data-type="text">Titel (Text)</option>
                                                 <option value="2" data-type="text">Url (Text)</option>
                                                 <option value="26" data-type="coordinates">Voll &lt;coordinates&gt; (Koordinaten)</option>
                                                 <option value="27" data-type="date">Voll &lt;date&gt; (Datum/Zeit)</option>
@@ -5739,7 +5739,7 @@ y</textarea>
                                                 <option value="23" data-type="integer">Anzahl (Ganzzahl)</option>
                                                 <option value="6" data-type="date">Onlinedate (Datum/Zeit)</option>
                                                 <option value="3" data-type="text">Text (Text)</option>
-                                                <option value="1" data-type="text">Title (Text)</option>
+                                                <option value="1" data-type="text">Titel (Text)</option>
                                                 <option value="2" data-type="text">Url (Text)</option>
                                                 <option value="26" data-type="coordinates">Voll &lt;coordinates&gt; (Koordinaten)</option>
                                                 <option value="27" data-type="date">Voll &lt;date&gt; (Datum/Zeit)</option>
@@ -12466,7 +12466,7 @@ Zeile 2</textarea>
                                                     <span class="label">
                                                         <span class="checkbox-read"></span>
                                                         <span class="outer">
-                                                            <span class="form-check-label">Title</span>
+                                                            <span class="form-check-label">Titel</span>
                                                         </span>
                                                     </span>
                                                     <span class="label">
@@ -12910,7 +12910,7 @@ Zeile 2</textarea>
                                             </label>
                                             <label for="_index-1">
                                                 <input class="form-checkbox" type="checkbox" name="field[index][]" id="_index-1" value="1">
-                                                <span class="outer"><span class="form-check-label">Title</span></span>
+                                                <span class="outer"><span class="form-check-label">Titel</span></span>
                                             </label>
                                             <label for="_index-2">
                                                 <input class="form-checkbox" type="checkbox" name="field[index][]" id="_index-2" value="2">
@@ -13300,7 +13300,7 @@ Zeile 2</textarea>
                                             </label>
                                             <label for="_index-1">
                                                 <input class="form-checkbox" type="checkbox" name="field[index][]" id="_index-1" value="1">
-                                                <span class="outer"><span class="form-check-label">Title</span></span>
+                                                <span class="outer"><span class="form-check-label">Titel</span></span>
                                             </label>
                                             <label for="_index-2">
                                                 <input class="form-checkbox" type="checkbox" name="field[index][]" id="_index-2" value="2">
@@ -17528,7 +17528,7 @@ Zeile 2</textarea>
                                             <div class="card-label"><span class="label">Feld für Title Tag</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
-                                                    <p>Title</p>
+                                                    <p>Titel</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -17956,7 +17956,7 @@ Zeile 2</textarea>
                                         <select class="form-select form-select-fit" name="field[serpTitle]" id="_serpTitle">
                                             <option value="23">Anzahl</option>
                                             <option value="3">Text</option>
-                                            <option value="1" selected>Title</option>
+                                            <option value="1" selected>Titel</option>
                                             <option value="2">Url</option>
                                             <option value="28">Voll &lt;float&gt;</option>
                                             <option value="36">Voll &lt;text&gt;</option>
@@ -17969,7 +17969,7 @@ Zeile 2</textarea>
                                         <select class="form-select form-select-fit" name="field[serpDescription]" id="_serpDescription">
                                             <option value="23">Anzahl</option>
                                             <option value="3" selected>Text</option>
-                                            <option value="1">Title</option>
+                                            <option value="1">Titel</option>
                                             <option value="2">Url</option>
                                             <option value="28">Voll &lt;float&gt;</option>
                                             <option value="36">Voll &lt;text&gt;</option>
@@ -18349,7 +18349,7 @@ Zeile 2</textarea>
                                         <select class="form-select form-select-fit" name="field[serpTitle]" id="_serpTitle">
                                             <option value="23">Anzahl</option>
                                             <option value="3">Text</option>
-                                            <option value="1">Title</option>
+                                            <option value="1">Titel</option>
                                             <option value="2">Url</option>
                                             <option value="28">Voll &lt;float&gt;</option>
                                             <option value="36">Voll &lt;text&gt;</option>
@@ -18362,7 +18362,7 @@ Zeile 2</textarea>
                                         <select class="form-select form-select-fit" name="field[serpDescription]" id="_serpDescription">
                                             <option value="23">Anzahl</option>
                                             <option value="3">Text</option>
-                                            <option value="1">Title</option>
+                                            <option value="1">Titel</option>
                                             <option value="2">Url</option>
                                             <option value="28">Voll &lt;float&gt;</option>
                                             <option value="36">Voll &lt;text&gt;</option>
@@ -30607,7 +30607,7 @@ Zeile 2</textarea>
                                                     <option value="0">– Nichts ausgewählt –</option>
                                                     <option value="14">Onlinedate</option>
                                                     <option value="11">Text</option>
-                                                    <option value="9">Title</option>
+                                                    <option value="9">Titel</option>
                                                     <option value="10">Url</option>
                                         </select>
                                     </div>
@@ -31096,7 +31096,7 @@ Zeile 2</textarea>
                                                     <option value="22">Datei</option>
                                                     <option value="6">Onlinedate</option>
                                                     <option value="3">Text</option>
-                                                    <option value="1">Title</option>
+                                                    <option value="1">Titel</option>
                                                     <option value="2">Url</option>
                                                     <option value="27">Voll &lt;date&gt;</option>
                                                     <option value="28">Voll &lt;float&gt;</option>
@@ -31388,7 +31388,7 @@ Zeile 2</textarea>
         </div>
             <div class="page-header">
                 <div class="col">
-                    <h1>Title</h1>
+                    <h1>Titel</h1>
                 </div>
             <div class="col">
                 <div class="buttons">
@@ -31433,7 +31433,7 @@ Zeile 2</textarea>
                                             <div class="card-label"><span class="label">Label</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
-                                                    <p>Title</p>
+                                                    <p>Titel</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -31871,7 +31871,7 @@ Zeile 2</textarea>
         </div>
             <div class="page-header">
                 <div class="col">
-                    <h1>Title</h1>
+                    <h1>Titel</h1>
                 </div>
             <div class="col">
                 <div class="buttons">
@@ -31918,7 +31918,7 @@ Zeile 2</textarea>
                                 <div class="card-field card-field-inline">
                                     <div class="card-label required"><label for="_label">Label</label></div>
                                     <div class="card-content">
-                                        <input class="form-input" type="text" name="field[label]" id="_label" value="Title">
+                                        <input class="form-input" type="text" name="field[label]" id="_label" value="Titel">
                                     </div>
                                 </div>
                                 <div class="card-field card-field-inline">
@@ -38822,7 +38822,7 @@ Zeile 2</textarea>
                                             </label>
                                             <label for="_source-1">
                                                 <input class="form-checkbox" type="checkbox" name="field[action][sourceFields][]" id="_source-1" value="1">
-                                                <span class="outer"><span class="form-check-label">Title <code>title</code></span></span>
+                                                <span class="outer"><span class="form-check-label">Titel <code>title</code></span></span>
                                             </label>
                                             <label for="_source-2">
                                                 <input class="form-checkbox" type="checkbox" name="field[action][sourceFields][]" id="_source-2" value="2">
@@ -38883,7 +38883,7 @@ Zeile 2</textarea>
                                                 <option value="23" data-type="integer">Anzahl (Ganzzahl)</option>
                                                 <option value="6" data-type="date">Onlinedate (Datum/Zeit)</option>
                                                 <option value="3" data-type="text">Text (Text)</option>
-                                                <option value="1" data-type="text">Title (Text)</option>
+                                                <option value="1" data-type="text">Titel (Text)</option>
                                                 <option value="2" data-type="text">Url (Text)</option>
                                                 <option value="26" data-type="coordinates">Voll &lt;coordinates&gt; (Koordinaten)</option>
                                                 <option value="27" data-type="date">Voll &lt;date&gt; (Datum/Zeit)</option>
@@ -38949,7 +38949,7 @@ Zeile 2</textarea>
                                                 <option value="23" data-type="integer">Anzahl (Ganzzahl)</option>
                                                 <option value="6" data-type="date">Onlinedate (Datum/Zeit)</option>
                                                 <option value="3" data-type="text">Text (Text)</option>
-                                                <option value="1" data-type="text">Title (Text)</option>
+                                                <option value="1" data-type="text">Titel (Text)</option>
                                                 <option value="2" data-type="text">Url (Text)</option>
                                                 <option value="26" data-type="coordinates">Voll &lt;coordinates&gt; (Koordinaten)</option>
                                                 <option value="27" data-type="date">Voll &lt;date&gt; (Datum/Zeit)</option>
@@ -41425,7 +41425,7 @@ Zeile 2</textarea>
                                             </label>
                                             <label for="_index-1">
                                                 <input class="form-checkbox" type="checkbox" name="field[index][]" id="_index-1" value="1">
-                                                <span class="outer"><span class="form-check-label">Title</span></span>
+                                                <span class="outer"><span class="form-check-label">Titel</span></span>
                                             </label>
                                             <label for="_index-2">
                                                 <input class="form-checkbox" type="checkbox" name="field[index][]" id="_index-2" value="2">
@@ -43613,7 +43613,7 @@ Zeile 2</textarea>
                                                     <option value="22">Datei</option>
                                                     <option value="6">Onlinedate</option>
                                                     <option value="3">Text</option>
-                                                    <option value="1">Title</option>
+                                                    <option value="1">Titel</option>
                                                     <option value="2">Url</option>
                                                     <option value="27">Voll &lt;date&gt;</option>
                                                     <option value="28">Voll &lt;float&gt;</option>
@@ -44043,7 +44043,7 @@ Zeile 2</textarea>
                                         <select class="form-select form-select-fit" name="field[serpTitle]" id="_serpTitle">
                                             <option value="23">Anzahl</option>
                                             <option value="3">Text</option>
-                                            <option value="1">Title</option>
+                                            <option value="1">Titel</option>
                                             <option value="2">Url</option>
                                             <option value="28">Voll &lt;float&gt;</option>
                                             <option value="36">Voll &lt;text&gt;</option>
@@ -44056,7 +44056,7 @@ Zeile 2</textarea>
                                         <select class="form-select form-select-fit" name="field[serpDescription]" id="_serpDescription">
                                             <option value="23">Anzahl</option>
                                             <option value="3">Text</option>
-                                            <option value="1">Title</option>
+                                            <option value="1">Titel</option>
                                             <option value="2">Url</option>
                                             <option value="28">Voll &lt;float&gt;</option>
                                             <option value="36">Voll &lt;text&gt;</option>
@@ -47985,7 +47985,7 @@ Zeile 2</textarea>
                                             </label>
                                             <label for="_source-1">
                                                 <input class="form-checkbox" type="checkbox" name="field[action][sourceFields][]" id="_source-1" value="1" checked>
-                                                <span class="outer"><span class="form-check-label">Title <code>title</code></span></span>
+                                                <span class="outer"><span class="form-check-label">Titel <code>title</code></span></span>
                                             </label>
                                             <label for="_source-2">
                                                 <input class="form-checkbox" type="checkbox" name="field[action][sourceFields][]" id="_source-2" value="2">
@@ -48046,7 +48046,7 @@ Zeile 2</textarea>
                                                 <option value="23" data-type="integer">Anzahl (Ganzzahl)</option>
                                                 <option value="6" data-type="date">Onlinedate (Datum/Zeit)</option>
                                                 <option value="3" data-type="text" selected>Text (Text)</option>
-                                                <option value="1" data-type="text">Title (Text)</option>
+                                                <option value="1" data-type="text">Titel (Text)</option>
                                                 <option value="2" data-type="text">Url (Text)</option>
                                                 <option value="26" data-type="coordinates">Voll &lt;coordinates&gt; (Koordinaten)</option>
                                                 <option value="27" data-type="date">Voll &lt;date&gt; (Datum/Zeit)</option>
@@ -48112,7 +48112,7 @@ y</textarea>
                                                 <option value="23" data-type="integer" selected>Anzahl (Ganzzahl)</option>
                                                 <option value="6" data-type="date">Onlinedate (Datum/Zeit)</option>
                                                 <option value="3" data-type="text">Text (Text)</option>
-                                                <option value="1" data-type="text">Title (Text)</option>
+                                                <option value="1" data-type="text">Titel (Text)</option>
                                                 <option value="2" data-type="text">Url (Text)</option>
                                                 <option value="26" data-type="coordinates">Voll &lt;coordinates&gt; (Koordinaten)</option>
                                                 <option value="27" data-type="date">Voll &lt;date&gt; (Datum/Zeit)</option>
@@ -48177,7 +48177,7 @@ y</textarea>
                                                 <option value="23" data-type="integer">Anzahl (Ganzzahl)</option>
                                                 <option value="6" data-type="date">Onlinedate (Datum/Zeit)</option>
                                                 <option value="3" data-type="text">Text (Text)</option>
-                                                <option value="1" data-type="text">Title (Text)</option>
+                                                <option value="1" data-type="text">Titel (Text)</option>
                                                 <option value="2" data-type="text">Url (Text)</option>
                                                 <option value="26" data-type="coordinates">Voll &lt;coordinates&gt; (Koordinaten)</option>
                                                 <option value="27" data-type="date">Voll &lt;date&gt; (Datum/Zeit)</option>
@@ -48243,7 +48243,7 @@ y</textarea>
                                                 <option value="23" data-type="integer">Anzahl (Ganzzahl)</option>
                                                 <option value="6" data-type="date">Onlinedate (Datum/Zeit)</option>
                                                 <option value="3" data-type="text">Text (Text)</option>
-                                                <option value="1" data-type="text">Title (Text)</option>
+                                                <option value="1" data-type="text">Titel (Text)</option>
                                                 <option value="2" data-type="text">Url (Text)</option>
                                                 <option value="26" data-type="coordinates">Voll &lt;coordinates&gt; (Koordinaten)</option>
                                                 <option value="27" data-type="date">Voll &lt;date&gt; (Datum/Zeit)</option>
@@ -48716,7 +48716,7 @@ y</textarea>
                                                     <option value="0">– Nichts ausgewählt –</option>
                                                     <option value="14">Onlinedate</option>
                                                     <option value="11">Text</option>
-                                                    <option value="9">Title</option>
+                                                    <option value="9">Titel</option>
                                                     <option value="10">Url</option>
                                         </select>
                                     </div>
@@ -49002,7 +49002,7 @@ y</textarea>
         </div>
             <div class="page-header">
                 <div class="col">
-                    <h1>Title</h1>
+                    <h1>Titel</h1>
                 </div>
             <div class="col">
                 <div class="buttons">
@@ -49514,7 +49514,7 @@ y</textarea>
                                         </div>
                                         <div class="flex">
                                             <div class="block">
-                                                <a href="http://test/admin/fields/?id=1" class="field badge badge-blue badge-field-text" data-id="1"><span>Title</span></a>
+                                                <a href="http://test/admin/fields/?id=1" class="field badge badge-blue badge-field-text" data-id="1"><span>Titel</span></a>
                                                 <a href="http://test/admin/fields/?id=2" class="field badge badge-blue badge-field-text" data-id="2"><span>Url</span></a>
                                             </div>
                                             <div class="block">
@@ -49842,7 +49842,7 @@ y</textarea>
                                         </div>
                                         <div class="flex">
                                             <div class="block">
-                                                <div class="field badge badge-blue badge-field-text" data-id="1"><span>Title</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
+                                                <div class="field badge badge-blue badge-field-text" data-id="1"><span>Titel</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                                 <div class="field badge badge-blue badge-field-text" data-id="2"><span>Url</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                                 <button type="button" class="deleteBlock" aria-label="Block löschen"></button>
                                             </div>
@@ -50158,7 +50158,7 @@ y</textarea>
                                         </div>
                                         <div class="flex">
                                             <div class="block">
-                                                <a href="http://test/admin/fields/?id=1" class="field badge badge-blue badge-field-text" data-id="1"><span>Title</span></a>
+                                                <a href="http://test/admin/fields/?id=1" class="field badge badge-blue badge-field-text" data-id="1"><span>Titel</span></a>
                                                 <a href="http://test/admin/fields/?id=2" class="field badge badge-blue badge-field-text" data-id="2"><span>Url</span></a>
                                             </div>
                                             <div class="block">
@@ -50486,7 +50486,7 @@ y</textarea>
                                         </div>
                                         <div class="flex">
                                             <div class="block">
-                                                <div class="field badge badge-blue badge-field-text" data-id="1"><span>Title</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
+                                                <div class="field badge badge-blue badge-field-text" data-id="1"><span>Titel</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                                 <div class="field badge badge-blue badge-field-text" data-id="2"><span>Url</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                                 <button type="button" class="deleteBlock" aria-label="Block löschen"></button>
                                             </div>
@@ -50802,7 +50802,7 @@ y</textarea>
                                         </div>
                                         <div class="flex">
                                             <div class="block">
-                                                <a href="http://test/admin/fields/?id=1" class="field badge badge-blue badge-field-text" data-id="1"><span>Title</span></a>
+                                                <a href="http://test/admin/fields/?id=1" class="field badge badge-blue badge-field-text" data-id="1"><span>Titel</span></a>
                                                 <a href="http://test/admin/fields/?id=2" class="field badge badge-blue badge-field-text" data-id="2"><span>Url</span></a>
                                             </div>
                                             <div class="block">
@@ -51129,7 +51129,7 @@ y</textarea>
                                         </div>
                                         <div class="flex">
                                             <div class="block">
-                                                <div class="field badge badge-blue badge-field-text" data-id="9"><span>Title</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
+                                                <div class="field badge badge-blue badge-field-text" data-id="9"><span>Titel</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                                 <div class="field badge badge-blue badge-field-text" data-id="10"><span>Url</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                                 <div class="field badge badge-blue badge-field-text" data-id="11"><span>Text</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                                 <div class="field badge badge-red badge-field-select" data-id="12"><span>Workflow</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
@@ -52173,7 +52173,7 @@ y</textarea>
                                     <div class="field badge badge-grey badge-field-date" data-id="6"><span>Onlinedate</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-red badge-field-select" data-id="5"><span>Template</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-blue badge-field-text" data-id="3"><span>Text</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
-                                    <div class="field badge badge-blue badge-field-text" data-id="1"><span>Title</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
+                                    <div class="field badge badge-blue badge-field-text" data-id="1"><span>Titel</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-blue badge-field-text" data-id="2"><span>Url</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-black badge-field-link" data-id="8"><span>Verweis</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-yellow badge-field-action" data-id="24"><span>Voll &lt;action&gt;</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
@@ -52528,7 +52528,7 @@ y</textarea>
                                     <div class="field badge badge-grey badge-field-date" data-id="6"><span>Onlinedate</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-red badge-field-select" data-id="5"><span>Template</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-blue badge-field-text" data-id="3"><span>Text</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
-                                    <div class="field badge badge-blue badge-field-text" data-id="1"><span>Title</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
+                                    <div class="field badge badge-blue badge-field-text" data-id="1"><span>Titel</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-blue badge-field-text" data-id="2"><span>Url</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-black badge-field-link" data-id="8"><span>Verweis</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-yellow badge-field-action" data-id="24"><span>Voll &lt;action&gt;</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
@@ -52865,7 +52865,7 @@ y</textarea>
                                     <div class="field badge badge-grey badge-field-date" data-id="6"><span>Onlinedate</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-red badge-field-select" data-id="5"><span>Template</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-blue badge-field-text" data-id="3"><span>Text</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
-                                    <div class="field badge badge-blue badge-field-text" data-id="1"><span>Title</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
+                                    <div class="field badge badge-blue badge-field-text" data-id="1"><span>Titel</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-blue badge-field-text" data-id="2"><span>Url</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-black badge-field-link" data-id="8"><span>Verweis</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
                                     <div class="field badge badge-yellow badge-field-action" data-id="24"><span>Voll &lt;action&gt;</span><button type="button" class="removeField" aria-label="Feld aus der Struktur nehmen"></button></div>
@@ -53579,7 +53579,7 @@ y</textarea>
                                     <td>
                                         <span class="toggle-read checked"></span>
                                     </td>
-                                    <td class="text"><a href="http://test/admin/fields/?id=1">Title</a></td>
+                                    <td class="text"><a href="http://test/admin/fields/?id=1">Titel</a></td>
                                     <td><a href="http://test/admin/rule/?id=1" class="badge badge-green">Regel &lt;A&gt;</a></td>
                                     <td>Alle Felder</td>
                                     <td xclass="end">Immer anwenden</td>
@@ -53883,7 +53883,7 @@ y</textarea>
                                             <option value="6">Onlinedate</option>
                                             <option value="5">Template</option>
                                             <option value="3">Text</option>
-                                            <option value="1" selected>Title</option>
+                                            <option value="1" selected>Titel</option>
                                             <option value="2">Url</option>
                                             <option value="8">Verweis</option>
                                             <option value="24">Voll &lt;action&gt;</option>
@@ -53939,7 +53939,7 @@ y</textarea>
                                             <option value="6">Onlinedate</option>
                                             <option value="5">Template</option>
                                             <option value="3">Text</option>
-                                            <option value="1">Title</option>
+                                            <option value="1">Titel</option>
                                             <option value="2">Url</option>
                                             <option value="8">Verweis</option>
                                             <option value="24">Voll &lt;action&gt;</option>
@@ -53995,7 +53995,7 @@ y</textarea>
                                             <option value="6">Onlinedate</option>
                                             <option value="5">Template</option>
                                             <option value="3" selected>Text</option>
-                                            <option value="1">Title</option>
+                                            <option value="1">Titel</option>
                                             <option value="2">Url</option>
                                             <option value="8">Verweis</option>
                                             <option value="24">Voll &lt;action&gt;</option>
@@ -54080,7 +54080,7 @@ y</textarea>
                                             <option value="6">Onlinedate</option>
                                             <option value="5">Template</option>
                                             <option value="3">Text</option>
-                                            <option value="1">Title</option>
+                                            <option value="1">Titel</option>
                                             <option value="2">Url</option>
                                             <option value="8">Verweis</option>
                                             <option value="24">Voll &lt;action&gt;</option>
@@ -54578,7 +54578,7 @@ y</textarea>
                                             <option value="6">Onlinedate</option>
                                             <option value="5">Template</option>
                                             <option value="3">Text</option>
-                                            <option value="1">Title</option>
+                                            <option value="1">Titel</option>
                                             <option value="2">Url</option>
                                             <option value="8">Verweis</option>
                                             <option value="24">Voll &lt;action&gt;</option>
@@ -54634,7 +54634,7 @@ y</textarea>
                                             <option value="6">Onlinedate</option>
                                             <option value="5">Template</option>
                                             <option value="3">Text</option>
-                                            <option value="1" selected>Title</option>
+                                            <option value="1" selected>Titel</option>
                                             <option value="2">Url</option>
                                             <option value="8">Verweis</option>
                                             <option value="24">Voll &lt;action&gt;</option>
@@ -54690,7 +54690,7 @@ y</textarea>
                                             <option value="6">Onlinedate</option>
                                             <option value="5">Template</option>
                                             <option value="3">Text</option>
-                                            <option value="1">Title</option>
+                                            <option value="1">Titel</option>
                                             <option value="2">Url</option>
                                             <option value="8">Verweis</option>
                                             <option value="24">Voll &lt;action&gt;</option>
@@ -54746,7 +54746,7 @@ y</textarea>
                                             <option value="6">Onlinedate</option>
                                             <option value="5">Template</option>
                                             <option value="3" selected>Text</option>
-                                            <option value="1">Title</option>
+                                            <option value="1">Titel</option>
                                             <option value="2">Url</option>
                                             <option value="8">Verweis</option>
                                             <option value="24">Voll &lt;action&gt;</option>
@@ -55403,7 +55403,7 @@ y</textarea>
                                         </div>
                                         <div class="flex">
                                             <div class="block">
-                                                <a href="http://test/admin/fields/?id=1" class="field badge badge-blue badge-field-text" data-id="1"><span>Title</span></a>
+                                                <a href="http://test/admin/fields/?id=1" class="field badge badge-blue badge-field-text" data-id="1"><span>Titel</span></a>
                                                 <a href="http://test/admin/fields/?id=2" class="field badge badge-blue badge-field-text" data-id="2"><span>Url</span></a>
                                             </div>
                                             <div class="block">
@@ -55640,7 +55640,7 @@ y</textarea>
                                     <td>
                                         <span class="toggle-read checked"></span>
                                     </td>
-                                    <td class="text"><a href="http://test/admin/fields/?id=1">Title</a></td>
+                                    <td class="text"><a href="http://test/admin/fields/?id=1">Titel</a></td>
                                     <td><a href="http://test/admin/rule/?id=1" class="badge badge-green">Regel &lt;A&gt;</a></td>
                                     <td>Alle Felder</td>
                                     <td xclass="end">Immer anwenden</td>
@@ -55806,7 +55806,7 @@ y</textarea>
                                     <td class="end"><a href="http://test/admin/fields/?id=5" class="btn btn-white">Öffnen</a></td>
                                 </tr>
                                 <tr>
-                                    <td class="start text"><a href="http://test/admin/fields/?id=1">Title</a></td>
+                                    <td class="start text"><a href="http://test/admin/fields/?id=1">Titel</a></td>
                                     <td class="type"><span class="badge badge-blue badge-field-text">Text</span></td>
                                     <td>title</td>
                                     <td class="end"><a href="http://test/admin/fields/?id=1" class="btn btn-white">Öffnen</a></td>
@@ -56839,7 +56839,7 @@ y</textarea>
                                                     <option value="22">Datei</option>
                                                     <option value="6">Onlinedate</option>
                                                     <option value="3">Text</option>
-                                                    <option value="1">Title</option>
+                                                    <option value="1">Titel</option>
                                                     <option value="2">Url</option>
                                                     <option value="27">Voll &lt;date&gt;</option>
                                                     <option value="28">Voll &lt;float&gt;</option>
@@ -57052,7 +57052,7 @@ y</textarea>
                                         </div>
                                         <div class="flex">
                                             <div class="block">
-                                                <a href="http://test/admin/fields/?id=1" class="field badge badge-blue badge-field-text" data-id="1"><span>Title</span></a>
+                                                <a href="http://test/admin/fields/?id=1" class="field badge badge-blue badge-field-text" data-id="1"><span>Titel</span></a>
                                                 <a href="http://test/admin/fields/?id=2" class="field badge badge-blue badge-field-text" data-id="2"><span>Url</span></a>
                                             </div>
                                             <div class="block">
@@ -57221,7 +57221,7 @@ y</textarea>
                                     <td>
                                         <span class="toggle-read checked"></span>
                                     </td>
-                                    <td class="text"><a href="http://test/admin/fields/?id=1">Title</a></td>
+                                    <td class="text"><a href="http://test/admin/fields/?id=1">Titel</a></td>
                                     <td><a href="http://test/admin/rule/?id=1" class="badge badge-green">Regel &lt;A&gt;</a></td>
                                     <td>Alle Felder</td>
                                     <td xclass="end">Immer anwenden</td>
@@ -57904,7 +57904,7 @@ y</textarea>
                                     <td class="end"><a href="http://test/admin/fields/?id=57" class="btn btn-white">Öffnen</a></td>
                                 </tr>
                                 <tr>
-                                    <td class="start text"><a href="http://test/admin/fields/?id=53">Title</a></td>
+                                    <td class="start text"><a href="http://test/admin/fields/?id=53">Titel</a></td>
                                     <td class="type"><span class="badge badge-blue badge-field-text">Text</span></td>
                                     <td>title</td>
                                     <td class="end"><a href="http://test/admin/fields/?id=53" class="btn btn-white">Öffnen</a></td>
@@ -68398,7 +68398,7 @@ Job finished or no such job
                                             <div class="card-label"><span class="label">Zusätzliches Feld</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
-                                                    <p><a href="http://test/admin/fields/?id=9">Title</a> (title)</p>
+                                                    <p><a href="http://test/admin/fields/?id=9">Titel</a> (title)</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -68885,7 +68885,7 @@ Job finished or no such job
                                                     <option value="0">– Nichts ausgewählt –</option>
                                                     <option value="14">Onlinedate</option>
                                                     <option value="11">Text</option>
-                                                    <option value="9" selected>Title</option>
+                                                    <option value="9" selected>Titel</option>
                                                     <option value="10">Url</option>
                                         </select>
                                     </div>
@@ -69352,7 +69352,7 @@ Job finished or no such job
                                             <div class="card-label"><span class="label">Zusätzliches Feld</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
-                                                    <p><a href="http://test/admin/fields/?id=70">Title</a> (title)</p>
+                                                    <p><a href="http://test/admin/fields/?id=70">Titel</a> (title)</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -69825,7 +69825,7 @@ Job finished or no such job
                                                     <option value="65">Created</option>
                                                     <option value="66">CreatedBy</option>
                                                     <option value="67">Onlinedate</option>
-                                                    <option value="70" selected>Title</option>
+                                                    <option value="70" selected>Titel</option>
                                                     <option value="71">Url</option>
                                         </select>
                                     </div>
@@ -70298,7 +70298,7 @@ Job finished or no such job
                                             <div class="card-label"><span class="label">Zusätzliches Feld</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
-                                                    <p><a href="http://test/admin/fields/?id=9">Title</a> (title)</p>
+                                                    <p><a href="http://test/admin/fields/?id=9">Titel</a> (title)</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -70785,7 +70785,7 @@ Job finished or no such job
                                                     <option value="0">– Nichts ausgewählt –</option>
                                                     <option value="14">Onlinedate</option>
                                                     <option value="11">Text</option>
-                                                    <option value="9" selected>Title</option>
+                                                    <option value="9" selected>Titel</option>
                                                     <option value="10">Url</option>
                                         </select>
                                     </div>
@@ -71242,7 +71242,7 @@ Job finished or no such job
                                             <div class="card-label"><span class="label">Zusätzliches Feld</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
-                                                    <p><a href="http://test/admin/fields/?id=70">Title</a> (title)</p>
+                                                    <p><a href="http://test/admin/fields/?id=70">Titel</a> (title)</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -71715,7 +71715,7 @@ Job finished or no such job
                                                     <option value="65">Created</option>
                                                     <option value="66">CreatedBy</option>
                                                     <option value="67">Onlinedate</option>
-                                                    <option value="70" selected>Title</option>
+                                                    <option value="70" selected>Titel</option>
                                                     <option value="71">Url</option>
                                         </select>
                                     </div>
@@ -72188,7 +72188,7 @@ Job finished or no such job
                                             <div class="card-label"><span class="label">Zusätzliches Feld</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
-                                                    <p><a href="http://test/admin/fields/?id=9">Title</a> (title)</p>
+                                                    <p><a href="http://test/admin/fields/?id=9">Titel</a> (title)</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -72685,7 +72685,7 @@ Job finished or no such job
                                                     <option value="0">– Nichts ausgewählt –</option>
                                                     <option value="14">Onlinedate</option>
                                                     <option value="11">Text</option>
-                                                    <option value="9" selected>Title</option>
+                                                    <option value="9" selected>Titel</option>
                                                     <option value="10">Url</option>
                                         </select>
                                     </div>
@@ -73142,7 +73142,7 @@ Job finished or no such job
                                             <div class="card-label"><span class="label">Zusätzliches Feld</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
-                                                    <p><a href="http://test/admin/fields/?id=70">Title</a> (title)</p>
+                                                    <p><a href="http://test/admin/fields/?id=70">Titel</a> (title)</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -73625,7 +73625,7 @@ Job finished or no such job
                                                     <option value="65">Created</option>
                                                     <option value="66">CreatedBy</option>
                                                     <option value="67">Onlinedate</option>
-                                                    <option value="70" selected>Title</option>
+                                                    <option value="70" selected>Titel</option>
                                                     <option value="71">Url</option>
                                         </select>
                                     </div>
@@ -74098,7 +74098,7 @@ Job finished or no such job
                                             <div class="card-label"><span class="label">Zusätzliches Feld</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
-                                                    <p><a href="http://test/admin/fields/?id=9">Title</a> (title)</p>
+                                                    <p><a href="http://test/admin/fields/?id=9">Titel</a> (title)</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -74595,7 +74595,7 @@ Job finished or no such job
                                                     <option value="0">– Nichts ausgewählt –</option>
                                                     <option value="14">Onlinedate</option>
                                                     <option value="11">Text</option>
-                                                    <option value="9" selected>Title</option>
+                                                    <option value="9" selected>Titel</option>
                                                     <option value="10">Url</option>
                                         </select>
                                     </div>
@@ -75052,7 +75052,7 @@ Job finished or no such job
                                             <div class="card-label"><span class="label">Zusätzliches Feld</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
-                                                    <p><a href="http://test/admin/fields/?id=70">Title</a> (title)</p>
+                                                    <p><a href="http://test/admin/fields/?id=70">Titel</a> (title)</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -75535,7 +75535,7 @@ Job finished or no such job
                                                     <option value="65">Created</option>
                                                     <option value="66">CreatedBy</option>
                                                     <option value="67">Onlinedate</option>
-                                                    <option value="70" selected>Title</option>
+                                                    <option value="70" selected>Titel</option>
                                                     <option value="71">Url</option>
                                         </select>
                                     </div>
@@ -76507,7 +76507,7 @@ Job finished or no such job
                                                     <option value="0">– Nichts ausgewählt –</option>
                                                     <option value="14">Onlinedate</option>
                                                     <option value="11">Text</option>
-                                                    <option value="9">Title</option>
+                                                    <option value="9">Titel</option>
                                                     <option value="10">Url</option>
                                         </select>
                                     </div>
@@ -77449,7 +77449,7 @@ Job finished or no such job
                                                     <option value="65">Created</option>
                                                     <option value="66">CreatedBy</option>
                                                     <option value="67">Onlinedate</option>
-                                                    <option value="70">Title</option>
+                                                    <option value="70">Titel</option>
                                                     <option value="71">Url</option>
                                         </select>
                                     </div>
@@ -77922,7 +77922,7 @@ Job finished or no such job
                                             <div class="card-label"><span class="label">Zusätzliches Feld</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
-                                                    <p>Title (title)</p>
+                                                    <p>Titel (title)</p>
                                                 </div>
                                             </div>
                                         </div>

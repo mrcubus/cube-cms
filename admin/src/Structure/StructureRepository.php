@@ -3,6 +3,7 @@
 namespace Cube\Structure;
 
 use Cube\Database\Repository;
+use Cube\Field\FieldLabel;
 use PDO;
 
 /* Struktur eines Containers in der Datenbank */
@@ -30,6 +31,7 @@ final class StructureRepository extends Repository
     f.`id`,
     f.`type`,
     f.`label`,
+    f.`fieldname`,
     f.`containers`,
     f.`type` = 'relation' AND EXISTS(SELECT 1 FROM `{$this->prefix}fields` AS t WHERE t.`targetField` = f.`id` AND t.`clientId` = f.`clientId` AND t.`type` = 'relation' AND t.`mode` = 'embed') AS `isEmbedded`
 FROM `{$this->prefix}fields` AS f
@@ -41,7 +43,7 @@ ORDER BY f.`label`", [
 
         $fields = [];
 
-        foreach( $rows as $row )
+        foreach( FieldLabel::rows($rows) as $row )
         {
             $targets = in_array($row['type'], ['link', 'relation'], true) ? json_decode($row['containers'] ?? '', true) : null;
 

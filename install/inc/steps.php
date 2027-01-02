@@ -11,7 +11,7 @@ function ciHandleStep(string $step, array &$state): array
         'account'  => ciHandleAccount($state),
         'settings' => ciHandleSettings($state),
         'summary'  => ciHandleSummary($state),
-        default    => ['Unbekannter Schritt.'],
+        default    => [ciText('Unbekannter Schritt.')],
     };
 }
 
@@ -19,7 +19,7 @@ function ciHandleStep(string $step, array &$state): array
 function ciHandleCheck(array &$state): array
 {
     if( ciChecksHaveErrors(ciSystemChecks(ciDetectFrontendUrl())) ) {
-        return ['Bitte zuerst die rot markierten Punkte beheben und die Prüfung wiederholen.'];
+        return [ciText('Bitte zuerst die rot markierten Punkte beheben und die Prüfung wiederholen.')];
     }
     return [];
 }
@@ -48,16 +48,16 @@ function ciHandleDatabase(array &$state): array
 
     $errors = [];
     if( $db['host'] === '' ) {
-        $errors[] = 'Bitte den Datenbank-Host angeben (meist „localhost“).';
+        $errors[] = ciText('Bitte den Datenbank-Host angeben (meist „localhost“).');
     }
     if( !preg_match('/^[A-Za-z0-9_$\-]{1,64}$/', $db['name']) ) {
-        $errors[] = 'Der Datenbankname darf nur Buchstaben, Ziffern, _, - und $ enthalten (max. 64 Zeichen).';
+        $errors[] = ciText('Der Datenbankname darf nur Buchstaben, Ziffern, _, - und $ enthalten (max. 64 Zeichen).');
     }
     if( $db['user'] === '' ) {
-        $errors[] = 'Bitte den Datenbank-Benutzer angeben.';
+        $errors[] = ciText('Bitte den Datenbank-Benutzer angeben.');
     }
     if( !preg_match('/^[A-Za-z0-9_]{0,20}$/', $db['prefix']) ) {
-        $errors[] = 'Das Tabellenpräfix darf nur Buchstaben, Ziffern und _ enthalten (max. 20 Zeichen), z. B. „cube_“.';
+        $errors[] = ciText('Das Tabellenpräfix darf nur Buchstaben, Ziffern und _ enthalten (max. 20 Zeichen), z. B. „cube_“.');
     }
     if( !empty($errors) ) {
         return $errors;
@@ -92,7 +92,7 @@ function ciHandleDatabase(array &$state): array
 
             $existing = ciExistingTables($pdo, $db['prefix']);
             if( !empty($existing) ) {
-                return ['In der Datenbank gibt es bereits Tabellen des CMS mit dem Präfix „' . $db['prefix'] . '“ (z. B. ' . $existing[0] . '). Bitte ein anderes Präfix oder eine leere Datenbank wählen.'];
+                return [ciText('In der Datenbank gibt es bereits Tabellen des CMS mit dem Präfix „%1$s“ (z. B. %2$s). Bitte ein anderes Präfix oder eine leere Datenbank wählen.', $db['prefix'], $existing[0])];
             }
 
             // Rechte prüfen: Tabelle anlegen und wieder löschen
@@ -143,12 +143,12 @@ function ciHandleAccount(array &$state): array
         $email = $account[$key === '' ? 'email' : 'adminEmail'];
 
         if( $first === '' || $last === '' ) {
-            $errors[] = $who . ': Bitte Vor- und Nachnamen angeben.';
+            $errors[] = ciText('%s: Bitte Vor- und Nachnamen angeben.', $who);
         } elseif( mb_strlen($first, 'UTF-8') > 200 || mb_strlen($last, 'UTF-8') > 200 ) {
-            $errors[] = $who . ': Vor- und Nachname dürfen höchstens 200 Zeichen lang sein.';
+            $errors[] = ciText('%s: Vor- und Nachname dürfen höchstens 200 Zeichen lang sein.', $who);
         }
         if( !filter_var($email, FILTER_VALIDATE_EMAIL) || strlen($email) > 200 ) {
-            $errors[] = $who . ': Bitte eine gültige E-Mail-Adresse angeben. Sie dient zur Anmeldung.';
+            $errors[] = ciText('%s: Bitte eine gültige E-Mail-Adresse angeben. Sie dient zur Anmeldung.', $who);
         }
 
         // Passwort: leer lassen = bereits gespeichertes beibehalten
@@ -165,14 +165,14 @@ function ciHandleAccount(array &$state): array
 
     // Jede E-Mail-Adresse gibt es nur einmal (eindeutig in der Benutzertabelle)
     if( $account['email'] !== '' && $account['email'] === $account['adminEmail'] ) {
-        $errors[] = 'Superadmin und Administrator brauchen verschiedene E-Mail-Adressen (zwei getrennte Konten).';
+        $errors[] = ciText('Superadmin und Administrator brauchen verschiedene E-Mail-Adressen (zwei getrennte Konten).');
     }
 
     if( $account['clientName'] === '' || mb_strlen($account['clientName'], 'UTF-8') > 200 ) {
-        $errors[] = 'Bitte einen Namen für den ersten Mandanten angeben (max. 200 Zeichen).';
+        $errors[] = ciText('Bitte einen Namen für den ersten Mandanten angeben (max. 200 Zeichen).');
     }
     if( $account['clientDomain'] !== '' && !preg_match('/^(?=.{1,253}$)([a-z0-9]([a-z0-9\-]{0,61}[a-z0-9])?)(\.[a-z0-9]([a-z0-9\-]{0,61}[a-z0-9])?)*$/', $account['clientDomain']) ) {
-        $errors[] = 'Die Domain ist ungültig. Nur den Namen angeben, ohne http:// und ohne Pfad (z. B. „beispiel.de“).';
+        $errors[] = ciText('Die Domain ist ungültig. Nur den Namen angeben, ohne http:// und ohne Pfad (z. B. „beispiel.de“).');
     }
 
     if( !empty($errors) ) {
@@ -222,39 +222,39 @@ function ciHandleSettings(array &$state): array
 
     $scheme = strtolower((string)parse_url($set['frontendUrl'], PHP_URL_SCHEME));
     if( !filter_var($set['frontendUrl'], FILTER_VALIDATE_URL) || !in_array($scheme, ['http', 'https'], true) || parse_url($set['frontendUrl'], PHP_URL_QUERY) !== null ) {
-        $errors[] = 'Die Adresse der Website ist ungültig (z. B. „https://www.beispiel.de/“).';
+        $errors[] = ciText('Die Adresse der Website ist ungültig (z. B. „https://www.beispiel.de/“).');
     }
 
     if( !is_file($set['frontendPath'] . 'admin/include/ini.php') ) {
-        $errors[] = 'Im angegebenen Hauptordner wurde das CMS nicht gefunden (admin/include/ini.php fehlt).';
+        $errors[] = ciText('Im angegebenen Hauptordner wurde das CMS nicht gefunden (admin/include/ini.php fehlt).');
     }
 
     if( !array_key_exists($set['language'], ciLanguages()) ) {
-        $errors[] = 'Bitte eine Sprache auswählen.';
+        $errors[] = ciText('Bitte eine Sprache auswählen.');
     }
 
     if( !in_array($set['timezone'], DateTimeZone::listIdentifiers(), true) ) {
-        $errors[] = 'Bitte eine gültige Zeitzone auswählen.';
+        $errors[] = ciText('Bitte eine gültige Zeitzone auswählen.');
     }
 
     if( $set['sslPath'] !== '' && ( !is_file($set['sslPath']) || !ciOpensslWorks($set['sslPath']) ) ) {
-        $errors[] = 'Mit der angegebenen openssl.cnf können keine Schlüssel erzeugt werden. Feld leer lassen, wenn unbekannt.';
+        $errors[] = ciText('Mit der angegebenen openssl.cnf können keine Schlüssel erzeugt werden. Feld leer lassen, wenn unbekannt.');
     }
 
     // E-Mail nur prüfen, wenn ein SMTP-Server angegeben ist
     if( $set['mailHost'] !== '' )
     {
         if( !preg_match('/^[A-Za-z0-9.\-]{1,253}$/', $set['mailHost']) ) {
-            $errors[] = 'Der SMTP-Server ist ungültig (nur der Hostname, z. B. „smtp.beispiel.de“).';
+            $errors[] = ciText('Der SMTP-Server ist ungültig (nur der Hostname, z. B. „smtp.beispiel.de“).');
         }
         if( !ctype_digit($set['mailPort']) || (int)$set['mailPort'] < 1 || (int)$set['mailPort'] > 65535 ) {
-            $errors[] = 'Bitte einen gültigen SMTP-Port angeben (meist 465 oder 587).';
+            $errors[] = ciText('Bitte einen gültigen SMTP-Port angeben (meist 465 oder 587).');
         }
         if( !in_array($set['mailSecure'], ['ssl', 'tls'], true) ) {
-            $errors[] = 'Bitte die Verschlüsselung für SMTP auswählen.';
+            $errors[] = ciText('Bitte die Verschlüsselung für SMTP auswählen.');
         }
         if( !filter_var($set['mailFrom'], FILTER_VALIDATE_EMAIL) ) {
-            $errors[] = 'Bitte eine gültige Absender-Adresse angeben.';
+            $errors[] = ciText('Bitte eine gültige Absender-Adresse angeben.');
         }
     }
     else
@@ -272,7 +272,7 @@ function ciHandleSettings(array &$state): array
     }
 
     if( !preg_match('/^[A-Za-z0-9_\-]{0,100}$/', $set['mapsKey']) ) {
-        $errors[] = 'Der Google-Maps-Schlüssel enthält ungültige Zeichen.';
+        $errors[] = ciText('Der Google-Maps-Schlüssel enthält ungültige Zeichen.');
     }
 
     if( !empty($errors) ) {
@@ -287,19 +287,19 @@ function ciHandleSettings(array &$state): array
 function ciHandleSummary(array &$state): array
 {
     if( ( $_POST['action'] ?? null ) !== 'install' ) {
-        return ['Unbekannte Aktion.'];
+        return [ciText('Unbekannte Aktion.')];
     }
 
     // Alle vorherigen Schritte müssen abgeschlossen sein
     foreach( ['db', 'account', 'settings'] as $key ) {
         if( empty($state[$key]) ) {
-            return ['Es fehlen Angaben aus einem vorherigen Schritt.'];
+            return [ciText('Es fehlen Angaben aus einem vorherigen Schritt.')];
         }
     }
 
     // Nicht doppelt installieren (z. B. zwei Tabs)
     if( ciIsLocked() ) {
-        return ['Das CMS ist bereits installiert.'];
+        return [ciText('Das CMS ist bereits installiert.')];
     }
 
     $result = ciInstall($state);

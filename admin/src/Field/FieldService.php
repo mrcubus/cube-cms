@@ -131,8 +131,11 @@ final class FieldService
         FieldForm $form
     ): array
     {
+        // Zeigt die Maske den Namen eines festen Felds übersetzt und er wurde nicht geändert, bleibt der gespeicherte
+        $isSame = $form->field && $form->data['label'] === $form->field->label;
+
         return [
-            'label' => $form->data['label'],
+            'label' => $isSame ? $form->field->values['storedLabel'] : $form->data['label'],
             'comment' => $form->data['comment'],
             'help' => $form->data['help'],
             'view' => $form->data['view'] ? 1 : null

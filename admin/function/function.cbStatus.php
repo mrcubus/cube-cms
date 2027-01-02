@@ -22,6 +22,9 @@ $permission = $signedIn->permission;
 $lang = $signedIn->lang;
 $timeFormat = $signedIn->timeFormat;
 
+// Feste Felder heißen in jeder Sprache anders
+Cube\Field\FieldLabel::useLanguage($lang);
+
 unset($signedIn);
 
 ?>

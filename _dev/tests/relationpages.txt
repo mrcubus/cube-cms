@@ -2537,7 +2537,7 @@
                                                     <option value="onlinedate" data-type="datetime">Onlinedate</option>
                                                     <option value="template" data-type="select">Template</option>
                                                     <option value="text" data-type="text">Text</option>
-                                                    <option value="title" data-type="text">Title</option>
+                                                    <option value="title" data-type="text">Titel</option>
                                                     <option value="url" data-type="text">Url</option>
                                                     <option value="verweis" data-type="link">Verweis</option>
                                                     <option value="workflow" data-type="select">Workflow</option>
@@ -2641,7 +2641,7 @@
                                                     <option value="onlinedate" data-type="datetime">Onlinedate</option>
                                                     <option value="template" data-type="select">Template</option>
                                                     <option value="text" data-type="text">Text</option>
-                                                    <option value="title" data-type="text">Title</option>
+                                                    <option value="title" data-type="text">Titel</option>
                                                     <option value="url" data-type="text">Url</option>
                                                     <option value="verweis" data-type="link">Verweis</option>
                                                     <option value="workflow" data-type="select">Workflow</option>
@@ -2823,7 +2823,7 @@
             </div>
                 </div>
         <ul class="page-error">
-            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Der Suchbegriff für „Title“ darf nicht leer sein.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Der Suchbegriff für „Titel“ darf nicht leer sein.</span></li>
         </ul>
                 <div class="page-body">
                     <form accept-charset="utf-8" action="http://test/admin/relation/?action=search&field=22&hash=_abc&lightbox=1" class="row" enctype="multipart/form-data" id="formSubmit" method="post" data-cb="search" data-cb-options="{&quot;area&quot;:&quot;content&quot;,&quot;container&quot;:1}">
@@ -2850,7 +2850,7 @@
                                                     <option value="onlinedate" data-type="datetime">Onlinedate</option>
                                                     <option value="template" data-type="select">Template</option>
                                                     <option value="text" data-type="text">Text</option>
-                                                    <option value="title" data-type="text" selected>Title</option>
+                                                    <option value="title" data-type="text" selected>Titel</option>
                                                     <option value="url" data-type="text">Url</option>
                                                     <option value="verweis" data-type="link">Verweis</option>
                                                     <option value="workflow" data-type="select">Workflow</option>
@@ -2872,7 +2872,7 @@
                                                 </select>
                                             </div>
                                             <div class="card-search-value" data-value="[block0]-[block1]">
-                                                <input class="form-input" name="search[[block0]][[block1]][value]" type="text" aria-label="Title" value="">
+                                                <input class="form-input" name="search[[block0]][[block1]][value]" type="text" aria-label="Titel" value="">
                                             </div>
                                             <div class="card-search-action">
                                                 <button type="button" data-search-or class="btn btn-blue">oder</button>
@@ -3103,7 +3103,7 @@
                                                     <option value="onlinedate" data-type="datetime">Onlinedate</option>
                                                     <option value="template" data-type="select">Template</option>
                                                     <option value="text" data-type="text">Text</option>
-                                                    <option value="title" data-type="text" selected>Title</option>
+                                                    <option value="title" data-type="text" selected>Titel</option>
                                                     <option value="url" data-type="text">Url</option>
                                                     <option value="verweis" data-type="link">Verweis</option>
                                                     <option value="workflow" data-type="select">Workflow</option>
@@ -3125,7 +3125,7 @@
                                                 </select>
                                             </div>
                                             <div class="card-search-value" data-value="[block0]-[block1]">
-                                                <input class="form-input" name="search[[block0]][[block1]][value]" type="text" aria-label="Title" value="Beitrag 1">
+                                                <input class="form-input" name="search[[block0]][[block1]][value]" type="text" aria-label="Titel" value="Beitrag 1">
                                             </div>
                                             <div class="card-search-action">
                                                 <button type="button" data-search-or class="btn btn-blue">oder</button>
@@ -3694,7 +3694,7 @@
                                                     <option value="onlinedate" data-type="datetime">Onlinedate</option>
                                                     <option value="template" data-type="select">Template</option>
                                                     <option value="text" data-type="text">Text</option>
-                                                    <option value="title" data-type="text">Title</option>
+                                                    <option value="title" data-type="text">Titel</option>
                                                     <option value="url" data-type="text">Url</option>
                                                     <option value="verweis" data-type="link">Verweis</option>
                                                     <option value="workflow" data-type="select">Workflow</option>
@@ -4032,7 +4032,7 @@
                                                     <option value="onlinedate" data-type="datetime">Onlinedate</option>
                                                     <option value="template" data-type="select">Template</option>
                                                     <option value="text" data-type="text">Text</option>
-                                                    <option value="title" data-type="text">Title</option>
+                                                    <option value="title" data-type="text">Titel</option>
                                                     <option value="url" data-type="text">Url</option>
                                                     <option value="verweis" data-type="link">Verweis</option>
                                                     <option value="workflow" data-type="select">Workflow</option>
@@ -4716,7 +4716,7 @@
                                                     <option value="onlinedate" data-type="datetime">Onlinedate</option>
                                                     <option value="template" data-type="select">Template</option>
                                                     <option value="text" data-type="text">Text</option>
-                                                    <option value="title" data-type="text">Title</option>
+                                                    <option value="title" data-type="text">Titel</option>
                                                     <option value="url" data-type="text">Url</option>
                                                     <option value="verweis" data-type="link">Verweis</option>
                                                     <option value="workflow" data-type="select">Workflow</option>

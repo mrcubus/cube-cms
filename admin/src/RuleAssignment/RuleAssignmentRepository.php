@@ -3,6 +3,7 @@
 namespace Cube\RuleAssignment;
 
 use Cube\Database\Repository;
+use Cube\Field\FieldLabel;
 use PDO;
 
 /* Zuweisung von Regeln an die Felder eines Containers */
@@ -39,7 +40,7 @@ WHERE r.`clientId` = ? AND JSON_CONTAINS(r.`available`, ?) AND (
     ): array
     {
         // Die Spalte `order` ist Text, + 0 sortiert sie als Zahl
-        return $this->run("SELECT ccr.`id`, ccr.`status`, ccr.`fieldId`, ccr.`ruleId`, ccr.`apply`, ccr.`mode`, f.`label` AS `fieldLabel`, r.`name` AS `ruleName`, r.`status` AS `ruleStatus`
+        $rows = $this->run("SELECT ccr.`id`, ccr.`status`, ccr.`fieldId`, ccr.`ruleId`, ccr.`apply`, ccr.`mode`, f.`label` AS `fieldLabel`, f.`fieldname`, r.`name` AS `ruleName`, r.`status` AS `ruleStatus`
 FROM `{$this->prefix}content_container_rules` AS ccr
 LEFT JOIN `{$this->prefix}fields` AS f ON f.`id` = ccr.`fieldId`
 LEFT JOIN `{$this->prefix}rule` AS r ON r.`id` = ccr.`ruleId`
@@ -48,6 +49,8 @@ ORDER BY ccr.`order` + 0, ccr.`id`", [
             ':clientId' => $this->clientId,
             ':containerId' => $containerId
         ])->fetchAll(PDO::FETCH_ASSOC | PDO::FETCH_UNIQUE);
+
+        return array_map(fn(array $row) => ['fieldLabel' => FieldLabel::of($row['fieldname'], $row['fieldLabel'])] + $row, $rows);
     }
 
     // Alle Zuweisungen eines Containers ersetzen. Vorhandene Zeilen werden der Reihe nach weiterverwendet.

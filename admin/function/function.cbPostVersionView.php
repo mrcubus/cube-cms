@@ -1,5 +1,7 @@
 <?php
 
+use Cube\Field\FieldLabel;
+
 include_once(__DIR__ .'/function.cbPostVersion.php');
 include_once(__DIR__ .'/function.cbPostChanges.php');
 include_once(__DIR__ .'/function.cbContentContainerFields.php');
@@ -141,7 +143,7 @@ function cbPostVersionLost( array $lang, PDO $pdo, array $permission, array $pos
 
     foreach( $post['fields'] as $fieldId => $old )
     {
-        $label = $path . $old['label'];
+        $label = $path . FieldLabel::of($old['fieldname'], $old['label']);
         $field = $fields['all'][$fieldId] ?? null;
         $fits = cbPostVersionFits($old, $field);
 
@@ -231,11 +233,11 @@ function cbPostVersionLostEmbed( array $lang, PDO $pdo, array $permission, array
         $text = cbPostVersionText($lang, $old);
 
         if( $text !== '' && !in_array($old['fieldname'], C_POST_VERSION_KEEP) ) {
-            $lost[] = ['reason' => 'field', 'label' => $path . $old['label'], 'text' => $text];
+            $lost[] = ['reason' => 'field', 'label' => $path . FieldLabel::of($old['fieldname'], $old['label']), 'text' => $text];
         }
 
         foreach( $old['posts'] ?? [] as $embed ) {
-            $lost = array_merge($lost, cbPostVersionLostEmbed($lang, $pdo, $permission, $embed, $allDeleted, $path . $old['label'] .' › '. $embed['title'] .' › '));
+            $lost = array_merge($lost, cbPostVersionLostEmbed($lang, $pdo, $permission, $embed, $allDeleted, $path . FieldLabel::of($old['fieldname'], $old['label']) .' › '. $embed['title'] .' › '));
         }
     }
 

@@ -3,6 +3,7 @@
 /* Index-Felder: cbPostSave() füllt sie aus den Feldern, die in der Index-Einstellung stehen */
 
 include __DIR__ .'/lib.php';
+require T_ROOT .'admin/src/autoload.php';
 
 define('C_TABLEPREFIX', 'cube_');
 define('C_BACKEND_PATH', T_ROOT .'admin/');

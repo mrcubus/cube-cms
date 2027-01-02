@@ -3745,7 +3745,7 @@
                                                     <option value="onlinedate" data-type="datetime">Onlinedate</option>
                                                     <option value="template" data-type="select">Template</option>
                                                     <option value="text" data-type="text">Text</option>
-                                                    <option value="title" data-type="text">Title</option>
+                                                    <option value="title" data-type="text">Titel</option>
                                                     <option value="url" data-type="text">Url</option>
                                                     <option value="verweis" data-type="link">Verweis</option>
                                                     <option value="workflow" data-type="select">Workflow</option>
@@ -3832,7 +3832,7 @@
             </div>
         </div>
         <ul class="page-error">
-            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Der Suchbegriff für „Title“ darf nicht leer sein.</span></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 9v4"/><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/><path d="M12 16h.01"/></svg><span>Der Suchbegriff für „Titel“ darf nicht leer sein.</span></li>
         </ul>
                 <div class="page-body">
                     <form accept-charset="utf-8" action="http://test/admin/content/?action=search&container=1" class="row" enctype="multipart/form-data" id="formSubmit" method="post" data-cb="search" data-cb-options="{&quot;area&quot;:&quot;content&quot;,&quot;container&quot;:1}">
@@ -3859,7 +3859,7 @@
                                                     <option value="onlinedate" data-type="datetime">Onlinedate</option>
                                                     <option value="template" data-type="select">Template</option>
                                                     <option value="text" data-type="text">Text</option>
-                                                    <option value="title" data-type="text" selected>Title</option>
+                                                    <option value="title" data-type="text" selected>Titel</option>
                                                     <option value="url" data-type="text">Url</option>
                                                     <option value="verweis" data-type="link">Verweis</option>
                                                     <option value="workflow" data-type="select">Workflow</option>
@@ -3881,7 +3881,7 @@
                                                 </select>
                                             </div>
                                             <div class="card-search-value" data-value="[block0]-[block1]">
-                                                <input class="form-input" name="search[[block0]][[block1]][value]" type="text" aria-label="Title" value="">
+                                                <input class="form-input" name="search[[block0]][[block1]][value]" type="text" aria-label="Titel" value="">
                                             </div>
                                             <div class="card-search-action">
                                                 <button type="button" data-search-or class="btn btn-blue">oder</button>
@@ -3970,7 +3970,7 @@
                                                     <option value="onlinedate" data-type="datetime">Onlinedate</option>
                                                     <option value="template" data-type="select">Template</option>
                                                     <option value="text" data-type="text">Text</option>
-                                                    <option value="title" data-type="text">Title</option>
+                                                    <option value="title" data-type="text">Titel</option>
                                                     <option value="url" data-type="text">Url</option>
                                                     <option value="verweis" data-type="link">Verweis</option>
                                                     <option value="workflow" data-type="select">Workflow</option>
@@ -4589,7 +4589,7 @@
                                                     <option value="onlinedate" data-type="datetime">Onlinedate</option>
                                                     <option value="template" data-type="select">Template</option>
                                                     <option value="text" data-type="text">Text</option>
-                                                    <option value="title" data-type="text" selected>Title</option>
+                                                    <option value="title" data-type="text" selected>Titel</option>
                                                     <option value="url" data-type="text">Url</option>
                                                     <option value="verweis" data-type="link">Verweis</option>
                                                     <option value="workflow" data-type="select">Workflow</option>
@@ -4611,7 +4611,7 @@
                                                 </select>
                                             </div>
                                             <div class="card-search-value" data-value="[block0]-[block1]">
-                                                <input class="form-input" name="search[[block0]][[block1]][value]" type="text" aria-label="Title" value="Beitrag 1">
+                                                <input class="form-input" name="search[[block0]][[block1]][value]" type="text" aria-label="Titel" value="Beitrag 1">
                                             </div>
                                             <div class="card-search-action">
                                                 <button type="button" data-search-or class="btn btn-blue">oder</button>
@@ -4933,7 +4933,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-25ce37978719f7d5f013819a3628dd31"><!-- Tab ID: 25ce37978719f7d5f013819a3628dd31 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 01</p>
@@ -5757,7 +5757,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-25ce37978719f7d5f013819a3628dd31"><!-- Tab ID: 25ce37978719f7d5f013819a3628dd31 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 01</p>
@@ -5925,7 +5925,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-61b56f13132a4d4d9a960e9a3799cef4"><!-- Tab ID: 61b56f13132a4d4d9a960e9a3799cef4 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 02</p>
@@ -6100,7 +6100,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-e6a091a7214fea368039cae31d76f853"><!-- Tab ID: e6a091a7214fea368039cae31d76f853 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 03</p>
@@ -6275,7 +6275,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-eccb2994637b96f1f004b8afd20ec891"><!-- Tab ID: eccb2994637b96f1f004b8afd20ec891 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 04</p>
@@ -6450,7 +6450,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-51a57a01f4cd6d9a5c4729a6c21d1483"><!-- Tab ID: 51a57a01f4cd6d9a5c4729a6c21d1483 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 05</p>
@@ -6625,7 +6625,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-331360f7f6bd0d0a6a0a9351d27c95cb"><!-- Tab ID: 331360f7f6bd0d0a6a0a9351d27c95cb -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 06</p>
@@ -6800,7 +6800,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-38fe77b5336b14cfad0084d46627db99"><!-- Tab ID: 38fe77b5336b14cfad0084d46627db99 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 07</p>
@@ -6948,7 +6948,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-c329a3b13e116d0ce55fc0fc9d15050e"><!-- Tab ID: c329a3b13e116d0ce55fc0fc9d15050e -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 09</p>
@@ -7082,7 +7082,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-856bc4a6ed80fc2171d5dd6222eca563"><!-- Tab ID: 856bc4a6ed80fc2171d5dd6222eca563 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 10</p>
@@ -7259,7 +7259,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-3bb3e4e5b740f279e045a3940bcde716"><!-- Tab ID: 3bb3e4e5b740f279e045a3940bcde716 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Artikel</p>
@@ -7306,7 +7306,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Absatz eins</p>
@@ -7357,7 +7357,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Absatz zwei</p>
@@ -7544,7 +7544,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-25ce37978719f7d5f013819a3628dd31"><!-- Tab ID: 25ce37978719f7d5f013819a3628dd31 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 01</p>
@@ -7913,7 +7913,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                             </div>
                                         </div>
@@ -8915,7 +8915,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-[kennung0]"><!-- Tab ID: [kennung0] -->
                                         <div class="card-field card-field-inline" data-field-id="1">
-                                            <div class="card-label required"><label for="_[kennung2]">Title</label></div>
+                                            <div class="card-label required"><label for="_[kennung2]">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[new-[zufall]][1]" id="_[kennung2]" rows=""></textarea>
                                             </div>
@@ -9522,7 +9522,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline" data-field-id="24">
-                                            <div class="card-label"><label for="_[kennung0]">Title</label></div>
+                                            <div class="card-label"><label for="_[kennung0]">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[new-[zufall]][24]" id="_[kennung0]" rows=""></textarea>
                                             </div>
@@ -9610,7 +9610,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-25ce37978719f7d5f013819a3628dd31"><!-- Tab ID: 25ce37978719f7d5f013819a3628dd31 -->
                                         <div class="card-field card-field-inline" data-field-id="1">
-                                            <div class="card-label required"><label for="_b4230baf">Title</label></div>
+                                            <div class="card-label required"><label for="_b4230baf">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[5][1]" id="_b4230baf" rows="">Beitrag 01</textarea>
                                             </div>
@@ -9777,7 +9777,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-3bb3e4e5b740f279e045a3940bcde716"><!-- Tab ID: 3bb3e4e5b740f279e045a3940bcde716 -->
                                         <div class="card-field card-field-inline" data-field-id="1">
-                                            <div class="card-label required"><label for="_50a41aca">Title</label></div>
+                                            <div class="card-label required"><label for="_50a41aca">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[2][1]" id="_50a41aca" rows="">Artikel</textarea>
                                             </div>
@@ -9832,7 +9832,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline" data-field-id="9">
-                                            <div class="card-label"><label for="_0d8e0319">Title</label></div>
+                                            <div class="card-label"><label for="_0d8e0319">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[2][7][3][9]" id="_0d8e0319" rows="">Absatz eins</textarea>
                                             </div>
@@ -9897,7 +9897,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline" data-field-id="9">
-                                            <div class="card-label"><label for="_8d26c4bd">Title</label></div>
+                                            <div class="card-label"><label for="_8d26c4bd">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[2][7][4][9]" id="_8d26c4bd" rows="">Absatz zwei</textarea>
                                             </div>
@@ -10090,7 +10090,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-[kennung0]"><!-- Tab ID: [kennung0] -->
                                         <div class="card-field card-field-inline" data-field-id="1">
-                                            <div class="card-label required"><label for="_[kennung2]">Title</label></div>
+                                            <div class="card-label required"><label for="_[kennung2]">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[new-[zufall]][1]" id="_[kennung2]" rows="">Titel &lt;neu&gt;</textarea>
                                             </div>
@@ -10252,7 +10252,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-25ce37978719f7d5f013819a3628dd31"><!-- Tab ID: 25ce37978719f7d5f013819a3628dd31 -->
                                         <div class="card-field card-field-inline" data-field-id="1">
-                                            <div class="card-label required"><label for="_b4230baf">Title</label></div>
+                                            <div class="card-label required"><label for="_b4230baf">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[5][1]" id="_b4230baf" rows="">Titel &lt;neu&gt;</textarea>
                                             </div>
@@ -10438,7 +10438,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-7ecdb4357b7bd5d9455cf4a7829dadd2"><!-- Tab ID: 7ecdb4357b7bd5d9455cf4a7829dadd2 -->
                                         <div class="card-field card-field-inline" data-field-id="1">
-                                            <div class="card-label required"><label for="_b534b2ff">Title</label></div>
+                                            <div class="card-label required"><label for="_b534b2ff">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[16][1]" id="_b534b2ff" rows="">Beitrag 12</textarea>
                                             </div>
@@ -10618,7 +10618,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-7ecdb4357b7bd5d9455cf4a7829dadd2"><!-- Tab ID: 7ecdb4357b7bd5d9455cf4a7829dadd2 -->
                                         <div class="card-field card-field-inline" data-field-id="1">
-                                            <div class="card-label required"><label for="_b534b2ff">Title</label></div>
+                                            <div class="card-label required"><label for="_b534b2ff">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[16][1]" id="_b534b2ff" rows="">Beitrag 12</textarea>
                                             </div>
@@ -10835,7 +10835,7 @@
 
         <div class="approval-box" id="version">
             <p><strong>Stand vom 05.04.2026, 06:07, geändert von Admin Test.</strong> Angezeigt wird der aktuelle Beitrag. Markiert ist, was in dieser Version anders war.</p>
-            <p class="approval-changes"><strong>Unterschiede:</strong> <a href="#change-1" data-change-link>Title</a> · <a href="#change-3" data-change-link>Text</a></p>
+            <p class="approval-changes"><strong>Unterschiede:</strong> <a href="#change-1" data-change-link>Titel</a> · <a href="#change-3" data-change-link>Text</a></p>
             <p>„Wiederherstellen“ lädt diese Version ins Formular. Gespeichert wird erst, wenn Sie dort speichern.</p>
         </div>
         <div class="page-body">
@@ -10851,7 +10851,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-25ce37978719f7d5f013819a3628dd31"><!-- Tab ID: 25ce37978719f7d5f013819a3628dd31 -->
                                         <div class="card-field card-field-inline card-field-changed" id="change-1">
-                                            <div class="card-label"><span class="label">Title</span><span class="card-change-badge">Weicht ab</span></div>
+                                            <div class="card-label"><span class="label">Titel</span><span class="card-change-badge">Weicht ab</span></div>
                                             <div class="card-content">
                                                 <div class="card-change card-change-new">
                                                 <span class="card-change-label">In dieser Version</span>
@@ -10993,7 +10993,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-25ce37978719f7d5f013819a3628dd31"><!-- Tab ID: 25ce37978719f7d5f013819a3628dd31 -->
                                         <div class="card-field card-field-inline" data-field-id="1">
-                                            <div class="card-label required"><label for="_b4230baf">Title</label></div>
+                                            <div class="card-label required"><label for="_b4230baf">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[5][1]" id="_b4230baf" rows="">Beitrag 01</textarea>
                                             </div>
@@ -11192,7 +11192,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-25ce37978719f7d5f013819a3628dd31"><!-- Tab ID: 25ce37978719f7d5f013819a3628dd31 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 01 neu</p>
@@ -11447,7 +11447,7 @@
 
         <div class="approval-box" id="version">
             <p><strong>Stand vom 05.04.2026, 06:07, geändert von Admin Test.</strong> Angezeigt wird der aktuelle Beitrag. Markiert ist, was in dieser Version anders war.</p>
-            <p class="approval-changes"><strong>Unterschiede:</strong> <a href="#change-1" data-change-link>Title</a> · <a href="#change-3" data-change-link>Text</a></p>
+            <p class="approval-changes"><strong>Unterschiede:</strong> <a href="#change-1" data-change-link>Titel</a> · <a href="#change-3" data-change-link>Text</a></p>
         </div>
         <div class="page-body">
             <div class="row">
@@ -11462,7 +11462,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-25ce37978719f7d5f013819a3628dd31"><!-- Tab ID: 25ce37978719f7d5f013819a3628dd31 -->
                                         <div class="card-field card-field-inline card-field-changed" id="change-1">
-                                            <div class="card-label"><span class="label">Title</span><span class="card-change-badge">Weicht ab</span></div>
+                                            <div class="card-label"><span class="label">Titel</span><span class="card-change-badge">Weicht ab</span></div>
                                             <div class="card-content">
                                                 <div class="card-change card-change-new">
                                                 <span class="card-change-label">In dieser Version</span>
@@ -11829,7 +11829,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Seite</p>
@@ -11990,7 +11990,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Seite</p>
@@ -12291,7 +12291,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Seite</p>
@@ -12634,7 +12634,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline" data-field-id="16">
-                                            <div class="card-label"><label for="_bb4f6c71">Title</label></div>
+                                            <div class="card-label"><label for="_bb4f6c71">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[1][16]" id="_bb4f6c71" rows="">Seite</textarea>
                                             </div>
@@ -12762,7 +12762,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline" data-field-id="16">
-                                            <div class="card-label"><label for="_bb4f6c71">Title</label></div>
+                                            <div class="card-label"><label for="_bb4f6c71">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[1][16]" id="_bb4f6c71" rows="">Seite</textarea>
                                             </div>
@@ -12918,7 +12918,7 @@
                 <div class="approval-box">
                     <p><strong>Sie haben den Beitrag ausgecheckt.</strong> Der veröffentlichte Beitrag bleibt unverändert, bis die Arbeitskopie eingecheckt (und ggf. freigegeben) ist.</p>
                     <p>Zuletzt gespeichert: [jetzt]</p>
-                    <p class="approval-changes"><strong>2 Felder geändert:</strong> <a href="#change-16" data-change-link>Title</a> · <a href="#change-18" data-change-link>Text</a></p>
+                    <p class="approval-changes"><strong>2 Felder geändert:</strong> <a href="#change-16" data-change-link>Titel</a> · <a href="#change-18" data-change-link>Text</a></p>
                     <p class="approval-take" data-cb="changeTake" data-cb-options="{&quot;max&quot;:2,&quot;total&quot;:2,&quot;text&quot;:&quot;Beim Einchecken werden %1$d von %2$d Änderungen übernommen.&quot;,&quot;confirm&quot;:&quot;Abgewählte Änderungen: %d. Sie werden beim Einchecken verworfen, die Felder behalten den veröffentlichten Stand. Fortfahren?&quot;}">Beim Einchecken werden 2 von 2 Änderungen übernommen.</p>
                 </div>
                 <div class="page-body">
@@ -12928,7 +12928,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline card-field-changed" id="change-16">
-                                            <div class="card-label"><span class="label">Title</span><span class="card-change-badge">Geändert</span><input type="hidden" form="formApprovalCheckin" name="changeShown[]" value="16"><label class="card-change-take"><input class="form-checkbox" type="checkbox" form="formApprovalCheckin" name="changeTake[]" value="16" autocomplete="off" checked> Übernehmen</label></div>
+                                            <div class="card-label"><span class="label">Titel</span><span class="card-change-badge">Geändert</span><input type="hidden" form="formApprovalCheckin" name="changeShown[]" value="16"><label class="card-change-take"><input class="form-checkbox" type="checkbox" form="formApprovalCheckin" name="changeTake[]" value="16" autocomplete="off" checked> Übernehmen</label></div>
                                             <div class="card-content">
                                                 <div class="card-change card-change-new">
                                                 <span class="card-change-label">Neu</span>
@@ -13072,7 +13072,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline" data-field-id="16">
-                                            <div class="card-label"><label for="_bb4f6c71">Title</label></div>
+                                            <div class="card-label"><label for="_bb4f6c71">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[1][16]" id="_bb4f6c71" rows="">Seite neu</textarea>
                                             </div>
@@ -13226,7 +13226,7 @@
                     <p><strong>Sie haben den Beitrag ausgecheckt.</strong> Der veröffentlichte Beitrag bleibt unverändert, bis die Arbeitskopie eingecheckt (und ggf. freigegeben) ist.</p>
                     <p>Zuletzt gespeichert: [jetzt]</p>
                     <p class="approval-comment"><strong>Der Beitrag wurde inzwischen geändert.</strong> Er ist nicht mehr auf dem Stand, auf dem die Arbeitskopie beruht. Zuletzt geändert am 06.05.2026 07:08 von Rita Test. Beim Übernehmen ersetzt die Arbeitskopie den aktuellen Inhalt. Bitte die Unterschiede prüfen: Abgewählte Felder behalten den aktuellen Inhalt des Beitrags.</p>
-                    <p class="approval-changes"><strong>2 Felder geändert:</strong> <a href="#change-16" data-change-link>Title</a> · <a href="#change-18" data-change-link>Text</a></p>
+                    <p class="approval-changes"><strong>2 Felder geändert:</strong> <a href="#change-16" data-change-link>Titel</a> · <a href="#change-18" data-change-link>Text</a></p>
                     <p class="approval-take" data-cb="changeTake" data-cb-options="{&quot;max&quot;:2,&quot;total&quot;:2,&quot;text&quot;:&quot;Beim Einchecken werden %1$d von %2$d Änderungen übernommen.&quot;,&quot;confirm&quot;:&quot;Abgewählte Änderungen: %d. Sie werden beim Einchecken verworfen, die Felder behalten den veröffentlichten Stand. Fortfahren?&quot;}">Beim Einchecken werden 2 von 2 Änderungen übernommen.</p>
                     <div class="buttons"><button type="submit" form="formApprovalCheckin" name="stateAccept" value="[stand]" class="btn btn-red">Trotzdem einchecken</button></div>
                 </div>
@@ -13237,7 +13237,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline card-field-changed" id="change-16">
-                                            <div class="card-label"><span class="label">Title</span><span class="card-change-badge">Geändert</span><input type="hidden" form="formApprovalCheckin" name="changeShown[]" value="16"><label class="card-change-take"><input class="form-checkbox" type="checkbox" form="formApprovalCheckin" name="changeTake[]" value="16" autocomplete="off" checked> Übernehmen</label></div>
+                                            <div class="card-label"><span class="label">Titel</span><span class="card-change-badge">Geändert</span><input type="hidden" form="formApprovalCheckin" name="changeShown[]" value="16"><label class="card-change-take"><input class="form-checkbox" type="checkbox" form="formApprovalCheckin" name="changeTake[]" value="16" autocomplete="off" checked> Übernehmen</label></div>
                                             <div class="card-content">
                                                 <div class="card-change card-change-new">
                                                 <span class="card-change-label">Neu</span>
@@ -13413,7 +13413,7 @@
                     <p><strong>Sie haben den Beitrag ausgecheckt.</strong> Der veröffentlichte Beitrag bleibt unverändert, bis die Arbeitskopie eingecheckt (und ggf. freigegeben) ist.</p>
                     <p>Zuletzt gespeichert: [jetzt]</p>
                     <p class="approval-comment"><strong>Der Beitrag wurde inzwischen geändert.</strong> Er ist nicht mehr auf dem Stand, auf dem die Arbeitskopie beruht. Zuletzt geändert am 06.05.2026 07:08 von Rita Test. Beim Übernehmen ersetzt die Arbeitskopie den aktuellen Inhalt. Bitte die Unterschiede prüfen: Abgewählte Felder behalten den aktuellen Inhalt des Beitrags.</p>
-                    <p class="approval-changes"><strong>2 Felder geändert:</strong> <a href="#change-16" data-change-link>Title</a> · <a href="#change-18" data-change-link>Text</a></p>
+                    <p class="approval-changes"><strong>2 Felder geändert:</strong> <a href="#change-16" data-change-link>Titel</a> · <a href="#change-18" data-change-link>Text</a></p>
                     <p class="approval-take" data-cb="changeTake" data-cb-options="{&quot;max&quot;:2,&quot;total&quot;:2,&quot;text&quot;:&quot;Beim Einchecken werden %1$d von %2$d Änderungen übernommen.&quot;,&quot;confirm&quot;:&quot;Abgewählte Änderungen: %d. Sie werden beim Einchecken verworfen, die Felder behalten den veröffentlichten Stand. Fortfahren?&quot;}">Beim Einchecken werden 2 von 2 Änderungen übernommen.</p>
                     <div class="buttons"><button type="submit" form="formApprovalCheckin" name="stateAccept" value="[stand]" class="btn btn-red">Trotzdem einchecken</button></div>
                 </div>
@@ -13424,7 +13424,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline card-field-changed" id="change-16">
-                                            <div class="card-label"><span class="label">Title</span><span class="card-change-badge">Geändert</span><input type="hidden" form="formApprovalCheckin" name="changeShown[]" value="16"><label class="card-change-take"><input class="form-checkbox" type="checkbox" form="formApprovalCheckin" name="changeTake[]" value="16" autocomplete="off" checked> Übernehmen</label></div>
+                                            <div class="card-label"><span class="label">Titel</span><span class="card-change-badge">Geändert</span><input type="hidden" form="formApprovalCheckin" name="changeShown[]" value="16"><label class="card-change-take"><input class="form-checkbox" type="checkbox" form="formApprovalCheckin" name="changeTake[]" value="16" autocomplete="off" checked> Übernehmen</label></div>
                                             <div class="card-content">
                                                 <div class="card-change card-change-new">
                                                 <span class="card-change-label">Neu</span>
@@ -13599,7 +13599,7 @@
                 <div class="approval-box">
                     <p><strong>Sie haben den Beitrag ausgecheckt.</strong> Der veröffentlichte Beitrag bleibt unverändert, bis die Arbeitskopie eingecheckt (und ggf. freigegeben) ist.</p>
                     <p>Zuletzt gespeichert: [jetzt]</p>
-                    <p class="approval-changes"><strong>2 Felder geändert:</strong> <a href="#change-16" data-change-link>Title</a> · <a href="#change-18" data-change-link>Text</a></p>
+                    <p class="approval-changes"><strong>2 Felder geändert:</strong> <a href="#change-16" data-change-link>Titel</a> · <a href="#change-18" data-change-link>Text</a></p>
                     <p class="approval-take" data-cb="changeTake" data-cb-options="{&quot;max&quot;:2,&quot;total&quot;:2,&quot;text&quot;:&quot;Beim Einchecken werden %1$d von %2$d Änderungen übernommen.&quot;,&quot;confirm&quot;:&quot;Abgewählte Änderungen: %d. Sie werden beim Einchecken verworfen, die Felder behalten den veröffentlichten Stand. Fortfahren?&quot;}">Beim Einchecken werden 2 von 2 Änderungen übernommen.</p>
                 </div>
                 <div class="page-body">
@@ -13609,7 +13609,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline card-field-changed" id="change-16">
-                                            <div class="card-label"><span class="label">Title</span><span class="card-change-badge">Geändert</span><input type="hidden" form="formApprovalCheckin" name="changeShown[]" value="16"><label class="card-change-take"><input class="form-checkbox" type="checkbox" form="formApprovalCheckin" name="changeTake[]" value="16" autocomplete="off" checked> Übernehmen</label></div>
+                                            <div class="card-label"><span class="label">Titel</span><span class="card-change-badge">Geändert</span><input type="hidden" form="formApprovalCheckin" name="changeShown[]" value="16"><label class="card-change-take"><input class="form-checkbox" type="checkbox" form="formApprovalCheckin" name="changeTake[]" value="16" autocomplete="off" checked> Übernehmen</label></div>
                                             <div class="card-content">
                                                 <div class="card-change card-change-new">
                                                 <span class="card-change-label">Neu</span>
@@ -13779,7 +13779,7 @@
                 </form>
                 <div class="approval-box">
                     <p><strong>Freigabe ausstehend.</strong> Angefragt von Admin Test am [jetzt].</p>
-                    <p class="approval-changes"><strong>2 Felder geändert:</strong> <a href="#change-16" data-change-link>Title</a> · <a href="#change-18" data-change-link>Text</a></p>
+                    <p class="approval-changes"><strong>2 Felder geändert:</strong> <a href="#change-16" data-change-link>Titel</a> · <a href="#change-18" data-change-link>Text</a></p>
                     <p class="approval-take" data-cb="changeTake" data-cb-options="{&quot;max&quot;:2,&quot;total&quot;:2,&quot;text&quot;:&quot;Bei Zustimmung werden %1$d von %2$d Änderungen übernommen.&quot;,&quot;confirm&quot;:&quot;Abgewählte Änderungen: %d. Sie werden nicht übernommen, die Felder behalten den veröffentlichten Stand. Auch weitere Prüfer können das nicht rückgängig machen. Zustimmen?&quot;}">Bei Zustimmung werden 2 von 2 Änderungen übernommen.</p>
                     <form action="http://test/admin/content/?id=1" method="post" accept-charset="utf-8" class="approval-decide" id="formApprovalDecide">
                         <input type="hidden" name="id" value="1">
@@ -13801,7 +13801,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline card-field-changed" id="change-16">
-                                            <div class="card-label"><span class="label">Title</span><span class="card-change-badge">Geändert</span><input type="hidden" form="formApprovalDecide" name="changeShown[]" value="16"><label class="card-change-take"><input class="form-checkbox" type="checkbox" form="formApprovalDecide" name="changeTake[]" value="16" autocomplete="off" checked> Übernehmen</label></div>
+                                            <div class="card-label"><span class="label">Titel</span><span class="card-change-badge">Geändert</span><input type="hidden" form="formApprovalDecide" name="changeShown[]" value="16"><label class="card-change-take"><input class="form-checkbox" type="checkbox" form="formApprovalDecide" name="changeTake[]" value="16" autocomplete="off" checked> Übernehmen</label></div>
                                             <div class="card-content">
                                                 <div class="card-change card-change-new">
                                                 <span class="card-change-label">Neu</span>
@@ -13977,7 +13977,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Seite</p>
@@ -14129,7 +14129,7 @@
                 </form>
                 <div class="approval-box">
                     <p><strong>Freigabe ausstehend.</strong> Angefragt von Admin Test am [jetzt].</p>
-                    <p class="approval-changes"><strong>2 Felder geändert:</strong> <a href="#change-16" data-change-link>Title</a> · <a href="#change-18" data-change-link>Text</a></p>
+                    <p class="approval-changes"><strong>2 Felder geändert:</strong> <a href="#change-16" data-change-link>Titel</a> · <a href="#change-18" data-change-link>Text</a></p>
                     <p class="approval-take" data-cb="changeTake" data-cb-options="{&quot;max&quot;:2,&quot;total&quot;:2,&quot;text&quot;:&quot;Bei Zustimmung werden %1$d von %2$d Änderungen übernommen.&quot;,&quot;confirm&quot;:&quot;Abgewählte Änderungen: %d. Sie werden nicht übernommen, die Felder behalten den veröffentlichten Stand. Auch weitere Prüfer können das nicht rückgängig machen. Zustimmen?&quot;}">Bei Zustimmung werden 2 von 2 Änderungen übernommen.</p>
                     <form action="http://test/admin/content/?id=1" method="post" accept-charset="utf-8" class="approval-decide" id="formApprovalDecide">
                         <input type="hidden" name="id" value="1">
@@ -14151,7 +14151,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline card-field-changed" id="change-16">
-                                            <div class="card-label"><span class="label">Title</span><span class="card-change-badge">Geändert</span><input type="hidden" form="formApprovalDecide" name="changeShown[]" value="16"><label class="card-change-take"><input class="form-checkbox" type="checkbox" form="formApprovalDecide" name="changeTake[]" value="16" autocomplete="off" checked> Übernehmen</label></div>
+                                            <div class="card-label"><span class="label">Titel</span><span class="card-change-badge">Geändert</span><input type="hidden" form="formApprovalDecide" name="changeShown[]" value="16"><label class="card-change-take"><input class="form-checkbox" type="checkbox" form="formApprovalDecide" name="changeTake[]" value="16" autocomplete="off" checked> Übernehmen</label></div>
                                             <div class="card-content">
                                                 <div class="card-change card-change-new">
                                                 <span class="card-change-label">Neu</span>
@@ -14328,7 +14328,7 @@
                     <p class="approval-comment">Bitte &lt;kürzen&gt;</p>
                     <p><strong>Sie haben den Beitrag ausgecheckt.</strong> Der veröffentlichte Beitrag bleibt unverändert, bis die Arbeitskopie eingecheckt (und ggf. freigegeben) ist.</p>
                     <p>Zuletzt gespeichert: [jetzt]</p>
-                    <p class="approval-changes"><strong>2 Felder geändert:</strong> <a href="#change-16" data-change-link>Title</a> · <a href="#change-18" data-change-link>Text</a></p>
+                    <p class="approval-changes"><strong>2 Felder geändert:</strong> <a href="#change-16" data-change-link>Titel</a> · <a href="#change-18" data-change-link>Text</a></p>
                     <p class="approval-take" data-cb="changeTake" data-cb-options="{&quot;max&quot;:2,&quot;total&quot;:2,&quot;text&quot;:&quot;Beim Einchecken werden %1$d von %2$d Änderungen übernommen.&quot;,&quot;confirm&quot;:&quot;Abgewählte Änderungen: %d. Sie werden beim Einchecken verworfen, die Felder behalten den veröffentlichten Stand. Fortfahren?&quot;}">Beim Einchecken werden 2 von 2 Änderungen übernommen.</p>
                 </div>
                 <div class="page-body">
@@ -14338,7 +14338,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline card-field-changed" id="change-16">
-                                            <div class="card-label"><span class="label">Title</span><span class="card-change-badge">Geändert</span><input type="hidden" form="formApprovalCheckin" name="changeShown[]" value="16"><label class="card-change-take"><input class="form-checkbox" type="checkbox" form="formApprovalCheckin" name="changeTake[]" value="16" autocomplete="off" checked> Übernehmen</label></div>
+                                            <div class="card-label"><span class="label">Titel</span><span class="card-change-badge">Geändert</span><input type="hidden" form="formApprovalCheckin" name="changeShown[]" value="16"><label class="card-change-take"><input class="form-checkbox" type="checkbox" form="formApprovalCheckin" name="changeTake[]" value="16" autocomplete="off" checked> Übernehmen</label></div>
                                             <div class="card-content">
                                                 <div class="card-change card-change-new">
                                                 <span class="card-change-label">Neu</span>
@@ -14514,7 +14514,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Seite neu</p>
@@ -15857,7 +15857,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Bild &lt;zwei&gt;</p>
@@ -15951,7 +15951,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline" data-field-id="22">
-                                            <div class="card-label"><label for="_40e30231">Title</label></div>
+                                            <div class="card-label"><label for="_40e30231">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[21][22]" id="_40e30231" rows="">Bild &lt;zwei&gt;</textarea>
                                             </div>
@@ -16048,7 +16048,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline" data-field-id="22">
-                                            <div class="card-label"><label for="_[kennung0]">Title</label></div>
+                                            <div class="card-label"><label for="_[kennung0]">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[new-[zufall]][22]" id="_[kennung0]" rows=""></textarea>
                                             </div>
@@ -16158,7 +16158,7 @@
                                                     <option value="changedBy" data-type="lookup">Geändert von</option>
                                                     <option value="height" data-type="integer">Höhe (px)</option>
                                                     <option value="id" data-type="integer">ID</option>
-                                                    <option value="title" data-type="text">Title</option>
+                                                    <option value="title" data-type="text">Titel</option>
                                                 </select>
                                             </div>
                                             <div class="card-search-operator">
@@ -16566,7 +16566,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Bild eins</p>
@@ -17327,7 +17327,7 @@
                                                     <option value="onlinedate" data-type="datetime">Onlinedate</option>
                                                     <option value="template" data-type="select">Template</option>
                                                     <option value="text" data-type="text">Text</option>
-                                                    <option value="title" data-type="text">Title</option>
+                                                    <option value="title" data-type="text">Titel</option>
                                                     <option value="url" data-type="text">Url</option>
                                                     <option value="verweis" data-type="link">Verweis</option>
                                                     <option value="workflow" data-type="select">Workflow</option>
@@ -17574,7 +17574,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-[kennung0]"><!-- Tab ID: [kennung0] -->
                                         <div class="card-field card-field-inline" data-field-id="1">
-                                            <div class="card-label required"><label for="_[kennung2]">Title</label></div>
+                                            <div class="card-label required"><label for="_[kennung2]">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[new-[zufall]][1]" id="_[kennung2]" rows=""></textarea>
                                             </div>
@@ -17900,7 +17900,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-61b56f13132a4d4d9a960e9a3799cef4"><!-- Tab ID: 61b56f13132a4d4d9a960e9a3799cef4 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 02</p>
@@ -18072,7 +18072,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-84cd37036d877939f80753b57c82f3dd"><!-- Tab ID: 84cd37036d877939f80753b57c82f3dd -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 11</p>
@@ -18220,7 +18220,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-c329a3b13e116d0ce55fc0fc9d15050e"><!-- Tab ID: c329a3b13e116d0ce55fc0fc9d15050e -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 09</p>
@@ -18356,7 +18356,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-61b56f13132a4d4d9a960e9a3799cef4"><!-- Tab ID: 61b56f13132a4d4d9a960e9a3799cef4 -->
                                         <div class="card-field card-field-inline" data-field-id="1">
-                                            <div class="card-label required"><label for="_80e5d565">Title</label></div>
+                                            <div class="card-label required"><label for="_80e5d565">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[6][1]" id="_80e5d565" rows="">Beitrag 02</textarea>
                                             </div>
@@ -18603,7 +18603,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Seite neu</p>
@@ -19557,7 +19557,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-61b56f13132a4d4d9a960e9a3799cef4"><!-- Tab ID: 61b56f13132a4d4d9a960e9a3799cef4 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 02</p>
@@ -19699,7 +19699,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-84cd37036d877939f80753b57c82f3dd"><!-- Tab ID: 84cd37036d877939f80753b57c82f3dd -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 11</p>
@@ -19834,7 +19834,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-c329a3b13e116d0ce55fc0fc9d15050e"><!-- Tab ID: c329a3b13e116d0ce55fc0fc9d15050e -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 09</p>
@@ -20167,7 +20167,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-a"><!-- Tab ID: a -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Seite neu</p>
@@ -21056,7 +21056,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-[kennung0]"><!-- Tab ID: [kennung0] -->
                                         <div class="card-field card-field-inline" data-field-id="1">
-                                            <div class="card-label required"><label for="_[kennung2]">Title</label></div>
+                                            <div class="card-label required"><label for="_[kennung2]">Titel</label></div>
                                             <div class="card-content">
                                                 <textarea class="form-textarea" name="content[new-[zufall]][1]" id="_[kennung2]" rows=""></textarea>
                                             </div>
@@ -21370,7 +21370,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-61b56f13132a4d4d9a960e9a3799cef4"><!-- Tab ID: 61b56f13132a4d4d9a960e9a3799cef4 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 02</p>
@@ -21514,7 +21514,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-84cd37036d877939f80753b57c82f3dd"><!-- Tab ID: 84cd37036d877939f80753b57c82f3dd -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 11</p>
@@ -21625,7 +21625,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-c329a3b13e116d0ce55fc0fc9d15050e"><!-- Tab ID: c329a3b13e116d0ce55fc0fc9d15050e -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 09</p>
@@ -21925,7 +21925,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-c329a3b13e116d0ce55fc0fc9d15050e"><!-- Tab ID: c329a3b13e116d0ce55fc0fc9d15050e -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 09</p>
@@ -22096,7 +22096,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-c329a3b13e116d0ce55fc0fc9d15050e"><!-- Tab ID: c329a3b13e116d0ce55fc0fc9d15050e -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 09</p>
@@ -22540,7 +22540,7 @@
                                 <div class="card-body">
                                     <div class="card-fieldset _tab-25ce37978719f7d5f013819a3628dd31"><!-- Tab ID: 25ce37978719f7d5f013819a3628dd31 -->
                                         <div class="card-field card-field-inline">
-                                            <div class="card-label"><span class="label">Title</span></div>
+                                            <div class="card-label"><span class="label">Titel</span></div>
                                             <div class="card-content">
                                                 <div class="card-plaintext">
                                                     <p>Beitrag 01 neu</p>

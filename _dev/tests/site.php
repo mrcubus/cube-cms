@@ -133,7 +133,7 @@ $response = $request($editPath, $with($mine, $title, 'Mein Titel'));
 tCheck('Konflikt: zweite Person wird gewarnt', $response['code'] === 200 && $shows($response, 'inzwischen von Anna Muster geändert'), $brief($response));
 tCheck('Konflikt: nichts gespeichert', $snapshot() === $before);
 $box = html_entity_decode(strip_tags(stristr($response['html'], 'id="conflict"') ?: ''), ENT_QUOTES | ENT_HTML5, 'UTF-8');
-tCheck('Konflikt: Unterschiede mit gespeichertem Wert', str_contains($box, 'Text: Text von Anna') && str_contains($box, 'Title: Neuer Titel <Test>') && !str_contains($box, 'Absatz:'), mb_substr($box, 0, 400));
+tCheck('Konflikt: Unterschiede mit gespeichertem Wert', str_contains($box, 'Text: Text von Anna') && str_contains($box, 'Titel: Neuer Titel <Test>') && !str_contains($box, 'Absatz:'), mb_substr($box, 0, 400));
 $again = $form($response['html'], 'submitForm') ?? [];
 tCheck('Konflikt: Eingaben stehen noch im Formular', $contains($again, $article, $title, 'Mein Titel'));
 $response = $request($editPath, $again);

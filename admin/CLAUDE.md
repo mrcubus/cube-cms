@@ -230,6 +230,7 @@ keine Konventionen anderer CMS annehmen.
 - **Installer** `install/`: eigenständig (kein `ini.php`), Funktionen mit Präfix `ci`. Gesperrt, sobald `config.php` oder
   `install/install.lock` existiert. Legt Superadmin (ohne Mandant) sowie ersten Mandanten mit Gruppe „Administratoren“
   und eigenem Admin-Konto an – Superadmins dürfen im Mandanten keine Struktur/Rollen/Workflows/APIs verwalten.
+  Seine Texte stehen auf Deutsch im Code und laufen durch `ciText()`, Übersetzungen in `install/inc/lang/<Code>.php`. Neuen oder geänderten Text dort ergänzen.
   Testen nur in einer Kopie des Projekts ohne `config.php` (eigener Ordner unter `htdocs`, eigene Test-DB), nie hier.
 - **Release-Paket:** `powershell -ExecutionPolicy Bypass -File _dev\build-release.ps1` → `_dev/release/cube-<Version>-<Datum>.zip`
   (Version aus `$cmsVersion` in `ini.php`). Erzeugt vorher `schema.sql` neu, schließt Entwicklungsdateien, Mandanten-Inhalte,
@@ -267,7 +268,9 @@ keine Konventionen anderer CMS annehmen.
 - Sprachdateien `admin/lang/<Code>/language.php` (Code im Format `de-DE`), wählbar über `cube_languages` (`status = 1`).
 - Immer mit `cbLanguageLoad($code)` laden, nie direkt einbinden: lädt zuerst `en-GB` und legt die gewünschte Sprache
   darüber. Fehlt die Sprache (Datei oder DB-Eintrag) oder ein einzelner Text, gilt Englisch.
-- Neue Sprache: Datei anlegen, Eintrag per Migration (`INSERT ... WHERE NOT EXISTS`), in `install/sql/seed.sql`
+- Namen der festen Felder (`title`, `onlinedate`, ...) stehen in der Sprache in der Datenbank, in der der Container angelegt wurde. `Field\FieldLabel` übersetzt sie beim
+  Lesen. Wer `label` aus der Tabelle `fields` ausgibt, liest `fieldname` mit und nimmt `FieldLabel::of()` oder `rows()`.
+- Neue Sprache: Namen der festen Felder in `FieldLabel::DEFAULTS` ergänzen, Datei anlegen, Eintrag per Migration (`INSERT ... WHERE NOT EXISTS`), in `install/sql/seed.sql`
   und `ciLanguages()` in `install/inc/functions.php` ergänzen.
 
 ## Dateien

@@ -17,6 +17,58 @@ function ciHtml(mixed $value): string
     return htmlspecialchars((string)$value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
+// Sprachen des Assistenten (Code => Name). Die Texte stehen auf Deutsch im Code, Übersetzungen in lang/<Code>.php.
+function ciWizardLanguages(): array
+{
+    return [
+        'de' => 'Deutsch',
+        'en' => 'English',
+    ];
+}
+
+// Sprache des Assistenten lesen oder setzen
+function ciLanguage(?string $set = null): string
+{
+    static $language = 'de';
+    if( $set !== null ) {
+        $language = $set;
+    }
+    return $language;
+}
+
+// Sprache bestimmen: gewählt, zuletzt benutzt, sonst die des Browsers. Kennt der Browser keine davon: Englisch. Ohne Angabe: Deutsch.
+function ciChooseLanguage(mixed $requested, mixed $saved, string $accepted): string
+{
+    foreach( [$requested, $saved] as $code ) {
+        if( is_string($code) && isset(ciWizardLanguages()[$code]) ) {
+            return $code;
+        }
+    }
+
+    // Z. B. "fr-FR,fr;q=0.9,en;q=0.8": höchste Gewichtung zuerst, bei gleicher die Reihenfolge
+    $weights = [];
+    foreach( explode(',', strtolower($accepted)) as $part ) {
+        if( preg_match('/^\s*([a-z]+)[a-z0-9\-]*\s*(?:;\s*q=([0-9.]+))?\s*$/', $part, $m) && (float)( $m[2] ?? 1 ) > 0 ) {
+            $weights[$m[1]] = max($weights[$m[1]] ?? 0, (float)( $m[2] ?? 1 ));
+        }
+    }
+    arsort($weights);
+
+    return array_key_first(array_intersect_key($weights, ciWizardLanguages())) ?? ( trim($accepted) === '' ? 'de' : 'en' );
+}
+
+// Text in der Sprache des Assistenten, %s usw. werden durch die weiteren Angaben ersetzt. Ohne Übersetzung bleibt er deutsch.
+function ciText(string $text, string|int ...$values): string
+{
+    static $texts = [];
+    $language = ciLanguage();
+    if( $language !== 'de' ) {
+        $texts[$language] ??= require __DIR__ . '/lang/' . $language . '.php';
+        $text = $texts[$language][$text] ?? $text;
+    }
+    return $values ? vsprintf($text, $values) : $text;
+}
+
 // Hauptordner des CMS (mit / am Ende, Schrägstriche auch unter Windows)
 function ciRoot(): string
 {
@@ -274,26 +326,26 @@ function ciSystemChecks(string $baseUrl): array
     // PHP-Version
     $checks[] = [
         'group'  => 'PHP',
-        'label'  => 'PHP-Version ' . PHP_VERSION,
+        'label'  => ciText('PHP-Version %s', PHP_VERSION),
         'status' => version_compare(PHP_VERSION, CI_PHP_MIN, '>=') ? 'ok' : 'error',
-        'info'   => 'Mindestens ' . CI_PHP_MIN . ' erforderlich.',
+        'info'   => ciText('Mindestens %s erforderlich.', CI_PHP_MIN),
     ];
 
     // Erweiterungen
     $extensions = [
-        'pdo_mysql' => ['error', 'Datenbankverbindung (MariaDB/MySQL)'],
-        'mbstring'  => ['error', 'UTF-8-Zeichenketten'],
-        'openssl'   => ['error', 'Schlüssel für die API'],
-        'fileinfo'  => ['error', 'Dateityp hochgeladener Dateien'],
-        'json'      => ['error', 'JSON-Daten'],
-        'session'   => ['error', 'Anmeldung'],
-        'curl'      => ['warn',  'Feld-Aktionen mit externen Diensten'],
-        'zlib'      => ['warn',  'Komprimierte Auslieferung der Seiten'],
+        'pdo_mysql' => ['error', ciText('Datenbankverbindung (MariaDB/MySQL)')],
+        'mbstring'  => ['error', ciText('UTF-8-Zeichenketten')],
+        'openssl'   => ['error', ciText('Schlüssel für die API')],
+        'fileinfo'  => ['error', ciText('Dateityp hochgeladener Dateien')],
+        'json'      => ['error', ciText('JSON-Daten')],
+        'session'   => ['error', ciText('Anmeldung')],
+        'curl'      => ['warn',  ciText('Feld-Aktionen mit externen Diensten')],
+        'zlib'      => ['warn',  ciText('Komprimierte Auslieferung der Seiten')],
     ];
     foreach( $extensions as $ext => [$level, $purpose] ) {
         $checks[] = [
             'group'  => 'PHP',
-            'label'  => 'Erweiterung ' . $ext,
+            'label'  => ciText('Erweiterung %s', $ext),
             'status' => extension_loaded($ext) ? 'ok' : $level,
             'info'   => $purpose,
         ];
@@ -301,16 +353,16 @@ function ciSystemChecks(string $baseUrl): array
 
     $checks[] = [
         'group'  => 'PHP',
-        'label'  => 'Bildbearbeitung (GD oder Imagick)',
+        'label'  => ciText('Bildbearbeitung (GD oder Imagick)'),
         'status' => ( extension_loaded('gd') || extension_loaded('imagick') ) ? 'ok' : 'warn',
-        'info'   => 'Vorschaubilder für hochgeladene Bilder',
+        'info'   => ciText('Vorschaubilder für hochgeladene Bilder'),
     ];
 
     $checks[] = [
         'group'  => 'PHP',
-        'label'  => 'Datei-Uploads (max. ' . ini_get('upload_max_filesize') . ' pro Datei)',
+        'label'  => ciText('Datei-Uploads (max. %s pro Datei)', (string)ini_get('upload_max_filesize')),
         'status' => filter_var(ini_get('file_uploads'), FILTER_VALIDATE_BOOLEAN) ? 'ok' : 'warn',
-        'info'   => 'file_uploads in der php.ini',
+        'info'   => ciText('file_uploads in der php.ini'),
     ];
 
     // OpenSSL: RSA-Schlüssel erzeugen (für die API)
@@ -318,24 +370,24 @@ function ciSystemChecks(string $baseUrl): array
         $ssl = ciDetectSslPath();
         $checks[] = [
             'group'  => 'PHP',
-            'label'  => 'RSA-Schlüssel erzeugen',
+            'label'  => ciText('RSA-Schlüssel erzeugen'),
             'status' => ( $ssl !== null ) ? 'ok' : 'warn',
-            'info'   => ( $ssl === null ) ? 'Keine funktionierende openssl.cnf gefunden – API-Zugänge können erst nach Angabe des Pfads angelegt werden.' : ( $ssl === '' ? 'Ohne zusätzliche Angaben möglich.' : 'Mit ' . $ssl ),
+            'info'   => ( $ssl === null ) ? ciText('Keine funktionierende openssl.cnf gefunden – API-Zugänge können erst nach Angabe des Pfads angelegt werden.') : ( $ssl === '' ? ciText('Ohne zusätzliche Angaben möglich.') : ciText('Mit %s', $ssl) ),
         ];
     }
 
     // Schreibrechte
     $dirs = [
-        'media/'         => ['error', 'Hochgeladene Dateien'],
-        'cache/'         => ['error', 'Zwischengespeicherte Seiten'],
-        'templates/'     => ['error', 'Templates der Mandanten'],
-        'admin/include/' => ['warn',  'config.php wird hier gespeichert. Ohne Schreibrecht wird sie zum Herunterladen angeboten.'],
-        'install/'       => ['warn',  'Sperrdatei nach der Installation'],
+        'media/'         => ['error', ciText('Hochgeladene Dateien')],
+        'cache/'         => ['error', ciText('Zwischengespeicherte Seiten')],
+        'templates/'     => ['error', ciText('Templates der Mandanten')],
+        'admin/include/' => ['warn',  ciText('config.php wird hier gespeichert. Ohne Schreibrecht wird sie zum Herunterladen angeboten.')],
+        'install/'       => ['warn',  ciText('Sperrdatei nach der Installation')],
     ];
     foreach( $dirs as $rel => [$level, $purpose] ) {
         $checks[] = [
-            'group'  => 'Ordner',
-            'label'  => $rel . ' beschreibbar',
+            'group'  => ciText('Ordner'),
+            'label'  => ciText('%s beschreibbar', $rel),
             'status' => ciDirWritable($root . $rel) ? 'ok' : $level,
             'info'   => $purpose,
         ];
@@ -349,10 +401,10 @@ function ciSystemChecks(string $baseUrl): array
         }
     }
     $checks[] = [
-        'group'  => 'Webserver',
-        'label'  => 'Schutzdateien (.htaccess) vorhanden',
+        'group'  => ciText('Webserver'),
+        'label'  => ciText('Schutzdateien (.htaccess) vorhanden'),
         'status' => empty($missing) ? 'ok' : 'error',
-        'info'   => empty($missing) ? 'Bei IIS gelten die web.config-Dateien in denselben Ordnern.' : 'Fehlt: ' . implode(', ', $missing) . ' – beim Hochladen werden Dateien mit Punkt am Anfang leicht übersehen.',
+        'info'   => empty($missing) ? ciText('Bei IIS gelten die web.config-Dateien in denselben Ordnern.') : ciText('Fehlt: %s – beim Hochladen werden Dateien mit Punkt am Anfang leicht übersehen.', implode(', ', $missing)),
     ];
 
     // Selbsttests über HTTP. Erreichbarkeit an einer statischen Datei prüfen – nie an install/ selbst,
@@ -361,10 +413,10 @@ function ciSystemChecks(string $baseUrl): array
     if( $selfTest === null || $selfTest['status'] !== 200 )
     {
         $checks[] = [
-            'group'  => 'Webserver',
-            'label'  => 'Selbsttest über HTTP',
+            'group'  => ciText('Webserver'),
+            'label'  => ciText('Selbsttest über HTTP'),
             'status' => 'warn',
-            'info'   => 'Der Server kann sich selbst nicht unter ' . $baseUrl . ' erreichen. URL-Umschreibung und gesperrte Ordner bitte nach der Installation von Hand prüfen.',
+            'info'   => ciText('Der Server kann sich selbst nicht unter %s erreichen. URL-Umschreibung und gesperrte Ordner bitte nach der Installation von Hand prüfen.', $baseUrl),
         ];
     }
     else
@@ -373,34 +425,34 @@ function ciSystemChecks(string $baseUrl): array
         $rewrite = ciHttpGet($baseUrl . 'admin/dashboard/');
         $rewriteOk = ( $rewrite !== null && in_array($rewrite['status'], [200, 302, 303, 503], true) );
         $checks[] = [
-            'group'  => 'Webserver',
-            'label'  => 'URL-Umschreibung (mod_rewrite)',
+            'group'  => ciText('Webserver'),
+            'label'  => ciText('URL-Umschreibung (mod_rewrite)'),
             'status' => $rewriteOk ? 'ok' : 'error',
-            'info'   => $rewriteOk ? 'admin/dashboard/ wird auf dashboard.php umgeleitet.' : 'admin/dashboard/ liefert ' . ( $rewrite['status'] ?? 'keine Antwort' ) . '. mod_rewrite und AllowOverride All für das Verzeichnis aktivieren.',
+            'info'   => $rewriteOk ? ciText('admin/dashboard/ wird auf dashboard.php umgeleitet.') : ciText('admin/dashboard/ liefert %s. mod_rewrite und AllowOverride All für das Verzeichnis aktivieren.', $rewrite['status'] ?? ciText('keine Antwort')),
         ];
 
         // SQL-Dateien des Installers
         $sql = ciHttpGet($baseUrl . 'install/sql/schema.sql');
         $sqlBlocked = ( $sql !== null && in_array($sql['status'], [401, 403, 404], true) );
         $checks[] = [
-            'group'  => 'Webserver',
-            'label'  => 'install/sql/ gesperrt',
+            'group'  => ciText('Webserver'),
+            'label'  => ciText('%s gesperrt', 'install/sql/'),
             'status' => $sqlBlocked ? 'ok' : 'warn',
-            'info'   => $sqlBlocked ? 'Nicht über den Browser abrufbar.' : 'Die SQL-Dateien sind öffentlich abrufbar (kein Geheimnis, aber nicht vorgesehen).',
+            'info'   => $sqlBlocked ? ciText('Nicht über den Browser abrufbar.') : ciText('Die SQL-Dateien sind öffentlich abrufbar (kein Geheimnis, aber nicht vorgesehen).'),
         ];
 
         // Ordner, die nie direkt ausgeliefert werden dürfen
-        foreach( ['templates/' => 'Template-Dateien', 'cache/' => 'Cache-Dateien', 'rules/' => 'Regel-Dateien'] as $rel => $name )
+        foreach( ['templates/' => ciText('Template-Dateien'), 'cache/' => ciText('Cache-Dateien'), 'rules/' => ciText('Regel-Dateien')] as $rel => $name )
         {
             $result = ciProbeProtected($root . $rel, $baseUrl, $rel);
             $checks[] = [
-                'group'  => 'Webserver',
-                'label'  => $rel . ' gesperrt',
+                'group'  => ciText('Webserver'),
+                'label'  => ciText('%s gesperrt', $rel),
                 'status' => match($result) { 'blocked' => 'ok', null => 'warn', default => 'error' },
                 'info'   => match($result) {
-                    'blocked' => $name . ' sind nicht über den Browser abrufbar.',
-                    null      => 'Nicht prüfbar (Ordner nicht beschreibbar). Bitte von Hand prüfen.',
-                    default   => $name . ' sind öffentlich abrufbar! AllowOverride für .htaccess aktivieren (Apache) bzw. web.config prüfen (IIS); bei nginx den Ordner im server-Block sperren.',
+                    'blocked' => ciText('%s sind nicht über den Browser abrufbar.', $name),
+                    null      => ciText('Nicht prüfbar (Ordner nicht beschreibbar). Bitte von Hand prüfen.'),
+                    default   => ciText('%s sind öffentlich abrufbar! AllowOverride für .htaccess aktivieren (Apache) bzw. web.config prüfen (IIS); bei nginx den Ordner im server-Block sperren.', $name),
                 },
             ];
         }
@@ -408,13 +460,13 @@ function ciSystemChecks(string $baseUrl): array
         // Medien: PHP darf dort nie ausgeführt werden
         $result = ciProbeProtected($root . 'media/', $baseUrl, 'media/', 'php');
         $checks[] = [
-            'group'  => 'Webserver',
-            'label'  => 'Keine PHP-Ausführung in media/',
+            'group'  => ciText('Webserver'),
+            'label'  => ciText('Keine PHP-Ausführung in media/'),
             'status' => match($result) { 'blocked', 'open' => 'ok', null => 'warn', default => 'error' },
             'info'   => match($result) {
-                'executed' => 'PHP-Dateien in media/ werden ausgeführt! Hochgeladene Dateien könnten so Code auf dem Server starten. media/.htaccess bzw. web.config prüfen.',
-                null       => 'Nicht prüfbar. Bitte von Hand prüfen.',
-                default    => 'Hochgeladene Dateien werden nur ausgeliefert, nie ausgeführt.',
+                'executed' => ciText('PHP-Dateien in media/ werden ausgeführt! Hochgeladene Dateien könnten so Code auf dem Server starten. media/.htaccess bzw. web.config prüfen.'),
+                null       => ciText('Nicht prüfbar. Bitte von Hand prüfen.'),
+                default    => ciText('Hochgeladene Dateien werden nur ausgeliefert, nie ausgeführt.'),
             },
         ];
     }
@@ -459,11 +511,11 @@ function ciDbErrorMessage(PDOException $e): string
     $code = (int)( $e->errorInfo[1] ?? 0 );
 
     return match($code) {
-        1044, 1045 => 'Zugriff verweigert: Benutzername oder Passwort stimmen nicht, oder der Benutzer hat keine Rechte für diese Datenbank.',
-        1049       => 'Die Datenbank existiert nicht. Legen Sie sie bei Ihrem Hoster an oder aktivieren Sie „Datenbank anlegen“.',
-        2002, 2005 => 'Der Datenbankserver ist nicht erreichbar. Host (und ggf. Port) prüfen.',
-        1007       => 'Die Datenbank existiert bereits.',
-        default    => 'Datenbankfehler (' . ( $code ?: $e->getCode() ) . '). Details stehen im PHP-Fehlerprotokoll.',
+        1044, 1045 => ciText('Zugriff verweigert: Benutzername oder Passwort stimmen nicht, oder der Benutzer hat keine Rechte für diese Datenbank.'),
+        1049       => ciText('Die Datenbank existiert nicht. Legen Sie sie bei Ihrem Hoster an oder aktivieren Sie „Datenbank anlegen“.'),
+        2002, 2005 => ciText('Der Datenbankserver ist nicht erreichbar. Host (und ggf. Port) prüfen.'),
+        1007       => ciText('Die Datenbank existiert bereits.'),
+        default    => ciText('Datenbankfehler (%s). Details stehen im PHP-Fehlerprotokoll.', $code ?: $e->getCode()),
     };
 }
 
@@ -474,11 +526,11 @@ function ciDbVersionError(PDO $pdo): ?string
 
     if( stripos($version, 'mariadb') !== false ) {
         $number = preg_replace('/^(\d+\.\d+\.\d+).*$/', '$1', $version);
-        return version_compare($number, CI_MARIADB_MIN, '>=') ? null : 'MariaDB ' . $number . ' ist zu alt (mindestens ' . CI_MARIADB_MIN . ').';
+        return version_compare($number, CI_MARIADB_MIN, '>=') ? null : ciText('%1$s %2$s ist zu alt (mindestens %3$s).', 'MariaDB', $number, CI_MARIADB_MIN);
     }
 
     $number = preg_replace('/^(\d+\.\d+\.\d+).*$/', '$1', $version);
-    return version_compare($number, CI_MYSQL_MIN, '>=') ? null : 'MySQL ' . $number . ' ist zu alt (mindestens ' . CI_MYSQL_MIN . ').';
+    return version_compare($number, CI_MYSQL_MIN, '>=') ? null : ciText('%1$s %2$s ist zu alt (mindestens %3$s).', 'MySQL', $number, CI_MYSQL_MIN);
 }
 
 // SQL-Datei in einzelne Anweisungen zerlegen und Präfix einsetzen.
@@ -538,18 +590,18 @@ function ciSchemaVersion(): int
 function ciPasswordError(string $password, string $repeat): ?string
 {
     if( $password !== $repeat ) {
-        return 'Die Passwörter stimmen nicht überein.';
+        return ciText('Die Passwörter stimmen nicht überein.');
     }
     if( mb_strlen($password, 'UTF-8') < 8 ) {
-        return 'Das Passwort muss mindestens 8 Zeichen lang sein.';
+        return ciText('Das Passwort muss mindestens 8 Zeichen lang sein.');
     }
     if( !preg_match('/[A-Z]/', $password) || !preg_match('/[a-z]/', $password) || !preg_match('/[0-9]/', $password) || !preg_match('/[^a-zA-Z0-9]/', $password) ) {
-        return 'Das Passwort braucht Groß- und Kleinbuchstaben, eine Zahl und ein Sonderzeichen.';
+        return ciText('Das Passwort braucht Groß- und Kleinbuchstaben, eine Zahl und ein Sonderzeichen.');
     }
 
     include_once ciRoot() . 'admin/function/function.cbPasswordStrength.php';
     if( cbPasswordStrength($password) < 75 ) {
-        return 'Das Passwort ist zu leicht zu erraten. Bitte länger oder abwechslungsreicher wählen.';
+        return ciText('Das Passwort ist zu leicht zu erraten. Bitte länger oder abwechslungsreicher wählen.');
     }
 
     return null;
@@ -654,7 +706,7 @@ function ciInstall(array $state): array
 
         // Erneut prüfen: Seit dem Datenbank-Schritt könnten Tabellen angelegt worden sein
         if( !empty(ciExistingTables($pdo, $prefix)) ) {
-            return ['error' => 'In der Datenbank gibt es bereits Tabellen mit dem Präfix „' . $prefix . '“. Es wurde nichts verändert.', 'configWritten' => false, 'config' => ''];
+            return ['error' => ciText('In der Datenbank gibt es bereits Tabellen mit dem Präfix „%s“. Es wurde nichts verändert.', $prefix), 'configWritten' => false, 'config' => ''];
         }
 
         // Tabellen anlegen (Reihenfolge egal, Fremdschlüssel werden erst danach geprüft)
@@ -708,9 +760,9 @@ function ciInstall(array $state): array
 
         // Gruppe für Administratoren im Mandanten (Typ "admin" hat alle Rechte, daher keine Rolle nötig)
         $stmt = $pdo->prepare("INSERT INTO `{$prefix}group` SET `parentId` = NULL, `clientId` = :clientId, `depth` = 1, `roleId` = NULL,
-            `name` = 'Administratoren', `itemsPerPage` = 25, `sort` = 'name', `order` = 'asc', `visibility` = 'visible',
+            `name` = :name, `itemsPerPage` = 25, `sort` = 'name', `order` = 'asc', `visibility` = 'visible',
             `status` = 'active', `valid` = 'permanent', `trash` = 'disabled', `version` = 1, `created` = NOW(), `createdBy` = :ugcId");
-        $stmt->execute([':clientId' => $clientId, ':ugcId' => $ugcId]);
+        $stmt->execute([':clientId' => $clientId, ':name' => ciText('Administratoren'), ':ugcId' => $ugcId]);
         $groupId = (int)$pdo->lastInsertId();
 
         // Administrator des Mandanten (eigenes Konto: Struktur, Rollen, Workflows und APIs sind nur Admins vorbehalten)
@@ -757,7 +809,7 @@ function ciInstall(array $state): array
             }
         }
 
-        $message = ( $e instanceof PDOException ) ? ciDbErrorMessage($e) : 'Die Installation ist fehlgeschlagen. Details stehen im PHP-Fehlerprotokoll.';
+        $message = ( $e instanceof PDOException ) ? ciDbErrorMessage($e) : ciText('Die Installation ist fehlgeschlagen. Details stehen im PHP-Fehlerprotokoll.');
         return ['error' => $message, 'configWritten' => false, 'config' => ''];
     }
 
