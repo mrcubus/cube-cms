@@ -50,7 +50,7 @@ $exclude = @(
     '^[^/]+\.sql$'                                              # DB-Dumps und alte Migrationen im Hauptordner
     '^admin/include/config\.php$'                               # lokale Konfiguration mit Zugangsdaten
     '^install/install\.lock$'                                   # Sperrdatei einer Installation
-    '(^|/)CLAUDE(\.local)?\.md$'                                     # Projekt-Notizen
+    '^admin/[^/]+\.md$|\.local\.md$'                             # lokale Notizen
     '(^|/)__errorlog\.txt$'                                     # PHP-Fehlerprotokolle
     '\.map$'                                                    # Source-Maps (nur für Entwickler, ca. 23 MB)
     '\.(pem|key|crt|p12|pfx|env|log|bak|old|orig|tmp|swp|zip)$' # Schlüssel, Sicherungen, Archive

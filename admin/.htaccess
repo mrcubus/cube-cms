@@ -8,10 +8,10 @@
   RewriteRule ^ /%1.php [L]
 </IfModule>
 
-# Projekt-Notizen (CLAUDE.md) nicht über den Webserver ausliefern
-<Files "CLAUDE.md">
+# Textdateien im Markdown-Format (Notizen) nicht über den Webserver ausliefern
+<FilesMatch "\.md$">
   Require all denied
-</Files>
+</FilesMatch>
 
 <IfModule mod_expires.c>
   ExpiresActive On

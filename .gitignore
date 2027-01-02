@@ -54,14 +54,13 @@ __errorlog.txt
 # Source-Maps der Fremdbibliotheken (ca. 23 MB, zur Laufzeit nicht nötig)
 *.map
 
-# Betriebssystem, Editoren, lokale Claude-Einstellungen
+# Betriebssystem, Editoren, lokale Notizen
 Thumbs.db
 desktop.ini
 .DS_Store
 .vscode/
 .idea/
-.claude/settings.local.json
-CLAUDE.local.md
+*.local.md
 
 # Assets einer eigenen Website im Hauptordner (das Backend nutzt admin/css und admin/js)
 /css/
