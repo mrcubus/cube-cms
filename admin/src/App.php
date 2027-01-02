@@ -3,6 +3,7 @@
 namespace Cube;
 
 use Cube\Access\Access;
+use Cube\Client\ClientLink;
 use Cube\Http\Request;
 use PDO;
 
@@ -30,7 +31,13 @@ final class App
         string $controller
     ): void
     {
-        ( new $controller($this) )->handle(new Request($this->param, $_POST, $_FILES, $_GET, ( $_SERVER['REQUEST_METHOD'] ?? '' ) === 'POST'))->send();
+        $isPost = ( $_SERVER['REQUEST_METHOD'] ?? '' ) === 'POST';
+        $request = new Request($this->param, $_POST, $_FILES, $_GET, $isPost);
+
+        // Link zu einem Eintrag aus einem anderen Mandanten: erst fragen, ob gewechselt werden soll
+        $response = $isPost ? null : ( new ClientLink($this) )->page($request, basename($_SERVER['SCRIPT_NAME'] ?? '', '.php'));
+
+        ( $response ?? ( new $controller($this) )->handle($request) )->send();
     }
 
     // Zeitstempel der letzten Aktion des Benutzers aktualisieren

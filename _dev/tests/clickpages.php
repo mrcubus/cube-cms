@@ -316,6 +316,10 @@ foreach( ['client' => $clientId, 'superadmin' => $superAccess] as $zone => $entr
 }
 $page('security/');
 
+// Link zu einer Gruppe aus einem anderen Mandanten
+$second = tInsert($pdo, 'client', ['name' => 'Zweiter', 'status' => 'active', 'valid' => 'permanent', 'created' => '2026-01-01 00:00:00']);
+$page('group/?id='. tInsert($pdo, 'group', ['clientId' => $second, 'name' => 'Gruppe', 'status' => 'active', 'valid' => 'permanent']));
+
 // Ausstehendes Datenbank-Update, zum Schluss: Danach leiten alle anderen Seiten dorthin um
 file_put_contents($site .'admin/migrations/900_test.sql', "-- Migration 900 (2026-01-01): Test\n");
 $page('update/');

@@ -1137,6 +1137,13 @@ header .meta .dropdown a svg {
   background: #EAF7EC;
   color: #2fb344;
 }
+.page .page-error.page-info li {
+  background: #e6f0fa;
+  color: inherit;
+}
+.page .page-error.page-info:first-child {
+  margin-top: 20px;
+}
 .page .page-empty {
   align-items: center;
   display: flex;
@@ -1151,6 +1158,12 @@ header .meta .dropdown a svg {
 .page .page-empty h2 {
   font-weight: 500;
   margin: 0;
+}
+.page .page-empty .buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
 }
 .page .page-empty p {
   color: #6c7a91;

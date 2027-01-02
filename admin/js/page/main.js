@@ -4,6 +4,7 @@
 // leave.js steht zuletzt: Es verlässt die Seite nur, wenn kein anderer Handler den Klick schon übernommen hat.
 
 import 'page/session';
+import 'page/client';
 import 'page/nav';
 import 'page/menus';
 import 'page/modal';

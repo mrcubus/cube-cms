@@ -95,6 +95,11 @@ $lang['aria']['tabDelete']                           = 'Tab löschen';
 $lang['aria']['time']                                = 'Uhrzeit';
 $lang['aria']['unit']                                = 'Einheit';
 
+$lang['clientSwitch']['headline']                    = 'Anderer Mandant';
+$lang['clientSwitch']['text']                        = 'Dieser Link gehört zum Mandanten „{client}“. Sie arbeiten gerade in „{current}“.';
+$lang['clientSwitch']['switch']                      = 'Zu „{client}“ wechseln';
+$lang['clientSwitch']['stay']                        = 'Hier bleiben';
+$lang['clientSwitch']['otherTab']                    = 'In einem anderen Tab ist jetzt „{client}“ geöffnet. Was Sie hier speichern, landet weiterhin in „{current}“, Links führen dagegen zu „{client}“.';
 $lang['formUnsaved']['headline']                     = 'Ungespeicherte Änderungen';
 $lang['formUnsaved']['text']                         = 'Sie haben Änderungen vorgenommen, die noch nicht gespeichert sind. Möchten Sie die Maske verlassen und die Änderungen verwerfen?';
 $lang['formUnsaved']['stay']                         = 'Weiter bearbeiten';

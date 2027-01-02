@@ -3,13 +3,15 @@
 namespace Cube\Login;
 
 use Cube\App;
+use Cube\Client\ClientLink;
 use Cube\Http\Request;
 use Cube\Http\Response;
 use PDOException;
 
 /* In einen anderen Mandanten wechseln, ohne sich neu anzumelden */
 
-// Danach geht es immer zum Dashboard. Klappt der Wechsel nicht, bleibt man im bisherigen Mandanten angemeldet.
+// Danach geht es zum Dashboard oder zum Eintrag, dessen Link man geöffnet hat (to, siehe ClientLink).
+// Klappt der Wechsel nicht, bleibt man im bisherigen Mandanten angemeldet.
 final class ClientSwitchController
 {
     public function __construct(
@@ -33,6 +35,8 @@ final class ClientSwitchController
             }
         }
 
-        return Response::redirect(C_BACKEND_URL .'dashboard/');
+        $target = $request->query('to') ?? '';
+
+        return Response::redirect(C_BACKEND_URL . ( ClientLink::isTarget($target) ? $target : 'dashboard/' ));
     }
 }

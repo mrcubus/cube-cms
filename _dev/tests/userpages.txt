@@ -30,7 +30,7 @@
 <link rel="shortcut icon" href="http://test/admin/img/favicon.png">
 
 </head>
-<body data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}" data-reorder="{&quot;move&quot;:&quot;Verschieben mit den Pfeiltasten nach oben und unten&quot;,&quot;moved&quot;:&quot;Position %1$d von %2$d&quot;}">
+<body data-client="{&quot;id&quot;:&quot;1&quot;,&quot;name&quot;:&quot;Testmandant&quot;,&quot;text&quot;:&quot;In einem anderen Tab ist jetzt \u201e{client}\u201c ge\u00f6ffnet. Was Sie hier speichern, landet weiterhin in \u201e{current}\u201c, Links f\u00fchren dagegen zu \u201e{client}\u201c.&quot;}" data-logged-out="Sie sind nicht mehr angemeldet. Bitte kopieren Sie ungespeicherte Eingaben und melden Sie sich neu an." data-form-unsaved="{&quot;headline&quot;:&quot;Ungespeicherte \u00c4nderungen&quot;,&quot;text&quot;:&quot;Sie haben \u00c4nderungen vorgenommen, die noch nicht gespeichert sind. M\u00f6chten Sie die Maske verlassen und die \u00c4nderungen verwerfen?&quot;,&quot;stay&quot;:&quot;Weiter bearbeiten&quot;,&quot;discard&quot;:&quot;\u00c4nderungen verwerfen&quot;,&quot;close&quot;:&quot;Schlie\u00dfen&quot;}" data-reorder="{&quot;move&quot;:&quot;Verschieben mit den Pfeiltasten nach oben und unten&quot;,&quot;moved&quot;:&quot;Position %1$d von %2$d&quot;}">
 
 <noscript id="jsalert">
   <p>Sie haben JavaScript deaktiviert. Um CUBE CMS nutzen zu können, muss JavaScript aktiviert sein.</p>
@@ -42099,7 +42099,113 @@
 302 http://test/admin/dashboard/
 
 === Gruppe eines anderen Mandanten
-302 http://test/admin/dashboard/
+200
+[Kopf wie im ersten Fall]
+<div class="body">
+    <div class="nav-main">
+        <div class="sticky">
+            <nav class="top">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/dashboard/" aria-label="Dashboard">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>home-2</title></svg>
+                            </span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/content/" aria-label="Beiträge">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>file</title></svg>
+                            </span>
+                            <span class="title">Beiträge</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/media/" aria-label="Medien">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>photo</title></svg>
+                            </span>
+                            <span class="title">Medien</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/template/" aria-label="Templates">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>code</title></svg>
+                            </span>
+                            <span class="title">Templates</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/rule/" aria-label="Regeln">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>status-change</title></svg>
+                            </span>
+                            <span class="title">Regeln</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/user/" aria-label="Benutzer">
+                            <span class="icon">
+                                <?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>users</title></svg>
+                            </span>
+                            <span class="title">Benutzer</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="bottom">
+                <ul>
+                    <li class="nav-item">
+                        <a href="http://test/admin/profile/" aria-label="Profil">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>user</title></svg></span>
+                            <span class="title">Profil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="http://test/admin/settings/" aria-label="Einstellungen">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>settings</title></svg></span>
+                            <span class="title">Einstellungen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <button type="button" data-submit="formLogout" aria-label="Ausloggen">
+                            <span class="icon"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"><title>logout-2</title></svg></span>
+                            <span class="title">Ausloggen</span>
+                        </button>
+                        <form id="formLogout" action="http://test/admin/" method="post" hidden>
+                            <input type="hidden" name="action" value="logout">
+                            <input type="hidden" name="hash" value="[hash]">
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <div class="page">
+        <div class="row">
+            <div class="col">
+                <div class="page-empty">
+                    <h2>Anderer Mandant</h2>
+                    <p>Dieser Link gehört zum Mandanten „Zweiter &lt;Mandant&gt;“. Sie arbeiten gerade in „Testmandant“.</p>
+                    <div class="buttons">
+                    <a href="http://test/admin/dashboard/" class="btn btn-white btn-ghost">Hier bleiben</a>
+                    <a href="http://test/admin/changeClient/?id=2&amp;to=user%2F%3Fgroup%3D12" class="btn btn-blue">Zu „Zweiter &lt;Mandant&gt;“ wechseln</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script type="module" nonce="[einmalig]">import 'page/main';</script>
+
+</body>
+</html>
 
 === Benutzer in versteckter Gruppe
 302 http://test/admin/dashboard/

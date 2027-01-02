@@ -95,6 +95,11 @@ $lang['aria']['tabDelete']                           = 'Delete tab';
 $lang['aria']['time']                                = 'Time';
 $lang['aria']['unit']                                = 'Unit';
 
+$lang['clientSwitch']['headline']                    = 'Different client';
+$lang['clientSwitch']['text']                        = 'This link belongs to the client “{client}”. You are currently working in “{current}”.';
+$lang['clientSwitch']['switch']                      = 'Switch to “{client}”';
+$lang['clientSwitch']['stay']                        = 'Stay here';
+$lang['clientSwitch']['otherTab']                    = 'Another tab has now opened “{client}”. Anything you save here still goes to “{current}”, but links lead to “{client}”.';
 $lang['formUnsaved']['headline']                     = 'Unsaved changes';
 $lang['formUnsaved']['text']                         = 'You have made changes that have not been saved yet. Do you want to leave this form and discard the changes?';
 $lang['formUnsaved']['stay']                         = 'Continue editing';

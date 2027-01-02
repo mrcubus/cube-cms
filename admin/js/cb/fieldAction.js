@@ -1,6 +1,8 @@
 // Feld-Typ Aktion: Knopf schickt die Eingaben an den Server und schreibt dessen Antwort in die Felder
 // options: { url, text: { run, error, access } } Das Übrige steht am Knopf, data-prefix = Anfang der Namen der Felder
 
+import { claimClient, openClient } from 'page/client';
+
 // Rich-Text-Editor (CKEditor) des Feldes, falls vorhanden
 function editor(input) {
     return input.closest('.card-content')?.querySelector('.ck-editor__editable')?.ckeditorInstance ?? null;
@@ -69,9 +71,11 @@ export default function(element, { url, text })
             url,
             method: 'POST',
             dataType: 'json',
-            data: { field, container, zone, hash, values: JSON.stringify(collect()) }
+            data: { field, container, zone, hash, ...openClient(), values: JSON.stringify(collect()) }
         }).done(result =>
         {
+            claimClient();
+
             for( const [id, { type, value }] of Object.entries(result.fields ?? {}) )
             {
                 const parts = { date: ['date', 'time'], coordinates: ['lat', 'lng'] }[type];

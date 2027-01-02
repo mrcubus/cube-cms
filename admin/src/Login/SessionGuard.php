@@ -2,6 +2,7 @@
 
 namespace Cube\Login;
 
+use Cube\Access\Access;
 use Cube\Http\Response;
 use PDO;
 use PDOException;
@@ -49,11 +50,41 @@ final class SessionGuard
 
             $this->session->extend();
 
-            return $this->signedIn($account);
+            $signedIn = $this->signedIn($account);
+
+            return $signedIn instanceof SignedIn ? $this->forForm($signedIn) : $signedIn;
         } catch( PDOException $e ) {
             error_log('PDO error SessionGuard: '. $e->getMessage());
             return $this->failed();
         }
+    }
+
+    // Ein Formular gilt für den Mandanten, in dem es geöffnet wurde (Feld openClient, siehe js/page/client.js). Wurde inzwischen in einem
+    // anderen Tab gewechselt, geht es vor dem Speichern dorthin zurück: So landet nichts im falschen Mandanten und keine Eingabe geht verloren.
+    private function forForm(
+        SignedIn $signedIn
+    ): SignedIn|Response
+    {
+        $clientId = $_POST['openClient'] ?? null;
+        $permission = $signedIn->permission;
+
+        if( !is_string($clientId) || !ctype_digit($clientId) || (int)$clientId === (int)$permission['clientId'] ) {
+            return $signedIn;
+        }
+
+        if( array_key_exists((int)$clientId, $permission['clients']) )
+        {
+            $this->logins->switchClient(new Access($permission), (int)$clientId, $_SESSION['sessionId'], $_SERVER['REMOTE_ADDR']);
+            $account = $this->logins->account($_SESSION['sessionId'], $_SERVER['REMOTE_ADDR']);
+            $signedIn = $account ? $this->signedIn($account) : $this->failed();
+
+            if( $signedIn instanceof Response || (int)$signedIn->permission['clientId'] === (int)$clientId ) {
+                return $signedIn;
+            }
+        }
+
+        // Kein Zugang mehr zu diesem Mandanten: nicht im falschen speichern
+        return $this->isAjax ? Response::error(403) : Response::redirect(C_BACKEND_URL .'dashboard/');
     }
 
     private function signedIn(

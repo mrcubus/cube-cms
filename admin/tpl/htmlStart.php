@@ -59,7 +59,13 @@ if( isset($zone) )
 <link rel="shortcut icon" href="<?php echo C_BACKEND_URL; ?>img/favicon.png">
 
 </head>
-<body data-logged-out="<?php echo cbHtml($lang['login']['sessionExpired']); ?>" data-form-unsaved="<?php echo cbHtml(json_encode( $lang['formUnsaved'] + ['close' => $lang['closeModal']] )); ?>" data-reorder="<?php echo cbHtml(json_encode( ['move' => $lang['aria']['move'], 'moved' => $lang['aria']['moved']] )); ?>">
+<?php
+
+// Für js/page/client.js: Mandant dieser Seite und Hinweis, wenn ein anderer Tab wechselt. Nur nötig, wenn es mehrere gibt.
+$hasClients = isset($permission['clientId'], $permission['clients'][$permission['clientId']]) && count($permission['clients']) > 1;
+
+?>
+<body<?php if( $hasClients ) { ?> data-client="<?php echo cbHtml(json_encode( ['id' => (string)$permission['clientId'], 'name' => $permission['clients'][$permission['clientId']], 'text' => $lang['clientSwitch']['otherTab']] )); ?>"<?php } ?> data-logged-out="<?php echo cbHtml($lang['login']['sessionExpired']); ?>" data-form-unsaved="<?php echo cbHtml(json_encode( $lang['formUnsaved'] + ['close' => $lang['closeModal']] )); ?>" data-reorder="<?php echo cbHtml(json_encode( ['move' => $lang['aria']['move'], 'moved' => $lang['aria']['moved']] )); ?>">
 
 <noscript id="jsalert">
   <p><?php echo cbHtml($lang['jsDeactivated'] ); ?></p>

@@ -85,6 +85,9 @@ keine Konventionen anderer CMS annehmen.
   Feldtyp. Mandantenwechsel (`Login\ClientSwitchController`, Adresse `changeClient/`).
   Jeder Aufruf: `cbStatus.php` fragt `Login\SessionGuard`, ob jemand angemeldet ist und noch Zugang hat, und stellt `$permission`, `$lang` und `$timeFormat` bereit.
   Wer sich anmelden darf, steht nur in `LoginRepository::usable()`: gilt für Anmeldung, Mandantenwechsel und jeden Aufruf. Session und Cookies ändert nur `LoginSession`.
+  Mehrere Mandanten in mehreren Tabs: `js/page/client.js` gibt jedem Formular (POST) den Mandanten seiner Seite mit (`openClient`), `SessionGuard` wechselt vor dem
+  Speichern dorthin zurück. AJAX-Aufrufe, die etwas ändern, nehmen `openClient()` mit. Links zu Einträgen anderer Mandanten fängt `Client\ClientLink` ab (aus `App::run()`),
+  neue Bereiche mit `id` oder `container` in der Adresse dort ergänzen.
   Datenbank-Update (`Update\UpdateController`): läuft ohne `cbStatus.php` und darf nichts lesen, was erst eine ausstehende Migration anlegt.
   Startseite der Einstellungen (`Settings/`): Punkte und Zugriff kommen aus `View\SettingsNav`, neuen Bereich dort ergänzen.
   Die Navigation links baut `ContainerPage\ContainerNav`. Dateien zum Herunterladen liefert `Http\Response::download()`.

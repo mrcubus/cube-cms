@@ -108,6 +108,7 @@ $tests = [
     'clickmobile' => ['clickmobile.php', [], 'Backend in Handybreite: Kopfzeile, Menüknopf, Navigation'],
     'clickkeyboard' => ['clickkeyboard.php', [], 'Bedienung nur mit der Tastatur: Tabs, Fenster, Menüs, Zustände'],
     'clickparts' => ['clickparts.php', [], 'Bedienung im echten Browser: Alle auswählen'],
+    'clickclients' => ['clickclients.php', [], 'Mehrere Mandanten: Formulare, Hinweis und Links bei gewechseltem Mandanten'],
     'containerread' => ['containerread.php', [], 'Einstellungen eines Containers, wie Beiträge und API sie bekommen'],
     'actioncall' => ['actioncall.php', [], 'Feldtyp "Aktion": Aufruf des fremden Dienstes und seine Antwort'],
     'systempages' => ['systempages.php', [], 'Einstellungen, Mandantenwechsel, Datenbank-Update, Private Key, Feldtyp "Aktion"'],

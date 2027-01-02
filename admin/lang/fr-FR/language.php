@@ -95,6 +95,11 @@ $lang['aria']['tabDelete']                           = "Supprimer l'onglet";
 $lang['aria']['time']                                = 'Heure';
 $lang['aria']['unit']                                = 'Unité';
 
+$lang['clientSwitch']['headline']                    = 'Autre client';
+$lang['clientSwitch']['text']                        = 'Ce lien appartient au client « {client} ». Vous travaillez actuellement dans « {current} ».';
+$lang['clientSwitch']['switch']                      = 'Passer à « {client} »';
+$lang['clientSwitch']['stay']                        = 'Rester ici';
+$lang['clientSwitch']['otherTab']                    = 'Un autre onglet a ouvert « {client} ». Ce que vous enregistrez ici reste dans « {current} », mais les liens mènent à « {client} ».';
 $lang['formUnsaved']['headline']                     = 'Modifications non enregistrées';
 $lang['formUnsaved']['text']                         = 'Vous avez effectué des modifications qui ne sont pas encore enregistrées. Voulez-vous quitter le formulaire et annuler ces modifications ?';
 $lang['formUnsaved']['stay']                         = 'Continuer la modification';

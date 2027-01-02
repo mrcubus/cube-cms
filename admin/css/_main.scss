@@ -1303,6 +1303,19 @@ header {
             background: #EAF7EC;
             color: $green;
         }
+
+        // Neutraler Hinweis (z. B. anderer Mandant geöffnet)
+        &.page-info {
+
+            li {
+                background: #e6f0fa;
+                color: inherit;
+            }
+
+            &:first-child {
+                margin-top: 20px;
+            }
+        }
     }
 
     .page-empty {
@@ -1323,6 +1336,13 @@ header {
         h2 {
             font-weight: $medium;
             margin: 0;
+        }
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
         }
 
         p {
