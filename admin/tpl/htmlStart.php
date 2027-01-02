@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title><?php echo cbHtml($lang['cmsName'] ); ?></title>
+<?php // Der Mandant steht vorn, damit sich mehrere Tabs unterscheiden lassen. Ohne Anmeldung gibt es keinen. ?>
+<title><?php echo cbHtml(( isset($permission['clientId'], $permission['clients'][$permission['clientId']]) ? $permission['clients'][$permission['clientId']] .' – ' : '' ) . $lang['cmsName']); ?></title>
 
 <!-- CSS -->
 <link rel="stylesheet" href="<?php echo C_BACKEND_URL; ?>css/style.css">

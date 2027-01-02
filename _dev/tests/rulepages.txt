@@ -6,7 +6,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>CUBE CMS</title>
+<title>Testmandant – CUBE CMS</title>
 
 <!-- CSS -->
 <link rel="stylesheet" href="http://test/admin/css/style.css">
@@ -4783,7 +4783,7 @@ Zeile 2</p>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>CUBE CMS</title>
+<title>Testmandant – CUBE CMS</title>
 
 <!-- CSS -->
 <link rel="stylesheet" href="http://test/admin/css/style.css">
@@ -5085,7 +5085,7 @@ Zeile 2</p>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>CUBE CMS</title>
+<title>Testmandant – CUBE CMS</title>
 
 <!-- CSS -->
 <link rel="stylesheet" href="http://test/admin/css/style.css">
@@ -5403,7 +5403,7 @@ Zeile 2</textarea>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>CUBE CMS</title>
+<title>Testmandant – CUBE CMS</title>
 
 <!-- CSS -->
 <link rel="stylesheet" href="http://test/admin/css/style.css">
@@ -5720,7 +5720,7 @@ Zeile 2</textarea>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>CUBE CMS</title>
+<title>Testmandant – CUBE CMS</title>
 
 <!-- CSS -->
 <link rel="stylesheet" href="http://test/admin/css/style.css">
@@ -6027,7 +6027,7 @@ Zeile 2</textarea>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>CUBE CMS</title>
+<title>Testmandant – CUBE CMS</title>
 
 <!-- CSS -->
 <link rel="stylesheet" href="http://test/admin/css/style.css">
@@ -8461,7 +8461,7 @@ Zeile 2</p>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>CUBE CMS</title>
+<title>Testmandant – CUBE CMS</title>
 
 <!-- CSS -->
 <link rel="stylesheet" href="http://test/admin/css/style.css">
@@ -8700,7 +8700,7 @@ Zeile 2</p>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>CUBE CMS</title>
+<title>Testmandant – CUBE CMS</title>
 
 <!-- CSS -->
 <link rel="stylesheet" href="http://test/admin/css/style.css">
@@ -10672,7 +10672,7 @@ Zeile 2</p>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>CUBE CMS</title>
+<title>Testmandant – CUBE CMS</title>
 
 <!-- CSS -->
 <link rel="stylesheet" href="http://test/admin/css/style.css">
@@ -12829,7 +12829,7 @@ Zeile 2</p>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>CUBE CMS</title>
+<title>Testmandant – CUBE CMS</title>
 
 <!-- CSS -->
 <link rel="stylesheet" href="http://test/admin/css/style.css">
